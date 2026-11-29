@@ -1,5 +1,47 @@
 [
  {
+  "id": "edaecf8e7e6e",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-11-29T02:00:01Z",
+  "summary": "17 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "TRAI Assesses Mobile Network Quality across parts of Lohit district and from Silluk-Tin-Ali to Tohangam along National Highway (NH)-13 under North-East LSA in the state of Arunachal Pradesh.",
+   "TRAI Assesses Mobile Network Quality across Nuh & Palwal cities and adjoining areas (in Haryana LSA)",
+   "Consumer Awareness Program at Kutch (Gujarat) by Shree Jagruti Grahak Suraksha Mahila Mandal",
+   "Kutch, Gujarat",
+   "Consumer Awareness Program at YSR Kadapa (Andhra Pradesh) by P.S.S. Educational Development Society",
+   "Kadapa , Andhra Pradesh",
+   "Gariaband, Chhattisgarh",
+   "Consumer Awareness Program at Gariaband (Chhattisgarh) by Upbhokta Surksha Avam Shiksha Foundation",
+   "25 November, 2026"
+  ],
+  "removed_lines_total": 17,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "214fbcc91462",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-11-29T02:00:01Z",
+  "summary": "10 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "मिड-फेस्ट फिल्म ‘आई मैटर’ पहचान, अपनेपन और मानवता की अनेक परतों की पड़ताल करती है: आईएफएफआई 2026 में निर्देशक एलिना सरबन",
+   "“सिनेमा लोगों को जोड़ने का उत्सव है”: गुजराती फिल्म लालो – कृष्ण सदा सहायते ने इफ्फी 2026 में दर्शकों का दिल जीता",
+   "एलिफेंट्स इन द फॉग’ सामाजिक स्वीकृति और बहिष्कार के विरोधाभास की पड़ताल करती है: निर्देशक अभिनाश बिक्रम शाह",
+   "आईएफएफआई मास्टरक्लास में सौरभ सचदेवा ने कलाकारों से डर से निपटने, जोखिम उठाने और अपने लक्ष्यों के अनुरूप कार्य करने का किया आग्रह",
+   "25 नवंबर 2026"
+  ],
+  "removed_lines_total": 10,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "39bbbcb4f8fa",
   "site": "Ministry of Information & Broadcasting (MIB)",
   "url": "https://mib.gov.in/",
