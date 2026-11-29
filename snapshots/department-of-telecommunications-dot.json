@@ -453,7 +453,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-11-29T11:49:20Z",
+ "fetched_at": "2026-11-29T20:26:08Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -950,13 +950,11 @@
    "अंतिम बार अद्यतन किया गयाः 10.11.2026": 0,
    "जी. एम. डी. एस. एस.-जी. ओ. सी. फरवरी 2026 परीक्षा का परिणाम-दक्षिण क्षेत्र": 0,
    "PM-WANI- Telecom eServices Portal": 0,
-   "Agreement Signed between DBN (Digital Bharat Nidhi) - Department of Telecommunications, Government of Telangana, TRIICL, BSNL & T-Fibre for Implementation of Amended BharatNet Program in Telangana": 7,
    "View more": 0,
    "FOR MEDIA": 0,
    "Call Before u Dig": 0,
    "Telecom eServices Portal": 0,
    "MTCTE Portal": 0,
-   "Recent Documents": 7,
    "Explore User Personas": 0,
    "Important Links": 0,
    "Assamese (অসমীয়া)": 0,
@@ -1010,10 +1008,6 @@
    "Production Linked Incentive (PLI) scheme": 0,
    "Tamil (தமிழ்)": 0,
    "Nepali (नेपाली)": 0,
-   "Cyber Threats Respect No Borders, Neither Should Cooperation: Union MoS for Communications Dr. Chandra Sekhar Pemmasani at ITU PP-26": 7,
-   "Government Strengthens Rural 4G Connectivity Through 4G Saturation Project": 7,
-   "5G BTS status as on 31-Oct-2026": 7,
-   "Sanchar Saathi is your hidden safeguard, always ready to help you fight cyber fraud": 7,
    "AI Voice Cloning, Deepfake और नकली Customer Care से सावधान रहें।": 0,
    "अनजान कॉल पर भरोसा करने से पहले रुकें और सोचें, क्योंकि आपकी सतर्कता ही आपकी सुरक्षा है।": 0,
    "स्क्रीन पर लाखों का मुनाफा, असल में आपकी मेहनत की कमाई पर डाका!": 0,
@@ -1092,7 +1086,6 @@
    "https://sws.invest.mp.gov.in/": 0,
    "https://dot.gov.in/offerings/schemes-and-services/details/telecom-technology-development-fund-ttdf-kjM2YDOtQWa": 0,
    "https://dot.gov.in/persona/For%20Business%20Owner-ETO0UzMtQWa": 0,
-   "https://dot.gov.in/offerings/schemes-and-services/details/telecom-eservices-portal-gTO2gDOtQWa": 7,
    "https://dot.gov.in/offerings/schemes-and-services/details/tarang-sanchar-portal-gDO2gDOtQWa": 0,
    "https://www.dot.gov.in/static/uploads/2026/10/8581d175750d2eb4b7d84e75e31f1ed9.pdf": 0,
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320680&reg=3&lang=1": 0,
@@ -1104,7 +1097,7 @@
    "MTCTE Portal": "2026-11-09T16:11:03Z",
    "Explore User Personas": "2026-11-09T16:11:03Z",
    "PM-WANI- Telecom eServices Portal": "2026-11-09T16:11:03Z",
-   "Recent Documents": "2026-11-09T16:11:03Z",
+   "Recent Documents": "2026-11-29T20:26:08Z",
    "Call Before u Dig": "2026-11-09T16:11:03Z",
    "Telecom eServices Portal": "2026-11-09T16:11:03Z",
    "View more": "2026-11-09T16:11:03Z",
@@ -1143,12 +1136,16 @@
    "Key Offerings": "2026-11-07T19:23:31Z",
    "Telecom Technology Development Fund (TTDF) Scheme": "2026-11-07T19:23:31Z",
    "Production Linked Incentive (PLI) scheme": "2026-11-07T19:23:31Z",
-   "Agreement Signed between DBN (Digital Bharat Nidhi) - Department of Telecommunications, Government of Telangana, TRIICL, BSNL & T-Fibre for Implementation of Amended BharatNet Program in Telangana": "2026-11-09T16:11:03Z",
+   "Agreement Signed between DBN (Digital Bharat Nidhi) - Department of Telecommunications, Government of Telangana, TRIICL, BSNL & T-Fibre for Implementation of Amended BharatNet Program in Telangana": "2026-11-29T20:26:08Z",
    "Allotment of shortcodes - 2026": "2026-11-09T16:11:03Z",
    "Allocation of work in DoT, HQ": "2026-11-14T17:57:43Z",
    "Blocking Notifications/instructions to Internet Service Licensees under court orders (Oct – Dec 2026)": "2026-11-14T17:57:43Z",
    "Result of the GMDSS-GOC February 2026 examination – South region": "2026-11-14T17:57:43Z",
-   "Hi, I'm DoT Mitra. How can I help?": "2026-11-17T03:46:06Z"
+   "Hi, I'm DoT Mitra. How can I help?": "2026-11-17T03:46:06Z",
+   "Cyber Threats Respect No Borders, Neither Should Cooperation: Union MoS for Communications Dr. Chandra Sekhar Pemmasani at ITU PP-26": "2026-11-29T20:26:08Z",
+   "Government Strengthens Rural 4G Connectivity Through 4G Saturation Project": "2026-11-29T20:26:08Z",
+   "5G BTS status as on 31-Oct-2026": "2026-11-29T20:26:08Z",
+   "Sanchar Saathi is your hidden safeguard, always ready to help you fight cyber fraud": "2026-11-29T20:26:08Z"
   },
   "grave_links": {
    "https://dot.gov.in/documents/orders-and-notices/allotment-of-msc-codes-ATOxATNtQWa?pageTitle=Allotment-of-MSC-Codes": "2026-11-01T05:54:56Z",
@@ -1160,7 +1157,8 @@
    "https://www.dot.gov.in/static/uploads/2026/10/b0febb4cc0cfc3ee9420a48838eb1741.pdf": "2026-11-20T02:16:04Z",
    "https://www.instagram.com/reel/DcF1Ry1IHKH/?utm_source=ig_embed&utm_campaign=loading": "2026-11-21T19:08:02Z",
    "https://www.instagram.com/reel/DcGrsVZhJHQ/?utm_source=ig_embed&utm_campaign=loading": "2026-11-21T19:08:02Z",
-   "https://www.instagram.com/reel/DcGRQkERBLt/?utm_source=ig_embed&utm_campaign=loading": "2026-11-21T19:08:02Z"
+   "https://www.instagram.com/reel/DcGRQkERBLt/?utm_source=ig_embed&utm_campaign=loading": "2026-11-21T19:08:02Z",
+   "https://dot.gov.in/offerings/schemes-and-services/details/telecom-eservices-portal-gTO2gDOtQWa": "2026-11-29T20:26:08Z"
   }
  }
 }

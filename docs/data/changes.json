@@ -1,5 +1,78 @@
 [
  {
+  "id": "8f96ee43b13d",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-11-29T20:26:08Z",
+  "summary": "5 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Cyber Threats Respect No Borders, Neither Should Cooperation: Union MoS for Communications Dr. Chandra Sekhar Pemmasani at ITU PP-26",
+   "Government Strengthens Rural 4G Connectivity Through 4G Saturation Project",
+   "5G BTS status as on 31-Oct-2026",
+   "Sanchar Saathi is your hidden safeguard, always ready to help you fight cyber fraud"
+  ],
+  "removed_lines_total": 5,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "d4ec41b44bb8",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-11-29T20:26:08Z",
+  "summary": "1 new link, 4 new text blocks, 18 items no longer on page",
+  "added_lines": [
+   "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)",
+   "11:50 AM",
+   "Solan , Himachal Pradesh",
+   "29 November, 2026"
+  ],
+  "added_lines_total": 4,
+  "removed_lines": [
+   "10:30 AM",
+   "5th November 2026",
+   "TRAI Assesses Mobile Network Quality Across in Ratnagiri District, Maharashtra LSA.",
+   "TRAI releases Recommendations on the Framework for Satellite Communication Network Provider Authorisation, and Assignment of Spectrum to Satellite Communication Network Providers",
+   "Consumer Awareness Program at Bokaro (Jharkhand) by Sudhindra Nath and Milina Mukherjee Social Developmment Trust",
+   "Bokaro, Jharkhand",
+   "Consumer Education Workshop at Sri Ganganagar (Rajasthan) by Vodafone Idea Limited",
+   "Sri Ganganagar, Rajasthan",
+   "Dharmapuri, Tamil Nadu",
+   "26 November, 2026"
+  ],
+  "removed_lines_total": 18,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-solan-himachal-pradesh-himachal-upbhokta-sanrakchan",
+    "text": "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "20fa452da9e0",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-11-29T20:26:08Z",
+  "summary": "1 new text block, 9 items no longer on page",
+  "added_lines": [
+   "29 नवंबर 2026"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [
+   "कृष्णावतारम में भगवान श्रीकृष्ण की जीवन गाथा को सत्यभामा की दृष्टि से पर्दे पर उकेरा गया है",
+   "26 नवंबर 2026",
+   "सेलिब्रेटिंग द जॉय ऑफ सिनेमा : इफ्फी परेड ने गोवा की सांस्कृतिक छटा को सड़कों पर जीवंत किया",
+   "20वें वेव्स फिल्म बाजार में 54 देशों के 2,288 प्रतिनिधियों ने हिस्सा लिया",
+   "IFFI - इफ्फी 2026 में रेख्स ने कहा कि सबटाइटलिंग(उपशीर्षक) अनुवाद से कहीं अधिक है। यह भाषाओं के पार भावनाओं को पहुँचाने की कला है"
+  ],
+  "removed_lines_total": 9,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "1d1139ca930c",
   "site": "Telecom Regulatory Authority of India (TRAI)",
   "url": "https://www.trai.gov.in/",
