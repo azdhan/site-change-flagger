@@ -1,5 +1,91 @@
 [
  {
+  "id": "070022c21680",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-11-30T13:25:31Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "Retirement of officers of ITS Group ‘A’ on attaining the age of Superannuation as on 30-11-2026",
+   "Resignation from Government Service by Shri Vivek Drolia (Staff no. 83450; Batch - 2017), Deputy Controller of Communications Accounts, office of Controller of Communications Accounts, West Bengal",
+   "Webinar on “Drone Communications Aspects – Datalinks, Spectrum and Resilient Connectivity for Unmanned Systems” on 30 November 2026",
+   "India to Host ITU Plenipotentiary Conference 2030; Union Minister Shri Jyotiraditya M. Scindia Invites Global Telecommunications Community to India"
+  ],
+  "added_lines_total": 4,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "1b709b575461",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-11-30T13:25:31Z",
+  "summary": "3 new links, 5 new text blocks",
+  "added_lines": [
+   "30th November 2026",
+   "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and Revenue Sharing (Amendment)(16 of 2026).",
+   "Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD",
+   "Khordha , Odisha",
+   "30 November, 2026"
+  ],
+  "added_lines_total": 5,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/trai-released-amendments-three-regulations-interconnection-matters-ie",
+    "text": "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and "
+   },
+   {
+    "url": "http://www.trai.gov.in/notifications/press-release/trai-released-amendments-three-regulations-interconnection-matters-ie",
+    "text": "Explore"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-khordha-odisha-ro-hyderabad",
+    "text": "Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "896f6fb68876",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-11-30T13:25:31Z",
+  "summary": "4 new links, 5 new text blocks",
+  "added_lines": [
+   "57वें इफ्फी में ‘मेड इन इंडिया: अ टाइटन स्टोरी’ ने बेस्ट वेब सीरीज (ओटीटी) पुरस्कार 2026 जीता",
+   "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता",
+   "57वें इफ्फी में ‘द गोल्डन एज’ के लिए बेरांझे थुआं को सर्वश्रेष्ठ डेब्यू फीचर फिल्म निर्देशक का सिल्वर पीकॉक पुरस्कार प्रदान किया गया",
+   "माया ओ’रूर्क को ‘द मेल्टडाउन’ के लिए सर्वश्रेष्ठ अभिनेत्री का रजत मयूर पुरस्कार",
+   "30 नवंबर 2026"
+  ],
+  "added_lines_total": 5,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343232&reg=48&lang=2",
+    "text": "57वें इफ्फी में ‘मेड इन इंडिया: अ टाइटन स्टोरी’ ने बेस्ट वेब सीरीज (ओटीटी) पुरस्कार 2026 जीता"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343243&reg=48&lang=2",
+    "text": "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343234&reg=48&lang=2",
+    "text": "57वें इफ्फी में ‘द गोल्डन एज’ के लिए बेरांझे थुआं को सर्वश्रेष्ठ डेब्यू फीचर फिल्म निर्देशक का सिल्वर पीकॉक पुरस्कार प्रदान किया गया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343253&reg=48&lang=2",
+    "text": "माया ओ’रूर्क को ‘द मेल्टडाउन’ के लिए सर्वश्रेष्ठ अभिनेत्री का रजत मयूर पुरस्कार"
+   }
+  ],
+  "new_links_total": 4
+ },
+ {
   "id": "8f96ee43b13d",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
