@@ -1,5 +1,40 @@
 [
  {
+  "id": "b5dbd9863199",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-12-01T05:44:14Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "664ed45b8881",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-01T05:44:14Z",
+  "summary": "9 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Consumer Awareness Program at Bhilwara (Rajasthan) by Maruti Seva Samiti",
+   "Bhilwara , Rajasthan",
+   "Consumer Awareness Program at Kupwara (Jammu and Kashmir) by Helpage Social Welfare Society",
+   "Kupwara, Jammu and Kashmir",
+   "Kaushambi, Uttar Pradesh",
+   "Consumer Awareness Program at Kaushambi (Uttar Pradesh) by Consumer Guild"
+  ],
+  "removed_lines_total": 9,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "070022c21680",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
