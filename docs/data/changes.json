@@ -1,5 +1,105 @@
 [
  {
+  "id": "de7c7e081311",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-12-02T02:07:20Z",
+  "summary": "1 new link, 3 new text blocks",
+  "added_lines": [
+   "Notice for seeking stakeholder inputs on the DFC (Draft For Comment) of Indian Telecom Security Assurance Requirements (ITSAR) for IoT Gateway",
+   "5G BTS status as on 31-Nov-2026",
+   "Termination Letters (Oct-Nov 2026)"
+  ],
+  "added_lines_total": 3,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://dot.gov.in/documents/orders-and-notices/termination-letters-oct-2026-UTNykDOtQWa?pageTitle=Termination-Letters-(Oct-Nov-2026)",
+    "text": "Orders and Notices Termination Letters (Oct-Nov 2026)"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "4cc688aab52e",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-02T02:07:20Z",
+  "summary": "6 new links, 18 new text blocks",
+  "added_lines": [
+   "1st December 2026",
+   "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
+   "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
+   "Consumer Awareness Program at Manendragarh (Chhattisgarh) by SAMARPIT Centre for Poverty Alleviation and Social Research",
+   "Manendragarh, Chhattisgarh",
+   "1107.68 Million",
+   "Total Broadband Subscribers - September 2026",
+   "48.74 Million",
+   "Total Wireline Subscribers - September 2026",
+   "1,125,040 Million",
+   "Telecom Financial Data - Gross Revenue (GR) - September 2026",
+   "1,133.54 Million",
+   "Total Internet subscribers - September 2026",
+   "1,319.19 Million",
+   "Total Wireless Subscribers - September 2026",
+   "1,367.93 Million",
+   "Total Subscribers (Wireless+Wireline) - September 2026",
+   "1 December, 2026"
+  ],
+  "added_lines_total": 18,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
+    "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
+   },
+   {
+    "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
+    "text": "Explore"
+   },
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
+    "text": "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
+   },
+   {
+    "url": "http://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
+    "text": "Explore"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-manendragarh-chhattisgarh-samarpit-centre-poverty",
+    "text": "Consumer Awareness Program at Manendragarh (Chhattisgarh) by SAMARPIT Centre for Poverty Alleviation and Social Research"
+   },
+   {
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
+    "text": "Download Telecom Report (2.05 MB)"
+   }
+  ],
+  "new_links_total": 6
+ },
+ {
+  "id": "e85c742fccc3",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-02T02:07:20Z",
+  "summary": "1 new text block, 9 items no longer on page",
+  "added_lines": [
+   "01 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [
+   "मूल्यांकन के लिए कहानी का मानवीय चरित्र एवं गांधीवादी आदर्शों के साथ जुड़ाव सबसे प्रमुख विचार: आईसीएफटी-यूनेस्को गांधी पदक जूरी सदस्य मनोज कदम",
+   "आर्यन के नजरिए से: श्रीहरि हरिदास ने मॉक्यूमेंट्री शैली में कहानी कहने, व्यक्तिगत प्रभावों और अपनी फीचर फिल्म ‘अजयन्ते मरणम्: ओरु केस स्टडी’ के निर्माण पर चर्चा की",
+   "27 नवंबर 2026",
+   "क्या आपका स्मार्टफोन आपको नियंत्रित कर रहा है? आईएफएफआई 2026 में तमिल थ्रिलर 'स्क्रॉल' ने डिजिटल दुनिया को लेकर एक नई चेतावनी दी है",
+   "ऑस्कर को समझना: 57वें आईएफएफआई में नताली वेड ने फिल्म निर्माताओं को सबमिशन प्रक्रिया और वैश्विक अवसरों के बारे में जानकारी दी"
+  ],
+  "removed_lines_total": 9,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "b5dbd9863199",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",

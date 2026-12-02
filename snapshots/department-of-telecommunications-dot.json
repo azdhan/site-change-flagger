@@ -136,10 +136,10 @@
   "Adoption of TSDSI transposed 3GPP specifications from Release 13 to 18 as national standards, as an outcome of TSG107 - total 347 documents",
   "National Frequency Allocation Plan-2025",
   "Recent Documents",
+  "Notice for seeking stakeholder inputs on the DFC (Draft For Comment) of Indian Telecom Security Assurance Requirements (ITSAR) for IoT Gateway",
+  "5G BTS status as on 31-Nov-2026",
   "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
-  "Retirement of officers of ITS Group ‘A’ on attaining the age of Superannuation as on 30-11-2026",
-  "Resignation from Government Service by Shri Vivek Drolia (Staff no. 83450; Batch - 2017), Deputy Controller of Communications Accounts, office of Controller of Communications Accounts, West Bengal",
-  "Webinar on “Drone Communications Aspects – Datalinks, Spectrum and Resilient Connectivity for Unmanned Systems” on 30 November 2026",
+  "Termination Letters (Oct-Nov 2026)",
   "Explore User Personas",
   "FOR MEDIA",
   "For Industry Professional",
@@ -360,6 +360,10 @@
    "text": "View more chevron_right"
   },
   {
+   "url": "https://dot.gov.in/documents/orders-and-notices/termination-letters-oct-2026-UTNykDOtQWa?pageTitle=Termination-Letters-(Oct-Nov-2026)",
+   "text": "Orders and Notices Termination Letters (Oct-Nov 2026)"
+  },
+  {
    "url": "https://dot.gov.in/persona/FOR%20MEDIA-EDOzUzMtQWa",
    "text": "FOR MEDIA"
   },
@@ -453,7 +457,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-01T05:44:14Z",
+ "fetched_at": "2026-12-02T02:07:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -963,7 +967,7 @@
    "Gujarati (ગુજરાતી)": 0,
    "Santali (संताली)": 0,
    "Kashmiri (कश्मीरी)": 0,
-   "HMoC's Address Note- October 2026 Edition": 3,
+   "HMoC's Address Note- October 2026 Edition": 4,
    "Urdu (اردو)": 0,
    "HON'BLE MINISTER OF STATE": 0,
    "Useful Links": 0,
@@ -1019,11 +1023,14 @@
    "Gwalior is gearing up to become India’s next hub of telecom manufacturing!": 0,
    "Gwalior Telecom Manufacturing Zone Takes Off | LoIs Distributed to 25 Companies": 0,
    "Recent Documents": 0,
-   "Webinar on “Drone Communications Aspects – Datalinks, Spectrum and Resilient Connectivity for Unmanned Systems” on 30 November 2026": 0,
-   "India to Host ITU Plenipotentiary Conference 2030; Union Minister Shri Jyotiraditya M. Scindia Invites Global Telecommunications Community to India": 1,
-   "Resignation from Government Service by Shri Vivek Drolia (Staff no. 83450; Batch - 2017), Deputy Controller of Communications Accounts, office of Controller of Communications Accounts, West Bengal": 0,
-   "Retirement of officers of ITS Group ‘A’ on attaining the age of Superannuation as on 30-11-2026": 0,
-   "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha": 0
+   "Webinar on “Drone Communications Aspects – Datalinks, Spectrum and Resilient Connectivity for Unmanned Systems” on 30 November 2026": 1,
+   "India to Host ITU Plenipotentiary Conference 2030; Union Minister Shri Jyotiraditya M. Scindia Invites Global Telecommunications Community to India": 2,
+   "Resignation from Government Service by Shri Vivek Drolia (Staff no. 83450; Batch - 2017), Deputy Controller of Communications Accounts, office of Controller of Communications Accounts, West Bengal": 1,
+   "Retirement of officers of ITS Group ‘A’ on attaining the age of Superannuation as on 30-11-2026": 1,
+   "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha": 0,
+   "5G BTS status as on 31-Nov-2026": 0,
+   "Notice for seeking stakeholder inputs on the DFC (Draft For Comment) of Indian Telecom Security Assurance Requirements (ITSAR) for IoT Gateway": 0,
+   "Termination Letters (Oct-Nov 2026)": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -1093,12 +1100,12 @@
    "https://dot.gov.in/offerings/schemes-and-services/details/telecom-technology-development-fund-ttdf-kjM2YDOtQWa": 0,
    "https://dot.gov.in/persona/For%20Business%20Owner-ETO0UzMtQWa": 0,
    "https://dot.gov.in/offerings/schemes-and-services/details/tarang-sanchar-portal-gDO2gDOtQWa": 0,
-   "https://www.dot.gov.in/static/uploads/2026/10/8581d175750d2eb4b7d84e75e31f1ed9.pdf": 3,
+   "https://www.dot.gov.in/static/uploads/2026/10/8581d175750d2eb4b7d84e75e31f1ed9.pdf": 4,
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320680&reg=3&lang=1": 0,
-   "https://dot.gov.in/offerings/schemes-and-services/details/special-assistance-to-states-for-capital-investment-sasci-gDN3YDOtQWa": 0
+   "https://dot.gov.in/offerings/schemes-and-services/details/special-assistance-to-states-for-capital-investment-sasci-gDN3YDOtQWa": 0,
+   "https://dot.gov.in/documents/orders-and-notices/termination-letters-oct-2026-UTNykDOtQWa?pageTitle=Termination-Letters-(Oct-Nov-2026)": 0
   },
   "grave_lines": {
-   "Revenue Management Services": "2026-11-01T19:36:53Z",
    "FOR MEDIA": "2026-11-09T16:11:03Z",
    "MTCTE Portal": "2026-11-09T16:11:03Z",
    "Explore User Personas": "2026-11-09T16:11:03Z",
@@ -1154,10 +1161,7 @@
    "Sanchar Saathi is your hidden safeguard, always ready to help you fight cyber fraud": "2026-11-29T20:26:08Z"
   },
   "grave_links": {
-   "https://dot.gov.in/documents/orders-and-notices/allotment-of-msc-codes-ATOxATNtQWa?pageTitle=Allotment-of-MSC-Codes": "2026-11-01T05:54:56Z",
    "https://dot.gov.in/documents/orders-and-notices/blocking-notifications-instructions-to-internet-service-licensees-under-court-orders-oct-dec-2026-EjMwgDOtQWa?pageTitle=Blocking-Notifications/instructions-to-Internet-Service-Licensees-under-court-orders-(Oct-%E2%80%93-Dec-2026)": "2026-11-14T17:57:43Z",
-   "https://www.dot.gov.in/static/uploads/2026/10/7055c08dd8b1aeab78e2f8590f320054.pdf": "2026-11-01T05:54:56Z",
-   "https://www.dot.gov.in/static/uploads/2026/10/80fc8cf77be36f5bf8990046abbd45c5.pdf": "2026-11-01T05:54:56Z",
    "https://dot.gov.in/documents/orders-and-notices/allotment-of-shortcodes-cDOxATNtQWa?pageTitle=Allotment-of-shortcodes-2026": "2026-11-12T19:51:40Z",
    "https://m.economictimes.com/news/india/modi-inaugurates-india-mobile-congress-2025-at-delhis-yashobhoomi/amp_articleshow/124378439.cms": "2026-11-13T19:36:21Z",
    "https://www.dot.gov.in/static/uploads/2026/10/b0febb4cc0cfc3ee9420a48838eb1741.pdf": "2026-11-20T02:16:04Z",
