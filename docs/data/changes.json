@@ -1,5 +1,84 @@
 [
  {
+  "id": "0100e5b531fc",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-03T02:01:43Z",
+  "summary": "5 new links, 9 new text blocks",
+  "added_lines": [
+   "2nd December 2026",
+   "TRAI releases Telecom Subscription Data as on October 2026",
+   "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL",
+   "Pithoragarh, Uttarakhand",
+   "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
+   "Tiruppur, Tamil Nadu",
+   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
+   "Vikarabad, Telangana",
+   "2 December, 2026"
+  ],
+  "added_lines_total": 9,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026",
+    "text": "TRAI releases Telecom Subscription Data as on October 2026"
+   },
+   {
+    "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026",
+    "text": "Explore"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal",
+    "text": "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-tiruppur-tamil-nadu-citizen-consumer-civic-action-group",
+    "text": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation",
+    "text": "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation"
+   }
+  ],
+  "new_links_total": 5
+ },
+ {
+  "id": "4668e34f9038",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-03T02:01:43Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "02 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "072db991e09e",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "time": "2026-12-03T02:01:43Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "अंतिम बार अद्यतन किया गयाः 02.12.2026"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://sancharsaathi.gov.in/",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
   "id": "de7c7e081311",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
