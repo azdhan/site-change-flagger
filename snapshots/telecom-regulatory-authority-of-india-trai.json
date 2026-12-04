@@ -159,7 +159,6 @@
   "Youtube",
   "Instagram",
   "🚀 TRAI Launches Network Anubhav Platform | Click Here for More Information",
-  "📣 ITU Workshop & SG-12RG-AP Meeting | 2–3 December 2026 | Hyderabad, India | Click Here for More Information",
   "Leadership",
   "View All",
   "Anil Kumar Lahoti",
@@ -188,16 +187,16 @@
   "TRAI releases Telecom Subscription Data as on October 2026",
   "Explore",
   "1st December 2026",
-  "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
   "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
+  "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
   "30th November 2026",
   "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and Revenue Sharing (Amendment)(16 of 2026).",
   "27th November 2026",
   "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II",
   "26th November 2026",
-  "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.",
   "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services.",
+  "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.",
   "25th November 2026",
   "TRAI Assesses Mobile Network Quality in Ghaziabad, Noida, Greater Noida and Nearby Areas.",
   "17th November 2026",
@@ -208,19 +207,11 @@
   "Comments",
   "Counter Comments",
   "Events",
-  "Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI",
+  "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation",
   "Date :",
   "Time :",
-  "10:00 AM",
-  "Location :",
-  "Hamirpur, Himachal Pradesh",
-  "Consumer Awareness Program at Vidisha (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)",
-  "01:00 PM",
-  "Vidisha, Madhya Pradesh",
-  "Consumer Outreach Program at Palakkad (Kerala) by RO BENGALURU",
-  "Palakkad, Kerala",
-  "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation",
   "09:30 AM",
+  "Location :",
   "North West Delhi, Delhi",
   "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL",
   "10:30 AM",
@@ -234,9 +225,15 @@
   "11:30 AM",
   "Manendragarh, Chhattisgarh",
   "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
+  "01:00 PM",
   "Tiruppur, Tamil Nadu",
   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
   "Vikarabad, Telangana",
+  "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai",
+  "10:00 AM",
+  "Nashik, Maharashtra",
+  "Consumer Awareness Program at Jharsuguda (Odisha) by Federation of Consumer Organisations Odisha",
+  "Jarsuguda , Odisha",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -866,10 +863,6 @@
    "text": ""
   },
   {
-   "url": "https://www.trai.gov.in/itu-trai-workshop-2026",
-   "text": ""
-  },
-  {
    "url": "https://dcrp.trai.gov.in/",
    "text": ""
   },
@@ -910,19 +903,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
-   "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
    "text": "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
+   "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
    "text": "Explore"
   },
   {
@@ -950,19 +943,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
-   "text": "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh."
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
    "text": "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services."
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
+   "text": "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh."
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
    "text": "Explore"
   },
   {
@@ -994,18 +987,6 @@
    "text": "View All"
   },
   {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-hamirpur-himachal-pradesh-ro-delhi",
-   "text": "Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vidisha-madhya-pradesh-national-centre-human-settlement",
-   "text": "Consumer Awareness Program at Vidisha (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-palakkad-kerala-ro-bengaluru",
-   "text": "Consumer Outreach Program at Palakkad (Kerala) by RO BENGALURU"
-  },
-  {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-north-west-delhi-delhi-alabhaya-foundation",
    "text": "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation"
   },
@@ -1032,6 +1013,14 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation",
    "text": "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nashik-maharashtra-consumer-guidance-society-india",
+   "text": "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-jharsuguda-odisha-federation-consumer-organisations",
+   "text": "Consumer Awareness Program at Jharsuguda (Odisha) by Federation of Consumer Organisations Odisha"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1235,7 +1224,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-03T02:01:43Z",
+ "fetched_at": "2026-12-04T04:07:51Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1424,7 +1413,7 @@
    "Events": 0,
    "Date :": 0,
    "Time :": 0,
-   "11:00 AM": 4,
+   "11:00 AM": 5,
    "Location :": 0,
    "TRAI Dashboard": 0,
    "Broadband Subscribers": 0,
@@ -1503,55 +1492,55 @@
    "Newsletter": 0,
    "Comments": 0,
    "Counter Comments": 0,
-   "Total Broadband Subscribers - June 2026": 2,
-   "47.82 Million": 2,
-   "1,114.17 Million": 2,
-   "Total Internet subscribers - June 2026": 2,
-   "Total Subscribers (Wireless+Wireline) - June 2026": 2,
-   "1,067,970 Million": 2,
-   "1087.50 Million": 2,
-   "Total Wireline Subscribers - June 2026": 2,
-   "1,348.08 Million": 2,
-   "Telecom Financial Data - Gross Revenue (GR) - June 2026": 2,
-   "1,300.25 Million": 2,
-   "Total Wireless Subscribers - June 2026": 2,
-   "📣 ITU Workshop & SG-12RG-AP Meeting | 2–3 December 2026 | Hyderabad, India | Click Here for More Information": 0,
+   "Total Broadband Subscribers - June 2026": 3,
+   "47.82 Million": 3,
+   "1,114.17 Million": 3,
+   "Total Internet subscribers - June 2026": 3,
+   "Total Subscribers (Wireless+Wireline) - June 2026": 3,
+   "1,067,970 Million": 3,
+   "1087.50 Million": 3,
+   "Total Wireline Subscribers - June 2026": 3,
+   "1,348.08 Million": 3,
+   "Telecom Financial Data - Gross Revenue (GR) - June 2026": 3,
+   "1,300.25 Million": 3,
+   "Total Wireless Subscribers - June 2026": 3,
+   "📣 ITU Workshop & SG-12RG-AP Meeting | 2–3 December 2026 | Hyderabad, India | Click Here for More Information": 1,
    "30th October 2026": 0,
    "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services": 0,
    "10:00 AM": 0,
    "🚀 TRAI Launches Network Anubhav Platform | Click Here for More Information": 0,
-   "TRAI released The Register of Interconnect Agreements (Fourth Amendment) Regulations, 2026": 4,
-   "6th November 2026": 4,
-   "TRAI releases The Telecommunication Interconnection (Port Charges) (Third Amendment) Regulations, 2026": 2,
-   "9th November 2026": 2,
-   "TRAI Assesses Mobile Network Quality across Railway route between New Tinsukia Railway station and Guwahati Railway station under Assam LSA in the state of Assam.": 2,
-   "TRAI releases Quarterly Highlights of Action Against Unsolicited Commercial Communications (UCC) For the period 01.07.2026 to 30.09.2026": 1,
-   "13th November 2026": 1,
+   "TRAI released The Register of Interconnect Agreements (Fourth Amendment) Regulations, 2026": 5,
+   "6th November 2026": 5,
+   "TRAI releases The Telecommunication Interconnection (Port Charges) (Third Amendment) Regulations, 2026": 3,
+   "9th November 2026": 3,
+   "TRAI Assesses Mobile Network Quality across Railway route between New Tinsukia Railway station and Guwahati Railway station under Assam LSA in the state of Assam.": 3,
+   "TRAI releases Quarterly Highlights of Action Against Unsolicited Commercial Communications (UCC) For the period 01.07.2026 to 30.09.2026": 2,
+   "13th November 2026": 2,
    "01:00 PM": 0,
    "Extension of last date for submission of comments from stakeholders on the Draft Telecommunication (Broadcasting & Cable) Services DRM Based Digital Addressable Systems Audit Manual, 2026": 0,
    "17th November 2026": 0,
-   "Bharuch, Gujarat": 4,
-   "Dehradun, Uttarakhand": 4,
-   "Consumer Awareness Program at Bharuch (Gujarat) by Bhavnagar Grahak Suraksha Mandal": 4,
-   "Consumer Awareness Program at Dehradun (Uttarakhand) by Rastriya Samuddeshiya Vikas Sansthan": 4,
-   "Consumer Awareness Program at Gajapati (Odisha) by Federation of Consumer Organisations Odisha": 4,
-   "Gajapati, Odisha": 4,
-   "Hyderabad, Telangana": 1,
-   "Hamirpur, Himachal Pradesh": 0,
-   "Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI": 0,
-   "ITU Workshop on TSQ & SG-12RG-AP Meeting": 1,
+   "Bharuch, Gujarat": 5,
+   "Dehradun, Uttarakhand": 5,
+   "Consumer Awareness Program at Bharuch (Gujarat) by Bhavnagar Grahak Suraksha Mandal": 5,
+   "Consumer Awareness Program at Dehradun (Uttarakhand) by Rastriya Samuddeshiya Vikas Sansthan": 5,
+   "Consumer Awareness Program at Gajapati (Odisha) by Federation of Consumer Organisations Odisha": 5,
+   "Gajapati, Odisha": 5,
+   "Hyderabad, Telangana": 2,
+   "Hamirpur, Himachal Pradesh": 1,
+   "Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI": 1,
+   "ITU Workshop on TSQ & SG-12RG-AP Meeting": 2,
    "TRAI Assesses Mobile Network Quality in Ghaziabad, Noida, Greater Noida and Nearby Areas.": 0,
    "25th November 2026": 0,
    "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.": 0,
    "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services.": 0,
    "26th November 2026": 0,
-   "Palakkad, Kerala": 0,
-   "Consumer Outreach Program at Palakkad (Kerala) by RO BENGALURU": 0,
+   "Palakkad, Kerala": 1,
+   "Consumer Outreach Program at Palakkad (Kerala) by RO BENGALURU": 1,
    "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026": 0,
-   "Vidisha, Madhya Pradesh": 0,
-   "27 November, 2026": 6,
+   "Vidisha, Madhya Pradesh": 1,
+   "27 November, 2026": 7,
    "27th November 2026": 0,
-   "Consumer Awareness Program at Vidisha (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)": 0,
+   "Consumer Awareness Program at Vidisha (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)": 1,
    "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II": 0,
    "North West Delhi, Delhi": 0,
    "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation": 0,
@@ -1559,9 +1548,9 @@
    "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)": 0,
    "Solan , Himachal Pradesh": 0,
    "11:50 AM": 0,
-   "29 November, 2026": 4,
+   "29 November, 2026": 5,
    "Khordha , Odisha": 0,
-   "30 November, 2026": 2,
+   "30 November, 2026": 3,
    "10:30 AM": 0,
    "30th November 2026": 0,
    "Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD": 0,
@@ -1575,7 +1564,7 @@
    "1,125,040 Million": 0,
    "Total Broadband Subscribers - September 2026": 0,
    "Consumer Awareness Program at Manendragarh (Chhattisgarh) by SAMARPIT Centre for Poverty Alleviation and Social Research": 0,
-   "1 December, 2026": 1,
+   "1 December, 2026": 2,
    "1st December 2026": 0,
    "1,367.93 Million": 0,
    "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026": 0,
@@ -1593,7 +1582,11 @@
    "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group": 0,
    "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL": 0,
    "Vikarabad, Telangana": 0,
-   "2nd December 2026": 0
+   "2nd December 2026": 0,
+   "Nashik, Maharashtra": 0,
+   "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai": 0,
+   "Jarsuguda , Odisha": 0,
+   "Consumer Awareness Program at Jharsuguda (Odisha) by Federation of Consumer Organisations Odisha": 0
   },
   "links": {
    "https://www.trai.gov.in/user/login": 0,
@@ -1783,30 +1776,30 @@
    "https://twitter.com/TRAI/status/2100230738251755686?ref_src=twsrc%5Etfw": 0,
    "https://twitter.com/TRAI/status/2100153931691397235?ref_src=twsrc%5Etfw": 0,
    "https://dcrp.trai.gov.in/": 0,
-   "https://www.trai.gov.in/sites/default/files/2026-10/QPIR_12102026.pdf": 2,
-   "https://www.trai.gov.in/itu-trai-workshop-2026": 0,
+   "https://www.trai.gov.in/sites/default/files/2026-10/QPIR_12102026.pdf": 3,
+   "https://www.trai.gov.in/itu-trai-workshop-2026": 1,
    "https://www.trai.gov.in/draft-guidelines-responsible-use-artificial-intelligence-ai-telecommunication-networks-and": 0,
    "https://www.trai.gov.in/photo-gallery/network-anubhav-platform-launch-4th-november-2026": 0,
    "https://anubhav.trai.gov.in/": 0,
    "https://www.trai.gov.in/photo-gallery/trai-mycall-app": 0,
    "https://www.trai.gov.in/photo-gallery/lecture-indian-patent-issues": 0,
    "https://anubhav.trai.gov.in": 0,
-   "http://www.trai.gov.in/notifications/press-release/trai-released-register-interconnect-agreements-fourth-amendment": 4,
-   "https://www.trai.gov.in/notifications/press-release/trai-released-register-interconnect-agreements-fourth-amendment": 4,
-   "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-port-charges-third": 2,
-   "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-port-charges-third": 2,
+   "http://www.trai.gov.in/notifications/press-release/trai-released-register-interconnect-agreements-fourth-amendment": 5,
+   "https://www.trai.gov.in/notifications/press-release/trai-released-register-interconnect-agreements-fourth-amendment": 5,
+   "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-port-charges-third": 3,
+   "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-port-charges-third": 3,
    "https://www.trai.gov.in/sites/default/files/2026-11/STQC_3.0_2026.pdf": 0,
-   "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-railway-route-between-new": 2,
-   "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-railway-route-between-new": 2,
-   "https://www.trai.gov.in/notifications/press-release/trai-releases-quarterly-highlights-action-against-unsolicited-0": 1,
-   "http://www.trai.gov.in/notifications/press-release/trai-releases-quarterly-highlights-action-against-unsolicited-0": 1,
+   "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-railway-route-between-new": 3,
+   "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-railway-route-between-new": 3,
+   "https://www.trai.gov.in/notifications/press-release/trai-releases-quarterly-highlights-action-against-unsolicited-0": 2,
+   "http://www.trai.gov.in/notifications/press-release/trai-releases-quarterly-highlights-action-against-unsolicited-0": 2,
    "https://www.trai.gov.in/notifications/press-release/extension-last-date-submission-comments-stakeholders-draft-0": 0,
    "http://www.trai.gov.in/notifications/press-release/extension-last-date-submission-comments-stakeholders-draft-0": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-dehradun-uttarakhand-rastriya-samuddeshiya-vikas": 4,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-bharuch-gujarat-bhavnagar-grahak-suraksha-mandal": 4,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-gajapati-odisha-federation-consumer-organisations-odisha": 4,
-   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-hamirpur-himachal-pradesh-ro-delhi": 0,
-   "https://www.trai.gov.in/events/itu-workshop-tsq-sg-12rg-ap-meeting": 1,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-dehradun-uttarakhand-rastriya-samuddeshiya-vikas": 5,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-bharuch-gujarat-bhavnagar-grahak-suraksha-mandal": 5,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-gajapati-odisha-federation-consumer-organisations-odisha": 5,
+   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-hamirpur-himachal-pradesh-ro-delhi": 1,
+   "https://www.trai.gov.in/events/itu-workshop-tsq-sg-12rg-ap-meeting": 2,
    "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-ghaziabad-noida-greater-noida-and": 0,
    "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-ghaziabad-noida-greater-noida-and": 0,
    "http://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible": 0,
@@ -1817,8 +1810,8 @@
    "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect": 0,
    "http://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-palakkad-kerala-ro-bengaluru": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vidisha-madhya-pradesh-national-centre-human-settlement": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-palakkad-kerala-ro-bengaluru": 1,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vidisha-madhya-pradesh-national-centre-human-settlement": 1,
    "https://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-north-west-delhi-delhi-alabhaya-foundation": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-solan-himachal-pradesh-himachal-upbhokta-sanrakchan": 0,
@@ -1835,7 +1828,9 @@
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-tiruppur-tamil-nadu-citizen-consumer-civic-action-group": 0,
    "http://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal": 0
+   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nashik-maharashtra-consumer-guidance-society-india": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-jharsuguda-odisha-federation-consumer-organisations": 0
   },
   "grave_lines": {
    "Consumer Awareness Program at Garhwa (Jharkhand) by PRAGATI EDUCATIONAL ACADEMY": "2026-11-06T23:12:07Z",

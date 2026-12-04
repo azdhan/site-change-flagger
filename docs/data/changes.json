@@ -1,5 +1,110 @@
 [
  {
+  "id": "d659a4bedab6",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-12-04T04:07:51Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Placement of officers of JAG of the 2014 batch of ITS Gr 'A' in JAG(NFSG): 02.12.2026"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "648996cbeb8b",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-04T04:07:51Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai",
+   "Nashik, Maharashtra",
+   "Consumer Awareness Program at Jharsuguda (Odisha) by Federation of Consumer Organisations Odisha",
+   "Jarsuguda , Odisha"
+  ],
+  "added_lines_total": 4,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nashik-maharashtra-consumer-guidance-society-india",
+    "text": "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-jharsuguda-odisha-federation-consumer-organisations",
+    "text": "Consumer Awareness Program at Jharsuguda (Odisha) by Federation of Consumer Organisations Odisha"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "ead98883c8e1",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-04T04:07:51Z",
+  "summary": "2 new links, 6 new text blocks",
+  "added_lines": [
+   "73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।",
+   "| 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।",
+   "घोषणाएँ",
+   "15.48 मेगा बाइट |",
+   "मन की बात अक्टूबर 2026",
+   "03 दिसम्बर 2026"
+  ],
+  "added_lines_total": 6,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nfaindia.org/",
+    "text": "73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।"
+   },
+   {
+    "url": "https://mib.gov.in/sites/default/files/2026-12/mana-kai-baata-akatauubara-2026.pdf",
+    "text": "मन की बात अक्टूबर 2026"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "f7e74615ff07",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "time": "2026-12-04T04:07:51Z",
+  "summary": "27 new text blocks",
+  "added_lines": [
+   "close",
+   "Choose your language",
+   "Hindi (हिन्दी)",
+   "Assamese (অসমীয়া)",
+   "Bengali (বাংলা)",
+   "Bodo (बड़ो)",
+   "Dogri (डोगरी)",
+   "Gujarati (ગુજરાતી)",
+   "Kannada (ಕನ್ನಡ)",
+   "Kashmiri (कश्मीरी)",
+   "Maithili (मैथिली)",
+   "Malayalam (മലയാളം)",
+   "Manipuri (মণিপুরী)",
+   "Marathi (मराठी)",
+   "Nepali (नेपाली)",
+   "Odia (ଓଡ଼ିଆ)",
+   "Punjabi (ਪੰਜਾਬੀ)",
+   "Sanskrit (संस्कृत)",
+   "Santali (संताली)",
+   "Sindhi (سنڌي)"
+  ],
+  "added_lines_total": 27,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "0100e5b531fc",
   "site": "Telecom Regulatory Authority of India (TRAI)",
   "url": "https://www.trai.gov.in/",
