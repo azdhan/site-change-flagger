@@ -1,5 +1,49 @@
 [
  {
+  "id": "41e033cd7e92",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-04T14:42:29Z",
+  "summary": "2 new links, 4 new text blocks, 1 item no longer on page",
+  "added_lines": [
+   "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
+   "Paschim Medinipur, West Bengal",
+   "02:00 PM",
+   "4 December, 2026"
+  ],
+  "added_lines_total": 4,
+  "removed_lines": [
+   "27 November, 2026"
+  ],
+  "removed_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally",
+    "text": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nizamabad-telangana-society-health-and-agriculture-1",
+    "text": "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "1dcadcef4c01",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-04T14:42:29Z",
+  "summary": "1 item no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "28 नवंबर 2026"
+  ],
+  "removed_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "d659a4bedab6",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
