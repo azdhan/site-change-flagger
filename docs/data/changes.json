@@ -1,5 +1,61 @@
 [
  {
+  "id": "e567a5d8a2eb",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-12-05T23:59:18Z",
+  "summary": "3 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Webinar on “Drone Communications Aspects – Datalinks, Spectrum and Resilient Connectivity for Unmanned Systems” on 30 November 2026",
+   "Resignation from Government Service by Shri Vivek Drolia (Staff no. 83450; Batch - 2017), Deputy Controller of Communications Accounts, office of Controller of Communications Accounts, West Bengal",
+   "Retirement of officers of ITS Group ‘A’ on attaining the age of Superannuation as on 30-11-2026"
+  ],
+  "removed_lines_total": 3,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "237de14e98dd",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-05T23:59:18Z",
+  "summary": "21 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Total Broadband Subscribers - June 2026",
+   "47.82 Million",
+   "1,114.17 Million",
+   "Total Internet subscribers - June 2026",
+   "Total Subscribers (Wireless+Wireline) - June 2026",
+   "1,067,970 Million",
+   "1087.50 Million",
+   "Total Wireline Subscribers - June 2026",
+   "1,348.08 Million",
+   "Telecom Financial Data - Gross Revenue (GR) - June 2026"
+  ],
+  "removed_lines_total": 21,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "9c8f22bb2d10",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-05T23:59:18Z",
+  "summary": "1 item no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "30 नवंबर 2026"
+  ],
+  "removed_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "8dce63b900c5",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
