@@ -1,5 +1,41 @@
 [
  {
+  "id": "a7c414c96abd",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-06T07:21:50Z",
+  "summary": "1 new text block, 8 items no longer on page",
+  "added_lines": [
+   "No Open Consultation"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [
+   "TRAI releases Quarterly Highlights of Action Against Unsolicited Commercial Communications (UCC) For the period 01.07.2026 to 30.09.2026",
+   "13th November 2026",
+   "Hyderabad, Telangana",
+   "ITU Workshop on TSQ & SG-12RG-AP Meeting",
+   "1 December, 2026"
+  ],
+  "removed_lines_total": 8,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "a598f0e6aaaa",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-06T07:21:50Z",
+  "summary": "1 item no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "01 दिसम्बर 2026"
+  ],
+  "removed_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "e567a5d8a2eb",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
