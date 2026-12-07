@@ -1,5 +1,116 @@
 [
  {
+  "id": "2402be995174",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "time": "2026-12-07T07:56:46Z",
+  "summary": "2 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Termination Letters (Oct-Nov 2026)"
+  ],
+  "removed_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "85cde59b5e1a",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-07T07:56:46Z",
+  "summary": "3 new links, 8 new text blocks, 11 items no longer on page",
+  "added_lines": [
+   "Consumer Education Workshop at Purba Bardhaman (West Bengal) by Bharti Airtel Limited",
+   "12:30 PM",
+   "Purba Bardhaman, West Bengal",
+   "Consumer Awareness Program at Puri (Odisha) by Bhanja Institute for Rural Development (BIRD)",
+   "Puri, Odisha",
+   "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association",
+   "Prakasam, Andhra Pradesh",
+   "7 December, 2026"
+  ],
+  "added_lines_total": 8,
+  "removed_lines": [
+   "📣 ITU Workshop & SG-12RG-AP Meeting | 2–3 December 2026 | Hyderabad, India | Click Here for More Information",
+   "Hamirpur, Himachal Pradesh",
+   "Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI",
+   "Palakkad, Kerala",
+   "Consumer Outreach Program at Palakkad (Kerala) by RO BENGALURU",
+   "Vidisha, Madhya Pradesh",
+   "Consumer Awareness Program at Vidisha (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)"
+  ],
+  "removed_lines_total": 11,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-education-workshop-purba-bardhaman-west-bengal-bharti-airtel-limited",
+    "text": "Consumer Education Workshop at Purba Bardhaman (West Bengal) by Bharti Airtel Limited"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-puri-odisha-bhanja-institute-rural-development-bird",
+    "text": "Consumer Awareness Program at Puri (Odisha) by Bhanja Institute for Rural Development (BIRD)"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-prakasam-andhra-pradesh-spandana-social-service",
+    "text": "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "5f9505bcdc3c",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://mib.gov.in/",
+  "time": "2026-12-07T07:56:46Z",
+  "summary": "1 new link, 2 new text blocks, 11 items no longer on page",
+  "added_lines": [
+   "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं",
+   "07 दिसम्बर 2026"
+  ],
+  "added_lines_total": 2,
+  "removed_lines": [
+   "1.58 मेगा बाइट |",
+   "भारत में एमएसओ द्वारा तैनात सीएएस और एसएमएस का विवरण मांगा गया है।",
+   "143.53 किलोबाइट |",
+   "निजी एफएम रेडियो से संबंधित शिकायतों/समस्याओं की जांच के लिए अंतर-मंत्रालयी…",
+   "57वें इफ्फी में ‘द गोल्डन एज’ के लिए बेरांझे थुआं को सर्वश्रेष्ठ डेब्यू फीचर फिल्म निर्देशक का सिल्वर पीकॉक पुरस्कार प्रदान किया गया",
+   "माया ओ’रूर्क को ‘द मेल्टडाउन’ के लिए सर्वश्रेष्ठ अभिनेत्री का रजत मयूर पुरस्कार",
+   "02 दिसम्बर 2026"
+  ],
+  "removed_lines_total": 11,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345803&reg=3&lang=2",
+    "text": "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "fcc5fb55d294",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "time": "2026-12-07T07:56:46Z",
+  "summary": "37 items no longer on page",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "removed_lines": [
+   "Do you like to give feedback",
+   "Shri Ashwini Vaishnaw",
+   "HON’BLE MINISTER OF STATE",
+   "Shri Jitin Prasada",
+   "HON’BLE MINISTER",
+   "Digital India Internship Scheme 2026",
+   "What’s New",
+   "The Ministry of Electronics and Information Technology (MeitY), under Government of India, is a stand-alone ministerial agency, responsible for formulating and implementing national policies and programs aimed at enabling the continuous development of the electronics and IT industry. MeitY’s focus areas include the development, promotion, and regulation of the electronics and IT industry in India, fostering digital governance, enabling innovation in emerging technologies and promoting cybersecurity initiatives within country.",
+   "NeGD’s Non-Technical (Summer) Internship Programme",
+   "Guidelines for implementation of Scheme for reimbursement of Testing and Certification Charges"
+  ],
+  "removed_lines_total": 37,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "a7c414c96abd",
   "site": "Telecom Regulatory Authority of India (TRAI)",
   "url": "https://www.trai.gov.in/",

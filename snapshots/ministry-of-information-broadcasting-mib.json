@@ -116,13 +116,13 @@
   "ब्रॉडकास्ट कंटेंट और तकनीकी पैरामीटर व मानकों की निगरानी के संबंध में एडवाइज़री",
   "और देखें",
   "हालिया दस्तावेज़",
+  "प्रेस प्रकाशनी",
+  "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं",
   "घोषणाएँ",
   "ई - बुक्स",
   "15.48 मेगा बाइट |",
   "मन की बात अक्टूबर 2026",
-  "प्रेस प्रकाशनी",
   "57वें इफ्फी में ‘मेड इन इंडिया: अ टाइटन स्टोरी’ ने बेस्ट वेब सीरीज (ओटीटी) पुरस्कार 2026 जीता",
-  "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता",
   "उपयोगकर्ता व्यक्तित्व का अन्वेषण करें",
   "Image and name of मीडिया. Select to view more information.",
   "शोधकर्ता",
@@ -164,7 +164,7 @@
   "यह वेबसाइट सूचना एवं प्रसारण मंत्रालय, भारत सरकार की है",
   "अपडेट के लिए सदस्यता लें",
   "अंतिम अद्यतन:",
-  "05 दिसम्बर 2026"
+  "07 दिसम्बर 2026"
  ],
  "links": [
   {
@@ -444,16 +444,16 @@
    "text": "और देखें"
   },
   {
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345803&reg=3&lang=2",
+   "text": "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं"
+  },
+  {
    "url": "https://mib.gov.in/sites/default/files/2026-12/mana-kai-baata-akatauubara-2026.pdf",
    "text": "मन की बात अक्टूबर 2026"
   },
   {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343232&reg=48&lang=2",
    "text": "57वें इफ्फी में ‘मेड इन इंडिया: अ टाइटन स्टोरी’ ने बेस्ट वेब सीरीज (ओटीटी) पुरस्कार 2026 जीता"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343243&reg=48&lang=2",
-   "text": "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता"
   },
   {
    "url": "http://mib.gov.in/hi/documents/reports",
@@ -609,7 +609,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-06T07:21:50Z",
+ "fetched_at": "2026-12-07T07:56:46Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -667,8 +667,6 @@
    "वार्षिक रिपोर्ट 2024-25": 0,
    "2.94 मेगा बाइट |": 0,
    "#11YearsofJanDhan": 0,
-   "1.58 मेगा बाइट |": 7,
-   "भारत में एमएसओ द्वारा तैनात सीएएस और एसएमएस का विवरण मांगा गया है।": 7,
    "लाल किले से मैंने सबका प्रयास की बात कही है। आज मेरा ये विश्वास और पक्का हो गया है कि आप सभी का प्रयास आने वाले वर्षों में WAVES को नई ऊंचाई देगा। मेरा इंडस्ट्री के साथियों से ये आग्रह बना रहेगा, कि जैसे आपने पहली समिट की हैंड होल्डिंग की है, वो आगे भी जारी रखें। अभी तो WAVES में कई तरह की खूबसूरत लहरें आनी बाकी हैं": 0,
    "वेव्स समिट 2025": 0,
    "देखने के लिए क्लिक करें": 0,
@@ -702,8 +700,6 @@
    "नया क्या है": 0,
    "206.36 किलोबाइट |": 0,
    "ब्रॉडकास्ट कंटेंट और तकनीकी पैरामीटर व मानकों की निगरानी के संबंध में एडवाइज़री": 0,
-   "143.53 किलोबाइट |": 7,
-   "निजी एफएम रेडियो से संबंधित शिकायतों/समस्याओं की जांच के लिए अंतर-मंत्रालयी…": 7,
    "और देखें": 0,
    "हालिया दस्तावेज़": 0,
    "प्रेस प्रकाशनी": 0,
@@ -774,19 +770,18 @@
    "सूचना और प्रसारण मंत्रालय में विधिक सलाहकार की नियुक्ति हेतु आवेदन प्रस्तुत करने की अंतिम तिथि बढ़ाए जाने के संबंध में।": 0,
    "सूचना प्रौद्योगिकी अधिनियम, 2000 तथा इसके अंतर्गत बनाए गए नियमों के अनुपालन के…": 0,
    "150.37 किलोबाइट |": 0,
-   "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता": 0,
+   "डॉ. विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए 57वें इफ्फी में सर्वश्रेष्ठ नवोदित निर्देशक का पुरस्कार जीता": 1,
    "57वें इफ्फी में ‘मेड इन इंडिया: अ टाइटन स्टोरी’ ने बेस्ट वेब सीरीज (ओटीटी) पुरस्कार 2026 जीता": 0,
-   "57वें इफ्फी में ‘द गोल्डन एज’ के लिए बेरांझे थुआं को सर्वश्रेष्ठ डेब्यू फीचर फिल्म निर्देशक का सिल्वर पीकॉक पुरस्कार प्रदान किया गया": 7,
-   "माया ओ’रूर्क को ‘द मेल्टडाउन’ के लिए सर्वश्रेष्ठ अभिनेत्री का रजत मयूर पुरस्कार": 7,
-   "02 दिसम्बर 2026": 7,
    "73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।": 0,
    "15.48 मेगा बाइट |": 0,
    "ई - बुक्स": 0,
-   "03 दिसम्बर 2026": 4,
+   "03 दिसम्बर 2026": 5,
    "मन की बात अक्टूबर 2026": 0,
    "| 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।": 0,
    "घोषणाएँ": 0,
-   "05 दिसम्बर 2026": 0
+   "05 दिसम्बर 2026": 1,
+   "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं": 0,
+   "07 दिसम्बर 2026": 0
   },
   "links": {
    "https://mib.gov.in/hi": 0,
@@ -823,7 +818,6 @@
    "https://mib.gov.in/hi/connect/WIM-Info": 0,
    "https://mib.gov.in/sites/default/files/2026-01/vaarasaika-raipaorata-2024-25.pdf": 0,
    "https://mib.gov.in/sites/default/files/2025-08/-11yearsofjandhan-1_0.pdf": 0,
-   "https://mib.gov.in/sites/default/files/2025-06/advisoy-dated-16.06.2025-1_1.pdf": 7,
    "https://pib.gov.in/PressReleasePage.aspx?PRID=2125750": 0,
    "https://mib.gov.in/ministry/about-us": 0,
    "https://mib.gov.in/hi/ministry/about-us/sarai-asavainai-vaaisanava": 0,
@@ -841,7 +835,6 @@
    "https://mib.gov.in/sites/default/files/2025-11/filling-up-the-post-of-director-general-akashvani-director-general-doordarshan-in-new-delhi-by-promotion-deputation-basis-1-compressed.pdf": 0,
    "http://mib.gov.in/hi/offerings/vacancies": 0,
    "https://mib.gov.in/sites/default/files/2026-06/advisory-fm-cell-1.pdf": 0,
-   "https://mib.gov.in/sites/default/files/2026-05/adaesa-imc-1.pdf": 7,
    "http://mib.gov.in/hi/whats-new": 0,
    "http://mib.gov.in/hi/documents/reports": 0,
    "https://mib.gov.in/hi/persona/media": 0,
@@ -897,23 +890,21 @@
    "https://pgportal.gov.in/Signin": 0,
    "https://www.indiacode.nic.in/": 0,
    "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-29th-november-2026?target=inapp&type=group_issue&nid=5978": 0,
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343234&reg=48&lang=2": 7,
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343243&reg=48&lang=2": 0,
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343253&reg=48&lang=2": 7,
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343243&reg=48&lang=2": 1,
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343232&reg=48&lang=2": 0,
    "https://mib.gov.in/sites/default/files/2026-12/mana-kai-baata-akatauubara-2026.pdf": 0,
    "https://nfaindia.org/": 0,
-   "https://mib.gov.in/index.php/hi/help": 3,
-   "https://mib.gov.in/index.php/hi/feedback": 3,
-   "https://mib.gov.in/index.php/hi/connect/notification/FAQs": 3,
-   "https://mib.gov.in/index.php/hi/archives": 3,
-   "https://mib.gov.in/index.php/hi/sitemap": 3,
-   "https://mib.gov.in/index.php/hi/connect/WIM-Info": 3,
-   "https://mib.gov.in/index.php/hi/related-link": 3,
-   "https://mib.gov.in/index.php/hi/website-policy": 3
+   "https://mib.gov.in/index.php/hi/help": 4,
+   "https://mib.gov.in/index.php/hi/feedback": 4,
+   "https://mib.gov.in/index.php/hi/connect/notification/FAQs": 4,
+   "https://mib.gov.in/index.php/hi/archives": 4,
+   "https://mib.gov.in/index.php/hi/sitemap": 4,
+   "https://mib.gov.in/index.php/hi/connect/WIM-Info": 4,
+   "https://mib.gov.in/index.php/hi/related-link": 4,
+   "https://mib.gov.in/index.php/hi/website-policy": 4,
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345803&reg=3&lang=2": 0
   },
   "grave_lines": {
-   "03 नवंबर 2026": "2026-11-06T23:12:07Z",
    "'भारत के लौह पुरुष' को श्रद्धांजलिः कृषि मंत्री शिवराज सिंह चौहान 27 अक्टूबर को प्रतिष्ठित सरदार पटेल स्मृति व्याख्यान देंगे": "2026-11-07T12:53:48Z",
    "04 नवंबर 2026": "2026-11-07T19:23:31Z",
    "15.78 मेगा बाइट |": "2026-11-15T16:18:20Z",
@@ -991,7 +982,14 @@
    "‘हनुमान अंश’ में नीम करोली बाबा की आध्यात्मिक यात्रा का चित्रण, दर्शकों को अपने भीतर झांकने का अवसर": "2026-12-05T07:35:18Z",
    "29 नवंबर 2026": "2026-12-05T07:35:18Z",
    "30 नवंबर 2026": "2026-12-05T23:59:18Z",
-   "01 दिसम्बर 2026": "2026-12-06T07:21:50Z"
+   "01 दिसम्बर 2026": "2026-12-06T07:21:50Z",
+   "1.58 मेगा बाइट |": "2026-12-07T07:56:46Z",
+   "भारत में एमएसओ द्वारा तैनात सीएएस और एसएमएस का विवरण मांगा गया है।": "2026-12-07T07:56:46Z",
+   "143.53 किलोबाइट |": "2026-12-07T07:56:46Z",
+   "निजी एफएम रेडियो से संबंधित शिकायतों/समस्याओं की जांच के लिए अंतर-मंत्रालयी…": "2026-12-07T07:56:46Z",
+   "57वें इफ्फी में ‘द गोल्डन एज’ के लिए बेरांझे थुआं को सर्वश्रेष्ठ डेब्यू फीचर फिल्म निर्देशक का सिल्वर पीकॉक पुरस्कार प्रदान किया गया": "2026-12-07T07:56:46Z",
+   "माया ओ’रूर्क को ‘द मेल्टडाउन’ के लिए सर्वश्रेष्ठ अभिनेत्री का रजत मयूर पुरस्कार": "2026-12-07T07:56:46Z",
+   "02 दिसम्बर 2026": "2026-12-07T07:56:46Z"
   },
   "grave_links": {
    "https://mib.gov.in/index.php/hi/connect/notification/FAQs": "2026-11-27T01:41:24Z",
@@ -1050,7 +1048,11 @@
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343020&reg=48&lang=2": "2026-12-05T07:35:18Z",
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343087&reg=48&lang=2": "2026-12-05T07:35:18Z",
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343096&reg=48&lang=2": "2026-12-05T07:35:18Z",
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343050&reg=48&lang=2": "2026-12-05T07:35:18Z"
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343050&reg=48&lang=2": "2026-12-05T07:35:18Z",
+   "https://mib.gov.in/sites/default/files/2025-06/advisoy-dated-16.06.2025-1_1.pdf": "2026-12-07T07:56:46Z",
+   "https://mib.gov.in/sites/default/files/2026-05/adaesa-imc-1.pdf": "2026-12-07T07:56:46Z",
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343234&reg=48&lang=2": "2026-12-07T07:56:46Z",
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343253&reg=48&lang=2": "2026-12-07T07:56:46Z"
   }
  }
 }
