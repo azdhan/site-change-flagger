@@ -192,11 +192,11 @@
   "30th November 2026",
   "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and Revenue Sharing (Amendment)(16 of 2026).",
   "27th November 2026",
-  "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II",
+  "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "26th November 2026",
-  "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.",
   "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services.",
+  "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.",
   "25th November 2026",
   "TRAI Assesses Mobile Network Quality in Ghaziabad, Noida, Greater Noida and Nearby Areas.",
   "17th November 2026",
@@ -204,16 +204,11 @@
   "On-going Consultation",
   "No Open Consultation",
   "Events",
-  "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation",
+  "Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD",
   "Date :",
   "Time :",
-  "09:30 AM",
-  "Location :",
-  "North West Delhi, Delhi",
-  "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL",
   "10:30 AM",
-  "Pithoragarh, Uttarakhand",
-  "Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD",
+  "Location :",
   "Khordha , Odisha",
   "Consumer Education Workshop at Purba Bardhaman (West Bengal) by Bharti Airtel Limited",
   "12:30 PM",
@@ -234,6 +229,11 @@
   "Prakasam, Andhra Pradesh",
   "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
   "Paschim Medinipur, West Bengal",
+  "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
+  "02:00 PM",
+  "Nizamabad, Telangana",
+  "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
+  "Kamareddy , Telangana",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -927,14 +927,6 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
-   "text": "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026"
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls",
    "text": "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II"
   },
@@ -943,11 +935,11 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
-   "text": "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh."
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
+   "text": "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026"
   },
   {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
    "text": "Explore"
   },
   {
@@ -956,6 +948,14 @@
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
+   "text": "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh."
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
    "text": "Explore"
   },
   {
@@ -981,14 +981,6 @@
   {
    "url": "https://www.trai.gov.in/events",
    "text": "View All"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-north-west-delhi-delhi-alabhaya-foundation",
-   "text": "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal",
-   "text": "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL"
   },
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-khordha-odisha-ro-hyderabad",
@@ -1021,6 +1013,14 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally",
    "text": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nizamabad-telangana-society-health-and-agriculture-1",
+   "text": "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kamareddy-telangana-society-health-and-agriculture-rural",
+   "text": "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1224,7 +1224,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-07T22:46:37Z",
+ "fetched_at": "2026-12-08T10:52:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1489,11 +1489,11 @@
    "Copyright © 2024 TRAI. All rights reserved": 0,
    "Consultation Papers": 0,
    "Newsletter": 0,
-   "Comments": 3,
-   "Counter Comments": 3,
-   "30th October 2026": 3,
-   "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services": 3,
-   "10:00 AM": 2,
+   "Comments": 4,
+   "Counter Comments": 4,
+   "30th October 2026": 4,
+   "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services": 4,
+   "10:00 AM": 3,
    "🚀 TRAI Launches Network Anubhav Platform | Click Here for More Information": 0,
    "01:00 PM": 0,
    "Extension of last date for submission of comments from stakeholders on the Draft Telecommunication (Broadcasting & Cable) Services DRM Based Digital Addressable Systems Audit Manual, 2026": 0,
@@ -1506,9 +1506,9 @@
    "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026": 0,
    "27th November 2026": 0,
    "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II": 0,
-   "North West Delhi, Delhi": 0,
-   "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation": 0,
-   "09:30 AM": 0,
+   "North West Delhi, Delhi": 1,
+   "Consumer Awareness Program at North West Delhi (Delhi) by Alabhaya Foundation": 1,
+   "09:30 AM": 1,
    "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)": 0,
    "Solan , Himachal Pradesh": 0,
    "11:50 AM": 0,
@@ -1535,20 +1535,20 @@
    "1,133.54 Million": 0,
    "Manendragarh, Chhattisgarh": 0,
    "Total Internet subscribers - September 2026": 0,
-   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation": 2,
-   "Pithoragarh, Uttarakhand": 0,
+   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation": 3,
+   "Pithoragarh, Uttarakhand": 1,
    "Tiruppur, Tamil Nadu": 0,
    "TRAI releases Telecom Subscription Data as on October 2026": 0,
    "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group": 0,
-   "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL": 0,
-   "Vikarabad, Telangana": 2,
+   "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL": 1,
+   "Vikarabad, Telangana": 3,
    "2nd December 2026": 0,
-   "Nashik, Maharashtra": 2,
-   "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai": 2,
-   "4 December, 2026": 2,
-   "Nizamabad, Telangana": 2,
-   "02:00 PM": 2,
-   "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)": 2,
+   "Nashik, Maharashtra": 3,
+   "Consumer Awareness Program at Nashik (Maharashtra) by Consumer Guidance Society of India, Mumbai": 3,
+   "4 December, 2026": 3,
+   "Nizamabad, Telangana": 0,
+   "02:00 PM": 0,
+   "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)": 0,
    "Paschim Medinipur, West Bengal": 0,
    "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society": 0,
    "No Open Consultation": 0,
@@ -1560,7 +1560,9 @@
    "7 December, 2026": 0,
    "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association": 0,
    "Puri, Odisha": 0,
-   "12:30 PM": 0
+   "12:30 PM": 0,
+   "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)": 0,
+   "Kamareddy , Telangana": 0
   },
   "links": {
    "https://www.trai.gov.in/user/login": 0,
@@ -1750,7 +1752,7 @@
    "https://twitter.com/TRAI/status/2100230738251755686?ref_src=twsrc%5Etfw": 0,
    "https://twitter.com/TRAI/status/2100153931691397235?ref_src=twsrc%5Etfw": 0,
    "https://dcrp.trai.gov.in/": 0,
-   "https://www.trai.gov.in/draft-guidelines-responsible-use-artificial-intelligence-ai-telecommunication-networks-and": 3,
+   "https://www.trai.gov.in/draft-guidelines-responsible-use-artificial-intelligence-ai-telecommunication-networks-and": 4,
    "https://www.trai.gov.in/photo-gallery/network-anubhav-platform-launch-4th-november-2026": 0,
    "https://anubhav.trai.gov.in/": 0,
    "https://www.trai.gov.in/photo-gallery/trai-mycall-app": 0,
@@ -1770,7 +1772,7 @@
    "http://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-north-west-delhi-delhi-alabhaya-foundation": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-north-west-delhi-delhi-alabhaya-foundation": 1,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-solan-himachal-pradesh-himachal-upbhokta-sanrakchan": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-released-amendments-three-regulations-interconnection-matters-ie": 0,
    "https://www.trai.gov.in/consumer/events/consumer-outreach-program-khordha-odisha-ro-hyderabad": 0,
@@ -1781,17 +1783,18 @@
    "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless": 0,
    "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless": 0,
    "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation": 2,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation": 3,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-tiruppur-tamil-nadu-citizen-consumer-civic-action-group": 0,
    "http://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026": 0,
    "https://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nashik-maharashtra-consumer-guidance-society-india": 2,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nizamabad-telangana-society-health-and-agriculture-1": 2,
+   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-pithoragarh-uttarakhand-ro-bhopal": 1,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nashik-maharashtra-consumer-guidance-society-india": 3,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nizamabad-telangana-society-health-and-agriculture-1": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-prakasam-andhra-pradesh-spandana-social-service": 0,
    "https://www.trai.gov.in/consumer/events/consumer-education-workshop-purba-bardhaman-west-bengal-bharti-airtel-limited": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-puri-odisha-bhanja-institute-rural-development-bird": 0
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-puri-odisha-bhanja-institute-rural-development-bird": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kamareddy-telangana-society-health-and-agriculture-rural": 0
   },
   "grave_lines": {
    "TRAI Assesses Mobile Network Quality in Adoni, Mantralayam, Hyderabad and Nearby Areas.": "2026-11-11T10:47:36Z",

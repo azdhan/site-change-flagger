@@ -1,5 +1,46 @@
 [
  {
+  "id": "52895f109178",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "time": "2026-12-08T10:52:18Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
+   "Kamareddy , Telangana"
+  ],
+  "added_lines_total": 2,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kamareddy-telangana-society-health-and-agriculture-rural",
+    "text": "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "39afba511896",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "time": "2026-12-08T10:52:18Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "MeitY announces Model RFPs for implementing the Digital India Programme"
+  ],
+  "added_lines_total": 1,
+  "removed_lines": [],
+  "removed_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/model-rfps-for-it-projects-in-government/",
+    "text": "MeitY announces Model RFPs for implementing the Digital India Programme"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
   "id": "4e143863a832",
   "site": "Telecom Regulatory Authority of India (TRAI)",
   "url": "https://www.trai.gov.in/",
