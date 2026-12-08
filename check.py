@@ -194,6 +194,20 @@ def is_sparse(snap: dict) -> bool:
     return len(snap["lines"]) < 15 and len(snap["links"]) < 5
 
 
+DEAD_NETWORK = re.compile(
+    r"(?i)failed to resolve|name or service not known|connection refused|"
+    r"connecttimeout|timed out|network is unreachable|no route to host"
+)
+
+
+def browser_might_help(err: Exception) -> bool:
+    """A real browser often clears WAF/bot walls (403, 429, reset sockets)
+    that plain HTTPS hits, but it can never help a host that does not answer
+    DNS or refuses the connection. Skip those so a dead portal does not
+    burn a minute of browser time on every run."""
+    return not DEAD_NETWORK.search(str(err))
+
+
 # --------------------------------------------------------------------------
 # Extraction
 # --------------------------------------------------------------------------
@@ -457,10 +471,18 @@ def check_site(site: dict, ignore_res: list):
     renderer = "browser" if site.get("render") else site.get("_last_renderer")
 
     snap = None
+    static_err = None
     if renderer != "browser":
-        snap = extract(url, fetch(url), ignore_res)
-        if is_sparse(snap):
-            print("  page looks JS-rendered; retrying with headless browser")
+        try:
+            snap = extract(url, fetch(url), ignore_res)
+            if is_sparse(snap):
+                print("  page looks JS-rendered; retrying with headless browser")
+                renderer = "browser"
+        except Exception as e:
+            if not browser_might_help(e):
+                raise
+            static_err = e
+            print("  static fetch blocked; retrying with headless browser")
             renderer = "browser"
     if renderer == "browser":
         try:
@@ -473,10 +495,14 @@ def check_site(site: dict, ignore_res: list):
             print("  playwright not installed — using static HTML only")
             renderer = "static"
             if snap is None:
+                if static_err is not None:
+                    raise static_err
                 snap = extract(url, fetch(url), ignore_res)
         except Exception:
             if snap is None:
-                raise
+                raise static_err if static_err is not None else RuntimeError(
+                    "browser render failed and no static copy"
+                )
             print("  browser render failed; keeping static copy")
             renderer = "static"
     return snap, (renderer or "static")
