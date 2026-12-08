@@ -1,5 +1,219 @@
 [
  {
+  "id": "1b952b5ce4d3",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-08T18:16:41Z",
+  "summary": "76 new links, 33 new text blocks",
+  "added_lines": [
+   "राजभाषा संबंधी प्रावधान",
+   "73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।",
+   "3.11 मेगा बाइट |",
+   "वार्षिक रिपोर्ट 2025-26",
+   "97.65 किलोबाइट |",
+   "निविदा सूचनाएँ",
+   "2.13 मेगा बाइट |",
+   "सूचना और प्रसारण मंत्रालय में विधिक सलाहकार की नियुक्ति हेतु आवेदन प्रस्तुत करने की अंतिम तिथि बढ़ाए जाने के संबंध में।",
+   "| 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।",
+   "150.37 किलोबाइट |",
+   "सूचना प्रौद्योगिकी अधिनियम, 2000 तथा इसके अंतर्गत बनाए गए नियमों के अनुपालन के…",
+   "सूचना और प्रसारण मंत्रालय में विधिक सलाहकार की नियुक्ति हेतु आवेदन प्रस्तुत…",
+   "407.46 किलोबाइट |",
+   "केबल टेलीविजन नेटवर्क (विनियमन) अधिनियम, 1995 तथा केबल टेलीविजन नेटवर्क नियम,…",
+   "92.76 किलोबाइट |",
+   "स्रोत \"सौजन्य: संसद टीवी\" को प्रमुखता से प्रदर्शित करने के संबंध में।",
+   "1.37 मेगा बाइट |",
+   "टेलीकम्युनिकेशन (टेलीविज़न, रेडियो और संबंधित सेवाएँ) नियम, 2026 का ड्राफ्ट",
+   "1.32 मेगा बाइट |",
+   "केबल टेलीविज़न नेटवर्क (संशोधन) नियम, 2026",
+   "903.41 किलोबाइट |",
+   "प्राइवेट सैटेलाइट टेलीविज़न चैनलों पर मादक पदार्थों के दुरुपयोग के दुष्‍प्रभावों…",
+   "242.77 किलोबाइट |",
+   "टीवी चैनलों द्वारा स्वतंत्रता दिवस 2026 के समारोह की सांकेतिक भाषा में व्याख्या…",
+   "सीबीसी एवं डीपीडी के कला एवं उत्पादन स्टाफ के सामान्य कैडर में प्रतिनियुक्ति के…"
+  ],
+  "added_lines_total": 33,
+  "new_links": [
+   {
+    "url": "https://www.mib.gov.in/hi",
+    "text": ""
+   },
+   {
+    "url": "https://pgportal.gov.in/Signin",
+    "text": ""
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/about-us",
+    "text": "हमारे बारे में"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/organizations",
+    "text": "हमारा संगठन"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/about-us/team",
+    "text": "हमारी टीम"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/our-wings",
+    "text": "हमारे विंग"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/directory",
+    "text": "निर्देशिका"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/our-performance",
+    "text": "हमारा प्रदर्शन"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/offerings/notification/tender-notices",
+    "text": "निविदा सूचना"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/offerings/schemes-monitoring",
+    "text": "योजनाएं एवं निगरानी"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/offerings/vacancies",
+    "text": "रिक्तियां"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/offerings/FM-radio-auctions",
+    "text": "एफएम रेडियो नीलामी"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/reports",
+    "text": "रिपोर्ट"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/notification/notices",
+    "text": "आदेश एवं नोटिस"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/notification/acts-policy-guidelines",
+    "text": "अधिनियम/नीतियां/दिशानिर्देश"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/notification/press-releases",
+    "text": "प्रेस विज्ञप्ति"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/notification/Other-communication",
+    "text": "अन्य संचार"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/provisions-regarding-official-language",
+    "text": "राजभाषा संबंधी प्रावधान"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/document/e-book-handbook",
+    "text": "ई-बुक/हैंडबुक"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/chief-controller-of-accounts",
+    "text": "सीसीए"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/media/photo-gallery",
+    "text": "फोटोज"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/media/video-gallery",
+    "text": "वीडियोस"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/persona/media/mann_ki_baat",
+    "text": "मन की बात"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/grievance-redressal",
+    "text": "शिकायत निवारण"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/rti",
+    "text": "सूचना का अधिकार"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/indian-information-service-page",
+    "text": "भारतीय सूचना सेवा"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/documents/citizen_charter",
+    "text": "नागरिक चार्टर"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/vigilance",
+    "text": "सतर्कता"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/e-sewa",
+    "text": "ई-सेवा"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/parliament-question",
+    "text": "संसद के मामले"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/connect/WIM-Info",
+    "text": "संपर्क करें"
+   },
+   {
+    "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-29th-november-2026?target=inapp&type=group_issue&nid=5978",
+    "text": ""
+   },
+   {
+    "url": "https://nfaindia.org/",
+    "text": "73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां शुरू हो गई हैं।"
+   },
+   {
+    "url": "https://www.mib.gov.in/sites/default/files/2026-10/annual-report-hindi.pdf",
+    "text": "वार्षिक रिपोर्ट 2025-26"
+   },
+   {
+    "url": "https://www.mib.gov.in/sites/default/files/2026-08/tender-notices-admn.pdf",
+    "text": "निविदा सूचनाएँ"
+   },
+   {
+    "url": "https://www.mib.gov.in/sites/default/files/2026-01/vaarasaika-raipaorata-2024-25.pdf",
+    "text": "वार्षिक रिपोर्ट 2024-25"
+   },
+   {
+    "url": "https://www.mib.gov.in/sites/default/files/2025-08/-11yearsofjandhan-1_0.pdf",
+    "text": "#11YearsofJanDhan"
+   },
+   {
+    "url": "https://www.mib.gov.in/ministry/about-us",
+    "text": "मंत्रालय के बारे में"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/ministry/about-us/sarai-asavainai-vaaisanava",
+    "text": "श्री अश्विनी वैष्णव"
+   },
+   {
+    "url": "https://www.mib.gov.in/hi/quicktabs/nojs/key_offerings_homepage_quicktab/0",
+    "text": "योजनाएँ"
+   }
+  ],
+  "new_links_total": 76
+ },
+ {
+  "id": "d5e894423383",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-08T18:16:41Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "CG-WB-E-08122026-278543",
+   "0.84 MB"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "5a88d2043b93",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",

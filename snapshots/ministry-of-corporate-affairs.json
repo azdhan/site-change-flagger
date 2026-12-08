@@ -1,0 +1,3184 @@
+{
+ "lines": [
+  "HOME",
+  "Skip to Main Content",
+  "Sitemap",
+  "Font size decreased",
+  "Font Size",
+  "Light Mode",
+  "हिन्दी",
+  "Search",
+  "Login/Register",
+  "Profile Update",
+  "LogOut",
+  "Profile Update page is not available for this User Role",
+  "Session Time",
+  "Session Timeout!",
+  "00:00",
+  "To stay logged in, please select Continue Session.",
+  "If the session expires, you will be required to log in again using OTP authentication.",
+  "Log Out",
+  "Continue Session",
+  "About MCA",
+  "Image Gallery",
+  "Right To Information",
+  "Disclosure of information under Section 4(1)(b) of the RTI Act, 2005",
+  "Orders",
+  "List of CPIOs/ AAs",
+  "Newsletters",
+  "Achievements",
+  "MCA Offices",
+  "Affiliated Offices",
+  "Competition Commission of India",
+  "Insolvency and Bankruptcy Board of India",
+  "Institute of Chartered Accountants of India",
+  "Institute of Cost Accountants of India",
+  "Institute of Company Secretaries of India",
+  "Investor Education And Protection Fund Authority",
+  "Indian Institute Of Corporate Affairs",
+  "National Company Law Appellate Tribunal",
+  "National Company Law Tribunal",
+  "National Foundation for Corporate Governance",
+  "National Financial Reporting Authority",
+  "National Foundation for Corporate Social Responsibility",
+  "Serious Fraud Investigation Office",
+  "Acts & Rules",
+  "My Application",
+  "MCA Services",
+  "Master Data",
+  "Master Data Services",
+  "View Companies/Directors Under Prosecution",
+  "LLP e-Filing",
+  "RUN-LLP (Reserve Unique Name)",
+  "Fillip Incorporation of LLP",
+  "Form 3 - Information for LLP agreement and changes",
+  "Form 4 - Notice for change in information of partners/designated partners",
+  "Form 5 - Notice for change of name",
+  "Form 8 - Statement of Account & Solvency",
+  "Form 11 - Annual Return of LLP",
+  "Form 12 - Form for intimating other address for service of documents",
+  "Form 15 - Notice for change of place of registered office",
+  "Form 22 - Notice of Intimation of Order to the Registrar",
+  "Form 23 - Application for direction to LLP to change its name to the Registrar",
+  "Form 24 - Application for striking off name",
+  "Form 25 - Reservation/ renewal of name by a FLLP or Foreign Company",
+  "Form 27 - Registration of particulars by FLLP",
+  "Form 28 - Reporting of Alteration / closure",
+  "Form 31 - Application for compounding of an offence under the Act",
+  "Form 32 - Filing addendum for rectification of defects or incompleteness",
+  "Form LLP BEN 2 - Return to the Registrar in respect of declaration under section 90",
+  "Form 4D - Return to the Registrar in respect of declaration of",
+  "beneficial interest in contribution received by the LLP",
+  "Form LLP-ADJ",
+  "LLP Form-24 Letter View",
+  "FO Services",
+  "Verify DIN PAN Details of Director",
+  "Enquire DIN Status",
+  "Find LLPIN",
+  "Find CIN",
+  "Track Payment Status at NTRP",
+  "Enquire Fees",
+  "Check Company/LLP Name",
+  "Authorize / Suspend User",
+  "Check Annual Filing Status V3",
+  "List of Proclaimed Offenders u/s 82 Cr.PC.",
+  "DSC Services",
+  "Acquire DSC",
+  "Associate DSC",
+  "DSC Certifying Authorities",
+  "Company e-Filing",
+  "Incorporation & Change services",
+  "Incorporation & Change services:",
+  "RUN - Application for change of name of existing company",
+  "SPICe+ Form - Reserve name for new company incorporation",
+  "INC-4 - One Person Company - Change in Member/ Nominee",
+  "MR-1 - Appointment of MD/WTD/Manager",
+  "INC-22 - Notice of situation of registered office",
+  "INC-27 - Conversion of company",
+  "SH-7 - Alteration of share capital",
+  "INC-6 - One Person Company - Conversion form",
+  "DIN Related Forms",
+  "DIN Related Forms:",
+  "DIR-3 - Application for allotment of DIN",
+  "DIR-3C - Intimation of DIN by the company",
+  "DIR-6 - Change in particulars of Director",
+  "DIR-12 - Appointment of Directors and KMP",
+  "DIR-3-KYC-WEB – Intimation of Changes or Reactivation of DIN",
+  "DIR-11 - Resignation of a Director",
+  "DIR-5 - Surrender of DIN",
+  "DIR-10 – Removal of disqualification of directors",
+  "DIR-9 - Disqualification of Directors",
+  "Charge Management",
+  "Charge Management:",
+  "Form CHG-1 - Intimation of creation / modification of charge (other than those related to debentures)",
+  "Form CHG-4 - Intimation of satisfaction of charge",
+  "Form CHG-6 - Intimation of appointment / cessation of receiver / manager",
+  "Form CHG-8 - RD approval for delay in creation / modification / rectification of charge",
+  "Form CHG-9 - Intimation for registration of creation or modification of charge for debentures or rectification of particulars",
+  "Informational and Investor services",
+  "Informational and Investor services:",
+  "INC-20A - Declaration for commencement of business",
+  "INC-20 - Intimation of revocation of license issued u/s 8",
+  "INC-28 - Notice of Order of the Court/Competent authority",
+  "CRL-1 - Return regarding number of layers",
+  "GNL-4 - Addendum to form",
+  "MGT-3 - Notice of situation where foreign register shall be kept",
+  "PAS-2 - Information Memorandum",
+  "Complaint form - Investor complaint form",
+  "Refund - Refund form",
+  "Compliance Services",
+  "Compliance Services:",
+  "ADT-1 - Appointment of auditor",
+  "ADT-3 - Resignation by the auditor",
+  "BEN-2 - Return to the Registrar in respect of declaration under section 90",
+  "CSR-1 – Registration of Entities for Undertaking CSR Activities",
+  "INC-22A - Active Company Tagging Identities and Verification",
+  "MGT-14 - Resolutions and agreements u/s 117",
+  "MSC-3 - Return of dormant companies",
+  "MSME - Half yearly return of Micro or Small Enterprise",
+  "PAS-3 - Return of Allotment",
+  "PAS-6 - Reconciliation of Share Capital Audit Report",
+  "SH-11 - Buy-back of securities",
+  "GNL-2 - Submission of documents with the Registrar",
+  "GNL-3 - Particulars of person(s) of clause 60 of section 2",
+  "MGT-6 - Declaration under section 89",
+  "SH-8 - Letter of Offer",
+  "SH-9 - Declaration of Solvency",
+  "LEAP - 1 Form for submission of Prospectus with the Registrar",
+  "PAS-7 - Details of pending share warrants",
+  "Approval Services (ROC/RD/HQ)",
+  "Approval Services (ROC/RD/HQ):",
+  "INC-23 - Application to shift Registered Office",
+  "INC-18 - Conversion of section 8 company",
+  "ADT-2 - Removal of auditor(s)",
+  "RD-1 - Filing application to Regional Director",
+  "ADJ - Memorandum of Appeal",
+  "INC-24 - Application for change of name",
+  "INC-12 - Application for License to an existing company u/s 8",
+  "MSC-1 - Application for obtaining status of dormant company",
+  "Form MSC-4 – Application for obtaining active status",
+  "STK-2 - Removal of name from Register of Companies",
+  "GNL-1 - Application with Registrar of Companies",
+  "MR-2 - CG Approval for Appointment/Reappointment of directors",
+  "ADT-4 - Form ADT-4 to the Central Government",
+  "CRA-2 - Appointment of cost auditor",
+  "Change Request Form",
+  "Annual Filings",
+  "Annual Filings:",
+  "CRA-4 - Cost audit report",
+  "AOC-4 - Financial statement and other documents",
+  "AOC-4 - Financial statement and other documents - OFFLINE",
+  "CSR-2 - Reporting on CSR",
+  "AOC-4 CFS - Consolidated financial statements",
+  "AOC-4 CFS - Consolidated financial statements - OFFLINE",
+  "AOC-4 NBFC - Financial statement for NBFCs",
+  "AOC-4 NBFC - Financial statement for NBFCs - OFFLINE",
+  "AOC-4 (XBRL) - Form for filing XBRL document in respect of financial statement and other documents with the Registrar",
+  "AOC-5 - Notice of address at which books of account are maintained",
+  "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs",
+  "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs - OFFLINE",
+  "MGT-7 - Annual Return other than OPCs and Small Companies",
+  "MGT-7 - Annual Return other than OPCs and Small Companies - OFFLINE",
+  "MGT-7A - Abridged Annual Return for OPCs and Small Companies",
+  "MGT-7A - Abridged Annual Return for OPCs and Small Companies - OFFLINE",
+  "MGT-15 - Report on Annual General Meeting",
+  "Foreign company, Deposits & Nidhi services",
+  "Foreign company, Deposits & Nidhi services:",
+  "Form DPT 3 – Return of deposits",
+  "Form DPT 4 – Statement regarding deposits existing on the commencement of the Act",
+  "NDH-1 – Return of Statutory Compliances",
+  "NDH-2 - Application for extension of time",
+  "NDH-3 - Return of Nidhi Company (Half year)",
+  "NDH-4 - Declaration as Nidhi Company",
+  "FC-1 - Information by foreign company",
+  "FC-2 - Alteration in the documents of foreign company",
+  "FC-3 - Annual accounts by foreign company",
+  "FC-4 - Annual accounts by foreign company",
+  "Companies Act 1956 Forms",
+  "Companies Act 1956 Forms:",
+  "Form 20B - Filing annual return by a company having a share capital with the Registrar",
+  "Form 21A - Particulars of annual return for the company not having share capital",
+  "23AC - Filing balance sheet",
+  "23AC XBRL - Filing XBRL document (Balance sheet)",
+  "Form 23B - Information by auditor to Registrar",
+  "Form 23C - Application for appointment of cost auditor",
+  "Form 23D - Information by cost auditor to Central Government",
+  "Form A-XBRL - Filing XBRL document in respect of compliance report and other documents with the Central Government",
+  "Form 66 - Submission of compliance certificate with the Registrar",
+  "Form I-XBRL - Filing XBRL document in respect of cost audit report and other documents with the Central Government",
+  "Complaints",
+  "Create Service Related Complaint",
+  "Track/Update Service Related Complaint",
+  "FeedBack/Suggestions",
+  "Document Related Services",
+  "View Public Documents V3",
+  "View Public Documents V3:",
+  "View Public Documents",
+  "My Cart",
+  "Workspace",
+  "Get Certified Copies",
+  "Get Certified Copies:",
+  "My Cart GCC",
+  "My Workspace GCC",
+  "Request For Scanned Documents",
+  "Fee And Payment Services",
+  "Pay Miscellaneous Fee",
+  "Pay Stamp Duty",
+  "Track Payment Status",
+  "IEPF related services",
+  "IEPF-1 - Statement of amounts credited/Transfer of amounts",
+  "IEPF-1A - Statement of amounts credited",
+  "IEPF-2 - Statement of unclaimed/unpaid amounts",
+  "IEPF-4 - Statement of shares and unclaimed/unpaid amounts",
+  "IEPF-5 Web form - Claiming unpaid amounts and shares",
+  "Search Unclaimed/ Unpaid Amount and Shares",
+  "Details of Nodal Officer and Deputy Nodal officer",
+  "ID Databank services",
+  "Corporate Registration",
+  "Individual Registration",
+  "Address For Sending Physical Copy of G.A.R 33",
+  "Public Search of Trademark",
+  "Application for MHA Security Clearance",
+  "Additional Services",
+  "Enforcement",
+  "E-adjudication",
+  "Appeal",
+  "E-Consultation",
+  "Data & Reports",
+  "Reports",
+  "Annual Reports",
+  "Annual Reports:",
+  "Annual Report",
+  "Annual Reports on Working & Administration of Companies Act, 2013",
+  "Annual Reports on Working & Administration of Companies Act, 1956",
+  "Monthly Information Bulletin",
+  "Report Of The Expert Committee On Company Law",
+  "Expert Committee Reports",
+  "Miscellaneous",
+  "Miscellaneous:",
+  "Compendium-on-CSR",
+  "Company/LLP Information",
+  "Incorporated Or Closed During The Month",
+  "CSR Data & Summary",
+  "PUC Range Wise",
+  "Companies Under Alert",
+  "Companies Under Alert:",
+  "MLM Companies",
+  "Vanishing Companies",
+  "Disqualified Directors",
+  "Defaulter Companies",
+  "Defaulter Directors",
+  "Defaulter Secretaries",
+  "Dormant Companies",
+  "Companies under strike off",
+  "LLPs under strike off",
+  "Companies not filed 5INV",
+  "RD/ROC Information",
+  "List Of Companies Struck-Off By RoCs (STK-7) U/S 248(5) – CA,13",
+  "Notice Of Strike-Off By Registrar(STK-7) As Per Sec. 248(1)-CA,13",
+  "Public Notices (STK-5) U/S 248(1)-CA,13",
+  "Public Notices (STK-6) U/S 248(2)-CA, 2013",
+  "List Of Directors Associated With Struck Off Companies U/S 248",
+  "List Of Proclaimed Offenders U/S 82 Cr.PC.",
+  "List Of Disqualified Directors U/S 164 (2)(A)",
+  "ROC Adjudication Orders",
+  "Extension of AGM",
+  "Notice Of Strike-Off Under LLP Rule 37",
+  "RD Adjudication Orders",
+  "RD Compounding orders",
+  "Help & FAQs",
+  "FAQs",
+  "E-Filing",
+  "E-Filing:",
+  "Steps for E-Filing",
+  "Revised filing steps & FAQs of Form 3 LLP",
+  "Revised filing steps & FAQs of Form 11 LLP",
+  "Company Services",
+  "Company Services:",
+  "SPICe+ & linked filings",
+  "One Person Company",
+  "AGILE-PRO-S Form",
+  "Change Company Information",
+  "DIR-3-KYC-WEB",
+  "Informational & Investor Services",
+  "Compliance Filing",
+  "Others",
+  "User Registration & Login",
+  "Payment",
+  "Payment:",
+  "List Of Authorised Banks",
+  "Refund",
+  "Cancel SRN Due To Unsuccessful Payment",
+  "Rates of Stamp Duty",
+  "Estamp",
+  "Offline Payment",
+  "Offline Payment:",
+  "Offline payment",
+  "Steps to make offline Payment",
+  "Offline payment process for IEPF-1 Form for Pay Miscellaneous Fee",
+  "DSC Services:",
+  "DSC",
+  "V3 Associate DSC",
+  "Process for DSC Registration",
+  "V2 DSC Requirements",
+  "XBRL",
+  "MCA Website",
+  "MCA Website:",
+  "V3 Website",
+  "E-Book",
+  "IEPF",
+  "IEPF:",
+  "FAQs for filing new IEPF-5 -Claimant",
+  "FAQs for filing new EVR -Company",
+  "Central Registration Center(CRC)",
+  "Centre For Processing Accelerated Corporate Exit (C-PACE)",
+  "System Requirements",
+  "System Requirements:",
+  "Viewing File Formats",
+  "Training Documents",
+  "FAQs for Annual Filing",
+  "Commonly Asked Questions on Annual Filing Forms",
+  "General",
+  "ADT forms",
+  "AOC-4 and linked filings",
+  "Cost Audit forms",
+  "MGT-7 & MGT-7A",
+  "Offline Filings of Annual Forms",
+  "e-filing Help Kits",
+  "Company e-filing",
+  "Company e-filing:",
+  "Incorporation Services",
+  "Deposits",
+  "Informational Services",
+  "Change Services",
+  "Approval Services (Regional Director)",
+  "Approval Services (Registrar of Companies)",
+  "Approval Services (Headquarters)",
+  "Nidhi Services",
+  "Foreign Company Services",
+  "Investor Services",
+  "IEPF Services",
+  "LLP e-filing",
+  "Penalties And Offences Under Companies' Act, 2013",
+  "Contact Us",
+  "Grievance Cell",
+  "Minister of Corporate Affairs",
+  "Minister of State for Corporate Affairs",
+  "Officials at Head Quarters",
+  "D G C O A Officers",
+  "Regional Directors",
+  "Registrar of Companies",
+  "Official Liquidators",
+  "Cost Audit Branch (CAB)",
+  "Investor Grievance Management Cell",
+  "Liasion Office for SC/ST/OBC",
+  "Web Information Manager",
+  "Image",
+  "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
+  "|| VPD service will be unavailable daily from 10:00 AM to 6:00 PM until 31 January 2027. Stakeholders should generate SRNs at least three hours before 10:00 AM or after 6:00 PM to allow sufficient time for document download. || Citizen Survey Questionnaire for NeSDA 2025 –",
+  "Click here to participate",
+  "MCA Open house webinar on name reservation/name change of companies and LLPs",
+  "FAQs on Foreign Companies / Indian Subsidiaries of Foreign Body Corporates ’",
+  "|| The 'Corporate Mitra' Course registration window timeline has been extended up to 14th August 2026 for the North Eastern States candidates. Don't miss this opportunity. Register before the closing date. Registration Link:",
+  "https://swayamplus.education.gov.in/courses/corporate-mitra",
+  "|| Stay alert against fake MCA communications. Do not click suspicious links or open unsolicited ZIP files. Verify only at",
+  "www.mca.gov.in.",
+  "‘Corporate Mitra’ Guidelines",
+  "FAQs for Annual Filing Forms",
+  "|| Attention Foreign Directors - Stakeholders facing OTP issues are advised to raise a ticket with the MCA Helpdesk and follow the instructions received via email in response to the ticket || Stakeholders are advised to create user ID/upgrade existing V2 ID/Merge V2 ID in V3 system under ‘Business user’ category and associate the DSC if not already done. || Users are requested to make payments for fund transfer to IEPFA through MCA portal under V3 Miscellaneous fee service only. Kindly do not make direct payments to Bharat Kosh for such fund transfers. || IEPF-5 EVR to be filed as a link form to IEPF-5 in V3 now. Nodal Officer/Deputy Nodal Officer will be able to access the IEPF-5EVR after upgrading their user profile as Nodal/Deputy Nodal officer. ||",
+  "V3 Offline Payment FAQs",
+  "Filing Steps and FAQs of Form 11 LLP",
+  "Revised Filing Steps and FAQs of Form 3 LLP",
+  "DSC Association FAQs",
+  "FAQs V3 Set 2 forms[46 forms]",
+  "Presentation for newly launched 56 Company Forms",
+  "FAQ V3 Spice+ and Linked Filing",
+  "Webinar Presentation of MCA21 V3 Login Registration and Company Go Live",
+  "Professional Staff Member FAQ",
+  "V3 Consolidated FAQ",
+  "Active Companies",
+  "(As of 30 Nov 2026)",
+  "Active LLPs",
+  "Approved DINs",
+  "(Nov ’2026)",
+  "Company Incorporation",
+  "LLP Incorporation",
+  "Companies Strike-off",
+  "Other Key Success Indicators",
+  "Smt. Nirmala Sitharaman",
+  "Hon'ble Corporate Affairs Minister",
+  "Shri Harsh Malhotra",
+  "Hon'ble Minister of State",
+  "Notifications & Updates",
+  "Search documents",
+  "Filter by date",
+  "No results found.",
+  "Suggestions:",
+  "- Make sure all words are spelled correctly",
+  "- Avoid Special Characters",
+  "- Broaden search scope",
+  "Showing Results",
+  "Page shows",
+  "Important Updates",
+  "What's New",
+  "Notices",
+  "Circulars",
+  "Recent Reports",
+  "Quotations & Tenders",
+  "Press Release",
+  "Vacancies",
+  "Prev",
+  "Next",
+  "Important Updates (",
+  "items)",
+  "Citizen Survey Questionnaire for NeSDA 2025 - Participate in the Survey",
+  "Extension of time period for validity of name reservation and resubmission",
+  "What procedure is to be followed in case of transfer of interest of a member in a company not having share capital?",
+  "Ans",
+  ". Section 56 of the Companies Act, 2013 provides that a proper instrument of transfer is required to be executed in case of transfer of the interest of a member in case of a company having no share capital. Such instrument is required to be executed by or on behalf of the transferor and the transferee and must be delivered to the company in terms of the said provision.",
+  "Rule 11 of the Companies (Share Capital and Debentures) Rules, 2014 provides that form SH-4 shall be the format for transfer of securities held in the physical form. Rule 11(2) of the said rules clarifies that the same form is also required to be used in case of transfer of interest of a member in a company not having Share capital. The said provision clarifies that the reference to securities shall be read as reference to",
+  "interest of the member of the company",
+  "Accordingly, stakeholders are advised to use form SH-4 for transfer of interest of member in case of a company limited with guarantee in terms of rule 11(2).",
+  "Stakeholders are informed that MCA portal will not be available from 15th February 2026 12:00 AM to 15th February 11:59 PM due to establishment of new RDs and ROCs which are effective from 16th February 2026.",
+  "To facilitate implementation of this change, stakeholders are advised to note the following points:",
+  "(1) All registered companies and LLPs mapped with the below mentioned ROC locations currently will be bifurcated as:",
+  "a. ROC Delhi: Companies or LLPs registered with Haryana State will be moved to ROC Haryana and the remaining companies will be split between ROC Delhi I and ROC Delhi II based on existing district and PIN code.",
+  "b. ROC Kanpur: Companies or LLPs registered will be split between ROC Uttar Pradesh I and ROC Uttar Pradesh II based on existing district and PIN code.",
+  "c. ROC Mumbai: Companies or LLPs registered will be split between ROC Mumbai I, ROC Mumbai II and ROC Nagpur based on existing district and PIN code.",
+  "d. ROC Kolkata: Companies or LLPs registered will be split between ROC Kolkata I and ROC Kolkata II based on existing district and PIN code.",
+  "(2) ROC and RD mapping will get updated for all the new RD locations and existing impacted RD locations.",
+  "(3) Please refer Act & Rules - Notifications tab to access the relevant notifications issued on 23rd October 2025.",
+  "(4) All Foreign companies who have their place of business in India will be mapped from ROC Delhi to ROC Delhi I.",
+  "(5) Stakeholders are advised to plan and file/resubmit current V3 forms before 15th February 2026 if the due date/resubmission date falls on 15th February 2026.",
+  "Participate in the Fight against Corruption -Take Integrity Pledge",
+  "Attention Foreign Directors!",
+  "It has been observed that some stakeholders are experiencing OTP-related issues while filing Form DIR-3 KYC / DIR-3 KYC Web.",
+  "To address this, MCA has introduced a new IVR flow to facilitate smooth OTP generation.",
+  "Stakeholders still facing OTP issues are advised to raise a ticket with the MCA Helpdesk and follow the instructions received via email in response to the ticket.",
+  "Observance of Vigilance Awareness Week, 2025 (27 th October, 2025 to 2nd November, 2025) Providing hyperlink of e-pledge on Ministry's website",
+  "Final set of 38 Company Forms [including 13 Annual filing forms, 6 Audit/Cost audit forms] is live on MCA portal.",
+  "Stakeholders are advised to create user ID/upgrade existing V2 ID/Merge V2 ID in V3 system under \"Business user\" category and associate the DSC if not already done.",
+  "The software vendors shall use latest schema URL for new MCA XBRL Validation tool for all taxonomies in MCA V3 portal as given below:-",
+  "The new schema URL is",
+  "https://www.mca.gov.in/V3XBRL/",
+  "replaces the V2 Schema URL",
+  "http://www.mca.gov.in/XBRL/",
+  "MCA XBRL Validation Tool V5.1 New Version of MCA XBRL Validation Tool has been released for C&I and IND-AS Taxonomies. Stakeholders are advised to use new version of MCA XBRL Validation Tool while filing AOC-4 XBRL.",
+  "MCA XBRL Validation tool version V5.1 New version of MCA XBRL validation tool has been released for Costing Taxonomy. Stakeholders are advised to use new version of MCA XBRL Validation Tool while filing CRA-4 XBRL",
+  "MCA 21 V3 Presentation on Company module Lot-3 forms",
+  "Launch of Final Set of 38 Company Forms (Including 13 Annual Filing Forms and 6 Audit/Cost Audit Forms)",
+  "Stakeholders may please note that Financial Statements of Producer Companies shall be required to file with the Registrar within sixty days of the date on which the annual general meeting is held as per section 378ZA(10) of the Companies Act, 2013. It is hereby informed that additional fee logic changes in AOC-4 forms are likely to be deployed in the next week to enable filing within 60 days with Normal fee instead of 30 days. Stakeholders may kindly note and plan accordingly.",
+  "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching Company ADJ form on 16th September 2024 at 12:00 AM.",
+  "To facilitate implementation of this form in V3 MCA21 portal, stakeholders are advised to note the following points:",
+  "(1) ADJ form on V2 portal will be disabled from 12th September 2024 12:00 AM to 15th September 11:59 pm which is planned for roll-out on 16th September 2024 at 12:00 AM.",
+  "(2) All stakeholders are advised to ensure that there are no SRNs in pending payment and Resubmission status.",
+  "(3) Offline payments in V2 using Pay later option would be stopped from 04th September 12:00 AM. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).",
+  "(4) V3 portal will not be available for filing of Company/LLP forms on 15th September due to ADJ form roll-out.",
+  "(5) V2 Portal for company filing will remain available for all the forms which are currently in V2 system. Stakeholders may plan accordingly.",
+  "Stakeholders are informed that the Beta version of MCA Chatbot is now live on the portal. This can be accessed by clicking the Chat icon in bottom right section on the portal.",
+  "The Central Processing Centre (CPC) has disposed off 22857 eforms from April 24 to June 24 as compared to 21704 eforms processed by different RoCs during the same period in previous year for the 12 eforms migrated to CPC",
+  "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching third set of Company Forms covering 9 forms [MSME, BEN-2, MGT-6, IEPF-1, IEPF-1A, IEPF-2, IEPF-4, IEPF-5, IEPF-5 e-verification report] on 15th July 2024 at 12:00 AM.",
+  "To facilitate implementation of these forms in V3 MCA21 portal, stakeholders are advised to note the following points:",
+  "(1) Company e-Filings on V2 portal will be disabled from 04th July 2024 12:00AM.",
+  "(2) All stakeholders are advised to ensure that there are no SRNs in pending payment/pending for investor details upload/Resubmission status.",
+  "(3) Offline payments for the above 9 forms in V2 using Pay later option would be stopped from 01st July 2024 12:00 AM. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).",
+  "(4) In view of the upcoming launch of 9 Company forms, V3 portal will not be available from 13th July 20204 12:00 AM to 14th July 2024 11:59 pm.",
+  "(5) V2 Portal for company filing will remain available for all the V2 forms excluding above mentioned 9 forms. Stakeholders may plan accordingly.",
+  "MCA Legal Training Progam-Scheme for the engagement legal students on pro-bono Basis",
+  "In view of various pending litigation, a status quo is ordered on the affairs and assets of the company, Three C Shelters Private Limited, by the Hon'ble Supreme court vide Case No. 006792-006796 of 2023 order dated 13.10.2023",
+  "Stakeholders please note that CSR-2 PDF to be saved after affixing DSC before uploading on V2 portal",
+  "Public comments are invited on Report of Committee on Digital Competition Law and Draft Digital Competition Bill. Report is available under the Section; Data and Report -> Reports -> Library (Expert Committee Reports). Report and the draft bill shall be available under e consultation module on 15.03.2024 for comments and suggestions. Stakeholders may submit their comments/suggestions up to 15.04.2024.",
+  "General Circular No.02/2024 - Deployment and usage of Change Request Form (CRF) on MCA-21",
+  "Stakeholders may please note that V3 INC-28 form has placeholder for the Restoration of Struck-off company to Active u/s 252. Stakeholders may plan accordingly and file INC-28 with section 252(2) along with NCLT order and proof of cost/fee [if levied]. Upon approval of form, the status would get restored automatically.",
+  "Due to a scheduled technical upgrade planned for CBDT e-filing services, filing of the following MCA eForm may be impacted from 3rd February 2024, 14:00 PM to 5th February 2024, 06:00 AM: SPICe+, FiLLip, DIR-3, DIR-3 KYC, DIR-6, IEPF-5, Form 4 LLP, DIR-12, FC-1, FC-2, BEN-2. Stakeholders are requested to plan accordingly to avoid any inconvenience.",
+  "Stakeholders may please note that LEAP-1 form under the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024 would be deployed in MCA-V2 system tonight under Company forms download - Compliance Related Filing",
+  "Stakeholders please note that post registration on the V3 portal, the user shall receive their V2 user ids on their registered email within 5 hours.",
+  "The stakeholders are informed that the processing of application forms for the purpose of name reservation and incorporation at the Central Reservation Centre (CRC) is faceless and randomised. The applications if sent for resubmissions are normally not processed by the same official who has processed the application at the first instance. Stakeholders may inform the Ministry in case of any malpractice or irregularity on the part of any official/officer at CRC or any professional with supporting evidences at",
+  "CVO-MCA@GOV.IN",
+  "for taking action in accordance with the extent CVC guidelines",
+  "Stakeholders please note that VPD V3 Beta version is available under Document Services from 7pm to 10pm. It is for testing purposes only and forms prior to May 2023 are available for download.",
+  "1,086 requests of ICSI and 184 requests of ICAI for Merger/Deactivation of User ids have been executed in system. Professionals are requested to contact the respective Institutes for Merger/Deactivation/Degradation of their MCA User ids.",
+  "Total 19,62,585 forms have been filed on V3 portal during the period of April-July 2023.",
+  "More than 2.5 Lakh LLP forms have been filed on V3 portal between April-Jul 2023 as compared to 1.9 Lakh for the same period in 2022.",
+  "1.9 Lakh Company Incorporation forms have been filed on V3 portal between April-Jul 2023 as compared to 1.6 Lakh for the same period in 2022",
+  "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching Refund form on V3 portal effective on 04th August 2023. Refund form on V2 portal will continue for availing refund for forms filed in V2.",
+  "Stakeholders are informed that Beta Version of View Public Documents [VPD] service in V3 shall be launched on 16th August 2023 for V3 documents (only for Testing purposes between 7:00 pm to 10:00 pm daily). Existing V2 VPD Service shall remain available for the stakeholders.",
+  "Approval for incorporation of 82,628 companies and LLPs has been given during April- July 2023 compared to 73,875 during April- July 2022.",
+  "Portal Performance and PDF generation time has been significantly improved.",
+  "Stakeholders are informed that Beta Version of Master Data Services in V-3 ( for Testing purposes Only; not to be used for any statutory and legal purpose) shall be launched on 09/07/2023. Existing V-2 Master Data Services shall remain available for the stakeholders.",
+  "Stakeholders please note excel file download and upload functionality has been enabled in Form 11 LLP in which all the existing data of the Partners and Designated Partners of the LLP will get pre-filled. Stakeholders are requested to read the instruction kit before filing the form",
+  "Stakeholders please note that in order to provide hassle-free filing experience of Form 3 LLP, excel download and upload functionality has been provided in the form in which all the existing data of the Partners and Designated Partners of the LLP will get pre-filled. Stakeholders are requested to read the instruction kit before filing the form",
+  "Stakeholders please note that there is a delay in issuance of TAN (Tax Deduction and Collection Account Number) from NSDL, which is resulting a slight delay in obtaining COI (Certificate of Incorporation). All pending COI will be issued as soon as TAN is received from NSDL.",
+  "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching STK-2 form along with C-PACE functionality on 01st May 2023 at 12:00 AM.",
+  "(1) STK-2 form on V2 portal will be disabled from 28th April 11:59 PM to 30th April 11:59 pm which is planned for roll-out on 01st May 2023 at 12:00 AM.",
+  "(3) Offline payments using Pay later option would not be available in V2 for STK-2. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).",
+  "(4) V3 portal will not be available for filing of all Company/LLP forms due to STK-2 form roll-out from 30th April (03:00 PM) to 01st May 2023 (12:00 AM).",
+  "(5) V2 Portal for company filing will remain available for all the forms which are currently in V2 system ( except STK-2 ), throughout this time period.",
+  "All Members of ICSI & ICAI (registered in Professional category at MCA) are requested to add Membership Type ( viz Associate or Fellow) in their profile. This functionality is also applicable to the users who had associated their Professional Membership Numbers with their ID in past on MCA portal.",
+  "All new Directors are advised to register as Business Users and Associate DSC in V3 before filing forms in V3",
+  "Stakeholders are advised to check their already filed/initiated Spice+ applications of V2 in the Historic tab of V3 Application History.",
+  "Consultation Paper on refund process at IEPF Authority",
+  "Stakeholders please note that Company Incorporation forms (Spice + Part A, Part B & RUN) will be available for filing purposes in V2 till 21st January 00:00 Hrs. These forms will be enabled on V3 portal from 23rd January 2023 00:00 Hours. Remaining 46 forms will also be available for filing purposes in V3 from 23rd January 2023 00:00 Hours.",
+  "In view of the upcoming launch of 56 Company forms, V3 portal will not be available from 21st January 2023 to 22nd January 2023.",
+  "V2 Portal for Company filing will remain available for all the forms during this period excluding Company Incorporation forms & other 46 forms as referred above",
+  "Stakeholders please note that for hassle free form filings in V3, all Signatories have to register themselves as Business User and associate their DSC in V3.",
+  "Stakeholders please note that PAS-3 form will be available for filing purposes in V2 till 19th January 2023 11:59 PM.",
+  "View All",
+  "What's New (",
+  "Filter By Content",
+  "Notices (",
+  "Circulars (",
+  "Recent Reports (",
+  "Quotations & Tenders (",
+  "Press Release (",
+  "Vacancies (",
+  "Information Corner",
+  "Ease of doing business",
+  "Employees Corner",
+  "Mediation & Conciliation Panel",
+  "Parliament Questions & Assurances",
+  "Corporate Seva Kendra",
+  "XBRL V3",
+  "कॉर्पोरेट कार्य मंत्रालय में आपका स्वागत है।",
+  "Welcome to Ministry of Corporate Affairs",
+  "अपनी पसंदीदा भाषा चुनें",
+  "Select your preferred language",
+  "English",
+  "आप वेबसाइट के शीर्ष भाग से बाद में भाषा बदल सकते हैं।",
+  "You can change the language later from the website header.",
+  "About",
+  "Policies",
+  "Links",
+  "Trademark's Portal",
+  "© Copyright",
+  "Ministry of Corporate Affairs",
+  ", Government of India. All Rights Reserved.",
+  "This site is best viewed at a screen resolution of 1366×768 using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge.",
+  "Disclaimer",
+  "8 December, 2026",
+  "Follow us:"
+ ],
+ "links": [
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/sitemap.html",
+   "text": "Sitemap"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
+   "text": ""
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/foportal/fologin.html",
+   "text": "Login/Register"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us.html",
+   "text": "About MCA"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/aboutmca.html",
+   "text": "About MCA"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/image-gallery.html",
+   "text": "Image Gallery"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information.html",
+   "text": "Right To Information"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/disclosure.html",
+   "text": "Disclosure of information under Section 4(1)(b) of the RTI Act, 2005"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/orders.html",
+   "text": "Orders"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/list-of-cpios--aas.html",
+   "text": "List of CPIOs/ AAs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/newsletter.html",
+   "text": "Newsletters"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/achievements.html",
+   "text": "Achievements"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/mca-offices.html",
+   "text": "MCA Offices"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices.html",
+   "text": "Affiliated Offices"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/cci.html",
+   "text": "Competition Commission of India"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/ibbi.html",
+   "text": "Insolvency and Bankruptcy Board of India"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icai.html",
+   "text": "Institute of Chartered Accountants of India"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icoai.html",
+   "text": "Institute of Cost Accountants of India"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icsi.html",
+   "text": "Institute of Company Secretaries of India"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/iepfa.html",
+   "text": "Investor Education And Protection Fund Authority"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/iica.html",
+   "text": "Indian Institute Of Corporate Affairs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nclat.html",
+   "text": "National Company Law Appellate Tribunal"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nclt.html",
+   "text": "National Company Law Tribunal"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfcg.html",
+   "text": "National Foundation for Corporate Governance"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfra.html",
+   "text": "National Financial Reporting Authority"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfcsr.html",
+   "text": "National Foundation for Corporate Social Responsibility"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/sfo.html",
+   "text": "Serious Fraud Investigation Office"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/acts-rules.html",
+   "text": "Acts & Rules"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/application-history.html",
+   "text": "My Application"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca.html",
+   "text": "MCA Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/master-data.html",
+   "text": "Master Data"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html",
+   "text": "Master Data Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/master-data/View-Companies-Directors-under-prosecution-V3.html",
+   "text": "View Companies/Directors Under Prosecution"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling.html",
+   "text": "LLP e-Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/run-llp.html",
+   "text": "RUN-LLP (Reserve Unique Name)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Fillip.html",
+   "text": "Fillip Incorporation of LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-3.html",
+   "text": "Form 3 - Information for LLP agreement and changes"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-04.html",
+   "text": "Form 4 - Notice for change in information of partners/designated partners"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form5.html",
+   "text": "Form 5 - Notice for change of name"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-8.html",
+   "text": "Form 8 - Statement of Account & Solvency"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-11.html",
+   "text": "Form 11 - Annual Return of LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form12.html",
+   "text": "Form 12 - Form for intimating other address for service of documents"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form15.html",
+   "text": "Form 15 - Notice for change of place of registered office"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form22.html",
+   "text": "Form 22 - Notice of Intimation of Order to the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-23.html",
+   "text": "Form 23 - Application for direction to LLP to change its name to the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-24.html",
+   "text": "Form 24 - Application for striking off name"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-25.html",
+   "text": "Form 25 - Reservation/ renewal of name by a FLLP or Foreign Company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-27.html",
+   "text": "Form 27 - Registration of particulars by FLLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-28.html",
+   "text": "Form 28 - Reporting of Alteration / closure"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form31.html",
+   "text": "Form 31 - Application for compounding of an offence under the Act"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-32.html",
+   "text": "Form 32 - Filing addendum for rectification of defects or incompleteness"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/LLP-BEN-2.html",
+   "text": "Form LLP BEN 2 - Return to the Registrar in respect of declaration under section 90"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-4D.html",
+   "text": "Form 4D - Return to the Registrar in respect of declaration of beneficial interest in contribution received by the LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-LLP-ADJ.html",
+   "text": "Form LLP-ADJ"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/LLP-Form-24-LetterView.html",
+   "text": "LLP Form-24 Letter View"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services.html",
+   "text": "FO Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/verify-din-pan-details-of-director.html",
+   "text": "Verify DIN PAN Details of Director"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/enquire-din-status.html",
+   "text": "Enquire DIN Status"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/find-llpin.html",
+   "text": "Find LLPIN"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/findCinFinalSingleCom.html",
+   "text": "Find CIN"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/track-payment-status-at-ntrp.html",
+   "text": "Track Payment Status at NTRP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/enquire-fees.html",
+   "text": "Enquire Fees"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/company-llp-name-search.html",
+   "text": "Check Company/LLP Name"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/fo-user-functionality-flow.html",
+   "text": "Authorize / Suspend User"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/check-annual-filing-status.html",
+   "text": "Check Annual Filing Status V3"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/list-of-proclaimed-offenders.html",
+   "text": "List of Proclaimed Offenders u/s 82 Cr.PC."
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3.html",
+   "text": "DSC Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/acquire-dsc.html",
+   "text": "Acquire DSC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/associate-dsc.html",
+   "text": "Associate DSC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/dsc-certifying-authorities.html",
+   "text": "DSC Certifying Authorities"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing.html",
+   "text": "Company e-Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services.html",
+   "text": "Incorporation & Change services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/run.html",
+   "text": "RUN - Application for change of name of existing company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/spice.html",
+   "text": "SPICe+ Form - Reserve name for new company incorporation"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-4.html",
+   "text": "INC-4 - One Person Company - Change in Member/ Nominee"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/MR-1.html",
+   "text": "MR-1 - Appointment of MD/WTD/Manager"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-22.html",
+   "text": "INC-22 - Notice of situation of registered office"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-27.html",
+   "text": "INC-27 - Conversion of company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/SH-7.html",
+   "text": "SH-7 - Alteration of share capital"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-6.html",
+   "text": "INC-6 - One Person Company - Conversion form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms.html",
+   "text": "DIN Related Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3.html",
+   "text": "DIR-3 - Application for allotment of DIN"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3c.html",
+   "text": "DIR-3C - Intimation of DIN by the company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir6.html",
+   "text": "DIR-6 - Change in particulars of Director"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir12.html",
+   "text": "DIR-12 - Appointment of Directors and KMP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3kycweb.html",
+   "text": "DIR-3-KYC-WEB – Intimation of Changes or Reactivation of DIN"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir11.html",
+   "text": "DIR-11 - Resignation of a Director"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir5.html",
+   "text": "DIR-5 - Surrender of DIN"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/DIR-10.html",
+   "text": "DIR-10 – Removal of disqualification of directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/DIR-9.html",
+   "text": "DIR-9 - Disqualification of Directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management.html",
+   "text": "Charge Management"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg1.html",
+   "text": "Form CHG-1 - Intimation of creation / modification of charge (other than those related to debentures)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg4.html",
+   "text": "Form CHG-4 - Intimation of satisfaction of charge"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg6.html",
+   "text": "Form CHG-6 - Intimation of appointment / cessation of receiver / manager"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg8.html",
+   "text": "Form CHG-8 - RD approval for delay in creation / modification / rectification of charge"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg9.html",
+   "text": "Form CHG-9 - Intimation for registration of creation or modification of charge for debentures or rectification of particulars"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services.html",
+   "text": "Informational and Investor services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-20A.html",
+   "text": "INC-20A - Declaration for commencement of business"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-20.html",
+   "text": "INC-20 - Intimation of revocation of license issued u/s 8"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-28.html",
+   "text": "INC-28 - Notice of Order of the Court/Competent authority"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/CRL-1.html",
+   "text": "CRL-1 - Return regarding number of layers"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/GNL-4.html",
+   "text": "GNL-4 - Addendum to form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/MGT-3.html",
+   "text": "MGT-3 - Notice of situation where foreign register shall be kept"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/form-pas-2.html",
+   "text": "PAS-2 - Information Memorandum"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/complaint-form.html",
+   "text": "Complaint form - Investor complaint form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/Refund.html",
+   "text": "Refund - Refund form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices.html",
+   "text": "Compliance Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ADT-1.html",
+   "text": "ADT-1 - Appointment of auditor"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ADT-3.html",
+   "text": "ADT-3 - Resignation by the auditor"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ben2.html",
+   "text": "BEN-2 - Return to the Registrar in respect of declaration under section 90"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/CSR-1.html",
+   "text": "CSR-1 – Registration of Entities for Undertaking CSR Activities"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/INC-22A.html",
+   "text": "INC-22A - Active Company Tagging Identities and Verification"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/form-mgt-14.html",
+   "text": "MGT-14 - Resolutions and agreements u/s 117"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/MSC-3.html",
+   "text": "MSC-3 - Return of dormant companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/MSME.html",
+   "text": "MSME - Half yearly return of Micro or Small Enterprise"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/pas-3.html",
+   "text": "PAS-3 - Return of Allotment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/PAS-6.html",
+   "text": "PAS-6 - Reconciliation of Share Capital Audit Report"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-11.html",
+   "text": "SH-11 - Buy-back of securities"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/GNL-2.html",
+   "text": "GNL-2 - Submission of documents with the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/GNL-3.html",
+   "text": "GNL-3 - Particulars of person(s) of clause 60 of section 2"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/Form-MGT-6.html",
+   "text": "MGT-6 - Declaration under section 89"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-8.html",
+   "text": "SH-8 - Letter of Offer"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-9.html",
+   "text": "SH-9 - Declaration of Solvency"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/leap-1.html",
+   "text": "LEAP - 1 Form for submission of Prospectus with the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/PAS-7.html",
+   "text": "PAS-7 - Details of pending share warrants"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq.html",
+   "text": "Approval Services (ROC/RD/HQ)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/INC-23.html",
+   "text": "INC-23 - Application to shift Registered Office"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-inc18.html",
+   "text": "INC-18 - Conversion of section 8 company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/ADT-2.html",
+   "text": "ADT-2 - Removal of auditor(s)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-rd-1.html",
+   "text": "RD-1 - Filing application to Regional Director"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-adj.html",
+   "text": "ADJ - Memorandum of Appeal"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/INC24.html",
+   "text": "INC-24 - Application for change of name"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-inc12.html",
+   "text": "INC-12 - Application for License to an existing company u/s 8"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/msc-1.html",
+   "text": "MSC-1 - Application for obtaining status of dormant company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/msc-4.html",
+   "text": "Form MSC-4 – Application for obtaining active status"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/STK-2.html",
+   "text": "STK-2 - Removal of name from Register of Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/GNL-1.html",
+   "text": "GNL-1 - Application with Registrar of Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/MR-2.html",
+   "text": "MR-2 - CG Approval for Appointment/Reappointment of directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-adt4.html",
+   "text": "ADT-4 - Form ADT-4 to the Central Government"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-cra2.html",
+   "text": "CRA-2 - Appointment of cost auditor"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/change-request.html",
+   "text": "Change Request Form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings.html",
+   "text": "Annual Filings"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-cra-4.html",
+   "text": "CRA-4 - Cost audit report"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4.html",
+   "text": "AOC-4 - Financial statement and other documents"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4-offline.html",
+   "text": "AOC-4 - Financial statement and other documents - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/CSR-2.html",
+   "text": "CSR-2 - Reporting on CSR"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfs.html",
+   "text": "AOC-4 CFS - Consolidated financial statements"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfs-offline.html",
+   "text": "AOC-4 CFS - Consolidated financial statements - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4nbfc.html",
+   "text": "AOC-4 NBFC - Financial statement for NBFCs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4nbfc-offline.html",
+   "text": "AOC-4 NBFC - Financial statement for NBFCs - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/aoc-4-xbrl.html",
+   "text": "AOC-4 (XBRL) - Form for filing XBRL document in respect of financial statement and other documents with the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/AOC-5.html",
+   "text": "AOC-5 - Notice of address at which books of account are maintained"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfsnbfc.html",
+   "text": "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfsnbfc-offline.html",
+   "text": "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7.html",
+   "text": "MGT-7 - Annual Return other than OPCs and Small Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7-offline.html",
+   "text": "MGT-7 - Annual Return other than OPCs and Small Companies - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7a.html",
+   "text": "MGT-7A - Abridged Annual Return for OPCs and Small Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7a-offline.html",
+   "text": "MGT-7A - Abridged Annual Return for OPCs and Small Companies - OFFLINE"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt15.html",
+   "text": "MGT-15 - Report on Annual General Meeting"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services.html",
+   "text": "Foreign company, Deposits & Nidhi services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/DPT-3.html",
+   "text": "Form DPT 3 – Return of deposits"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/DPT-4.html",
+   "text": "Form DPT 4 – Statement regarding deposits existing on the commencement of the Act"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh1.html",
+   "text": "NDH-1 – Return of Statutory Compliances"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh2.html",
+   "text": "NDH-2 - Application for extension of time"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh3.html",
+   "text": "NDH-3 - Return of Nidhi Company (Half year)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/ndh-4-.html",
+   "text": "NDH-4 - Declaration as Nidhi Company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FormFC1.html",
+   "text": "FC-1 - Information by foreign company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-2-Alteration-in-the-documents-of-foreign-company.html",
+   "text": "FC-2 - Alteration in the documents of foreign company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-3.html",
+   "text": "FC-3 - Annual accounts by foreign company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-4.html",
+   "text": "FC-4 - Annual accounts by foreign company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms.html",
+   "text": "Companies Act 1956 Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-20b.html",
+   "text": "Form 20B - Filing annual return by a company having a share capital with the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-21a.html",
+   "text": "Form 21A - Particulars of annual return for the company not having share capital"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23ac.html",
+   "text": "23AC - Filing balance sheet"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23ac-xbrl.html",
+   "text": "23AC XBRL - Filing XBRL document (Balance sheet)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23b.html",
+   "text": "Form 23B - Information by auditor to Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23c.html",
+   "text": "Form 23C - Application for appointment of cost auditor"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23d.html",
+   "text": "Form 23D - Information by cost auditor to Central Government"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-a-xbrl.html",
+   "text": "Form A-XBRL - Filing XBRL document in respect of compliance report and other documents with the Central Government"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-66.html",
+   "text": "Form 66 - Submission of compliance certificate with the Registrar"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-i-xbrl.html",
+   "text": "Form I-XBRL - Filing XBRL document in respect of cost audit report and other documents with the Central Government"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/complaints.html",
+   "text": "Complaints"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/complaints/create-service-related-complaint.html",
+   "text": "Create Service Related Complaint"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/complaints/track-service-related-complaint.html",
+   "text": "Track/Update Service Related Complaint"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/complaints/feedback-suggestions.html",
+   "text": "FeedBack/Suggestions"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services.html",
+   "text": "Document Related Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3.html",
+   "text": "View Public Documents V3"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/view-public-documents.html",
+   "text": "View Public Documents"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/mycart.html",
+   "text": "My Cart"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/workspace.html",
+   "text": "Workspace"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3.html",
+   "text": "Get Certified Copies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-cart-gcc.html",
+   "text": "My Cart GCC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-workspace-gcc.html",
+   "text": "My Workspace GCC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/request-for-scanned-documents-v3.html",
+   "text": "Request For Scanned Documents"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services.html",
+   "text": "Fee And Payment Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/pay-miscellaneous-fee.html",
+   "text": "Pay Miscellaneous Fee"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/pay-stamp-duty.html",
+   "text": "Pay Stamp Duty"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/track-payment-status.html",
+   "text": "Track Payment Status"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services.html",
+   "text": "IEPF related services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-1.html",
+   "text": "IEPF-1 - Statement of amounts credited/Transfer of amounts"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-1A.html",
+   "text": "IEPF-1A - Statement of amounts credited"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-2.html",
+   "text": "IEPF-2 - Statement of unclaimed/unpaid amounts"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-4.html",
+   "text": "IEPF-4 - Statement of shares and unclaimed/unpaid amounts"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-5.html",
+   "text": "IEPF-5 Web form - Claiming unpaid amounts and shares"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/search-unclaimed-unpaid-amount-shares.html",
+   "text": "Search Unclaimed/ Unpaid Amount and Shares"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/details-of-nodal-officer-and-deputy-nodal-officer.html",
+   "text": "Details of Nodal Officer and Deputy Nodal officer"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services.html",
+   "text": "ID Databank services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services/corporate-registration-v3-new.html",
+   "text": "Corporate Registration"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services/individual-registration-v3-new.html",
+   "text": "Individual Registration"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mca/address-for-sending-physical-copy-of-gar-33.html",
+   "text": "Address For Sending Physical Copy of G.A.R 33"
+  },
+  {
+   "url": "https://tmrsearch.ipindia.gov.in/tmrpublicsearch/frmmain.aspx",
+   "text": "Public Search of Trademark"
+  },
+  {
+   "url": "https://esahajmcaservices.nic.in/",
+   "text": "Application for MHA Security Clearance"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/additional-services.html",
+   "text": "Additional Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/additional-services/Enforcement.html",
+   "text": "Enforcement"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/additional-services/E-adjudication.html",
+   "text": "E-adjudication"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/additional-services/appeal.html",
+   "text": "Appeal"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/additional-services/econsultation.html",
+   "text": "E-Consultation"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports.html",
+   "text": "Data & Reports"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports.html",
+   "text": "Reports"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports.html",
+   "text": "Annual Reports"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/annual-report.html",
+   "text": "Annual Report"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/companies-2013.html",
+   "text": "Annual Reports on Working & Administration of Companies Act, 2013"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/companies-1956.html",
+   "text": "Annual Reports on Working & Administration of Companies Act, 1956"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/monthly-information-bulletin.html",
+   "text": "Monthly Information Bulletin"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/report-company-law.html",
+   "text": "Report Of The Expert Committee On Company Law"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/library.html",
+   "text": "Expert Committee Reports"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/miscellaneous.html",
+   "text": "Miscellaneous"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/miscellaneous/compendium-on-csr.html",
+   "text": "Compendium-on-CSR"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info.html",
+   "text": "Company/LLP Information"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/incorporated-closed-month.html",
+   "text": "Incorporated Or Closed During The Month"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/csr-data-summary.html",
+   "text": "CSR Data & Summary"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/puc-range-wise.html",
+   "text": "PUC Range Wise"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert.html",
+   "text": "Companies Under Alert"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/mlm.html",
+   "text": "MLM Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/vanishing-companies.html",
+   "text": "Vanishing Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/disqualified-directors.html",
+   "text": "Disqualified Directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-companies.html",
+   "text": "Defaulter Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-directors.html",
+   "text": "Defaulter Directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-secretaries.html",
+   "text": "Defaulter Secretaries"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/dormant-companies.html",
+   "text": "Dormant Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/companies-under-strike-off.html",
+   "text": "Companies under strike off"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/llps-under-strike-off.html",
+   "text": "LLPs under strike off"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/companies-nf-5inv.html",
+   "text": "Companies not filed 5INV"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info.html",
+   "text": "RD/ROC Information"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/companies-struck-roc.html",
+   "text": "List Of Companies Struck-Off By RoCs (STK-7) U/S 248(5) – CA,13"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/strike-off-notice-registrar.html",
+   "text": "Notice Of Strike-Off By Registrar(STK-7) As Per Sec. 248(1)-CA,13"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/public-notices.html",
+   "text": "Public Notices (STK-5) U/S 248(1)-CA,13"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/public-notices-stk6.html",
+   "text": "Public Notices (STK-6) U/S 248(2)-CA, 2013"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/directors-with-struckoff-companies.html",
+   "text": "List Of Directors Associated With Struck Off Companies U/S 248"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/proclaimed-offenders.html",
+   "text": "List Of Proclaimed Offenders U/S 82 Cr.PC."
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/disqualified-directors.html",
+   "text": "List Of Disqualified Directors U/S 164 (2)(A)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html",
+   "text": "ROC Adjudication Orders"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/extension-agm.html",
+   "text": "Extension of AGM"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/strike-off-notice.html",
+   "text": "Notice Of Strike-Off Under LLP Rule 37"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html",
+   "text": "RD Adjudication Orders"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-Compounding-orders.html",
+   "text": "RD Compounding orders"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq.html",
+   "text": "Help & FAQs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs.html",
+   "text": "FAQs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2.html",
+   "text": "E-Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/steps-for-e-filing.html",
+   "text": "Steps for E-Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/revised-filing-steps-faqs-of-form-3-llp.html",
+   "text": "Revised filing steps & FAQs of Form 3 LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/revised-filing-steps-faqs-of-form-11-llp.html",
+   "text": "Revised filing steps & FAQs of Form 11 LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services.html",
+   "text": "Company Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation.html",
+   "text": "Incorporation & Change services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/spiceplus-linked-filings.html",
+   "text": "SPICe+ & linked filings"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/one-person-company.html",
+   "text": "One Person Company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/agile-pro-s-form.html",
+   "text": "AGILE-PRO-S Form"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/change-company-information.html",
+   "text": "Change Company Information"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/din-related.html",
+   "text": "DIN Related Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/din-related/dir-3-kyc-web.html",
+   "text": "DIR-3-KYC-WEB"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/charge-management.html",
+   "text": "Charge Management"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/informational-services.html",
+   "text": "Informational & Investor Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/compliance-filing.html",
+   "text": "Compliance Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/approval-services.html",
+   "text": "Approval Services (ROC/RD/HQ)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/others.html",
+   "text": "Others"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/user-registration2.html",
+   "text": "User Registration & Login"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2.html",
+   "text": "Payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/payment.html",
+   "text": "Payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/list-of-authorised-banks.html",
+   "text": "List Of Authorised Banks"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/refund.html",
+   "text": "Refund"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/cancel-srn-due-to-unsuccessful-payment.html",
+   "text": "Cancel SRN Due To Unsuccessful Payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/rates-of-stamp-duty.html",
+   "text": "Rates of Stamp Duty"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/estamp.html",
+   "text": "Estamp"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment.html",
+   "text": "Offline Payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/faqs-offline-payment.html",
+   "text": "Offline payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/Steps-to-make-Offline-Payment.html",
+   "text": "Steps to make offline Payment"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/iepf-for-Pay-Miscellaneous-fee.html",
+   "text": "Offline payment process for IEPF-1 Form for Pay Miscellaneous Fee"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services.html",
+   "text": "DSC Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/digital-signature-certificate.html",
+   "text": "DSC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/associate-dsc.html",
+   "text": "V3 Associate DSC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/dsc-registration.html",
+   "text": "Process for DSC Registration"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/dsc-requirements.html",
+   "text": "V2 DSC Requirements"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/xbrl1.html",
+   "text": "XBRL"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website.html",
+   "text": "MCA Website"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/v3-website.html",
+   "text": "V3 Website"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/e-book.html",
+   "text": "E-Book"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/e-consultation.html",
+   "text": "E-Consultation"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-adjudication.html",
+   "text": "E-adjudication"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website.html",
+   "text": "IEPF"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website/iepf-5-Claimant.html",
+   "text": "FAQs for filing new IEPF-5 -Claimant"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website/new-evr-company.html",
+   "text": "FAQs for filing new EVR -Company"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/crc.html",
+   "text": "Central Registration Center(CRC)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/c-pace.html",
+   "text": "Centre For Processing Accelerated Corporate Exit (C-PACE)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/system-requirements1.html",
+   "text": "System Requirements"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/system-requirements1/viewing-file-formats.html",
+   "text": "Viewing File Formats"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/important-documents.html",
+   "text": "Training Documents"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing.html",
+   "text": "FAQs for Annual Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/commonly-asked-questions.html",
+   "text": "Commonly Asked Questions on Annual Filing Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/general.html",
+   "text": "General"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/adt-forms.html",
+   "text": "ADT forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/aoc-4-and-linked-filings.html",
+   "text": "AOC-4 and linked filings"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/cost-audit-forms.html",
+   "text": "Cost Audit forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/mgt-7-and-mgt-7a.html",
+   "text": "MGT-7 & MGT-7A"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/offline-lilings-of-annual-forms.html",
+   "text": "Offline Filings of Annual Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits.html",
+   "text": "e-filing Help Kits"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings.html",
+   "text": "Company e-filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html",
+   "text": "Incorporation Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/din-related-forms.html",
+   "text": "DIN Related Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/charge-management.html",
+   "text": "Charge Management"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/Deposits.html",
+   "text": "Deposits"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/informational-services.html",
+   "text": "Informational Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/change-services.html",
+   "text": "Change Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/compliance-services.html",
+   "text": "Compliance Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services-regional-director.html",
+   "text": "Approval Services (Regional Director)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services.html",
+   "text": "Approval Services (Registrar of Companies)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services-headquarters.html",
+   "text": "Approval Services (Headquarters)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/annual-filings.html",
+   "text": "Annual Filings"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/nidhi-services.html",
+   "text": "Nidhi Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/foreign-company-services.html",
+   "text": "Foreign Company Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/investor-services.html",
+   "text": "Investor Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/iepf-services.html",
+   "text": "IEPF Services"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/companies-act-1956-forms.html",
+   "text": "Companies Act 1956 Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/llp-efilings.html",
+   "text": "LLP e-filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/help-faq/penalties-and-Offences-under-companies-act-2013.html",
+   "text": "Penalties And Offences Under Companies' Act, 2013"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us.html",
+   "text": "Contact Us"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/grievance-cell.html",
+   "text": "Grievance Cell"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/minister-corporate-affairs.html",
+   "text": "Minister of Corporate Affairs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/minister-state-for-corporate-affairs.html",
+   "text": "Minister of State for Corporate Affairs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/officials-at-head-quarters.html",
+   "text": "Officials at Head Quarters"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/DGCOA-Officers.html",
+   "text": "D G C O A Officers"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/rd.html",
+   "text": "Regional Directors"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/roc.html",
+   "text": "Registrar of Companies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/official-liquidators.html",
+   "text": "Official Liquidators"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/cost-audit-branch.html",
+   "text": "Cost Audit Branch (CAB)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/investor-grievance-management-cell.html",
+   "text": "Investor Grievance Management Cell"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/liasion-office.html",
+   "text": "Liasion Office for SC/ST/OBC"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/web-information-manager.html",
+   "text": "Web Information Manager"
+  },
+  {
+   "url": "https://www.mcacdm.nic.in/corporate-mitra/",
+   "text": ""
+  },
+  {
+   "url": "https://pminternship.mca.gov.in",
+   "text": ""
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business.html",
+   "text": ""
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/corporate-seva-kendra.html",
+   "text": ""
+  },
+  {
+   "url": "http://www.iepf.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+   "text": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs"
+  },
+  {
+   "url": "https://nesda.gov.in/wayforward/",
+   "text": "Click here to participate"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-open-house-session-new-20261022.pdf",
+   "text": "MCA Open house webinar on name reservation/name change of companies and LLPs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/mca-services/company-e-filing/incorporation-change-services/FAQs_Foreign_Companies_Indian_Subsidiary_20260824.pptx",
+   "text": "FAQs on Foreign Companies / Indian Subsidiaries of Foreign Body Corporates ’"
+  },
+  {
+   "url": "https://swayamplus.education.gov.in/courses/corporate-mitra",
+   "text": "https://swayamplus.education.gov.in/courses/corporate-mitra"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/corporate-mitra-guidelines-20260626.pdf",
+   "text": "‘Corporate Mitra’ Guidelines"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/HelpKit-Offline-Payment-Process-20230710.pdf",
+   "text": "V3 Offline Payment FAQs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Filing-Steps-and-FAQs-of-Form-11-LLP-20230607.pdf",
+   "text": "Filing Steps and FAQs of Form 11 LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Revised-Filing-Steps-and-FAQs-of-Form-3-LLP-20230607.pdf",
+   "text": "Revised Filing Steps and FAQs of Form 3 LLP"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/DSC-Association-FAQs-20230315.pdf",
+   "text": "DSC Association FAQs"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/46-forms-FAQs_07-Feb-2022.pdf",
+   "text": "FAQs V3 Set 2 forms[46 forms]"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/documents/newly-launched-56-Company-Forms-20230206.pptx",
+   "text": "Presentation for newly launched 56 Company Forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/SPICEplus-and-linked-filings-FAQs-V3-20230122.pdf",
+   "text": "FAQ V3 Spice+ and Linked Filing"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/WebinarPresentationofMCA21V3LoginRegistrationandCompanyGoLive.pdf",
+   "text": "Webinar Presentation of MCA21 V3 Login Registration and Company Go Live"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Professional_Staff_Member_FAQ_18052022.pdf",
+   "text": "Professional Staff Member FAQ"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/V3_Consolidated_FAQ_Dated_26042022.pdf",
+   "text": "V3 Consolidated FAQ"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/home/other-key-success-indicators.html",
+   "text": "Other Key Success Indicators"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Reserved-name-and-Resubmission-extension.pdf",
+   "text": "Extension of time period for validity of name reservation and resubmission"
+  },
+  {
+   "url": "https://pledge.cvc.nic.in",
+   "text": "Participate in the Fight against Corruption -Take Integrity Pledge"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Vigilance-awareness-week-20250918.pdf",
+   "text": "Observance of Vigilance Awareness Week, 2025 (27 th October, 2025 to 2nd November, 2025) Providing hyperlink of e-pledge on Ministry's website"
+  },
+  {
+   "url": "https://www.mca.gov.in/V3XBRL/",
+   "text": "https://www.mca.gov.in/V3XBRL/"
+  },
+  {
+   "url": "http://www.mca.gov.in/XBRL/",
+   "text": "http://www.mca.gov.in/XBRL/"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/Lot-3-Form-enhancements.pdf",
+   "text": "MCA 21 V3 Presentation on Company module Lot-3 forms"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/List-of-38-forms.pdf",
+   "text": "of Final Set of 38 Company Forms (Including 13 Annual Filing Forms and 6 Audit/Cost Audit Forms)"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/pdf/document-82-new-20240219.pdf",
+   "text": "General Circular No.02/2024 - Deployment and usage of Change Request Form (CRF) on MCA-21"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/configurations/new-forms-20221226.pdf",
+   "text": "Stakeholders please note that Company Incorporation forms (Spice + Part A, Part B & RUN) will be available for filing purposes in V2 till 21st January 00:00 Hrs. These forms will be enabled on V3 port"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/news-updates/updates.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/whats-new.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/notices-circulars.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/circulars.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/quotations-tender.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/news-updates/press-release.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/notifications-tender/vacancies-appointments.html",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/employee-corner/whats-new.html",
+   "text": "Employees Corner"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/mediation-conciliation.html",
+   "text": "Mediation & Conciliation Panel"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/parliament-questions-assurances/parliament-questions/rs-pq.html",
+   "text": "Parliament Questions & Assurances"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/xbrl.html",
+   "text": "XBRL V3"
+  },
+  {
+   "url": "https://amritmahotsav.nic.in/",
+   "text": ""
+  },
+  {
+   "url": "https://sfio.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "http://www.iepf.gov.in",
+   "text": ""
+  },
+  {
+   "url": "http://iica.nic.in",
+   "text": ""
+  },
+  {
+   "url": "https://www.cci.gov.in",
+   "text": ""
+  },
+  {
+   "url": "https://ibbi.gov.in/en/",
+   "text": ""
+  },
+  {
+   "url": "http://nfra.gov.in",
+   "text": ""
+  },
+  {
+   "url": "http://nclat.nic.in",
+   "text": ""
+  },
+  {
+   "url": "http://nclt.gov.in",
+   "text": ""
+  },
+  {
+   "url": "https://csr.gov.in",
+   "text": ""
+  },
+  {
+   "url": "https://www.nfcg.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.india.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mcacdm.nic.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mca.gov.in/content/dam/mca/documents/Website_Policies.pdf",
+   "text": "Policies"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/home/quick-links.html",
+   "text": "Links"
+  },
+  {
+   "url": "https://tmrsearch.ipindia.gov.in/tmrpublicsearch/",
+   "text": "Trademark's Portal"
+  },
+  {
+   "url": "https://www.mca.gov.in/content/mca/global/en/home/disclaimer.html",
+   "text": "Disclaimer"
+  },
+  {
+   "url": "https://x.com/MCA21India",
+   "text": ""
+  },
+  {
+   "url": "https://www.facebook.com/MCA21India",
+   "text": ""
+  },
+  {
+   "url": "https://www.youtube.com/@MCA21India",
+   "text": ""
+  },
+  {
+   "url": "https://www.instagram.com/mca21india/",
+   "text": ""
+  },
+  {
+   "url": "https://www.linkedin.com/company/mca21india/",
+   "text": ""
+  }
+ ],
+ "renderer": "browser",
+ "fetched_at": "2026-12-08T18:16:41Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "HOME": 0,
+   "Skip to Main Content": 0,
+   "Sitemap": 0,
+   "Font size decreased": 0,
+   "Font Size": 0,
+   "Light Mode": 0,
+   "हिन्दी": 0,
+   "Search": 0,
+   "Login/Register": 0,
+   "Profile Update": 0,
+   "LogOut": 0,
+   "Profile Update page is not available for this User Role": 0,
+   "Session Time": 0,
+   "Session Timeout!": 0,
+   "00:00": 0,
+   "To stay logged in, please select Continue Session.": 0,
+   "If the session expires, you will be required to log in again using OTP authentication.": 0,
+   "Log Out": 0,
+   "Continue Session": 0,
+   "About MCA": 0,
+   "Image Gallery": 0,
+   "Right To Information": 0,
+   "Disclosure of information under Section 4(1)(b) of the RTI Act, 2005": 0,
+   "Orders": 0,
+   "List of CPIOs/ AAs": 0,
+   "Newsletters": 0,
+   "Achievements": 0,
+   "MCA Offices": 0,
+   "Affiliated Offices": 0,
+   "Competition Commission of India": 0,
+   "Insolvency and Bankruptcy Board of India": 0,
+   "Institute of Chartered Accountants of India": 0,
+   "Institute of Cost Accountants of India": 0,
+   "Institute of Company Secretaries of India": 0,
+   "Investor Education And Protection Fund Authority": 0,
+   "Indian Institute Of Corporate Affairs": 0,
+   "National Company Law Appellate Tribunal": 0,
+   "National Company Law Tribunal": 0,
+   "National Foundation for Corporate Governance": 0,
+   "National Financial Reporting Authority": 0,
+   "National Foundation for Corporate Social Responsibility": 0,
+   "Serious Fraud Investigation Office": 0,
+   "Acts & Rules": 0,
+   "My Application": 0,
+   "MCA Services": 0,
+   "Master Data": 0,
+   "Master Data Services": 0,
+   "View Companies/Directors Under Prosecution": 0,
+   "LLP e-Filing": 0,
+   "RUN-LLP (Reserve Unique Name)": 0,
+   "Fillip Incorporation of LLP": 0,
+   "Form 3 - Information for LLP agreement and changes": 0,
+   "Form 4 - Notice for change in information of partners/designated partners": 0,
+   "Form 5 - Notice for change of name": 0,
+   "Form 8 - Statement of Account & Solvency": 0,
+   "Form 11 - Annual Return of LLP": 0,
+   "Form 12 - Form for intimating other address for service of documents": 0,
+   "Form 15 - Notice for change of place of registered office": 0,
+   "Form 22 - Notice of Intimation of Order to the Registrar": 0,
+   "Form 23 - Application for direction to LLP to change its name to the Registrar": 0,
+   "Form 24 - Application for striking off name": 0,
+   "Form 25 - Reservation/ renewal of name by a FLLP or Foreign Company": 0,
+   "Form 27 - Registration of particulars by FLLP": 0,
+   "Form 28 - Reporting of Alteration / closure": 0,
+   "Form 31 - Application for compounding of an offence under the Act": 0,
+   "Form 32 - Filing addendum for rectification of defects or incompleteness": 0,
+   "Form LLP BEN 2 - Return to the Registrar in respect of declaration under section 90": 0,
+   "Form 4D - Return to the Registrar in respect of declaration of": 0,
+   "beneficial interest in contribution received by the LLP": 0,
+   "Form LLP-ADJ": 0,
+   "LLP Form-24 Letter View": 0,
+   "FO Services": 0,
+   "Verify DIN PAN Details of Director": 0,
+   "Enquire DIN Status": 0,
+   "Find LLPIN": 0,
+   "Find CIN": 0,
+   "Track Payment Status at NTRP": 0,
+   "Enquire Fees": 0,
+   "Check Company/LLP Name": 0,
+   "Authorize / Suspend User": 0,
+   "Check Annual Filing Status V3": 0,
+   "List of Proclaimed Offenders u/s 82 Cr.PC.": 0,
+   "DSC Services": 0,
+   "Acquire DSC": 0,
+   "Associate DSC": 0,
+   "DSC Certifying Authorities": 0,
+   "Company e-Filing": 0,
+   "Incorporation & Change services": 0,
+   "Incorporation & Change services:": 0,
+   "RUN - Application for change of name of existing company": 0,
+   "SPICe+ Form - Reserve name for new company incorporation": 0,
+   "INC-4 - One Person Company - Change in Member/ Nominee": 0,
+   "MR-1 - Appointment of MD/WTD/Manager": 0,
+   "INC-22 - Notice of situation of registered office": 0,
+   "INC-27 - Conversion of company": 0,
+   "SH-7 - Alteration of share capital": 0,
+   "INC-6 - One Person Company - Conversion form": 0,
+   "DIN Related Forms": 0,
+   "DIN Related Forms:": 0,
+   "DIR-3 - Application for allotment of DIN": 0,
+   "DIR-3C - Intimation of DIN by the company": 0,
+   "DIR-6 - Change in particulars of Director": 0,
+   "DIR-12 - Appointment of Directors and KMP": 0,
+   "DIR-3-KYC-WEB – Intimation of Changes or Reactivation of DIN": 0,
+   "DIR-11 - Resignation of a Director": 0,
+   "DIR-5 - Surrender of DIN": 0,
+   "DIR-10 – Removal of disqualification of directors": 0,
+   "DIR-9 - Disqualification of Directors": 0,
+   "Charge Management": 0,
+   "Charge Management:": 0,
+   "Form CHG-1 - Intimation of creation / modification of charge (other than those related to debentures)": 0,
+   "Form CHG-4 - Intimation of satisfaction of charge": 0,
+   "Form CHG-6 - Intimation of appointment / cessation of receiver / manager": 0,
+   "Form CHG-8 - RD approval for delay in creation / modification / rectification of charge": 0,
+   "Form CHG-9 - Intimation for registration of creation or modification of charge for debentures or rectification of particulars": 0,
+   "Informational and Investor services": 0,
+   "Informational and Investor services:": 0,
+   "INC-20A - Declaration for commencement of business": 0,
+   "INC-20 - Intimation of revocation of license issued u/s 8": 0,
+   "INC-28 - Notice of Order of the Court/Competent authority": 0,
+   "CRL-1 - Return regarding number of layers": 0,
+   "GNL-4 - Addendum to form": 0,
+   "MGT-3 - Notice of situation where foreign register shall be kept": 0,
+   "PAS-2 - Information Memorandum": 0,
+   "Complaint form - Investor complaint form": 0,
+   "Refund - Refund form": 0,
+   "Compliance Services": 0,
+   "Compliance Services:": 0,
+   "ADT-1 - Appointment of auditor": 0,
+   "ADT-3 - Resignation by the auditor": 0,
+   "BEN-2 - Return to the Registrar in respect of declaration under section 90": 0,
+   "CSR-1 – Registration of Entities for Undertaking CSR Activities": 0,
+   "INC-22A - Active Company Tagging Identities and Verification": 0,
+   "MGT-14 - Resolutions and agreements u/s 117": 0,
+   "MSC-3 - Return of dormant companies": 0,
+   "MSME - Half yearly return of Micro or Small Enterprise": 0,
+   "PAS-3 - Return of Allotment": 0,
+   "PAS-6 - Reconciliation of Share Capital Audit Report": 0,
+   "SH-11 - Buy-back of securities": 0,
+   "GNL-2 - Submission of documents with the Registrar": 0,
+   "GNL-3 - Particulars of person(s) of clause 60 of section 2": 0,
+   "MGT-6 - Declaration under section 89": 0,
+   "SH-8 - Letter of Offer": 0,
+   "SH-9 - Declaration of Solvency": 0,
+   "LEAP - 1 Form for submission of Prospectus with the Registrar": 0,
+   "PAS-7 - Details of pending share warrants": 0,
+   "Approval Services (ROC/RD/HQ)": 0,
+   "Approval Services (ROC/RD/HQ):": 0,
+   "INC-23 - Application to shift Registered Office": 0,
+   "INC-18 - Conversion of section 8 company": 0,
+   "ADT-2 - Removal of auditor(s)": 0,
+   "RD-1 - Filing application to Regional Director": 0,
+   "ADJ - Memorandum of Appeal": 0,
+   "INC-24 - Application for change of name": 0,
+   "INC-12 - Application for License to an existing company u/s 8": 0,
+   "MSC-1 - Application for obtaining status of dormant company": 0,
+   "Form MSC-4 – Application for obtaining active status": 0,
+   "STK-2 - Removal of name from Register of Companies": 0,
+   "GNL-1 - Application with Registrar of Companies": 0,
+   "MR-2 - CG Approval for Appointment/Reappointment of directors": 0,
+   "ADT-4 - Form ADT-4 to the Central Government": 0,
+   "CRA-2 - Appointment of cost auditor": 0,
+   "Change Request Form": 0,
+   "Annual Filings": 0,
+   "Annual Filings:": 0,
+   "CRA-4 - Cost audit report": 0,
+   "AOC-4 - Financial statement and other documents": 0,
+   "AOC-4 - Financial statement and other documents - OFFLINE": 0,
+   "CSR-2 - Reporting on CSR": 0,
+   "AOC-4 CFS - Consolidated financial statements": 0,
+   "AOC-4 CFS - Consolidated financial statements - OFFLINE": 0,
+   "AOC-4 NBFC - Financial statement for NBFCs": 0,
+   "AOC-4 NBFC - Financial statement for NBFCs - OFFLINE": 0,
+   "AOC-4 (XBRL) - Form for filing XBRL document in respect of financial statement and other documents with the Registrar": 0,
+   "AOC-5 - Notice of address at which books of account are maintained": 0,
+   "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs": 0,
+   "AOC-4 NBFC CFS - Consolidated financial statements for NBFCs - OFFLINE": 0,
+   "MGT-7 - Annual Return other than OPCs and Small Companies": 0,
+   "MGT-7 - Annual Return other than OPCs and Small Companies - OFFLINE": 0,
+   "MGT-7A - Abridged Annual Return for OPCs and Small Companies": 0,
+   "MGT-7A - Abridged Annual Return for OPCs and Small Companies - OFFLINE": 0,
+   "MGT-15 - Report on Annual General Meeting": 0,
+   "Foreign company, Deposits & Nidhi services": 0,
+   "Foreign company, Deposits & Nidhi services:": 0,
+   "Form DPT 3 – Return of deposits": 0,
+   "Form DPT 4 – Statement regarding deposits existing on the commencement of the Act": 0,
+   "NDH-1 – Return of Statutory Compliances": 0,
+   "NDH-2 - Application for extension of time": 0,
+   "NDH-3 - Return of Nidhi Company (Half year)": 0,
+   "NDH-4 - Declaration as Nidhi Company": 0,
+   "FC-1 - Information by foreign company": 0,
+   "FC-2 - Alteration in the documents of foreign company": 0,
+   "FC-3 - Annual accounts by foreign company": 0,
+   "FC-4 - Annual accounts by foreign company": 0,
+   "Companies Act 1956 Forms": 0,
+   "Companies Act 1956 Forms:": 0,
+   "Form 20B - Filing annual return by a company having a share capital with the Registrar": 0,
+   "Form 21A - Particulars of annual return for the company not having share capital": 0,
+   "23AC - Filing balance sheet": 0,
+   "23AC XBRL - Filing XBRL document (Balance sheet)": 0,
+   "Form 23B - Information by auditor to Registrar": 0,
+   "Form 23C - Application for appointment of cost auditor": 0,
+   "Form 23D - Information by cost auditor to Central Government": 0,
+   "Form A-XBRL - Filing XBRL document in respect of compliance report and other documents with the Central Government": 0,
+   "Form 66 - Submission of compliance certificate with the Registrar": 0,
+   "Form I-XBRL - Filing XBRL document in respect of cost audit report and other documents with the Central Government": 0,
+   "Complaints": 0,
+   "Create Service Related Complaint": 0,
+   "Track/Update Service Related Complaint": 0,
+   "FeedBack/Suggestions": 0,
+   "Document Related Services": 0,
+   "View Public Documents V3": 0,
+   "View Public Documents V3:": 0,
+   "View Public Documents": 0,
+   "My Cart": 0,
+   "Workspace": 0,
+   "Get Certified Copies": 0,
+   "Get Certified Copies:": 0,
+   "My Cart GCC": 0,
+   "My Workspace GCC": 0,
+   "Request For Scanned Documents": 0,
+   "Fee And Payment Services": 0,
+   "Pay Miscellaneous Fee": 0,
+   "Pay Stamp Duty": 0,
+   "Track Payment Status": 0,
+   "IEPF related services": 0,
+   "IEPF-1 - Statement of amounts credited/Transfer of amounts": 0,
+   "IEPF-1A - Statement of amounts credited": 0,
+   "IEPF-2 - Statement of unclaimed/unpaid amounts": 0,
+   "IEPF-4 - Statement of shares and unclaimed/unpaid amounts": 0,
+   "IEPF-5 Web form - Claiming unpaid amounts and shares": 0,
+   "Search Unclaimed/ Unpaid Amount and Shares": 0,
+   "Details of Nodal Officer and Deputy Nodal officer": 0,
+   "ID Databank services": 0,
+   "Corporate Registration": 0,
+   "Individual Registration": 0,
+   "Address For Sending Physical Copy of G.A.R 33": 0,
+   "Public Search of Trademark": 0,
+   "Application for MHA Security Clearance": 0,
+   "Additional Services": 0,
+   "Enforcement": 0,
+   "E-adjudication": 0,
+   "Appeal": 0,
+   "E-Consultation": 0,
+   "Data & Reports": 0,
+   "Reports": 0,
+   "Annual Reports": 0,
+   "Annual Reports:": 0,
+   "Annual Report": 0,
+   "Annual Reports on Working & Administration of Companies Act, 2013": 0,
+   "Annual Reports on Working & Administration of Companies Act, 1956": 0,
+   "Monthly Information Bulletin": 0,
+   "Report Of The Expert Committee On Company Law": 0,
+   "Expert Committee Reports": 0,
+   "Miscellaneous": 0,
+   "Miscellaneous:": 0,
+   "Compendium-on-CSR": 0,
+   "Company/LLP Information": 0,
+   "Incorporated Or Closed During The Month": 0,
+   "CSR Data & Summary": 0,
+   "PUC Range Wise": 0,
+   "Companies Under Alert": 0,
+   "Companies Under Alert:": 0,
+   "MLM Companies": 0,
+   "Vanishing Companies": 0,
+   "Disqualified Directors": 0,
+   "Defaulter Companies": 0,
+   "Defaulter Directors": 0,
+   "Defaulter Secretaries": 0,
+   "Dormant Companies": 0,
+   "Companies under strike off": 0,
+   "LLPs under strike off": 0,
+   "Companies not filed 5INV": 0,
+   "RD/ROC Information": 0,
+   "List Of Companies Struck-Off By RoCs (STK-7) U/S 248(5) – CA,13": 0,
+   "Notice Of Strike-Off By Registrar(STK-7) As Per Sec. 248(1)-CA,13": 0,
+   "Public Notices (STK-5) U/S 248(1)-CA,13": 0,
+   "Public Notices (STK-6) U/S 248(2)-CA, 2013": 0,
+   "List Of Directors Associated With Struck Off Companies U/S 248": 0,
+   "List Of Proclaimed Offenders U/S 82 Cr.PC.": 0,
+   "List Of Disqualified Directors U/S 164 (2)(A)": 0,
+   "ROC Adjudication Orders": 0,
+   "Extension of AGM": 0,
+   "Notice Of Strike-Off Under LLP Rule 37": 0,
+   "RD Adjudication Orders": 0,
+   "RD Compounding orders": 0,
+   "Help & FAQs": 0,
+   "FAQs": 0,
+   "E-Filing": 0,
+   "E-Filing:": 0,
+   "Steps for E-Filing": 0,
+   "Revised filing steps & FAQs of Form 3 LLP": 0,
+   "Revised filing steps & FAQs of Form 11 LLP": 0,
+   "Company Services": 0,
+   "Company Services:": 0,
+   "SPICe+ & linked filings": 0,
+   "One Person Company": 0,
+   "AGILE-PRO-S Form": 0,
+   "Change Company Information": 0,
+   "DIR-3-KYC-WEB": 0,
+   "Informational & Investor Services": 0,
+   "Compliance Filing": 0,
+   "Others": 0,
+   "User Registration & Login": 0,
+   "Payment": 0,
+   "Payment:": 0,
+   "List Of Authorised Banks": 0,
+   "Refund": 0,
+   "Cancel SRN Due To Unsuccessful Payment": 0,
+   "Rates of Stamp Duty": 0,
+   "Estamp": 0,
+   "Offline Payment": 0,
+   "Offline Payment:": 0,
+   "Offline payment": 0,
+   "Steps to make offline Payment": 0,
+   "Offline payment process for IEPF-1 Form for Pay Miscellaneous Fee": 0,
+   "DSC Services:": 0,
+   "DSC": 0,
+   "V3 Associate DSC": 0,
+   "Process for DSC Registration": 0,
+   "V2 DSC Requirements": 0,
+   "XBRL": 0,
+   "MCA Website": 0,
+   "MCA Website:": 0,
+   "V3 Website": 0,
+   "E-Book": 0,
+   "IEPF": 0,
+   "IEPF:": 0,
+   "FAQs for filing new IEPF-5 -Claimant": 0,
+   "FAQs for filing new EVR -Company": 0,
+   "Central Registration Center(CRC)": 0,
+   "Centre For Processing Accelerated Corporate Exit (C-PACE)": 0,
+   "System Requirements": 0,
+   "System Requirements:": 0,
+   "Viewing File Formats": 0,
+   "Training Documents": 0,
+   "FAQs for Annual Filing": 0,
+   "Commonly Asked Questions on Annual Filing Forms": 0,
+   "General": 0,
+   "ADT forms": 0,
+   "AOC-4 and linked filings": 0,
+   "Cost Audit forms": 0,
+   "MGT-7 & MGT-7A": 0,
+   "Offline Filings of Annual Forms": 0,
+   "e-filing Help Kits": 0,
+   "Company e-filing": 0,
+   "Company e-filing:": 0,
+   "Incorporation Services": 0,
+   "Deposits": 0,
+   "Informational Services": 0,
+   "Change Services": 0,
+   "Approval Services (Regional Director)": 0,
+   "Approval Services (Registrar of Companies)": 0,
+   "Approval Services (Headquarters)": 0,
+   "Nidhi Services": 0,
+   "Foreign Company Services": 0,
+   "Investor Services": 0,
+   "IEPF Services": 0,
+   "LLP e-filing": 0,
+   "Penalties And Offences Under Companies' Act, 2013": 0,
+   "Contact Us": 0,
+   "Grievance Cell": 0,
+   "Minister of Corporate Affairs": 0,
+   "Minister of State for Corporate Affairs": 0,
+   "Officials at Head Quarters": 0,
+   "D G C O A Officers": 0,
+   "Regional Directors": 0,
+   "Registrar of Companies": 0,
+   "Official Liquidators": 0,
+   "Cost Audit Branch (CAB)": 0,
+   "Investor Grievance Management Cell": 0,
+   "Liasion Office for SC/ST/OBC": 0,
+   "Web Information Manager": 0,
+   "Image": 0,
+   "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs": 0,
+   "|| VPD service will be unavailable daily from 10:00 AM to 6:00 PM until 31 January 2027. Stakeholders should generate SRNs at least three hours before 10:00 AM or after 6:00 PM to allow sufficient time for document download. || Citizen Survey Questionnaire for NeSDA 2025 –": 0,
+   "Click here to participate": 0,
+   "MCA Open house webinar on name reservation/name change of companies and LLPs": 0,
+   "FAQs on Foreign Companies / Indian Subsidiaries of Foreign Body Corporates ’": 0,
+   "|| The 'Corporate Mitra' Course registration window timeline has been extended up to 14th August 2026 for the North Eastern States candidates. Don't miss this opportunity. Register before the closing date. Registration Link:": 0,
+   "https://swayamplus.education.gov.in/courses/corporate-mitra": 0,
+   "|| Stay alert against fake MCA communications. Do not click suspicious links or open unsolicited ZIP files. Verify only at": 0,
+   "www.mca.gov.in.": 0,
+   "‘Corporate Mitra’ Guidelines": 0,
+   "FAQs for Annual Filing Forms": 0,
+   "|| Attention Foreign Directors - Stakeholders facing OTP issues are advised to raise a ticket with the MCA Helpdesk and follow the instructions received via email in response to the ticket || Stakeholders are advised to create user ID/upgrade existing V2 ID/Merge V2 ID in V3 system under ‘Business user’ category and associate the DSC if not already done. || Users are requested to make payments for fund transfer to IEPFA through MCA portal under V3 Miscellaneous fee service only. Kindly do not make direct payments to Bharat Kosh for such fund transfers. || IEPF-5 EVR to be filed as a link form to IEPF-5 in V3 now. Nodal Officer/Deputy Nodal Officer will be able to access the IEPF-5EVR after upgrading their user profile as Nodal/Deputy Nodal officer. ||": 0,
+   "V3 Offline Payment FAQs": 0,
+   "Filing Steps and FAQs of Form 11 LLP": 0,
+   "Revised Filing Steps and FAQs of Form 3 LLP": 0,
+   "DSC Association FAQs": 0,
+   "FAQs V3 Set 2 forms[46 forms]": 0,
+   "Presentation for newly launched 56 Company Forms": 0,
+   "FAQ V3 Spice+ and Linked Filing": 0,
+   "Webinar Presentation of MCA21 V3 Login Registration and Company Go Live": 0,
+   "Professional Staff Member FAQ": 0,
+   "V3 Consolidated FAQ": 0,
+   "Active Companies": 0,
+   "(As of 30 Nov 2026)": 0,
+   "Active LLPs": 0,
+   "Approved DINs": 0,
+   "(Nov ’2026)": 0,
+   "Company Incorporation": 0,
+   "LLP Incorporation": 0,
+   "Companies Strike-off": 0,
+   "Other Key Success Indicators": 0,
+   "Smt. Nirmala Sitharaman": 0,
+   "Hon'ble Corporate Affairs Minister": 0,
+   "Shri Harsh Malhotra": 0,
+   "Hon'ble Minister of State": 0,
+   "Notifications & Updates": 0,
+   "Search documents": 0,
+   "Filter by date": 0,
+   "No results found.": 0,
+   "Suggestions:": 0,
+   "- Make sure all words are spelled correctly": 0,
+   "- Avoid Special Characters": 0,
+   "- Broaden search scope": 0,
+   "Showing Results": 0,
+   "Page shows": 0,
+   "Important Updates": 0,
+   "What's New": 0,
+   "Notices": 0,
+   "Circulars": 0,
+   "Recent Reports": 0,
+   "Quotations & Tenders": 0,
+   "Press Release": 0,
+   "Vacancies": 0,
+   "Prev": 0,
+   "Next": 0,
+   "Important Updates (": 0,
+   "items)": 0,
+   "Citizen Survey Questionnaire for NeSDA 2025 - Participate in the Survey": 0,
+   "Extension of time period for validity of name reservation and resubmission": 0,
+   "What procedure is to be followed in case of transfer of interest of a member in a company not having share capital?": 0,
+   "Ans": 0,
+   ". Section 56 of the Companies Act, 2013 provides that a proper instrument of transfer is required to be executed in case of transfer of the interest of a member in case of a company having no share capital. Such instrument is required to be executed by or on behalf of the transferor and the transferee and must be delivered to the company in terms of the said provision.": 0,
+   "Rule 11 of the Companies (Share Capital and Debentures) Rules, 2014 provides that form SH-4 shall be the format for transfer of securities held in the physical form. Rule 11(2) of the said rules clarifies that the same form is also required to be used in case of transfer of interest of a member in a company not having Share capital. The said provision clarifies that the reference to securities shall be read as reference to": 0,
+   "interest of the member of the company": 0,
+   "Accordingly, stakeholders are advised to use form SH-4 for transfer of interest of member in case of a company limited with guarantee in terms of rule 11(2).": 0,
+   "Stakeholders are informed that MCA portal will not be available from 15th February 2026 12:00 AM to 15th February 11:59 PM due to establishment of new RDs and ROCs which are effective from 16th February 2026.": 0,
+   "To facilitate implementation of this change, stakeholders are advised to note the following points:": 0,
+   "(1) All registered companies and LLPs mapped with the below mentioned ROC locations currently will be bifurcated as:": 0,
+   "a. ROC Delhi: Companies or LLPs registered with Haryana State will be moved to ROC Haryana and the remaining companies will be split between ROC Delhi I and ROC Delhi II based on existing district and PIN code.": 0,
+   "b. ROC Kanpur: Companies or LLPs registered will be split between ROC Uttar Pradesh I and ROC Uttar Pradesh II based on existing district and PIN code.": 0,
+   "c. ROC Mumbai: Companies or LLPs registered will be split between ROC Mumbai I, ROC Mumbai II and ROC Nagpur based on existing district and PIN code.": 0,
+   "d. ROC Kolkata: Companies or LLPs registered will be split between ROC Kolkata I and ROC Kolkata II based on existing district and PIN code.": 0,
+   "(2) ROC and RD mapping will get updated for all the new RD locations and existing impacted RD locations.": 0,
+   "(3) Please refer Act & Rules - Notifications tab to access the relevant notifications issued on 23rd October 2025.": 0,
+   "(4) All Foreign companies who have their place of business in India will be mapped from ROC Delhi to ROC Delhi I.": 0,
+   "(5) Stakeholders are advised to plan and file/resubmit current V3 forms before 15th February 2026 if the due date/resubmission date falls on 15th February 2026.": 0,
+   "Participate in the Fight against Corruption -Take Integrity Pledge": 0,
+   "Attention Foreign Directors!": 0,
+   "It has been observed that some stakeholders are experiencing OTP-related issues while filing Form DIR-3 KYC / DIR-3 KYC Web.": 0,
+   "To address this, MCA has introduced a new IVR flow to facilitate smooth OTP generation.": 0,
+   "Stakeholders still facing OTP issues are advised to raise a ticket with the MCA Helpdesk and follow the instructions received via email in response to the ticket.": 0,
+   "Observance of Vigilance Awareness Week, 2025 (27 th October, 2025 to 2nd November, 2025) Providing hyperlink of e-pledge on Ministry's website": 0,
+   "Final set of 38 Company Forms [including 13 Annual filing forms, 6 Audit/Cost audit forms] is live on MCA portal.": 0,
+   "Stakeholders are advised to create user ID/upgrade existing V2 ID/Merge V2 ID in V3 system under \"Business user\" category and associate the DSC if not already done.": 0,
+   "The software vendors shall use latest schema URL for new MCA XBRL Validation tool for all taxonomies in MCA V3 portal as given below:-": 0,
+   "The new schema URL is": 0,
+   "https://www.mca.gov.in/V3XBRL/": 0,
+   "replaces the V2 Schema URL": 0,
+   "http://www.mca.gov.in/XBRL/": 0,
+   "MCA XBRL Validation Tool V5.1 New Version of MCA XBRL Validation Tool has been released for C&I and IND-AS Taxonomies. Stakeholders are advised to use new version of MCA XBRL Validation Tool while filing AOC-4 XBRL.": 0,
+   "MCA XBRL Validation tool version V5.1 New version of MCA XBRL validation tool has been released for Costing Taxonomy. Stakeholders are advised to use new version of MCA XBRL Validation Tool while filing CRA-4 XBRL": 0,
+   "MCA 21 V3 Presentation on Company module Lot-3 forms": 0,
+   "Launch of Final Set of 38 Company Forms (Including 13 Annual Filing Forms and 6 Audit/Cost Audit Forms)": 0,
+   "Stakeholders may please note that Financial Statements of Producer Companies shall be required to file with the Registrar within sixty days of the date on which the annual general meeting is held as per section 378ZA(10) of the Companies Act, 2013. It is hereby informed that additional fee logic changes in AOC-4 forms are likely to be deployed in the next week to enable filing within 60 days with Normal fee instead of 30 days. Stakeholders may kindly note and plan accordingly.": 0,
+   "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching Company ADJ form on 16th September 2024 at 12:00 AM.": 0,
+   "To facilitate implementation of this form in V3 MCA21 portal, stakeholders are advised to note the following points:": 0,
+   "(1) ADJ form on V2 portal will be disabled from 12th September 2024 12:00 AM to 15th September 11:59 pm which is planned for roll-out on 16th September 2024 at 12:00 AM.": 0,
+   "(2) All stakeholders are advised to ensure that there are no SRNs in pending payment and Resubmission status.": 0,
+   "(3) Offline payments in V2 using Pay later option would be stopped from 04th September 12:00 AM. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).": 0,
+   "(4) V3 portal will not be available for filing of Company/LLP forms on 15th September due to ADJ form roll-out.": 0,
+   "(5) V2 Portal for company filing will remain available for all the forms which are currently in V2 system. Stakeholders may plan accordingly.": 0,
+   "Stakeholders are informed that the Beta version of MCA Chatbot is now live on the portal. This can be accessed by clicking the Chat icon in bottom right section on the portal.": 0,
+   "The Central Processing Centre (CPC) has disposed off 22857 eforms from April 24 to June 24 as compared to 21704 eforms processed by different RoCs during the same period in previous year for the 12 eforms migrated to CPC": 0,
+   "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching third set of Company Forms covering 9 forms [MSME, BEN-2, MGT-6, IEPF-1, IEPF-1A, IEPF-2, IEPF-4, IEPF-5, IEPF-5 e-verification report] on 15th July 2024 at 12:00 AM.": 0,
+   "To facilitate implementation of these forms in V3 MCA21 portal, stakeholders are advised to note the following points:": 0,
+   "(1) Company e-Filings on V2 portal will be disabled from 04th July 2024 12:00AM.": 0,
+   "(2) All stakeholders are advised to ensure that there are no SRNs in pending payment/pending for investor details upload/Resubmission status.": 0,
+   "(3) Offline payments for the above 9 forms in V2 using Pay later option would be stopped from 01st July 2024 12:00 AM. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).": 0,
+   "(4) In view of the upcoming launch of 9 Company forms, V3 portal will not be available from 13th July 20204 12:00 AM to 14th July 2024 11:59 pm.": 0,
+   "(5) V2 Portal for company filing will remain available for all the V2 forms excluding above mentioned 9 forms. Stakeholders may plan accordingly.": 0,
+   "MCA Legal Training Progam-Scheme for the engagement legal students on pro-bono Basis": 0,
+   "In view of various pending litigation, a status quo is ordered on the affairs and assets of the company, Three C Shelters Private Limited, by the Hon'ble Supreme court vide Case No. 006792-006796 of 2023 order dated 13.10.2023": 0,
+   "Stakeholders please note that CSR-2 PDF to be saved after affixing DSC before uploading on V2 portal": 0,
+   "Public comments are invited on Report of Committee on Digital Competition Law and Draft Digital Competition Bill. Report is available under the Section; Data and Report -> Reports -> Library (Expert Committee Reports). Report and the draft bill shall be available under e consultation module on 15.03.2024 for comments and suggestions. Stakeholders may submit their comments/suggestions up to 15.04.2024.": 0,
+   "General Circular No.02/2024 - Deployment and usage of Change Request Form (CRF) on MCA-21": 0,
+   "Stakeholders may please note that V3 INC-28 form has placeholder for the Restoration of Struck-off company to Active u/s 252. Stakeholders may plan accordingly and file INC-28 with section 252(2) along with NCLT order and proof of cost/fee [if levied]. Upon approval of form, the status would get restored automatically.": 0,
+   "Due to a scheduled technical upgrade planned for CBDT e-filing services, filing of the following MCA eForm may be impacted from 3rd February 2024, 14:00 PM to 5th February 2024, 06:00 AM: SPICe+, FiLLip, DIR-3, DIR-3 KYC, DIR-6, IEPF-5, Form 4 LLP, DIR-12, FC-1, FC-2, BEN-2. Stakeholders are requested to plan accordingly to avoid any inconvenience.": 0,
+   "Stakeholders may please note that LEAP-1 form under the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024 would be deployed in MCA-V2 system tonight under Company forms download - Compliance Related Filing": 0,
+   "Stakeholders please note that post registration on the V3 portal, the user shall receive their V2 user ids on their registered email within 5 hours.": 0,
+   "The stakeholders are informed that the processing of application forms for the purpose of name reservation and incorporation at the Central Reservation Centre (CRC) is faceless and randomised. The applications if sent for resubmissions are normally not processed by the same official who has processed the application at the first instance. Stakeholders may inform the Ministry in case of any malpractice or irregularity on the part of any official/officer at CRC or any professional with supporting evidences at": 0,
+   "CVO-MCA@GOV.IN": 0,
+   "for taking action in accordance with the extent CVC guidelines": 0,
+   "Stakeholders please note that VPD V3 Beta version is available under Document Services from 7pm to 10pm. It is for testing purposes only and forms prior to May 2023 are available for download.": 0,
+   "1,086 requests of ICSI and 184 requests of ICAI for Merger/Deactivation of User ids have been executed in system. Professionals are requested to contact the respective Institutes for Merger/Deactivation/Degradation of their MCA User ids.": 0,
+   "Total 19,62,585 forms have been filed on V3 portal during the period of April-July 2023.": 0,
+   "More than 2.5 Lakh LLP forms have been filed on V3 portal between April-Jul 2023 as compared to 1.9 Lakh for the same period in 2022.": 0,
+   "1.9 Lakh Company Incorporation forms have been filed on V3 portal between April-Jul 2023 as compared to 1.6 Lakh for the same period in 2022": 0,
+   "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching Refund form on V3 portal effective on 04th August 2023. Refund form on V2 portal will continue for availing refund for forms filed in V2.": 0,
+   "Stakeholders are informed that Beta Version of View Public Documents [VPD] service in V3 shall be launched on 16th August 2023 for V3 documents (only for Testing purposes between 7:00 pm to 10:00 pm daily). Existing V2 VPD Service shall remain available for the stakeholders.": 0,
+   "Approval for incorporation of 82,628 companies and LLPs has been given during April- July 2023 compared to 73,875 during April- July 2022.": 0,
+   "Portal Performance and PDF generation time has been significantly improved.": 0,
+   "Stakeholders are informed that Beta Version of Master Data Services in V-3 ( for Testing purposes Only; not to be used for any statutory and legal purpose) shall be launched on 09/07/2023. Existing V-2 Master Data Services shall remain available for the stakeholders.": 0,
+   "Stakeholders please note excel file download and upload functionality has been enabled in Form 11 LLP in which all the existing data of the Partners and Designated Partners of the LLP will get pre-filled. Stakeholders are requested to read the instruction kit before filing the form": 0,
+   "Stakeholders please note that in order to provide hassle-free filing experience of Form 3 LLP, excel download and upload functionality has been provided in the form in which all the existing data of the Partners and Designated Partners of the LLP will get pre-filled. Stakeholders are requested to read the instruction kit before filing the form": 0,
+   "Stakeholders please note that there is a delay in issuance of TAN (Tax Deduction and Collection Account Number) from NSDL, which is resulting a slight delay in obtaining COI (Certificate of Incorporation). All pending COI will be issued as soon as TAN is received from NSDL.": 0,
+   "In our continuous endeavour to serve you better, the Ministry of Corporate Affairs is launching STK-2 form along with C-PACE functionality on 01st May 2023 at 12:00 AM.": 0,
+   "(1) STK-2 form on V2 portal will be disabled from 28th April 11:59 PM to 30th April 11:59 pm which is planned for roll-out on 01st May 2023 at 12:00 AM.": 0,
+   "(3) Offline payments using Pay later option would not be available in V2 for STK-2. You are requested to make payments for these forms in V2 through online mode (Credit/Debit Card and Net Banking).": 0,
+   "(4) V3 portal will not be available for filing of all Company/LLP forms due to STK-2 form roll-out from 30th April (03:00 PM) to 01st May 2023 (12:00 AM).": 0,
+   "(5) V2 Portal for company filing will remain available for all the forms which are currently in V2 system ( except STK-2 ), throughout this time period.": 0,
+   "All Members of ICSI & ICAI (registered in Professional category at MCA) are requested to add Membership Type ( viz Associate or Fellow) in their profile. This functionality is also applicable to the users who had associated their Professional Membership Numbers with their ID in past on MCA portal.": 0,
+   "All new Directors are advised to register as Business Users and Associate DSC in V3 before filing forms in V3": 0,
+   "Stakeholders are advised to check their already filed/initiated Spice+ applications of V2 in the Historic tab of V3 Application History.": 0,
+   "Consultation Paper on refund process at IEPF Authority": 0,
+   "Stakeholders please note that Company Incorporation forms (Spice + Part A, Part B & RUN) will be available for filing purposes in V2 till 21st January 00:00 Hrs. These forms will be enabled on V3 portal from 23rd January 2023 00:00 Hours. Remaining 46 forms will also be available for filing purposes in V3 from 23rd January 2023 00:00 Hours.": 0,
+   "In view of the upcoming launch of 56 Company forms, V3 portal will not be available from 21st January 2023 to 22nd January 2023.": 0,
+   "V2 Portal for Company filing will remain available for all the forms during this period excluding Company Incorporation forms & other 46 forms as referred above": 0,
+   "Stakeholders please note that for hassle free form filings in V3, all Signatories have to register themselves as Business User and associate their DSC in V3.": 0,
+   "Stakeholders please note that PAS-3 form will be available for filing purposes in V2 till 19th January 2023 11:59 PM.": 0,
+   "View All": 0,
+   "What's New (": 0,
+   "Filter By Content": 0,
+   "Notices (": 0,
+   "Circulars (": 0,
+   "Recent Reports (": 0,
+   "Quotations & Tenders (": 0,
+   "Press Release (": 0,
+   "Vacancies (": 0,
+   "Information Corner": 0,
+   "Ease of doing business": 0,
+   "Employees Corner": 0,
+   "Mediation & Conciliation Panel": 0,
+   "Parliament Questions & Assurances": 0,
+   "Corporate Seva Kendra": 0,
+   "XBRL V3": 0,
+   "कॉर्पोरेट कार्य मंत्रालय में आपका स्वागत है।": 0,
+   "Welcome to Ministry of Corporate Affairs": 0,
+   "अपनी पसंदीदा भाषा चुनें": 0,
+   "Select your preferred language": 0,
+   "English": 0,
+   "आप वेबसाइट के शीर्ष भाग से बाद में भाषा बदल सकते हैं।": 0,
+   "You can change the language later from the website header.": 0,
+   "About": 0,
+   "Policies": 0,
+   "Links": 0,
+   "Trademark's Portal": 0,
+   "© Copyright": 0,
+   "Ministry of Corporate Affairs": 0,
+   ", Government of India. All Rights Reserved.": 0,
+   "This site is best viewed at a screen resolution of 1366×768 using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge.": 0,
+   "Disclaimer": 0,
+   "8 December, 2026": 0,
+   "Follow us:": 0
+  },
+  "links": {
+   "https://www.mca.gov.in/content/mca/global/en/sitemap.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/home.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/foportal/fologin.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/aboutmca.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/image-gallery.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/disclosure.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/orders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/right-to-information/list-of-cpios--aas.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/newsletter.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/achievements.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/mca-offices.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/cci.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/ibbi.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icai.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icoai.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/icsi.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/iepfa.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/iica.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nclat.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nclt.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfcg.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfra.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/nfcsr.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/about-us/affiliated-offices/sfo.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/acts-rules.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/application-history.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/master-data.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/master-data/View-Companies-Directors-under-prosecution-V3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/run-llp.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Fillip.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-04.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form5.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-8.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-11.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form12.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form15.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form22.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-23.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-24.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-25.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-27.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-28.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form31.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-32.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/LLP-BEN-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-4D.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/Form-LLP-ADJ.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/LLP-Form-24-LetterView.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/verify-din-pan-details-of-director.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/enquire-din-status.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/find-llpin.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/findCinFinalSingleCom.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/track-payment-status-at-ntrp.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/enquire-fees.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/company-llp-name-search.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/fo-user-functionality-flow.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/check-annual-filing-status.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/list-of-proclaimed-offenders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/acquire-dsc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/associate-dsc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/dsc-services-v3/dsc-certifying-authorities.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/run.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/spice.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/MR-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-22.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-27.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/SH-7.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/incorporation-change-services/INC-6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3c.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir12.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir3kycweb.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir11.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/form-dir5.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/DIR-10.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/din-related-forms/DIR-9.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg8.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/charge-management/form-chg9.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-20A.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-20.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/INC-28.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/CRL-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/GNL-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/MGT-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/form-pas-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/complaint-form.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/Informational-and-Investor-services/Refund.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ADT-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ADT-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/ben2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/CSR-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/INC-22A.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/form-mgt-14.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/MSC-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/MSME.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/pas-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/PAS-6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-11.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/GNL-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/GNL-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/Form-MGT-6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-8.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/SH-9.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/leap-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/complianceServices/PAS-7.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/INC-23.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-inc18.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/ADT-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-rd-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-adj.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/INC24.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-inc12.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/msc-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/msc-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/STK-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/GNL-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/MR-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-adt4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/form-cra2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/approval-services-roc-rd-hq/change-request.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-cra-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/CSR-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfs.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfs-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4nbfc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4nbfc-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/aoc-4-xbrl.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/AOC-5.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfsnbfc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-aoc4cfsnbfc-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7a.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt7a-offline.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/annual-filings/form-mgt15.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/DPT-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/DPT-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/form-ndh3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/ndh-4-.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FormFC1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-2-Alteration-in-the-documents-of-foreign-company.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/foreigncompany-deposits-and-Nidhi-services/FC-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-20b.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-21a.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23ac.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23ac-xbrl.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23b.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23c.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-23d.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-a-xbrl.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-66.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/e-filing/companies-act-1956-forms/form-i-xbrl.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/complaints.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/complaints/create-service-related-complaint.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/complaints/track-service-related-complaint.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/complaints/feedback-suggestions.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/view-public-documents.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/mycart.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/workspace.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-cart-gcc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-workspace-gcc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/request-for-scanned-documents-v3.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/pay-miscellaneous-fee.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/pay-stamp-duty.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services/track-payment-status.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-1A.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-4.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/IEPF-5.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/search-unclaimed-unpaid-amount-shares.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/iepf-related-services/details-of-nodal-officer-and-deputy-nodal-officer.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services/corporate-registration-v3-new.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/id-databank-services/individual-registration-v3-new.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mca/address-for-sending-physical-copy-of-gar-33.html": 0,
+   "https://tmrsearch.ipindia.gov.in/tmrpublicsearch/frmmain.aspx": 0,
+   "https://esahajmcaservices.nic.in/": 0,
+   "https://www.mca.gov.in/content/mca/global/en/additional-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/additional-services/Enforcement.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/additional-services/E-adjudication.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/additional-services/appeal.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/additional-services/econsultation.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/annual-report.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/companies-2013.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/annual-reports/companies-1956.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/monthly-information-bulletin.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/report-company-law.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/library.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/miscellaneous.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/reports/miscellaneous/compendium-on-csr.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/incorporated-closed-month.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/csr-data-summary.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/puc-range-wise.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/mlm.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/vanishing-companies.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/disqualified-directors.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-companies.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-directors.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/defaulter-secretaries.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/dormant-companies.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/companies-under-strike-off.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/llps-under-strike-off.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/company-llp-info/under-alert/companies-nf-5inv.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/companies-struck-roc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/strike-off-notice-registrar.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/public-notices.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/public-notices-stk6.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/directors-with-struckoff-companies.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/proclaimed-offenders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/disqualified-directors.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/extension-agm.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/strike-off-notice.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-Compounding-orders.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/steps-for-e-filing.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/revised-filing-steps-faqs-of-form-3-llp.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-filing2/revised-filing-steps-faqs-of-form-11-llp.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/spiceplus-linked-filings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/one-person-company.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/agile-pro-s-form.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/change-company-information.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/din-related.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/din-related/dir-3-kyc-web.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/charge-management.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/informational-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/compliance-filing.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/approval-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/others.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/user-registration2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/payment.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/list-of-authorised-banks.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/refund.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/cancel-srn-due-to-unsuccessful-payment.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/rates-of-stamp-duty.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/estamp.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/faqs-offline-payment.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/Steps-to-make-Offline-Payment.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/offline-payment/iepf-for-Pay-Miscellaneous-fee.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/digital-signature-certificate.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/associate-dsc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/dsc-registration.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/dsc-services/dsc-requirements.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/xbrl1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/v3-website.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/e-book.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/mca-website/e-consultation.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/e-adjudication.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website/iepf-5-Claimant.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/iepf-website/new-evr-company.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/crc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/c-pace.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/system-requirements1.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/system-requirements1/viewing-file-formats.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/important-documents.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/commonly-asked-questions.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/general.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/adt-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/aoc-4-and-linked-filings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/cost-audit-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/mgt-7-and-mgt-7a.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/annual-filing/offline-lilings-of-annual-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/din-related-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/charge-management.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/Deposits.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/informational-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/change-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/compliance-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services-regional-director.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/approval-services-headquarters.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/annual-filings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/nidhi-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/foreign-company-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/investor-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/iepf-services.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/companies-act-1956-forms.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/llp-efilings.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/help-faq/penalties-and-Offences-under-companies-act-2013.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/grievance-cell.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/minister-corporate-affairs.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/minister-state-for-corporate-affairs.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/officials-at-head-quarters.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/DGCOA-Officers.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/rd.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/roc.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/official-liquidators.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/cost-audit-branch.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/investor-grievance-management-cell.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/liasion-office.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/contact-us/web-information-manager.html": 0,
+   "https://www.mcacdm.nic.in/corporate-mitra/": 0,
+   "https://pminternship.mca.gov.in": 0,
+   "https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/corporate-seva-kendra.html": 0,
+   "http://www.iepf.gov.in/": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf": 0,
+   "https://nesda.gov.in/wayforward/": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/MCA-open-house-session-new-20261022.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/mca-services/company-e-filing/incorporation-change-services/FAQs_Foreign_Companies_Indian_Subsidiary_20260824.pptx": 0,
+   "https://swayamplus.education.gov.in/courses/corporate-mitra": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/corporate-mitra-guidelines-20260626.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/HelpKit-Offline-Payment-Process-20230710.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Filing-Steps-and-FAQs-of-Form-11-LLP-20230607.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Revised-Filing-Steps-and-FAQs-of-Form-3-LLP-20230607.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/DSC-Association-FAQs-20230315.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/46-forms-FAQs_07-Feb-2022.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/documents/newly-launched-56-Company-Forms-20230206.pptx": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/SPICEplus-and-linked-filings-FAQs-V3-20230122.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/WebinarPresentationofMCA21V3LoginRegistrationandCompanyGoLive.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Professional_Staff_Member_FAQ_18052022.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/V3_Consolidated_FAQ_Dated_26042022.pdf": 0,
+   "https://www.mca.gov.in/content/mca/global/en/home/other-key-success-indicators.html": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Reserved-name-and-Resubmission-extension.pdf": 0,
+   "https://pledge.cvc.nic.in": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Vigilance-awareness-week-20250918.pdf": 0,
+   "https://www.mca.gov.in/V3XBRL/": 0,
+   "http://www.mca.gov.in/XBRL/": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/Lot-3-Form-enhancements.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/List-of-38-forms.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/pdf/document-82-new-20240219.pdf": 0,
+   "https://www.mca.gov.in/content/dam/mca/configurations/new-forms-20221226.pdf": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/news-updates/updates.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/whats-new.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/notices-circulars.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/circulars.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/quotations-tender.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/news-updates/press-release.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/notifications-tender/vacancies-appointments.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/employee-corner/whats-new.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/mediation-conciliation.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/parliament-questions-assurances/parliament-questions/rs-pq.html": 0,
+   "https://www.mca.gov.in/content/mca/global/en/xbrl.html": 0,
+   "https://amritmahotsav.nic.in/": 0,
+   "https://sfio.gov.in/": 0,
+   "http://www.iepf.gov.in": 0,
+   "http://iica.nic.in": 0,
+   "https://www.cci.gov.in": 0,
+   "https://ibbi.gov.in/en/": 0,
+   "http://nfra.gov.in": 0,
+   "http://nclat.nic.in": 0,
+   "http://nclt.gov.in": 0,
+   "https://csr.gov.in": 0,
+   "https://www.nfcg.in/": 0,
+   "https://www.india.gov.in/": 0,
+   "https://www.mcacdm.nic.in/": 0,
+   "https://www.mca.gov.in/content/dam/mca/documents/Website_Policies.pdf": 0,
+   "https://www.mca.gov.in/content/mca/global/en/home/quick-links.html": 0,
+   "https://tmrsearch.ipindia.gov.in/tmrpublicsearch/": 0,
+   "https://www.mca.gov.in/content/mca/global/en/home/disclaimer.html": 0,
+   "https://x.com/MCA21India": 0,
+   "https://www.facebook.com/MCA21India": 0,
+   "https://www.youtube.com/@MCA21India": 0,
+   "https://www.instagram.com/mca21india/": 0,
+   "https://www.linkedin.com/company/mca21india/": 0
+  }
+ }
+}

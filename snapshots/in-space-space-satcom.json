@@ -261,7 +261,7 @@
   "Sitemap",
   "Feedback",
   "© 2022 IN-SPACe All Rights Reserved",
-  "Visits : 943186"
+  "Visits : 943195"
  ],
  "links": [
   {
@@ -798,7 +798,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T17:50:24Z",
+ "fetched_at": "2026-12-08T18:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1063,7 +1063,8 @@
    "Sitemap": 0,
    "Feedback": 0,
    "© 2022 IN-SPACe All Rights Reserved": 0,
-   "Visits : 943186": 0
+   "Visits : 943186": 0,
+   "Visits : 943195": 0
   },
   "links": {
    "https://www.inspace.gov.in/inspace_hin": 0,
