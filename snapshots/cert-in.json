@@ -1,0 +1,599 @@
+{
+ "lines": [
+  "Cert-In - AdvisoriesList",
+  "Accessibility Options",
+  "Sitemap",
+  "Contact Us",
+  "Full Member",
+  "Operational Member",
+  "Accredited Member",
+  "Global Research Partner",
+  "Associate Partner",
+  "Directions by CERT-In under Section 70B, Information Technology Act 2000",
+  "Guidelines on Information Security Practices for Government Entities",
+  "Blueprint for Reducing",
+  "Exposure and Defending against",
+  "AI-Assisted Vulnerabilities",
+  "Exploitation in Digital",
+  "Infrastructure",
+  "15 Elemental Cyber",
+  "Defense Controls for Micro,",
+  "Small, and Medium Enterprises",
+  "(MSMEs)",
+  "Technical Guidelines on",
+  "SBOM, QBOM & CBOM, AIBOM",
+  "and HBOM Version 2.0",
+  "Cyber Security Guidelines for",
+  "Smart City Infrastructure",
+  "Cyber Security Framework",
+  "and Guidelines for Space",
+  "including Satellite",
+  "Communication",
+  "Artificial Intelligence(AI)",
+  "Security Auditing Guidelines",
+  "Client's /Citizen's Charter",
+  "Roles & Functions",
+  "Advisory Committee",
+  "Act/Rules/Regulations",
+  "Internal Complaint Committee (ICC)",
+  "RFC2350",
+  "Press",
+  "Tender",
+  "Subscribe Mailing List",
+  "Incident Reporting",
+  "Vulnerability Reporting",
+  "Feedback",
+  "Guidelines",
+  "Presentations",
+  "White Papers",
+  "Annual Report",
+  "World CERTs",
+  "Antivirus Resources",
+  "FAQ",
+  "Home",
+  "Advisories",
+  "Advisories of the Year 2026",
+  "Advisories of the Year 2025",
+  "Advisories of the Year 2024",
+  "Advisories of the Year 2023",
+  "Advisories of the Year 2022",
+  "Advisories of the Year 2021",
+  "Advisories of the Year 2020",
+  "Advisories of the Year 2019",
+  "Advisories of the Year 2018",
+  "Advisories of the Year 2017",
+  "Advisories of the Year 2016",
+  "Advisories of the Year 2015",
+  "Advisories of the Year 2014",
+  "Advisories of the Year 2013",
+  "Advisories of the Year 2012",
+  "Advisories of the Year 2011",
+  "Advisories of the Year 2010",
+  "Advisories of the Year 2009",
+  "Advisories of the Year 2008",
+  "Advisories of the Year 2007",
+  "Advisories of the Year 2006",
+  "Advisories of the Year 2005",
+  "Advisories of the Year 2004",
+  "Advisories of the Year 2003",
+  "Install genuine and updated software",
+  "to strengthen your online safety and security",
+  "Indian Computer Emergency Response Team - CERT-In, Ministry of Electronics and Information Technology, Government of India.",
+  "Website Policies",
+  "Terms of Use",
+  "Help"
+ ],
+ "links": [
+  {
+   "url": "https://www.cert-in.org.in/sitemap.jsp",
+   "text": "Sitemap"
+  },
+  {
+   "url": "https://www.facebook.com/IndianCERT/",
+   "text": ""
+  },
+  {
+   "url": "https://x.com/IndianCERT",
+   "text": ""
+  },
+  {
+   "url": "https://www.instagram.com/cert_india/",
+   "text": ""
+  },
+  {
+   "url": "https://www.youtube.com/@IndianCERT",
+   "text": ""
+  },
+  {
+   "url": "https://www.linkedin.com/company/indiancert-cert-in?trk=public_post-text",
+   "text": ""
+  },
+  {
+   "url": "https://www.csk.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "http://www.first.org/",
+   "text": ""
+  },
+  {
+   "url": "http://www.apcert.org/",
+   "text": ""
+  },
+  {
+   "url": "https://www.trusted-introducer.org/trusted-introducer/directory/teams/cert-in-in/",
+   "text": ""
+  },
+  {
+   "url": "http://www.apwg.org/",
+   "text": ""
+  },
+  {
+   "url": "https://www.charteroftrust.com/",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/CNA.jsp",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/Directions70B.jsp",
+   "text": "Directions by CERT-In under Section 70B, Information Technology Act 2000"
+  },
+  {
+   "url": "https://www.cert-in.org.in/guidelinesgovtentities.jsp",
+   "text": "Guidelines on Information Security Practices for Government Entities"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/Blueprint_for_Defending_against_AI_Assisted_Exploitation.pdf",
+   "text": "Blueprint for Reducing Exposure and Defending against AI-Assisted Vulnerabilities Exploitation in Digital Infrastructure"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/Elemental_Cyber_Defense_Controls_for_MSME.pdf",
+   "text": "15 Elemental Cyber Defense Controls for Micro, Small, and Medium Enterprises (MSMEs)"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/TechnicalGuidelines-on-SBOM,QBOM&CBOM,AIBOM_and_HBOM_ver2.0.pdf",
+   "text": "Technical Guidelines on SBOM, QBOM & CBOM, AIBOM and HBOM Version 2.0"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/Guidelines_for_Smart_City_Infrastructure.pdf",
+   "text": "Cyber Security Guidelines for Smart City Infrastructure"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/CyberSecurityFrameworkGuideline_for_space.pdf",
+   "text": "Cyber Security Framework and Guidelines for Space including Satellite Communication"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf",
+   "text": "Artificial Intelligence(AI) Security Auditing Guidelines"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=CHARTMISSION",
+   "text": "Client's /Citizen's Charter"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBROLFUN01",
+   "text": "Roles & Functions"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADCOM01",
+   "text": "Advisory Committee"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=AUTHORITY",
+   "text": "Act/Rules/Regulations"
+  },
+  {
+   "url": "https://www.cert-in.org.in/ICCommittee.jsp",
+   "text": "Internal Complaint Committee (ICC)"
+  },
+  {
+   "url": "https://www.cert-in.org.in/PDF/RFC2350.pdf",
+   "text": "RFC2350"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PRESSLIST",
+   "text": "Press"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=TENDERLIST",
+   "text": "Tender"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=SUBMAIL001",
+   "text": "Subscribe Mailing List"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=CONTACTUS",
+   "text": "Contact Us"
+  },
+  {
+   "url": "https://www.cert-in.org.in/SecurityIncident.jsp",
+   "text": "Incident Reporting"
+  },
+  {
+   "url": "https://www.cert-in.org.in/RVDCP.jsp",
+   "text": "Vulnerability Reporting"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=FEEDBACKPDF",
+   "text": "Feedback"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=GUIDLNVIEW01",
+   "text": "Guidelines"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PRSTNVIEW01",
+   "text": "Presentations"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=WHTPVIEW01",
+   "text": "White Papers"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBANULREPRT",
+   "text": "Annual Report"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTRE",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTSI",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=ADWCERTVIEW",
+   "text": "World CERTs"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=ANTIVRSVIEW",
+   "text": "Antivirus Resources"
+  },
+  {
+   "url": "https://www.cert-in.org.in/faq.jsp",
+   "text": "FAQ"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTPP",
+   "text": ""
+  },
+  {
+   "url": "http://www.india.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "http://pgportal.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mygov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://data.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://cea.nic.in/power-sector-information-sharing-and-analysis-center-isac-power/?lang=en",
+   "text": ""
+  },
+  {
+   "url": "https://voters.eci.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=ModeOfPayment",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=digitalpayment",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=RTI",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=Collaboration",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/CSIRT.jsp",
+   "text": ""
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026",
+   "text": "Advisories of the Year 2026"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2025",
+   "text": "Advisories of the Year 2025"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2024",
+   "text": "Advisories of the Year 2024"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2023",
+   "text": "Advisories of the Year 2023"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2022",
+   "text": "Advisories of the Year 2022"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2021",
+   "text": "Advisories of the Year 2021"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2020",
+   "text": "Advisories of the Year 2020"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2019",
+   "text": "Advisories of the Year 2019"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2018",
+   "text": "Advisories of the Year 2018"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2017",
+   "text": "Advisories of the Year 2017"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2016",
+   "text": "Advisories of the Year 2016"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2015",
+   "text": "Advisories of the Year 2015"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2014",
+   "text": "Advisories of the Year 2014"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2013",
+   "text": "Advisories of the Year 2013"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2012",
+   "text": "Advisories of the Year 2012"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2011",
+   "text": "Advisories of the Year 2011"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2010",
+   "text": "Advisories of the Year 2010"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2009",
+   "text": "Advisories of the Year 2009"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2008",
+   "text": "Advisories of the Year 2008"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2007",
+   "text": "Advisories of the Year 2007"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2006",
+   "text": "Advisories of the Year 2006"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2005",
+   "text": "Advisories of the Year 2005"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2004",
+   "text": "Advisories of the Year 2004"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2003",
+   "text": "Advisories of the Year 2003"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=WEBSITEPOLIC",
+   "text": "Website Policies"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=TERMSOFUSE",
+   "text": "Terms of Use"
+  },
+  {
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=HELP",
+   "text": "Help"
+  }
+ ],
+ "renderer": "static",
+ "fetched_at": "2026-12-08T17:36:33Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "Cert-In - AdvisoriesList": 0,
+   "Accessibility Options": 0,
+   "Sitemap": 0,
+   "Contact Us": 0,
+   "Full Member": 0,
+   "Operational Member": 0,
+   "Accredited Member": 0,
+   "Global Research Partner": 0,
+   "Associate Partner": 0,
+   "Directions by CERT-In under Section 70B, Information Technology Act 2000": 0,
+   "Guidelines on Information Security Practices for Government Entities": 0,
+   "Blueprint for Reducing": 0,
+   "Exposure and Defending against": 0,
+   "AI-Assisted Vulnerabilities": 0,
+   "Exploitation in Digital": 0,
+   "Infrastructure": 0,
+   "15 Elemental Cyber": 0,
+   "Defense Controls for Micro,": 0,
+   "Small, and Medium Enterprises": 0,
+   "(MSMEs)": 0,
+   "Technical Guidelines on": 0,
+   "SBOM, QBOM & CBOM, AIBOM": 0,
+   "and HBOM Version 2.0": 0,
+   "Cyber Security Guidelines for": 0,
+   "Smart City Infrastructure": 0,
+   "Cyber Security Framework": 0,
+   "and Guidelines for Space": 0,
+   "including Satellite": 0,
+   "Communication": 0,
+   "Artificial Intelligence(AI)": 0,
+   "Security Auditing Guidelines": 0,
+   "Client's /Citizen's Charter": 0,
+   "Roles & Functions": 0,
+   "Advisory Committee": 0,
+   "Act/Rules/Regulations": 0,
+   "Internal Complaint Committee (ICC)": 0,
+   "RFC2350": 0,
+   "Press": 0,
+   "Tender": 0,
+   "Subscribe Mailing List": 0,
+   "Incident Reporting": 0,
+   "Vulnerability Reporting": 0,
+   "Feedback": 0,
+   "Guidelines": 0,
+   "Presentations": 0,
+   "White Papers": 0,
+   "Annual Report": 0,
+   "World CERTs": 0,
+   "Antivirus Resources": 0,
+   "FAQ": 0,
+   "Home": 0,
+   "Advisories": 0,
+   "Advisories of the Year 2026": 0,
+   "Advisories of the Year 2025": 0,
+   "Advisories of the Year 2024": 0,
+   "Advisories of the Year 2023": 0,
+   "Advisories of the Year 2022": 0,
+   "Advisories of the Year 2021": 0,
+   "Advisories of the Year 2020": 0,
+   "Advisories of the Year 2019": 0,
+   "Advisories of the Year 2018": 0,
+   "Advisories of the Year 2017": 0,
+   "Advisories of the Year 2016": 0,
+   "Advisories of the Year 2015": 0,
+   "Advisories of the Year 2014": 0,
+   "Advisories of the Year 2013": 0,
+   "Advisories of the Year 2012": 0,
+   "Advisories of the Year 2011": 0,
+   "Advisories of the Year 2010": 0,
+   "Advisories of the Year 2009": 0,
+   "Advisories of the Year 2008": 0,
+   "Advisories of the Year 2007": 0,
+   "Advisories of the Year 2006": 0,
+   "Advisories of the Year 2005": 0,
+   "Advisories of the Year 2004": 0,
+   "Advisories of the Year 2003": 0,
+   "Install genuine and updated software": 0,
+   "to strengthen your online safety and security": 0,
+   "Indian Computer Emergency Response Team - CERT-In, Ministry of Electronics and Information Technology, Government of India.": 0,
+   "Website Policies": 0,
+   "Terms of Use": 0,
+   "Help": 0
+  },
+  "links": {
+   "https://www.cert-in.org.in/sitemap.jsp": 0,
+   "https://www.facebook.com/IndianCERT/": 0,
+   "https://x.com/IndianCERT": 0,
+   "https://www.instagram.com/cert_india/": 0,
+   "https://www.youtube.com/@IndianCERT": 0,
+   "https://www.linkedin.com/company/indiancert-cert-in?trk=public_post-text": 0,
+   "https://www.csk.gov.in/": 0,
+   "http://www.first.org/": 0,
+   "http://www.apcert.org/": 0,
+   "https://www.trusted-introducer.org/trusted-introducer/directory/teams/cert-in-in/": 0,
+   "http://www.apwg.org/": 0,
+   "https://www.charteroftrust.com/": 0,
+   "https://www.cert-in.org.in/CNA.jsp": 0,
+   "https://www.cert-in.org.in/Directions70B.jsp": 0,
+   "https://www.cert-in.org.in/guidelinesgovtentities.jsp": 0,
+   "https://www.cert-in.org.in/PDF/Blueprint_for_Defending_against_AI_Assisted_Exploitation.pdf": 0,
+   "https://www.cert-in.org.in/PDF/Elemental_Cyber_Defense_Controls_for_MSME.pdf": 0,
+   "https://www.cert-in.org.in/PDF/TechnicalGuidelines-on-SBOM,QBOM&CBOM,AIBOM_and_HBOM_ver2.0.pdf": 0,
+   "https://www.cert-in.org.in/PDF/Guidelines_for_Smart_City_Infrastructure.pdf": 0,
+   "https://www.cert-in.org.in/PDF/CyberSecurityFrameworkGuideline_for_space.pdf": 0,
+   "https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=CHARTMISSION": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBROLFUN01": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADCOM01": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=AUTHORITY": 0,
+   "https://www.cert-in.org.in/ICCommittee.jsp": 0,
+   "https://www.cert-in.org.in/PDF/RFC2350.pdf": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PRESSLIST": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=TENDERLIST": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=SUBMAIL001": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=CONTACTUS": 0,
+   "https://www.cert-in.org.in/SecurityIncident.jsp": 0,
+   "https://www.cert-in.org.in/RVDCP.jsp": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=FEEDBACKPDF": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=GUIDLNVIEW01": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PRSTNVIEW01": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=WHTPVIEW01": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBANULREPRT": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTRE": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTSI": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=ADWCERTVIEW": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=ANTIVRSVIEW": 0,
+   "https://www.cert-in.org.in/faq.jsp": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLISTPP": 0,
+   "http://www.india.gov.in/": 0,
+   "http://pgportal.gov.in/": 0,
+   "https://www.mygov.in/": 0,
+   "https://data.gov.in/": 0,
+   "https://cea.nic.in/power-sector-information-sharing-and-analysis-center-isac-power/?lang=en": 0,
+   "https://voters.eci.gov.in/": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=ModeOfPayment": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=digitalpayment": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=RTI": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=Collaboration": 0,
+   "https://www.cert-in.org.in/CSIRT.jsp": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2025": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2024": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2023": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2022": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2021": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2020": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2019": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2018": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2017": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2016": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2015": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2014": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2013": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2012": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2011": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2010": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2009": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2008": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2007": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2006": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2005": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2004": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2003": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=WEBSITEPOLIC": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=TERMSOFUSE": 0,
+   "https://www.cert-in.org.in/s2cMainServlet?pageid=HELP": 0
+  }
+ }
+}

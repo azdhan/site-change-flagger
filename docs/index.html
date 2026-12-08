@@ -116,8 +116,8 @@
   <div id="log"><div class="empty">Loading change log…</div></div>
 
   <footer>
-    Checks run every 3 hours via GitHub Actions. Times shown in IST.
-    Baselines are created on a site's first check; changes are reported from the second check onward.
+    Checks run once a day at 5:00 AM IST via GitHub Actions, and the digest is emailed.
+    Times shown in IST. Baselines are created on a site's first check; changes are reported from the second check onward.
   </footer>
 </div>
 
@@ -184,8 +184,6 @@ async function load() {
       if ((c.added_lines_total || 0) > added.length)
         body += `<div class="more">…and ${c.added_lines_total - added.length} more new text blocks</div>`;
     }
-    if ((c.removed_lines_total || 0) > 0)
-      body += `<div class="more">${c.removed_lines_total} text block(s) were removed from the page.</div>`;
 
     out += `<div class="change">
       <div class="head">

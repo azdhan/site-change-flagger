@@ -1,0 +1,262 @@
+# ============================================================
+# MediaNama beat filter.
+#
+# Used for every site with tier: broad, and for the digest subject
+# line. A new link / new line of text is kept if it matches any
+# keyword below (case-insensitive substring, matched against the
+# link text AND the URL).
+#
+# Sites with tier: core skip this filter — everything new on them
+# is reported, because the whole site is on the beat.
+#
+# Keep these specific. Generic words ("policy", "notification",
+# "report") match half of every government homepage and turn the
+# daily mail into noise.
+# ============================================================
+
+keywords:
+  # --- AI and emerging tech
+  - artificial intelligence
+  - generative ai
+  - ai governance
+  - ai safety
+  - ai regulation
+  - ai model
+  - large language model
+  - llm
+  - deepfake
+  - algorithmic
+  - machine learning
+  - indiaai
+  - compute capacity
+  - data centre
+  - data center
+  - gpu
+  - quantum
+
+  # --- cybersecurity
+  - cyber
+  - cyber security
+  - cert-in
+  - data breach
+  - ransomware
+  - malware
+  - phishing
+  - vulnerability
+  - zero-day
+  - exploit
+  - hacker
+  - hacking
+  - spyware
+  - pegasus
+  - botnet
+  - ddos
+  - encryption
+  - threat actor
+  - nciipc
+  - digital forensics
+
+  # --- data protection and privacy
+  - data protection
+  - dpdp
+  - digital personal data
+  - privacy
+  - personal data
+  - consent manager
+  - data localisation
+  - data localization
+  - data governance
+  - data sharing
+  - data fiduciary
+  - data principal
+  - anonymis
+  - anonymiz
+
+  # --- free speech, platforms, online harm
+  - intermediary
+  - safe harbour
+  - safe harbor
+  - section 69a
+  - section 79
+  - it rules
+  - it act
+  - information technology act
+  - takedown
+  - take down
+  - blocking
+  - censorship
+  - free speech
+  - freedom of expression
+  - content moderation
+  - misinformation
+  - disinformation
+  - fake news
+  - social media
+  - platform regulation
+  - user harm
+  - age verification
+  - age assurance
+  - child safety
+  - online gaming
+  - online harm
+  - obscene
+  - defamation
+  - grievance appellate
+
+  # --- telecom and spectrum
+  - telecom
+  - telecommunication
+  - trai
+  - spectrum
+  - 5g
+  - 6g
+  - satellite
+  - satcom
+  - starlink
+  - kuiper
+  - oneweb
+  - broadband
+  - internet service provider
+  - isp licence
+  - isp license
+  - tariff
+  - lawful interception
+  - interception
+  - sim
+  - mnp
+  - bsnl
+  - mtnl
+  - optic fibre
+  - optical fibre
+  - pm-wani
+  - undersea cable
+  - cable landing
+  - call drop
+  - pesu
+  - network security
+
+  # --- broadcasting, OTT, media
+  - ott
+  - streaming
+  - broadcast
+  - cable tv
+  - dth
+  - cbfc
+  - film certification
+  - prasar bharati
+  - doordarshan
+  - all india radio
+  - newspaper
+  - press
+  - rni
+  - news channel
+  - tv channel
+  - content regulation
+  - uplinking
+  - downlinking
+  - advertising
+
+  # --- competition and digital markets
+  - competition commission
+  - antitrust
+  - abuse of dominance
+  - cartel
+  - merger control
+  - combination
+  - app store
+  - play store
+  - digital market
+  - ex-ante
+
+  # --- payments, fintech, crypto
+  - reserve bank
+  - digital payment
+  - upi
+  - fintech
+  - payment aggregator
+  - payment gateway
+  - prepaid instrument
+  - account aggregator
+  - kyc
+  - nbfc
+  - crypto
+  - virtual digital asset
+  - vda
+  - cbdc
+  - e-rupee
+  - digital rupee
+  - wallet
+  - tokenisation
+  - tokenization
+
+  # --- electronics and semiconductors
+  - semiconductor
+  - chip
+  - fabrication
+  - atmp
+  - electronics manufacturing
+  - pli scheme
+  - import duty
+  - customs duty
+  - mobile handset
+  - hardware
+
+  # --- digital public infrastructure
+  - aadhaar
+  - digital public infrastructure
+  - dpi
+  - digilocker
+  - ondc
+  - e-governance
+  - digital india
+  - interoperability
+  - open network
+
+  # --- surveillance and law enforcement
+  - surveillance
+  - intercept
+  - cyber crime
+  - cybercrime
+  - digital forensics
+  - sedition
+  - uapa
+  - parliamentary standing committee
+
+  # --- health / education tech
+  - telemedicine
+  - abha
+  - health data
+  - edtech
+  - online exam
+  - student data
+
+  # --- policy process (specific, not generic)
+  - draft rules
+  - draft regulation
+  - consultation paper
+  - white paper
+  - committee report
+  - task force
+  - standard operating procedure
+
+# ------------------------------------------------------------
+# Link text / URL fragments that are navigation chrome, not news.
+# These are dropped before the beat filter runs.
+# ------------------------------------------------------------
+noise:
+  - '(?i)^\s*(home|home ?page|back|back to top|next|previous|more|read more|view all|view more|click here|details|download|print|share|top)\s*$'
+  - '(?i)^\s*(about( us)?|contact( us)?|feedback|faqs?|help|careers?|jobs?|vacanc(y|ies)|recruitment|tenders?|procurement|sitemap|site map|login|log in|sign in|sign up|register|archives?|photo gallery|video gallery|media gallery|webcast|subscribe|newsletter|follow us.*|social media.*|skip to.*|screen reader.*|accessibility.*)\s*$'
+  - '(?i)^\s*(english|hindi|हिंदी|हिन्दी|other languages?)\s*$'
+  - '(?i)^\s*(facebook|twitter|instagram|youtube|linkedin|whatsapp|telegram|kOO|share on.*)\s*$'
+  - '(?i)facebook\.com|twitter\.com|x\.com/|youtube\.com|instagram\.com|linkedin\.com|t\.me/|wa\.me/'
+  - '(?i)(webcast|photo gallery|video gallery)/?$'
+  - '(?i)^\s*(new|pdf|doc|docx|download \(.*\))\s*$'
+  # --- language switcher chrome (MeitY and friends dump 22 of these)
+  - '(?i)^(hindi|assamese|bengali|bodo|dogri|gujarati|kannada|kashmiri|konkani|maithili|malayalam|manipuri|marathi|nepali|odia|punjabi|sanskrit|santali|sindhi|tamil|telugu|urdu)(\s*\(.*\))?$'
+  - '(?i)choose your language|save my language preference|language preference'
+  # --- generic page furniture
+  - '(?i)^(close|open|menu|search|toggle|loading|skip|explore|learn more|know more|share this page|print this page)$'
+  - '(?i)^government of india$'
+  - '(?i)^for (it professional|researcher|business owner|media|students?|citizens?|investors?)$'
+  - '(?i)^(last|next|prev|previous) (page|slide)$'
+  - '(?i)^(view|see|show) (all|more)( .*)?$'

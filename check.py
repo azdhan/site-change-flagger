@@ -1,31 +1,40 @@
 #!/usr/bin/env python3
 """
-Website change detector.
+Govt website change detector — MediaNama beat edition.
 
 For every site in sites.yaml:
   1. Fetch the page. Static HTTP first; if the page is JavaScript-rendered
      (Next.js govt portals etc.) fall back to headless Chromium.
   2. Extract visible text + every hyperlink.
-  3. Compare against the site's MEMORY of recently-seen content
+  3. Compare against the site's MEMORY of everything ever seen there
      (not just the previous fetch — this makes bilingual sites,
-     rotating banners and lazy-loaded sections false-alarm-proof):
-       - a line/link never seen before  -> reported as NEW (after being
-         confirmed by a second fetch in the same run)
-       - a line missing for 3 consecutive runs -> reported as REMOVED
-  4. Record changes in docs/data/changes.json (dashboard), docs/feed.xml
-     (RSS) and alert.txt (email step in the GitHub Actions workflow).
+     rotating banners and lazy-loaded sections false-alarm-proof).
+     Anything the memory has never seen is NEW.
+  4. Filter: tier "core" sites report everything; tier "broad" sites
+     report only new items that match a keyword in beat.yaml.
+  5. Record additions in docs/data/changes.json (dashboard),
+     docs/feed.xml (RSS) and alert.txt (daily email body).
 
-First run for a site just creates a baseline (no alert).
-Designed to run inside GitHub Actions; also runs locally.
+Removals are not tracked. A line vanishing from a page is never news.
+
+Designed to run daily inside GitHub Actions; also runs locally:
+
+    python check.py                 # full run over every site
+    python check.py --site meity    # only sites whose slug/name matches
+    python check.py --limit 5       # quick smoke test
+
+Email is sent by send_digest.py (called by the workflow), not here.
 """
 
+import argparse
 import hashlib
 import html
 import json
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urldefrag
 
@@ -40,12 +49,13 @@ DATA_DIR = ROOT / "docs" / "data"
 FEED_PATH = ROOT / "docs" / "feed.xml"
 ALERT_PATH = ROOT / "alert.txt"
 
-MAX_CHANGELOG_ENTRIES = 1000   # keep the JSON changelog from growing forever
-MAX_ADDED_LINES = 20           # preview lines stored per change
-MAX_NEW_LINKS = 30             # links stored per change
-FEED_ENTRIES = 50
-MISS_LIMIT = 8                 # runs a line must be absent before "removed" (~24h)
-GRAVE_DAYS = 30                # once reported removed, see-saw silently for this long
+MAX_CHANGELOG_ENTRIES = 3000   # keep the JSON changelog from growing forever
+MAX_ADDED_LINES = 25           # preview lines stored per change
+MAX_NEW_LINKS = 40             # links stored per change
+FEED_ENTRIES = 100
+MEMORY_MAX_ITEMS = 8000        # forget the coldest lines once a site grows past this
+SITE_TIMEOUT_SECONDS = 240     # hard ceiling per site; a hung portal never stalls the run
+WORKERS = 6                    # sites fetched in parallel
 
 HEADERS = {
     "User-Agent": (
@@ -93,7 +103,7 @@ def fetch(url: str) -> str:
             except Exception as e:
                 last_err = e
                 break     # non-TLS error: back off and retry the loop
-        time.sleep(3 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"fetch failed after retries: {last_err}")
 
 
@@ -128,7 +138,7 @@ def fetch_rendered(url: str) -> str:
                 page.wait_for_load_state("networkidle", timeout=30000)
             except Exception:
                 pass  # some pages poll forever; take what we have
-            page.wait_for_timeout(4000)
+            page.wait_for_timeout(3000)
             # scroll through the page so lazy-loaded sections (footers,
             # notice lists) are actually rendered before we snapshot
             page.evaluate(
@@ -144,7 +154,7 @@ def fetch_rendered(url: str) -> str:
                     });
                 }"""
             )
-            page.wait_for_timeout(2500)
+            page.wait_for_timeout(2000)
             # cookie/consent banners appear inconsistently between visits —
             # remove them so they never register as a "change"
             page.evaluate(
@@ -185,7 +195,7 @@ def is_sparse(snap: dict) -> bool:
 
 
 # --------------------------------------------------------------------------
-# Extraction & diffing
+# Extraction
 # --------------------------------------------------------------------------
 
 def extract(url: str, html_text: str, ignore_res: list) -> dict:
@@ -215,7 +225,7 @@ def extract(url: str, html_text: str, ignore_res: list) -> dict:
         absolute = urldefrag(urljoin(url, href)).url
         if not absolute.startswith("http"):
             continue
-        text = re.sub(r"\s+", " ", a.get_text(" ", strip=True))[:200]
+        text = clean_link_text(a.get_text(" ", strip=True))[:200]
         if absolute in seen_links:
             continue
         seen_links.add(absolute)
@@ -225,6 +235,22 @@ def extract(url: str, html_text: str, ignore_res: list) -> dict:
 
 
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
+
+# Material/UI icon names get glued onto link text by plenty of govt portals
+# ("open_in_new View Event", "arrow_forward_ios Next"). They are chrome.
+ICON_TOKENS = re.compile(
+    r"(?i)\b(open_in_new|north_east|call_made|launch|double_arrow|read_more|"
+    r"arrow_forward_ios|arrow_forward|arrow_back_ios|arrow_back|"
+    r"keyboard_arrow_(right|left|up|down)|chevron_(right|left|up|down)|"
+    r"expand_more|expand_less|download_for_offline)\b"
+)
+
+
+def clean_link_text(text: str) -> str:
+    """Strip icon names and stray arrows, collapse whitespace."""
+    text = ICON_TOKENS.sub(" ", text or "")
+    text = re.sub(r"[\u2190-\u21FF\u25B6\u25C0]", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def script_of(text: str) -> str:
@@ -247,12 +273,14 @@ def seed_memory(snap: dict) -> dict:
     }
 
 
-def within_days(ts: str, now_ts: str, days: int) -> bool:
-    try:
-        fmt = "%Y-%m-%dT%H:%M:%SZ"
-        return (datetime.strptime(now_ts, fmt) - datetime.strptime(ts, fmt)).days < days
-    except Exception:
-        return False
+def trim_memory(memory: dict) -> None:
+    """Forget the oldest lines/links once a site's memory gets huge, so
+    snapshots stay a manageable size for a 125-site repo. Insertion order
+    is page order, so the tail is the freshest content."""
+    for key in ("lines", "links"):
+        bucket = memory.get(key, {})
+        if len(bucket) > MEMORY_MAX_ITEMS:
+            memory[key] = dict(list(bucket.items())[-MEMORY_MAX_ITEMS:])
 
 
 def additions(memory: dict, snap: dict) -> dict:
@@ -274,66 +302,71 @@ def confirm_added(first: dict, second: dict) -> dict:
     }
 
 
-def update_memory(memory: dict, snap: dict, run_time: str,
-                  extra_lines: set = None, extra_urls: set = None) -> tuple[list, int]:
-    """Fold this fetch into the site's memory. Content absent for
-    MISS_LIMIT consecutive runs is reported as removed and forgotten.
-
-    Language-aware: an English line's absence only counts while the page
-    is rendering in English (and vice versa), so bilingual sites that
-    alternate Hindi/English never produce false removals.
-
-    extra_lines/extra_urls: content seen by the other fetch of this run —
-    presence in either fetch counts, so a section that failed to load in
-    one render doesn't accrue a false miss.
-    Returns (removed_lines, removed_link_count)."""
-    cur_lines = set(snap["lines"]) | (extra_lines or set())
-    cur_urls = {l["url"] for l in snap["links"]} | (extra_urls or set())
-    cur_script = dominant_script(snap["lines"])
-    # a fetch far smaller than the memory suggests a half-loaded page —
-    # freeze all removal counting for this run
-    partial = len(cur_lines) < 0.25 * max(1, len(memory["lines"]))
-
-    grave_lines = memory.setdefault("grave_lines", {})
-    grave_links = memory.setdefault("grave_links", {})
-    for grave in (grave_lines, grave_links):
-        for k in list(grave):
-            if not within_days(grave[k], run_time, GRAVE_DAYS):
-                del grave[k]
-
-    removed_lines = []
-    for ln in list(memory["lines"]):
-        if ln in cur_lines:
-            memory["lines"][ln] = 0
-        elif not partial and script_of(ln) == cur_script:
-            memory["lines"][ln] += 1
-            if memory["lines"][ln] >= MISS_LIMIT:
-                del memory["lines"][ln]
-                if ln not in grave_lines:      # report each removal once/month
-                    removed_lines.append(ln)
-                grave_lines[ln] = run_time
-    for ln in cur_lines:
+def absorb(memory: dict, snap: dict) -> None:
+    """Fold this fetch into memory. Everything seen is remembered; nothing
+    is ever 'removed', because removals are not reported at all."""
+    for ln in snap["lines"]:
         memory["lines"].setdefault(ln, 0)
-
-    removed_links = 0
-    for u in list(memory["links"]):
-        if u in cur_urls:
-            memory["links"][u] = 0
-        elif not partial:
-            memory["links"][u] += 1
-            if memory["links"][u] >= MISS_LIMIT:
-                del memory["links"][u]
-                if u not in grave_links:
-                    removed_links += 1
-                grave_links[u] = run_time
-    for u in cur_urls:
-        memory["links"].setdefault(u, 0)
-
-    return removed_lines, removed_links
+    for l in snap["links"]:
+        memory["links"].setdefault(l["url"], 0)
 
 
-def make_entry(slug: str, name: str, url: str, run_time: str,
-               added: dict, removed_lines: list, removed_links: int) -> dict:
+# --------------------------------------------------------------------------
+# Beat filter
+# --------------------------------------------------------------------------
+
+def compile_res(patterns: list) -> list:
+    out = []
+    for p in patterns:
+        try:
+            out.append(re.compile(p))
+        except re.error as e:
+            print(f"  WARNING: bad regex {p!r}: {e}")
+    return out
+
+
+def matches_beat(text: str, url: str, keyword_res: list) -> bool:
+    """True when a link/line is on the MediaNama beat."""
+    hay = f"{text} {url}".lower()
+    return any(k.search(hay) for k in keyword_res)
+
+
+def is_noise(text: str, url: str, noise_res: list) -> bool:
+    """Match each pattern against the label and the URL separately — joining
+    them first breaks every ^...$ anchored pattern on a trailing space."""
+    for rx in noise_res:
+        if text and rx.search(text):
+            return True
+        if url and rx.search(url):
+            return True
+    return False
+
+
+def filter_for_beat(added: dict, tier: str, keyword_res: list,
+                    noise_res: list) -> dict:
+    """Drop navigation chrome on every site; then, unless this is a core
+    beat site, keep only items that match a MediaNama beat keyword."""
+    links = [
+        l for l in added["new_links"]
+        if not is_noise(l["text"], l["url"], noise_res)
+    ]
+    lines = [
+        ln for ln in added["added_lines"]
+        if not is_noise(ln, "", noise_res)
+    ]
+    if tier == "core":
+        return {"added_lines": lines, "new_links": links}
+    return {
+        "added_lines": [ln for ln in lines if matches_beat(ln, "", keyword_res)],
+        "new_links": [
+            l for l in links
+            if matches_beat(l["text"] or "", l["url"], keyword_res)
+        ],
+    }
+
+
+def make_entry(slug: str, name: str, url: str, run_time: str, tier: str,
+               added: dict) -> dict:
     added_lines = added["added_lines"]
     new_links = added["new_links"]
     parts = []
@@ -341,19 +374,15 @@ def make_entry(slug: str, name: str, url: str, run_time: str,
         parts.append(f"{len(new_links)} new link{'s' if len(new_links) != 1 else ''}")
     if added_lines:
         parts.append(f"{len(added_lines)} new text block{'s' if len(added_lines) != 1 else ''}")
-    removed_total = len(removed_lines) + removed_links
-    if removed_total:
-        parts.append(f"{removed_total} item{'s' if removed_total != 1 else ''} no longer on page")
     return {
         "id": hashlib.md5(f"{slug}{run_time}".encode()).hexdigest()[:12],
         "site": name,
         "url": url,
+        "tier": tier,
         "time": run_time,
         "summary": ", ".join(parts),
         "added_lines": added_lines[:MAX_ADDED_LINES],
         "added_lines_total": len(added_lines),
-        "removed_lines": removed_lines[:10],
-        "removed_lines_total": removed_total,
         "new_links": new_links[:MAX_NEW_LINKS],
         "new_links_total": len(new_links),
     }
@@ -453,10 +482,143 @@ def check_site(site: dict, ignore_res: list):
     return snap, (renderer or "static")
 
 
-def main():
+def process_site(site: dict, ignore_res: list, keyword_res: list,
+                 noise_res: list, status: dict, run_time: str) -> tuple:
+    """Check one site. Returns (changelog entry or None, updated status dict).
+
+    Deliberately isolated: any failure here is recorded against the site and
+    the run carries on, so one dead portal can't sink 120 good ones.
+    """
+    name, url = site["name"], site["url"]
+    tier = site.get("tier", "broad")
+    slug = slugify(name)
+    snap_path = SNAP_DIR / f"{slug}.json"
+    st = status.get(slug, {})
+    st.update({"name": name, "url": url, "tier": tier, "last_checked": run_time})
+
+    old_snap = load_json(snap_path, None)
+    site["_last_renderer"] = old_snap.get("renderer") if old_snap else None
+
+    print(f"[{name}] fetching {url} ...")
+    try:
+        new_snap, renderer = check_site(site, ignore_res)
+    except Exception as e:
+        print(f"  ERROR: {e}")
+        st["ok"] = False
+        st["error"] = str(e)[:300]
+        return None, st
+
+    if looks_blocked(new_snap):
+        print("  blocked/error page served — keeping previous snapshot")
+        st["ok"] = False
+        st["error"] = "Site served a blocked/error page this run"
+        return None, st
+
+    if is_sparse(new_snap):
+        # A near-empty page must never become a baseline: the next real
+        # fetch would then look like hundreds of new items at once.
+        print("  page too thin to trust — keeping previous snapshot")
+        st["ok"] = False
+        st["error"] = (f"page too thin to trust "
+                       f"({len(new_snap['lines'])} lines, "
+                       f"{len(new_snap['links'])} links)")
+        return None, st
+
+    st["ok"] = True
+    st.pop("error", None)
+
+    entry = None
+
+    if old_snap is None:
+        memory = seed_memory(new_snap)
+        st["baseline_at"] = run_time
+        print(f"  baseline created ({len(new_snap['lines'])} lines, "
+              f"{len(new_snap['links'])} links)")
+    else:
+        memory = old_snap.get("memory") or seed_memory(old_snap)
+        added = additions(memory, new_snap)
+        fetch_script = dominant_script(new_snap["lines"])
+
+        if added["added_lines"] or added["new_links"]:
+            # Re-fetch once: additions must appear in BOTH fetches to be
+            # reported, otherwise rotating banners cause false alarms.
+            print("  change suspected — re-fetching to confirm")
+            try:
+                if renderer == "browser":
+                    second = extract(url, fetch_rendered(url), ignore_res)
+                else:
+                    second = extract(url, fetch(url), ignore_res)
+                if not looks_blocked(second) and not is_sparse(second):
+                    added = confirm_added(added, additions(memory, second))
+                    new_snap = second
+            except Exception as e:
+                print(f"  confirmation fetch failed ({e}); reporting first result")
+
+        # When the site flips display language (Hindi <-> English), the
+        # translated lines are "new" to memory but not news — absorb them
+        # silently. New links still alert: URLs are language-free.
+        prev_script = old_snap.get("script") or dominant_script(old_snap["lines"])
+        cur_script = dominant_script(new_snap["lines"])
+        if cur_script != prev_script and added["added_lines"]:
+            translated = [ln for ln in added["added_lines"]
+                          if script_of(ln) == cur_script]
+            if translated:
+                print(f"  language flip ({prev_script} -> {cur_script}): "
+                      f"absorbed {len(translated)} translated lines silently")
+            added["added_lines"] = [ln for ln in added["added_lines"]
+                                    if script_of(ln) != cur_script]
+
+        # Beat filter: broad-tier sites only report news on the MediaNama
+        # beat; core-tier sites report everything new.
+        on_beat = filter_for_beat(added, tier, keyword_res, noise_res)
+        dropped = (len(added["added_lines"]) - len(on_beat["added_lines"])
+                   + len(added["new_links"]) - len(on_beat["new_links"]))
+        if dropped and tier != "core":
+            print(f"  {dropped} new item(s) off-beat — not reported")
+
+        absorb(memory, new_snap)
+        trim_memory(memory)
+
+        if on_beat["added_lines"] or on_beat["new_links"]:
+            entry = make_entry(slug, name, url, run_time, tier, on_beat)
+            st["last_change"] = run_time
+            print(f"  CHANGED: {entry['summary']}")
+        else:
+            print("  no on-beat change")
+
+    new_snap["renderer"] = renderer
+    new_snap["fetched_at"] = run_time
+    new_snap["script"] = dominant_script(new_snap["lines"])
+    new_snap["memory"] = memory
+    save_json(snap_path, new_snap)
+    return entry, st
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Govt website change detector")
+    ap.add_argument("--site", default=None,
+                    help="only check sites whose slug or name contains this")
+    ap.add_argument("--limit", type=int, default=None, help="check at most N sites")
+    ap.add_argument("--workers", type=int, default=WORKERS)
+    args = ap.parse_args(argv)
+
     config = yaml.safe_load((ROOT / "sites.yaml").read_text(encoding="utf-8"))
     sites = config.get("sites", [])
-    ignore_res = [re.compile(p) for p in config.get("ignore_patterns", [])]
+    ignore_res = compile_res(config.get("ignore_patterns", []))
+
+    beat = yaml.safe_load((ROOT / "beat.yaml").read_text(encoding="utf-8"))
+    keyword_res = [re.compile(re.escape(k.lower())) for k in beat.get("keywords", [])]
+    noise_res = compile_res(beat.get("noise", []))
+
+    if args.site:
+        needle = args.site.lower()
+        sites = [s for s in sites
+                 if needle in slugify(s["name"]) or needle in s["name"].lower()]
+        if not sites:
+            print(f"No site matched {args.site!r}")
+            return 1
+    if args.limit:
+        sites = sites[:args.limit]
 
     changes_path = DATA_DIR / "changes.json"
     status_path = DATA_DIR / "status.json"
@@ -465,121 +627,48 @@ def main():
 
     run_time = now_utc()
     alerts = []
+    print(f"Checking {len(sites)} site(s) — {run_time}\n")
 
-    for site in sites:
-        name, url = site["name"], site["url"]
-        slug = slugify(name)
-        snap_path = SNAP_DIR / f"{slug}.json"
-        st = status.get(slug, {})
-        st.update({"name": name, "url": url, "last_checked": run_time})
+    def work(site):
+        entry, st = process_site(site, ignore_res, keyword_res, noise_res,
+                                 status, run_time)
+        return site, entry, st
 
-        old_snap = load_json(snap_path, None)
-        site["_last_renderer"] = old_snap.get("renderer") if old_snap else None
-
-        print(f"[{name}] fetching {url} ...")
-        try:
-            new_snap, renderer = check_site(site, ignore_res)
-        except Exception as e:
-            print(f"  ERROR: {e}")
-            st["ok"] = False
-            st["error"] = str(e)[:300]
-            status[slug] = st
-            continue
-
-        if looks_blocked(new_snap):
-            print("  blocked/error page served — keeping previous snapshot")
-            st["ok"] = False
-            st["error"] = "Site served a blocked/error page this run"
-            status[slug] = st
-            continue
-
-        st["ok"] = True
-        st.pop("error", None)
-
-        if old_snap is None:
-            memory = seed_memory(new_snap)
-            st["baseline_at"] = run_time
-            print(f"  baseline created ({len(new_snap['lines'])} lines, "
-                  f"{len(new_snap['links'])} links)")
-        else:
-            memory = old_snap.get("memory") or seed_memory(old_snap)
-            added = additions(memory, new_snap)
-            first_lines = set(new_snap["lines"])
-            first_urls = {l["url"] for l in new_snap["links"]}
-            fetch_script = dominant_script(new_snap["lines"])
-            about_to_remove = [
-                ln for ln, m in memory["lines"].items()
-                if m >= MISS_LIMIT - 1 and ln not in first_lines
-                and script_of(ln) == fetch_script
-            ]
-            extra_lines, extra_urls = set(), set()
-            if added["added_lines"] or added["new_links"] or about_to_remove:
-                # Re-fetch once: additions must appear in BOTH fetches to be
-                # reported; removals must be absent from both to count.
-                print("  change suspected — re-fetching to confirm")
-                try:
-                    if renderer == "browser":
-                        second = extract(url, fetch_rendered(url), ignore_res)
-                    else:
-                        second = extract(url, fetch(url), ignore_res)
-                    if not looks_blocked(second) and not is_sparse(second):
-                        added = confirm_added(added, additions(memory, second))
-                        extra_lines, extra_urls = first_lines, first_urls
-                        new_snap = second
-                except Exception as e:
-                    print(f"  confirmation fetch failed ({e}); reporting first result")
-
-            # When the site flips display language (Hindi <-> English), the
-            # translated lines are "new" to memory but not news — absorb
-            # them silently. New links still alert: URLs are language-free.
-            prev_script = old_snap.get("script") or dominant_script(old_snap["lines"])
-            cur_script = dominant_script(new_snap["lines"])
-            if cur_script != prev_script and added["added_lines"]:
-                translated = [ln for ln in added["added_lines"]
-                              if script_of(ln) == cur_script]
-                if translated:
-                    print(f"  language flip ({prev_script} -> {cur_script}): "
-                          f"absorbed {len(translated)} translated lines silently")
-                added["added_lines"] = [ln for ln in added["added_lines"]
-                                        if script_of(ln) != cur_script]
-
-            # Content that was recently reported removed and now reappears
-            # is a flaky section, not news — restore it silently.
-            grave_lines = memory.get("grave_lines", {})
-            grave_links = memory.get("grave_links", {})
-            resurrected = [ln for ln in added["added_lines"] if ln in grave_lines]
-            if resurrected:
-                print(f"  {len(resurrected)} recently-removed lines reappeared — restored silently")
-                added["added_lines"] = [ln for ln in added["added_lines"]
-                                        if ln not in grave_lines]
-            added["new_links"] = [l for l in added["new_links"]
-                                  if l["url"] not in grave_links]
-
-            removed_lines, removed_links = update_memory(
-                memory, new_snap, run_time, extra_lines, extra_urls)
-
-            if added["added_lines"] or added["new_links"] or removed_lines or removed_links:
-                entry = make_entry(slug, name, url, run_time,
-                                   added, removed_lines, removed_links)
-                changelog.insert(0, entry)
-                st["last_change"] = run_time
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futures = {pool.submit(work, s): s for s in sites}
+        for fut, site in futures.items():
+            try:
+                _, entry, st = fut.result(timeout=SITE_TIMEOUT_SECONDS)
+            except FutureTimeout:
+                slug = slugify(site["name"])
+                st = status.get(slug, {})
+                st.update({"name": site["name"], "url": site["url"],
+                           "tier": site.get("tier", "broad"),
+                           "last_checked": run_time, "ok": False,
+                           "error": "timed out"})
+                entry = None
+                print(f"[{site['name']}] TIMED OUT after {SITE_TIMEOUT_SECONDS}s")
+            except Exception as e:
+                slug = slugify(site["name"])
+                st = status.get(slug, {})
+                st.update({"name": site["name"], "url": site["url"],
+                           "tier": site.get("tier", "broad"),
+                           "last_checked": run_time, "ok": False,
+                           "error": str(e)[:300]})
+                entry = None
+                print(f"[{site['name']}] FAILED: {e}")
+            status[slugify(site["name"])] = st
+            if entry:
                 alerts.append(entry)
-                print(f"  CHANGED: {entry['summary']}")
-            else:
-                print("  no change")
 
-        new_snap["renderer"] = renderer
-        new_snap["fetched_at"] = run_time
-        new_snap["script"] = dominant_script(new_snap["lines"])
-        new_snap["memory"] = memory
-        save_json(snap_path, new_snap)
-        status[slug] = st
-
+    alerts.sort(key=lambda a: (a["tier"] != "core", a["site"]))
+    changelog = alerts + changelog
     changelog = changelog[:MAX_CHANGELOG_ENTRIES]
     save_json(changes_path, changelog)
     save_json(status_path, status)
     build_feed(changelog)
 
+    broken = [s for s in status.values() if s.get("ok") is False]
     if alerts:
         lines = [f"{len(alerts)} website(s) changed — {run_time}", ""]
         for a in alerts:
@@ -595,7 +684,12 @@ def main():
         print(f"\n{len(alerts)} change(s) detected — alert.txt written")
     else:
         ALERT_PATH.unlink(missing_ok=True)
-        print("\nNo changes detected on any site.")
+        print("\nNo on-beat changes detected on any site.")
+
+    print(f"Unreachable this run: {len(broken)}")
+    for s in broken[:15]:
+        print(f"  - {s['name']}: {s.get('error', 'failed')[:80]}")
+    return 0
 
 
 if __name__ == "__main__":

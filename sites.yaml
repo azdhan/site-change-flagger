@@ -1,23 +1,547 @@
 # ============================================================
 # Websites to monitor.
-# To add a new site, just add two lines:
-#   - name: Some Ministry
-#     url: https://example.gov.in/
-# That's it. The system auto-creates a baseline on the next run.
+#
+# tier: core   -> everything new on the page is reported
+#                 (tech-policy ministries, regulators, agencies)
+# tier: broad  -> only new content matching a beat keyword in
+#                 beat.yaml is reported (all other ministries)
+#
+# Optional keys:
+#   render: true   force headless-Chromium rendering
+#   note: "..."    free-text reminder, ignored by the code
+#
+# To add a site, copy one block and change name/url/tier.
+# A baseline is created on the first run, so nothing alerts
+# until the second run.
 # ============================================================
 
 sites:
-  - name: Ministry of Electronics & IT (MeitY)
+  # ------------------------------------------------ tech policy: core
+  - name: "Ministry of Electronics & IT (MeitY)"
     url: https://meity.gov.in/
+    tier: core
 
-  - name: Ministry of Information & Broadcasting (MIB)
-    url: https://mib.gov.in/
+  - name: "Ministry of Information & Broadcasting (MIB)"
+    url: https://www.mib.gov.in/
+    tier: core
+    note: "blocks some Indian IPs; reached fine from GitHub runners"
 
-  - name: Telecom Regulatory Authority of India (TRAI)
+  - name: "Telecom Regulatory Authority of India (TRAI)"
     url: https://www.trai.gov.in/
+    tier: core
 
-  - name: Department of Telecommunications (DoT)
+  - name: "Department of Telecommunications (DoT)"
     url: https://dot.gov.in/
+    tier: core
+
+  - name: "CERT-In"
+    # The root is a 447-byte frameset, so point straight at the advisory list.
+    url: https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST
+    tier: core
+
+  - name: "NCIIPC"
+    url: https://www.nciipc.gov.in/
+    tier: core
+    note: "flaky DNS from residential connections"
+
+  - name: "WPC Wing (DoT) — spectrum"
+    url: https://www.wpc.gov.in/
+    tier: core
+    note: "frequently unreachable"
+
+  - name: "Sanchar Saathi (DoT)"
+    url: https://sancharsaathi.gov.in/
+    tier: core
+
+  - name: "C-DOT (telecom R&D)"
+    url: https://cdot.in/
+    tier: core
+
+  - name: "TDSAT"
+    url: https://www.tdsat.gov.in/
+    tier: core
+
+  - name: "BSNL"
+    url: https://www.bsnl.co.in/
+    tier: broad
+
+  - name: "MTNL"
+    url: https://www.mtnl.in/
+    tier: broad
+
+  - name: "USOF (Universal Service Obligation Fund)"
+    url: https://usof.gov.in/
+    tier: broad
+
+  - name: "NIXI (National Internet Exchange of India)"
+    url: https://nixi.in/
+    tier: core
+
+  - name: ".IN Registry"
+    url: https://registry.in/
+    tier: core
+
+  - name: "UIDAI (Aadhaar)"
+    url: https://uidai.gov.in/
+    tier: core
+
+  - name: "DigiLocker"
+    url: https://www.digilocker.gov.in/
+    tier: core
+
+  - name: "National Health Authority (NHA / ABHA)"
+    url: https://nha.gov.in/
+    tier: core
+
+  - name: "IndiaAI (MeitY)"
+    url: https://indiaai.gov.in/
+    tier: core
+
+  - name: "India Semiconductor Mission"
+    url: https://ism.gov.in/
+    tier: core
+
+  - name: "IN-SPACe (space / satcom)"
+    url: https://www.inspace.gov.in/
+    tier: core
+
+  - name: "ISRO"
+    url: https://www.isro.gov.in/
+    tier: broad
+
+  - name: "Cyber Crime Portal (I4C)"
+    url: https://cybercrime.gov.in/
+    tier: core
+
+  - name: "I4C — Indian Cyber Crime Coordination Centre"
+    url: https://i4c.mha.gov.in/
+    tier: core
+
+  - name: "NCRB"
+    url: https://ncrb.gov.in/
+    tier: core
+
+  - name: "Press Information Bureau (PIB)"
+    url: https://www.pib.gov.in/
+    tier: core
+
+  - name: "e-Gazette"
+    url: https://egazette.gov.in/
+    tier: core
+
+  - name: "Legislative Department"
+    url: https://legislative.gov.in/
+    tier: core
+
+  - name: "Ministry of Law & Justice"
+    url: https://www.lawmin.gov.in/
+    tier: core
+
+  - name: "Ministry of Home Affairs"
+    url: https://www.mha.gov.in/
+    tier: core
+
+  - name: "Ministry of External Affairs"
+    url: https://www.mea.gov.in/
+    tier: core
+    note: "cyber diplomacy, data flows, Indo-Pacific tech"
+
+  - name: "DPIIT"
+    url: https://dpiit.gov.in/
+    tier: core
+    note: "e-commerce policy, FDI, startup rules"
+
+  - name: "Ministry of Commerce & Industry"
+    url: https://www.commerce.gov.in/
+    tier: core
+
+  - name: "DGFT"
+    url: https://dgft.gov.in/
+    tier: broad
+
+  - name: "Department of Consumer Affairs"
+    url: https://consumeraffairs.nic.in/
+    tier: core
+    note: "e-commerce rules, dark patterns, consumer protection"
+
+  - name: "National Consumer Disputes Redressal Commission"
+    url: https://ncdrc.nic.in/
+    tier: broad
+
+  - name: "Ministry of Women & Child Development"
+    url: https://wcd.gov.in/
+    tier: core
+    note: "online child safety, age verification"
+
+  - name: "NCPCR"
+    url: https://ncpcr.gov.in/
+    tier: core
+
+  - name: "National Commission for Women"
+    url: https://ncw.gov.in/
+    tier: broad
+
+  - name: "Competition Commission of India (CCI)"
+    url: https://www.cci.gov.in/
+    tier: core
+
+  - name: "Reserve Bank of India (RBI)"
+    url: https://www.rbi.org.in/
+    tier: core
+
+  - name: "SEBI"
+    url: https://www.sebi.gov.in/
+    tier: core
+
+  - name: "IRDAI"
+    url: https://irdai.gov.in/
+    tier: broad
+
+  - name: "PFRDA"
+    url: https://www.pfrda.org.in/
+    tier: broad
+
+  - name: "IFSCA (GIFT City)"
+    url: https://ifsca.gov.in/
+    tier: core
+
+  - name: "NPCI"
+    url: https://www.npci.org.in/
+    tier: core
+    note: "returns 403 to some clients; retried with browser fallback"
+
+  - name: "FIU-IND (crypto / AML)"
+    url: https://fiuindia.gov.in/
+    tier: core
+
+  - name: "CBFC (film certification)"
+    url: https://cbfcindia.gov.in/
+    tier: core
+
+  - name: "NPPA (film / OTT certification)"
+    url: https://nppa.gov.in/
+    tier: core
+
+  - name: "NFDC"
+    url: https://nfdcindia.gov.in/
+    tier: broad
+
+  - name: "Prasar Bharati"
+    url: https://prasarbharati.gov.in/
+    tier: core
+
+  - name: "Registrar of Newspapers for India (RNI)"
+    url: https://rni.gov.in/
+    tier: core
+
+  - name: "Press Council of India"
+    url: https://presscouncil.nic.in/
+    tier: core
+    note: "often unreachable from residential IPs"
+
+  - name: "NeGD (National e-Governance Division)"
+    url: https://negd.gov.in/
+    tier: core
+
+  - name: "UMANG"
+    url: https://web.umang.gov.in/
+    tier: broad
+
+  - name: "MyGov (consultations)"
+    url: https://www.mygov.in/
+    tier: core
+
+  - name: "India.gov.in — National Portal"
+    url: https://www.india.gov.in/
+    tier: broad
+
+  - name: "data.gov.in"
+    url: https://data.gov.in/
+    tier: broad
+
+  - name: "Startup India"
+    url: https://www.startupindia.gov.in/
+    tier: broad
+
+  # ------------------------------------------------ other central ministries
+  - name: "Ministry of Defence"
+    url: https://mod.gov.in/
+    tier: broad
+
+  - name: "DRDO"
+    url: https://drdo.gov.in/
+    tier: broad
+
+  - name: "Department of Atomic Energy"
+    url: https://dae.gov.in/
+    tier: broad
+
+  - name: "Ministry of Finance"
+    url: https://finmin.nic.in/
+    tier: broad
+    note: "blocks some residential IPs"
+
+  - name: "Income Tax Department"
+    url: https://www.incometaxindia.gov.in/
+    tier: broad
+
+  - name: "CBIC (customs / GST)"
+    url: https://www.cbic.gov.in/
+    tier: broad
+
+  - name: "Ministry of Corporate Affairs"
+    url: https://www.mca.gov.in/
+    tier: broad
+
+  - name: "National Company Law Tribunal"
+    url: https://nclt.gov.in/
+    tier: broad
+
+  - name: "IBBI"
+    url: https://ibbi.gov.in/
+    tier: broad
+
+  - name: "Ministry of Education"
+    url: https://www.education.gov.in/
+    tier: broad
+
+  - name: "UGC"
+    url: https://www.ugc.gov.in/
+    tier: broad
+
+  - name: "AICTE"
+    url: https://www.aicte-india.org/
+    tier: broad
+
+  - name: "CBSE"
+    url: https://cbse.gov.in/
+    tier: broad
+
+  - name: "NTA"
+    url: https://nta.ac.in/
+    tier: broad
+
+  - name: "NCERT"
+    url: https://www.ncert.nic.in/
+    tier: broad
+
+  - name: "Ministry of Health & Family Welfare"
+    url: https://mohfw.gov.in/
+    tier: broad
+
+  - name: "CDSCO"
+    url: https://cdsco.gov.in/
+    tier: broad
+
+  - name: "FSSAI"
+    url: https://www.fssai.gov.in/
+    tier: broad
+
+  - name: "Ministry of Labour & Employment"
+    url: https://labour.gov.in/
+    tier: broad
+
+  - name: "MSME"
+    url: https://msme.gov.in/
+    tier: broad
+
+  - name: "Ministry of Textiles"
+    url: https://texmin.gov.in/
+    tier: broad
+
+  - name: "Ministry of Tourism"
+    url: https://tourism.gov.in/
+    tier: broad
+
+  - name: "Ministry of Culture"
+    url: https://indiaculture.gov.in/
+    tier: broad
+    note: "unreachable from some networks"
+
+  - name: "Ministry of Social Justice & Empowerment"
+    url: https://socialjustice.gov.in/
+    tier: broad
+
+  - name: "Ministry of Tribal Affairs"
+    url: https://tribal.nic.in/
+    tier: broad
+
+  - name: "Ministry of Minority Affairs"
+    url: https://www.minorityaffairs.gov.in/
+    tier: broad
+
+  - name: "Ministry of Rural Development"
+    url: https://rural.gov.in/
+    tier: broad
+
+  - name: "Ministry of Panchayati Raj"
+    url: https://panchayat.gov.in/
+    tier: broad
+
+  - name: "Ministry of Jal Shakti"
+    url: https://jalshakti-ddws.gov.in/
+    tier: broad
+
+  - name: "Ministry of Housing & Urban Affairs"
+    url: https://mohua.gov.in/
+    tier: broad
+
+  - name: "Ministry of Road Transport & Highways"
+    url: https://morth.nic.in/
+    tier: broad
+
+  - name: "Ministry of Civil Aviation"
+    url: https://www.civilaviation.gov.in/
+    tier: broad
+
+  - name: "DGCA"
+    url: https://www.dgca.gov.in/
+    tier: broad
+
+  - name: "Ministry of Ports, Shipping & Waterways"
+    url: https://shipmin.gov.in/
+    tier: broad
+
+  - name: "Indian Railways"
+    url: https://indianrailways.gov.in/
+    tier: broad
+
+  - name: "Ministry of Power"
+    url: https://powermin.gov.in/
+    tier: broad
+
+  - name: "MNRE"
+    url: https://mnre.gov.in/
+    tier: broad
+
+  - name: "Ministry of Coal"
+    url: https://coal.gov.in/
+    tier: broad
+
+  - name: "Ministry of Mines"
+    url: https://mines.gov.in/
+    tier: broad
+
+  - name: "Ministry of Steel"
+    url: https://steel.gov.in/
+    tier: broad
+
+  - name: "Department of Chemicals & Petrochemicals"
+    url: https://chemicals.gov.in/
+    tier: broad
+
+  - name: "Ministry of Agriculture & Farmers Welfare"
+    url: https://agriwelfare.gov.in/
+    tier: broad
+
+  - name: "Ministry of AYUSH"
+    url: https://ayush.gov.in/
+    tier: broad
+
+  - name: "Department of Science & Technology"
+    url: https://dst.gov.in/
+    tier: broad
+
+  - name: "DSIR"
+    url: https://dsir.gov.in/
+    tier: broad
+
+  - name: "NITI Aayog"
+    url: https://www.niti.gov.in/
+    tier: broad
+
+  - name: "Ministry of Statistics (MoSPI)"
+    url: https://www.mospi.gov.in/
+    tier: broad
+
+  - name: "Census of India"
+    url: https://censusindia.gov.in/
+    tier: broad
+
+  - name: "DBT Bharat"
+    url: https://www.dbt.gov.in/
+    tier: broad
+
+  - name: "Department of Personnel & Training"
+    url: https://dopt.gov.in/
+    tier: broad
+
+  - name: "Central Vigilance Commission"
+    url: https://cvc.gov.in/
+    tier: broad
+
+  - name: "National Investigation Agency"
+    url: https://nia.gov.in/
+    tier: broad
+
+  - name: "Central Bureau of Investigation"
+    url: https://cbi.gov.in/
+    tier: broad
+    note: "blocked from several networks"
+
+  - name: "NHRC"
+    url: https://nhrc.nic.in/
+    tier: broad
+
+  - name: "Election Commission of India"
+    url: https://eci.gov.in/
+    tier: broad
+
+  - name: "Comptroller & Auditor General"
+    url: https://cag.gov.in/
+    tier: broad
+
+  - name: "UPSC"
+    url: https://upsc.gov.in/
+    tier: broad
+
+  - name: "Staff Selection Commission"
+    url: https://ssc.gov.in/
+    tier: broad
+
+  - name: "RTI Online"
+    url: https://rti.gov.in/
+    tier: broad
+
+  - name: "Central Information Commission"
+    url: https://cic.gov.in/
+    tier: broad
+
+  - name: "Bureau of Indian Standards"
+    url: https://www.bis.gov.in/
+    tier: broad
+
+  - name: "GeM (Government e-Marketplace)"
+    url: https://gem.gov.in/
+    tier: broad
+
+  - name: "CPPP eProcurement"
+    url: https://eprocure.gov.in/
+    tier: broad
+
+  - name: "CPGRAMS"
+    url: https://pgportal.gov.in/
+    tier: broad
+
+  - name: "Parliament of India (Sansad)"
+    url: https://sansad.in/
+    tier: broad
+
+  - name: "NIELIT"
+    url: https://www.nielit.gov.in/
+    tier: broad
+
+  - name: "C-DAC"
+    url: https://www.cdac.in/
+    tier: broad
+
+  - name: "STQC"
+    url: https://www.stqc.gov.in/
+    tier: broad
+
+  - name: "NIC"
+    url: https://www.nic.in/
+    tier: broad
 
 # ------------------------------------------------------------
 # Lines matching these regex patterns are ignored when comparing,

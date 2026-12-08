@@ -1,0 +1,27 @@
+# ============================================================
+# Email + dashboard settings.
+#
+# NOTE: the Gmail app password below is committed in plain text
+# because you asked for the tool to work with no extra setup. The
+# repo is public, so anyone can read it. If you ever change your
+# mind, delete the app_password line, add MAIL_USERNAME /
+# MAIL_PASSWORD / MAIL_TO as repository secrets, and the workflow
+# will use those instead (env always wins over this file).
+# ============================================================
+
+email:
+  enabled: true
+  host: smtp.gmail.com
+  port: 465                 # SSL; falls back to 587 + STARTTLS
+  username: azent2k@gmail.com
+  app_password: "jwoq twdq secx aikh"
+  from_name: "Govt Watch"
+  to:
+    - azdhan@medianama.com
+  subject_prefix: "[Govt watch]"
+  # How far back the digest looks if no previous send is recorded.
+  max_lookback_hours: 26
+
+site:
+  dashboard_url: https://azdhan.github.io/site-change-flagger/
+  repo_url: https://github.com/azdhan/site-change-flagger
