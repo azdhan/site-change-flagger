@@ -1,0 +1,772 @@
+{
+ "lines": [
+  "Home | Department of Science and Technology",
+  "English",
+  "Hindi",
+  "(हिन्दी)",
+  "Assamese",
+  "(অসমীয়া)",
+  "Bengali",
+  "(বাংলা)",
+  "Bodo",
+  "(बड़ो)",
+  "Dogri",
+  "(डोगरी)",
+  "Goan Konkani",
+  "(गोवा कोंकणी)",
+  "Gujarati",
+  "(ગુજરાતી)",
+  "Kannada",
+  "(ಕನ್ನಡ)",
+  "Kashmiri",
+  "(कश्मीरी)",
+  "Maithili",
+  "(मैथिली)",
+  "Malayalam",
+  "(മലയാളം)",
+  "Manipuri",
+  "(মণিপুরী)",
+  "Marathi",
+  "(मराठी)",
+  "Nepali",
+  "(नेपाली)",
+  "Odia",
+  "(ଓଡ଼ିଆ)",
+  "Punjabi",
+  "(ਪੰਜਾਬੀ)",
+  "Sanskrit",
+  "(संस्कृत)",
+  "Santali",
+  "(संताली)",
+  "Sindhi",
+  "(سنڌي)",
+  "Tamil",
+  "(தமிழ்)",
+  "Telugu",
+  "(తెలుగు)",
+  "Urdu",
+  "(اردو)",
+  "Powered by",
+  "Choose your language",
+  "Hindi (हिन्दी)",
+  "Assamese (অসমীয়া)",
+  "Bengali (বাংলা)",
+  "Bodo (बड़ो)",
+  "Dogri (डोगरी)",
+  "Gujarati (ગુજરાતી)",
+  "Kannada (ಕನ್ನಡ)",
+  "Kashmiri (कश्मीरी)",
+  "Maithili (मैथिली)",
+  "Malayalam (മലയാളം)",
+  "Manipuri (মণিপুরী)",
+  "Marathi (मराठी)",
+  "Nepali (नेपाली)",
+  "Odia (ଓଡ଼ିଆ)",
+  "Punjabi (ਪੰਜਾਬੀ)",
+  "Sanskrit (संस्कृत)",
+  "Santali (संताली)",
+  "Tamil (தமிழ்)",
+  "Telugu (తెలుగు)",
+  "Urdu (اردو)",
+  "Save my language preference for future visits",
+  "Powered by Bhashini",
+  "Government of India",
+  "Ministry of Science and Technology",
+  "Department of Science and Technology",
+  "search",
+  "menu",
+  "Home",
+  "Ministry",
+  "expand_more",
+  "About Us",
+  "Our Team",
+  "Our Division",
+  "Our Organisation",
+  "Our Performance",
+  "Directory",
+  "Offerings",
+  "Schemes and Services",
+  "Vacancies",
+  "Tenders",
+  "Results/ Awards",
+  "International Collaboration",
+  "Call for Proposals",
+  "Documents",
+  "Reports",
+  "Acts and Policies",
+  "Orders and Notices",
+  "Publications",
+  "Press Release",
+  "Gazettes Notifications",
+  "Guidelines",
+  "Media",
+  "Photos",
+  "Videos",
+  "Brochures",
+  "Presentations",
+  "Connect",
+  "Contact Us",
+  "RTI",
+  "Grievance Redressal",
+  "Citizen Engagement",
+  "Parliament Questions",
+  "pause",
+  "chevron_left",
+  "chevron_right",
+  "Announcements",
+  "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research",
+  "Advertisement for the position of Post-doctoral Fellow under the DST-RAL Project",
+  "List of shortlisted candidates for the online examination for the 2nd Batch of WISE-IPR",
+  "Call for applications for ASEAN-India Research Training Fellowships",
+  "Call for R&D proposals under ASEAN-India Science & Technology Cooperation program",
+  "Announcement for inviting applications for Research & Training Fellowships for Developing Country Scientist (RTF-DCS)",
+  "Announcement for inviting Technologies / Innovation / Idea for support under ASEAN-India S&T Development Fund",
+  "Filling up the various post of Institute of Pesticides Formulation Technology",
+  "When science gets scale, when innovation becomes inclusive, and when technology brings transformation, then the foundation for big achievements becomes strong and ready",
+  "Emerging Science, Technology & Innovation Conclave 2025",
+  "open_in_new",
+  "View Event",
+  "Department of Science & Technology (DST) was established in May 1971, with the objective of promoting new areas of Science & Technology and to play the role of a nodal department for organising, coordinating and promoting S&T activities in the country.",
+  "Dr. Jitendra Singh",
+  "Hon'ble Minister of State (Independent Charge) of the Ministry of Science and Technology",
+  "Key Offerings",
+  "INSPIRE",
+  "arrow_forward_ios",
+  "INSPIRE-MANAK",
+  "WISE-KIRAN",
+  "Fund for Improvement of S&T Infrastructure in Universities and Higher Educational Institutions(FIST)",
+  "Promotion of University Research and Scientific Excellence (PURSE)",
+  "View more",
+  "What’s New",
+  "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
+  "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)",
+  "Recent Documents",
+  "New computational method maps drug escape routes to help understand resistance",
+  "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate Quantum teaching laboratories in institutions across India",
+  "Four new climate-resilient wheat varieties can address farmer’s challenges in Peninsular and Central India",
+  "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
+  "Explore User Personas",
+  "For Women",
+  "For Students/ Research fellows",
+  "For Researchers",
+  "For Media",
+  "For Citizens",
+  "For Overseas Connect",
+  "For Institutions",
+  "For Innovators/ Startups/ Industries",
+  "Important Links",
+  "e-Office DST",
+  "DST Dashboard",
+  "Indian Origin Academicians Abroad",
+  "India Science, Technology and Innovation Portal",
+  "E-Journal Resources",
+  "Electronic Project Management System (e-PMS)",
+  "In Social Media",
+  "Youtube",
+  "Special Interview – Secretary DST Prof Umesh Waghmare on AIR",
+  "Climate Change: Why Earth Science and Scientific Infrastructure Matter",
+  "Empowering Tribal Communities through Science & Technology!",
+  "Tribal Empowerment brought together key stakeholders to explore the role of science and technology",
+  "From Science for Women, Children and Youth to science communication",
+  "Facebook",
+  "Instagram",
+  "Useful Links",
+  "Archives",
+  "Website Policies",
+  "Related Links",
+  "Sitemap",
+  "Help",
+  "Subscribe for Updates",
+  "arrow_upward",
+  "Rate this translation",
+  "Do you like to give feedback",
+  "Submit"
+ ],
+ "links": [
+  {
+   "url": "https://bhashini.gov.in",
+   "text": ""
+  },
+  {
+   "url": "https://dst.gov.in/",
+   "text": "Government of India Ministry of Science and Technology Department of Science and Technology"
+  },
+  {
+   "url": "https://swachhbharatmission.ddws.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://dst.gov.in/ministry",
+   "text": "About Us"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/our-team",
+   "text": "Our Team"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/our-division",
+   "text": "Our Division"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/our-organisation",
+   "text": "Our Organisation"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/our-performance",
+   "text": "Our Performance"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/directory",
+   "text": "Directory"
+  },
+  {
+   "url": "https://dst.gov.in/offerings",
+   "text": "Schemes and Services"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/vacancies",
+   "text": "Vacancies"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/tenders",
+   "text": "Tenders"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/awards",
+   "text": "Results/ Awards"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/international-collaboration",
+   "text": "International Collaboration"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/call-for-proposals",
+   "text": "Call for Proposals"
+  },
+  {
+   "url": "https://dst.gov.in/documents",
+   "text": "Reports"
+  },
+  {
+   "url": "https://dst.gov.in/documents/acts-and-policies",
+   "text": "Acts and Policies"
+  },
+  {
+   "url": "https://dst.gov.in/documents/orders-and-notices",
+   "text": "Orders and Notices"
+  },
+  {
+   "url": "https://dst.gov.in/documents/publications",
+   "text": "Publications"
+  },
+  {
+   "url": "https://dst.gov.in/documents/press-release",
+   "text": "Press Release"
+  },
+  {
+   "url": "https://dst.gov.in/documents/gazettes-notifications",
+   "text": "Gazettes Notifications"
+  },
+  {
+   "url": "https://dst.gov.in/documents/guidelines",
+   "text": "Guidelines"
+  },
+  {
+   "url": "https://dst.gov.in/media",
+   "text": "Photos"
+  },
+  {
+   "url": "https://dst.gov.in/media/videos",
+   "text": "Videos"
+  },
+  {
+   "url": "https://dst.gov.in/media/brochures",
+   "text": "Brochures"
+  },
+  {
+   "url": "https://dst.gov.in/media/presentations",
+   "text": "Presentations"
+  },
+  {
+   "url": "https://dst.gov.in/connect",
+   "text": "Contact Us"
+  },
+  {
+   "url": "https://dst.gov.in/connect/directory",
+   "text": "Directory"
+  },
+  {
+   "url": "https://dst.gov.in/connect/rti",
+   "text": "RTI"
+  },
+  {
+   "url": "https://dst.gov.in/connect/grievance-redressal",
+   "text": "Grievance Redressal"
+  },
+  {
+   "url": "https://dst.gov.in/connect/citizen-engagement",
+   "text": "Citizen Engagement"
+  },
+  {
+   "url": "https://dst.gov.in/connect/parliament-questions",
+   "text": "Parliament Questions"
+  },
+  {
+   "url": "https://dst.gov.in/connect/visitors-pass",
+   "text": "Visitor's Pass"
+  },
+  {
+   "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
+   "text": "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research"
+  },
+  {
+   "url": "https://www.jncasr.ac.in/announcements/advertisement-post-doc-position-ral-project-0",
+   "text": "Advertisement for the position of Post-doctoral Fellow under the DST-RAL Project"
+  },
+  {
+   "url": "https://tdb.gov.in/sites/default/files/2026-11/list_of_shortlisted_candidates.pdf",
+   "text": "List of shortlisted candidates for the online examination for the 2nd Batch of WISE-IPR"
+  },
+  {
+   "url": "https://aistic.gov.in/ASEAN/aistdfFellowship",
+   "text": "Call for applications for ASEAN-India Research Training Fellowships"
+  },
+  {
+   "url": "https://aistic.gov.in/ASEAN/aistdfCollaborative",
+   "text": "Call for R&D proposals under ASEAN-India Science & Technology Cooperation program"
+  },
+  {
+   "url": "https://aistic.gov.in/ASEAN/guidelinesDCS",
+   "text": "Announcement for inviting applications for Research & Training Fellowships for Developing Country Scientist (RTF-DCS)"
+  },
+  {
+   "url": "https://aistic.gov.in/ASEAN/aistdfInnovatPltm",
+   "text": "Announcement for inviting Technologies / Innovation / Idea for support under ASEAN-India S&T Development Fund"
+  },
+  {
+   "url": "https://ipft.gov.in/announcements/recruitment",
+   "text": "Filling up the various post of Institute of Pesticides Formulation Technology"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2185739",
+   "text": "View Event"
+  },
+  {
+   "url": "https://dst.gov.in/ministry/our-team/details/Dr.%20Jitendra%20Singh",
+   "text": "Dr. Jitendra Singh Hon'ble Minister of State (Independent Charge) of the Ministry of Science and Technology"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+   "text": "INSPIRE"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/schemes-and-services/details/inspire-manak-YTM5YTMtQWa",
+   "text": "INSPIRE-MANAK"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/schemes-and-services/details/wise-kiran-UDO4YTMtQWa",
+   "text": "WISE-KIRAN"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/schemes-and-services/details/fund-for-improvement-of-st-infrastructure-in-universities-and-higher-educational-institutions-fist-QTM2kjMtQWa",
+   "text": "Fund for Improvement of S&T Infrastructure in Universities and Higher Educational Institutions(FIST)"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/schemes-and-services/details/purse-promotion-of-university-research-and-scientific-excellence-cTM2kjMtQWa",
+   "text": "Promotion of University Research and Scientific Excellence (PURSE)"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
+   "text": "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research"
+  },
+  {
+   "url": "https://dst.gov.in/offerings/vacancies/details/filling-up-the-02-posts-of-scientist-c-and-01-post-of-scientist-d-in-the-department-of-science-and-technology-on-direct-recruitment-basis-IDNzgTMtQWa",
+   "text": "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis"
+  },
+  {
+   "url": "https://www.dst.gov.in/static/uploads/2025/10/dc010545a5ca04ed43e44fada17b3ad7.pdf",
+   "text": "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)"
+  },
+  {
+   "url": "https://dst.gov.in/whats-new",
+   "text": "View more"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Women-UDN2UTMtQWa",
+   "text": "For Women"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa",
+   "text": "For Students/ Research fellows"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Researchers-kzN0UTMtQWa",
+   "text": "For Researchers"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Media-MDO0UTMtQWa",
+   "text": "For Media"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Citizens-YDO0UTMtQWa",
+   "text": "For Citizens"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Overseas%20Connect-kDO0UTMtQWa",
+   "text": "For Overseas Connect"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Institutions-AzM1UTMtQWa",
+   "text": "For Institutions"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Innovators%7CStartups%7CIndustries-czM1UTMtQWa",
+   "text": "For Innovators/ Startups/ Industries"
+  },
+  {
+   "url": "https://parichay.nic.in/pnv1/assets/login?sid=eOfficeDST",
+   "text": "e-Office DST"
+  },
+  {
+   "url": "https://dst.dashboard.nic.in/DashboardF.aspx",
+   "text": "DST Dashboard"
+  },
+  {
+   "url": "http://ioa-dst.pec.ac.in/",
+   "text": "Indian Origin Academicians Abroad"
+  },
+  {
+   "url": "https://www.indiascienceandtechnology.gov.in/",
+   "text": "India Science, Technology and Innovation Portal"
+  },
+  {
+   "url": "http://ieeexplore.ieee.org/Xplore/home.jsp",
+   "text": "E-Journal Resources"
+  },
+  {
+   "url": "https://onlinedst.gov.in/Login.aspx?AspxAutoDetectCookieSupport=1",
+   "text": "Electronic Project Management System (e-PMS)"
+  },
+  {
+   "url": "https://dst.gov.in/important-links",
+   "text": "View more"
+  },
+  {
+   "url": "https://dst.gov.in/archives?page=tenders",
+   "text": "Archives"
+  },
+  {
+   "url": "https://dst.gov.in/policies",
+   "text": "Website Policies"
+  },
+  {
+   "url": "https://dst.gov.in/RelatedLinks",
+   "text": "Related Links"
+  },
+  {
+   "url": "https://dst.gov.in/sitemap",
+   "text": "Sitemap"
+  },
+  {
+   "url": "https://dst.gov.in/help",
+   "text": "Help"
+  },
+  {
+   "url": "https://x.com/IndiaDST",
+   "text": ""
+  },
+  {
+   "url": "https://www.youtube.com/@IndiaDST",
+   "text": ""
+  },
+  {
+   "url": "https://www.facebook.com/IndiaDST",
+   "text": ""
+  },
+  {
+   "url": "https://www.instagram.com/indiadst/",
+   "text": ""
+  },
+  {
+   "url": "https://www.linkedin.com/in/indiadst/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mygov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.india.gov.in/",
+   "text": ""
+  }
+ ],
+ "renderer": "browser",
+ "fetched_at": "2026-12-08T17:50:24Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "Home | Department of Science and Technology": 0,
+   "English": 0,
+   "Hindi": 0,
+   "(हिन्दी)": 0,
+   "Assamese": 0,
+   "(অসমীয়া)": 0,
+   "Bengali": 0,
+   "(বাংলা)": 0,
+   "Bodo": 0,
+   "(बड़ो)": 0,
+   "Dogri": 0,
+   "(डोगरी)": 0,
+   "Goan Konkani": 0,
+   "(गोवा कोंकणी)": 0,
+   "Gujarati": 0,
+   "(ગુજરાતી)": 0,
+   "Kannada": 0,
+   "(ಕನ್ನಡ)": 0,
+   "Kashmiri": 0,
+   "(कश्मीरी)": 0,
+   "Maithili": 0,
+   "(मैथिली)": 0,
+   "Malayalam": 0,
+   "(മലയാളം)": 0,
+   "Manipuri": 0,
+   "(মণিপুরী)": 0,
+   "Marathi": 0,
+   "(मराठी)": 0,
+   "Nepali": 0,
+   "(नेपाली)": 0,
+   "Odia": 0,
+   "(ଓଡ଼ିଆ)": 0,
+   "Punjabi": 0,
+   "(ਪੰਜਾਬੀ)": 0,
+   "Sanskrit": 0,
+   "(संस्कृत)": 0,
+   "Santali": 0,
+   "(संताली)": 0,
+   "Sindhi": 0,
+   "(سنڌي)": 0,
+   "Tamil": 0,
+   "(தமிழ்)": 0,
+   "Telugu": 0,
+   "(తెలుగు)": 0,
+   "Urdu": 0,
+   "(اردو)": 0,
+   "Powered by": 0,
+   "Choose your language": 0,
+   "Hindi (हिन्दी)": 0,
+   "Assamese (অসমীয়া)": 0,
+   "Bengali (বাংলা)": 0,
+   "Bodo (बड़ो)": 0,
+   "Dogri (डोगरी)": 0,
+   "Gujarati (ગુજરાતી)": 0,
+   "Kannada (ಕನ್ನಡ)": 0,
+   "Kashmiri (कश्मीरी)": 0,
+   "Maithili (मैथिली)": 0,
+   "Malayalam (മലയാളം)": 0,
+   "Manipuri (মণিপুরী)": 0,
+   "Marathi (मराठी)": 0,
+   "Nepali (नेपाली)": 0,
+   "Odia (ଓଡ଼ିଆ)": 0,
+   "Punjabi (ਪੰਜਾਬੀ)": 0,
+   "Sanskrit (संस्कृत)": 0,
+   "Santali (संताली)": 0,
+   "Tamil (தமிழ்)": 0,
+   "Telugu (తెలుగు)": 0,
+   "Urdu (اردو)": 0,
+   "Save my language preference for future visits": 0,
+   "Powered by Bhashini": 0,
+   "Government of India": 0,
+   "Ministry of Science and Technology": 0,
+   "Department of Science and Technology": 0,
+   "search": 0,
+   "menu": 0,
+   "Home": 0,
+   "Ministry": 0,
+   "expand_more": 0,
+   "About Us": 0,
+   "Our Team": 0,
+   "Our Division": 0,
+   "Our Organisation": 0,
+   "Our Performance": 0,
+   "Directory": 0,
+   "Offerings": 0,
+   "Schemes and Services": 0,
+   "Vacancies": 0,
+   "Tenders": 0,
+   "Results/ Awards": 0,
+   "International Collaboration": 0,
+   "Call for Proposals": 0,
+   "Documents": 0,
+   "Reports": 0,
+   "Acts and Policies": 0,
+   "Orders and Notices": 0,
+   "Publications": 0,
+   "Press Release": 0,
+   "Gazettes Notifications": 0,
+   "Guidelines": 0,
+   "Media": 0,
+   "Photos": 0,
+   "Videos": 0,
+   "Brochures": 0,
+   "Presentations": 0,
+   "Connect": 0,
+   "Contact Us": 0,
+   "RTI": 0,
+   "Grievance Redressal": 0,
+   "Citizen Engagement": 0,
+   "Parliament Questions": 0,
+   "pause": 0,
+   "chevron_left": 0,
+   "chevron_right": 0,
+   "Announcements": 0,
+   "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research": 0,
+   "Advertisement for the position of Post-doctoral Fellow under the DST-RAL Project": 0,
+   "List of shortlisted candidates for the online examination for the 2nd Batch of WISE-IPR": 0,
+   "Call for applications for ASEAN-India Research Training Fellowships": 0,
+   "Call for R&D proposals under ASEAN-India Science & Technology Cooperation program": 0,
+   "Announcement for inviting applications for Research & Training Fellowships for Developing Country Scientist (RTF-DCS)": 0,
+   "Announcement for inviting Technologies / Innovation / Idea for support under ASEAN-India S&T Development Fund": 0,
+   "Filling up the various post of Institute of Pesticides Formulation Technology": 0,
+   "When science gets scale, when innovation becomes inclusive, and when technology brings transformation, then the foundation for big achievements becomes strong and ready": 0,
+   "Emerging Science, Technology & Innovation Conclave 2025": 0,
+   "open_in_new": 0,
+   "View Event": 0,
+   "Department of Science & Technology (DST) was established in May 1971, with the objective of promoting new areas of Science & Technology and to play the role of a nodal department for organising, coordinating and promoting S&T activities in the country.": 0,
+   "Dr. Jitendra Singh": 0,
+   "Hon'ble Minister of State (Independent Charge) of the Ministry of Science and Technology": 0,
+   "Key Offerings": 0,
+   "INSPIRE": 0,
+   "arrow_forward_ios": 0,
+   "INSPIRE-MANAK": 0,
+   "WISE-KIRAN": 0,
+   "Fund for Improvement of S&T Infrastructure in Universities and Higher Educational Institutions(FIST)": 0,
+   "Promotion of University Research and Scientific Excellence (PURSE)": 0,
+   "View more": 0,
+   "What’s New": 0,
+   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis": 0,
+   "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)": 0,
+   "Recent Documents": 0,
+   "New computational method maps drug escape routes to help understand resistance": 0,
+   "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate Quantum teaching laboratories in institutions across India": 0,
+   "Four new climate-resilient wheat varieties can address farmer’s challenges in Peninsular and Central India": 0,
+   "Star explosion revealing link between two types of supernovae provide fresh insights on their classification": 0,
+   "Explore User Personas": 0,
+   "For Women": 0,
+   "For Students/ Research fellows": 0,
+   "For Researchers": 0,
+   "For Media": 0,
+   "For Citizens": 0,
+   "For Overseas Connect": 0,
+   "For Institutions": 0,
+   "For Innovators/ Startups/ Industries": 0,
+   "Important Links": 0,
+   "e-Office DST": 0,
+   "DST Dashboard": 0,
+   "Indian Origin Academicians Abroad": 0,
+   "India Science, Technology and Innovation Portal": 0,
+   "E-Journal Resources": 0,
+   "Electronic Project Management System (e-PMS)": 0,
+   "In Social Media": 0,
+   "Youtube": 0,
+   "Special Interview – Secretary DST Prof Umesh Waghmare on AIR": 0,
+   "Climate Change: Why Earth Science and Scientific Infrastructure Matter": 0,
+   "Empowering Tribal Communities through Science & Technology!": 0,
+   "Tribal Empowerment brought together key stakeholders to explore the role of science and technology": 0,
+   "From Science for Women, Children and Youth to science communication": 0,
+   "Facebook": 0,
+   "Instagram": 0,
+   "Useful Links": 0,
+   "Archives": 0,
+   "Website Policies": 0,
+   "Related Links": 0,
+   "Sitemap": 0,
+   "Help": 0,
+   "Subscribe for Updates": 0,
+   "arrow_upward": 0,
+   "Rate this translation": 0,
+   "Do you like to give feedback": 0,
+   "Submit": 0
+  },
+  "links": {
+   "https://bhashini.gov.in": 0,
+   "https://dst.gov.in/": 0,
+   "https://swachhbharatmission.ddws.gov.in/": 0,
+   "https://dst.gov.in/ministry": 0,
+   "https://dst.gov.in/ministry/our-team": 0,
+   "https://dst.gov.in/ministry/our-division": 0,
+   "https://dst.gov.in/ministry/our-organisation": 0,
+   "https://dst.gov.in/ministry/our-performance": 0,
+   "https://dst.gov.in/ministry/directory": 0,
+   "https://dst.gov.in/offerings": 0,
+   "https://dst.gov.in/offerings/vacancies": 0,
+   "https://dst.gov.in/offerings/tenders": 0,
+   "https://dst.gov.in/offerings/awards": 0,
+   "https://dst.gov.in/offerings/international-collaboration": 0,
+   "https://dst.gov.in/offerings/call-for-proposals": 0,
+   "https://dst.gov.in/documents": 0,
+   "https://dst.gov.in/documents/acts-and-policies": 0,
+   "https://dst.gov.in/documents/orders-and-notices": 0,
+   "https://dst.gov.in/documents/publications": 0,
+   "https://dst.gov.in/documents/press-release": 0,
+   "https://dst.gov.in/documents/gazettes-notifications": 0,
+   "https://dst.gov.in/documents/guidelines": 0,
+   "https://dst.gov.in/media": 0,
+   "https://dst.gov.in/media/videos": 0,
+   "https://dst.gov.in/media/brochures": 0,
+   "https://dst.gov.in/media/presentations": 0,
+   "https://dst.gov.in/connect": 0,
+   "https://dst.gov.in/connect/directory": 0,
+   "https://dst.gov.in/connect/rti": 0,
+   "https://dst.gov.in/connect/grievance-redressal": 0,
+   "https://dst.gov.in/connect/citizen-engagement": 0,
+   "https://dst.gov.in/connect/parliament-questions": 0,
+   "https://dst.gov.in/connect/visitors-pass": 0,
+   "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa": 0,
+   "https://www.jncasr.ac.in/announcements/advertisement-post-doc-position-ral-project-0": 0,
+   "https://tdb.gov.in/sites/default/files/2026-11/list_of_shortlisted_candidates.pdf": 0,
+   "https://aistic.gov.in/ASEAN/aistdfFellowship": 0,
+   "https://aistic.gov.in/ASEAN/aistdfCollaborative": 0,
+   "https://aistic.gov.in/ASEAN/guidelinesDCS": 0,
+   "https://aistic.gov.in/ASEAN/aistdfInnovatPltm": 0,
+   "https://ipft.gov.in/announcements/recruitment": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2185739": 0,
+   "https://dst.gov.in/ministry/our-team/details/Dr.%20Jitendra%20Singh": 0,
+   "https://dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa": 0,
+   "https://dst.gov.in/offerings/schemes-and-services/details/inspire-manak-YTM5YTMtQWa": 0,
+   "https://dst.gov.in/offerings/schemes-and-services/details/wise-kiran-UDO4YTMtQWa": 0,
+   "https://dst.gov.in/offerings/schemes-and-services/details/fund-for-improvement-of-st-infrastructure-in-universities-and-higher-educational-institutions-fist-QTM2kjMtQWa": 0,
+   "https://dst.gov.in/offerings/schemes-and-services/details/purse-promotion-of-university-research-and-scientific-excellence-cTM2kjMtQWa": 0,
+   "https://dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa": 0,
+   "https://dst.gov.in/offerings/vacancies/details/filling-up-the-02-posts-of-scientist-c-and-01-post-of-scientist-d-in-the-department-of-science-and-technology-on-direct-recruitment-basis-IDNzgTMtQWa": 0,
+   "https://www.dst.gov.in/static/uploads/2025/10/dc010545a5ca04ed43e44fada17b3ad7.pdf": 0,
+   "https://dst.gov.in/whats-new": 0,
+   "https://dst.gov.in/persona/For%20Women-UDN2UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Researchers-kzN0UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Media-MDO0UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Citizens-YDO0UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Overseas%20Connect-kDO0UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Institutions-AzM1UTMtQWa": 0,
+   "https://dst.gov.in/persona/For%20Innovators%7CStartups%7CIndustries-czM1UTMtQWa": 0,
+   "https://parichay.nic.in/pnv1/assets/login?sid=eOfficeDST": 0,
+   "https://dst.dashboard.nic.in/DashboardF.aspx": 0,
+   "http://ioa-dst.pec.ac.in/": 0,
+   "https://www.indiascienceandtechnology.gov.in/": 0,
+   "http://ieeexplore.ieee.org/Xplore/home.jsp": 0,
+   "https://onlinedst.gov.in/Login.aspx?AspxAutoDetectCookieSupport=1": 0,
+   "https://dst.gov.in/important-links": 0,
+   "https://dst.gov.in/archives?page=tenders": 0,
+   "https://dst.gov.in/policies": 0,
+   "https://dst.gov.in/RelatedLinks": 0,
+   "https://dst.gov.in/sitemap": 0,
+   "https://dst.gov.in/help": 0,
+   "https://x.com/IndiaDST": 0,
+   "https://www.youtube.com/@IndiaDST": 0,
+   "https://www.facebook.com/IndiaDST": 0,
+   "https://www.instagram.com/indiadst/": 0,
+   "https://www.linkedin.com/in/indiadst/": 0,
+   "https://www.mygov.in/": 0,
+   "https://www.india.gov.in/": 0
+  }
+ }
+}

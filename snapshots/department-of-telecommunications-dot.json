@@ -170,7 +170,6 @@
   "This Website belongs to Department of Telecommunications, Ministry of Communications, GoI.",
   "Subscribe for Updates",
   "arrow_upward",
-  "Hi, I'm DoT Mitra. How can I help?",
   "Rate this translation",
   "Do you like to give feedback",
   "Submit"
@@ -454,7 +453,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T17:32:47Z",
+ "fetched_at": "2026-12-08T17:50:24Z",
  "script": "latin",
  "memory": {
   "lines": {

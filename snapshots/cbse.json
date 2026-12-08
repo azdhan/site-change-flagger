@@ -1,0 +1,80 @@
+{
+ "lines": [
+  "CBSE - Central Board of Secondary Education",
+  "मुख्य वेबसाइट",
+  "MAIN WEBSITE",
+  "परीक्षा संगम",
+  "PARIKSHA SANGAM",
+  "परिणाम",
+  "RESULTS",
+  "सरस",
+  "SARAS",
+  "शैक्षणिक वेबसाइट",
+  "ACADEMIC WEBSITE",
+  "कौशल शिक्षा वेबसाइट",
+  "SKILL EDUCATION WEBSITE",
+  "प्रशिक्षण त्रिवेणी",
+  "(PRASHIKSHAN TRIVENI)"
+ ],
+ "links": [
+  {
+   "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+   "text": "मुख्य वेबसाइट MAIN WEBSITE"
+  },
+  {
+   "url": "https://parikshasangam.cbse.gov.in/ps",
+   "text": "परीक्षा संगम PARIKSHA SANGAM"
+  },
+  {
+   "url": "https://results.digilocker.gov.in/",
+   "text": "परिणाम RESULTS"
+  },
+  {
+   "url": "https://saras.cbse.gov.in/SARAS",
+   "text": "सरस SARAS"
+  },
+  {
+   "url": "https://cbseacademic.nic.in/",
+   "text": "शैक्षणिक वेबसाइट ACADEMIC WEBSITE"
+  },
+  {
+   "url": "https://skilleducation.cbseit.in/",
+   "text": "कौशल शिक्षा वेबसाइट SKILL EDUCATION WEBSITE"
+  },
+  {
+   "url": "https://training.cbseit.in/ET/frmlisting",
+   "text": "प्रशिक्षण त्रिवेणी (PRASHIKSHAN TRIVENI)"
+  }
+ ],
+ "renderer": "static",
+ "fetched_at": "2026-12-08T17:50:24Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "CBSE - Central Board of Secondary Education": 0,
+   "मुख्य वेबसाइट": 0,
+   "MAIN WEBSITE": 0,
+   "परीक्षा संगम": 0,
+   "PARIKSHA SANGAM": 0,
+   "परिणाम": 0,
+   "RESULTS": 0,
+   "सरस": 0,
+   "SARAS": 0,
+   "शैक्षणिक वेबसाइट": 0,
+   "ACADEMIC WEBSITE": 0,
+   "कौशल शिक्षा वेबसाइट": 0,
+   "SKILL EDUCATION WEBSITE": 0,
+   "प्रशिक्षण त्रिवेणी": 0,
+   "(PRASHIKSHAN TRIVENI)": 0
+  },
+  "links": {
+   "https://www.cbse.gov.in/cbsenew/cbse.html": 0,
+   "https://parikshasangam.cbse.gov.in/ps": 0,
+   "https://results.digilocker.gov.in/": 0,
+   "https://saras.cbse.gov.in/SARAS": 0,
+   "https://cbseacademic.nic.in/": 0,
+   "https://skilleducation.cbseit.in/": 0,
+   "https://training.cbseit.in/ET/frmlisting": 0
+  }
+ }
+}

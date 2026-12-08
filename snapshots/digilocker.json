@@ -1,0 +1,481 @@
+{
+ "lines": [
+  "DigiLocker | Access, Share & Verify Digital Documents",
+  "Government of",
+  "India",
+  "Skip to main",
+  "content",
+  "English",
+  "हिंदी",
+  "(Hindi)",
+  "অসমীয়া",
+  "(Assamese)",
+  "বাংলা",
+  "(Bengali)",
+  "ગુજરાતી",
+  "(Gujarati)",
+  "ಕನ್ನಡ",
+  "(Kannada)",
+  "മലയാളം",
+  "(Malayalam)",
+  "मराठी",
+  "(Marathi)",
+  "ଓଡ଼ିଆ",
+  "(Odia)",
+  "ਪੰਜਾਬੀ",
+  "(Punjabi)",
+  "தமிழ்",
+  "(Tamil)",
+  "తెలుగు",
+  "(Telugu)",
+  "Home",
+  "Become a Partner",
+  "About",
+  "Statistics",
+  "FAQ",
+  "Informational Videos",
+  "Resources",
+  "Circulars",
+  "Explore DigiLocker",
+  "Terms &",
+  "Condition of Use",
+  "DigiLocker Policy",
+  "Global Engagements",
+  "MeriPehchaan",
+  "Partne FAQ",
+  "Support/Feedback",
+  "Contact",
+  "Login / Register",
+  "New in DigiLocker",
+  "Failed to load data. Please check the console for details.",
+  "Explore",
+  "Explore Documents by Categories",
+  "Identity Documents",
+  "Education and Learning",
+  "Health and Wellness",
+  "Transport & Infrastructure",
+  "Government & Public Sector",
+  "Skill & Vocational Training",
+  "Industry & Private Sector",
+  "Sports & Culture",
+  "Explore More Categories",
+  "Explore Documents by State",
+  "View",
+  "All",
+  "Assam",
+  "50+ Issuers",
+  "Bihar",
+  "45+ Issuers",
+  "Delhi",
+  "110+ Issuers",
+  "Gujarat",
+  "Karnataka",
+  "200+ Issuers",
+  "Kerala",
+  "95+ Issuers",
+  "Maharashtra",
+  "300+ Issuers",
+  "Odisha",
+  "65+ Issuers",
+  "Rajasthan",
+  "125+ Issuers",
+  "ABOUT DIGILOCKER",
+  "Document Wallet to Empower",
+  "Citizens",
+  "DigiLocker is a flagship initiative of Ministry of Electronics & IT",
+  "(MeitY) under Digital India programme. DigiLocker aims at 'Digital Empowerment' of citizen by providing",
+  "access to authentic digital documents to citizen's digital",
+  "document wallet. DigiLocker is a secure cloud based platform for storage, sharing and verification of",
+  "documents & certificates.",
+  "More about DigiLocker",
+  "View Statistics",
+  "70+ Crore",
+  "Registered Users",
+  "900+ Crore",
+  "Issued Documents",
+  "Getting started is quick and easy",
+  "Register yourself",
+  "Verify yourself",
+  "Fetch your documents",
+  "Share your documents",
+  "Become a",
+  "DigiLocker Partner Organization",
+  "Get registered as a DigiLocker Issuer or Requester!",
+  "GET REGISTERED",
+  "Download DigiLocker App",
+  "DigiLocker aims at 'Digital Empowerment' by providing access to authentic digital documents to the citizen's digital document wallet.",
+  "FOLLOW US",
+  "About Us",
+  "Terms & Condition of Use",
+  "Credits",
+  "Partners",
+  "Partner FAQ",
+  "Powered by",
+  "National e-Governance Division (NeGD)",
+  "Digital India Corporation (DIC)",
+  "Ministry of Electronics & IT (MeitY)",
+  "Government of India",
+  "DOWNLOAD APP",
+  "Nov 23, 2026",
+  "Copyright",
+  "© 2026,",
+  "Website maintained by National e-Governance Division (NeGD)",
+  "Contact Us",
+  "Cancel",
+  "www.digilocker.gov.in"
+ ],
+ "links": [
+  {
+   "url": "https://www.india.gov.in/",
+   "text": "Government of India"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/partners/introductions",
+   "text": "Become a Partner"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/about-digilocker",
+   "text": "About Us"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/statistics",
+   "text": "Statistics"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/faq",
+   "text": "FAQ"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/webinars",
+   "text": "Informational Videos"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/resources",
+   "text": "Resources"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/circulars",
+   "text": "Circulars"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/ecosystem",
+   "text": "Explore DigiLocker"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/tos",
+   "text": "Terms & Condition of Use"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/digilocker-policy",
+   "text": "DigiLocker Policy"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/global-engagements",
+   "text": "Global Engagements"
+  },
+  {
+   "url": "https://digilocker.meripehchaan.gov.in/",
+   "text": "MeriPehchaan"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/partners/partner-faq",
+   "text": "Partne FAQ"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/contact-us",
+   "text": "Contact"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/signup",
+   "text": "Login / Register"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/login",
+   "text": ""
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=19",
+   "text": "Identity Documents"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=2",
+   "text": "Education and Learning"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=7",
+   "text": "Health and Wellness"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=11",
+   "text": "Transport & Infrastructure"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=30",
+   "text": "Government & Public Sector"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=32",
+   "text": "Skill & Vocational Training"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=993",
+   "text": "Industry & Private Sector"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?id=18",
+   "text": "Sports & Culture"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard",
+   "text": "Explore More Categories"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/states",
+   "text": "View All"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Assam",
+   "text": "Assam 50+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Bihar",
+   "text": "Bihar 45+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Delhi",
+   "text": "Delhi 110+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Gujarat",
+   "text": "Gujarat 110+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Karnataka",
+   "text": "Karnataka 200+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Kerala",
+   "text": "Kerala 95+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Maharashtra",
+   "text": "Maharashtra 300+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Odisha",
+   "text": "Odisha 65+ Issuers"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/dashboard/issuers?state=Rajasthan",
+   "text": "Rajasthan 125+ Issuers"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.digilocker.android",
+   "text": ""
+  },
+  {
+   "url": "https://apps.apple.com/in/app/digilocker/id1320618078",
+   "text": ""
+  },
+  {
+   "url": "https://support.digilocker.gov.in/",
+   "text": "Support/Feedback"
+  },
+  {
+   "url": "https://www.digilocker.gov.in/web/about/credits",
+   "text": "Credits"
+  },
+  {
+   "url": "https://negd.gov.in/",
+   "text": "National e-Governance Division (NeGD)"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.digilocker.android&pli=1",
+   "text": ""
+  },
+  {
+   "url": "https://apps.gov.in/app-info/2451",
+   "text": ""
+  }
+ ],
+ "renderer": "static",
+ "fetched_at": "2026-12-08T17:50:24Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "DigiLocker | Access, Share & Verify Digital Documents": 0,
+   "Government of": 0,
+   "India": 0,
+   "Skip to main": 0,
+   "content": 0,
+   "English": 0,
+   "हिंदी": 0,
+   "(Hindi)": 0,
+   "অসমীয়া": 0,
+   "(Assamese)": 0,
+   "বাংলা": 0,
+   "(Bengali)": 0,
+   "ગુજરાતી": 0,
+   "(Gujarati)": 0,
+   "ಕನ್ನಡ": 0,
+   "(Kannada)": 0,
+   "മലയാളം": 0,
+   "(Malayalam)": 0,
+   "मराठी": 0,
+   "(Marathi)": 0,
+   "ଓଡ଼ିଆ": 0,
+   "(Odia)": 0,
+   "ਪੰਜਾਬੀ": 0,
+   "(Punjabi)": 0,
+   "தமிழ்": 0,
+   "(Tamil)": 0,
+   "తెలుగు": 0,
+   "(Telugu)": 0,
+   "Home": 0,
+   "Become a Partner": 0,
+   "About": 0,
+   "Statistics": 0,
+   "FAQ": 0,
+   "Informational Videos": 0,
+   "Resources": 0,
+   "Circulars": 0,
+   "Explore DigiLocker": 0,
+   "Terms &": 0,
+   "Condition of Use": 0,
+   "DigiLocker Policy": 0,
+   "Global Engagements": 0,
+   "MeriPehchaan": 0,
+   "Partne FAQ": 0,
+   "Support/Feedback": 0,
+   "Contact": 0,
+   "Login / Register": 0,
+   "New in DigiLocker": 0,
+   "Failed to load data. Please check the console for details.": 0,
+   "Explore": 0,
+   "Explore Documents by Categories": 0,
+   "Identity Documents": 0,
+   "Education and Learning": 0,
+   "Health and Wellness": 0,
+   "Transport & Infrastructure": 0,
+   "Government & Public Sector": 0,
+   "Skill & Vocational Training": 0,
+   "Industry & Private Sector": 0,
+   "Sports & Culture": 0,
+   "Explore More Categories": 0,
+   "Explore Documents by State": 0,
+   "View": 0,
+   "All": 0,
+   "Assam": 0,
+   "50+ Issuers": 0,
+   "Bihar": 0,
+   "45+ Issuers": 0,
+   "Delhi": 0,
+   "110+ Issuers": 0,
+   "Gujarat": 0,
+   "Karnataka": 0,
+   "200+ Issuers": 0,
+   "Kerala": 0,
+   "95+ Issuers": 0,
+   "Maharashtra": 0,
+   "300+ Issuers": 0,
+   "Odisha": 0,
+   "65+ Issuers": 0,
+   "Rajasthan": 0,
+   "125+ Issuers": 0,
+   "ABOUT DIGILOCKER": 0,
+   "Document Wallet to Empower": 0,
+   "Citizens": 0,
+   "DigiLocker is a flagship initiative of Ministry of Electronics & IT": 0,
+   "(MeitY) under Digital India programme. DigiLocker aims at 'Digital Empowerment' of citizen by providing": 0,
+   "access to authentic digital documents to citizen's digital": 0,
+   "document wallet. DigiLocker is a secure cloud based platform for storage, sharing and verification of": 0,
+   "documents & certificates.": 0,
+   "More about DigiLocker": 0,
+   "View Statistics": 0,
+   "70+ Crore": 0,
+   "Registered Users": 0,
+   "900+ Crore": 0,
+   "Issued Documents": 0,
+   "Getting started is quick and easy": 0,
+   "Register yourself": 0,
+   "Verify yourself": 0,
+   "Fetch your documents": 0,
+   "Share your documents": 0,
+   "Become a": 0,
+   "DigiLocker Partner Organization": 0,
+   "Get registered as a DigiLocker Issuer or Requester!": 0,
+   "GET REGISTERED": 0,
+   "Download DigiLocker App": 0,
+   "DigiLocker aims at 'Digital Empowerment' by providing access to authentic digital documents to the citizen's digital document wallet.": 0,
+   "FOLLOW US": 0,
+   "About Us": 0,
+   "Terms & Condition of Use": 0,
+   "Credits": 0,
+   "Partners": 0,
+   "Partner FAQ": 0,
+   "Powered by": 0,
+   "National e-Governance Division (NeGD)": 0,
+   "Digital India Corporation (DIC)": 0,
+   "Ministry of Electronics & IT (MeitY)": 0,
+   "Government of India": 0,
+   "DOWNLOAD APP": 0,
+   "Nov 23, 2026": 0,
+   "Copyright": 0,
+   "© 2026,": 0,
+   "Website maintained by National e-Governance Division (NeGD)": 0,
+   "Contact Us": 0,
+   "Cancel": 0,
+   "www.digilocker.gov.in": 0
+  },
+  "links": {
+   "https://www.india.gov.in/": 0,
+   "https://www.digilocker.gov.in/web/partners/introductions": 0,
+   "https://www.digilocker.gov.in/web/about/about-digilocker": 0,
+   "https://www.digilocker.gov.in/web/statistics": 0,
+   "https://www.digilocker.gov.in/web/about/faq": 0,
+   "https://www.digilocker.gov.in/web/webinars": 0,
+   "https://www.digilocker.gov.in/web/about/resources": 0,
+   "https://www.digilocker.gov.in/web/about/circulars": 0,
+   "https://www.digilocker.gov.in/web/ecosystem": 0,
+   "https://www.digilocker.gov.in/web/about/tos": 0,
+   "https://www.digilocker.gov.in/web/about/digilocker-policy": 0,
+   "https://www.digilocker.gov.in/web/global-engagements": 0,
+   "https://digilocker.meripehchaan.gov.in/": 0,
+   "https://www.digilocker.gov.in/web/partners/partner-faq": 0,
+   "https://www.digilocker.gov.in/web/about/contact-us": 0,
+   "https://www.digilocker.gov.in/": 0,
+   "https://www.digilocker.gov.in/web/signup": 0,
+   "https://www.digilocker.gov.in/web/login": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=19": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=2": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=7": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=11": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=30": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=32": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=993": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?id=18": 0,
+   "https://www.digilocker.gov.in/web/dashboard": 0,
+   "https://www.digilocker.gov.in/web/dashboard/states": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Assam": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Bihar": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Delhi": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Gujarat": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Karnataka": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Kerala": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Maharashtra": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Odisha": 0,
+   "https://www.digilocker.gov.in/web/dashboard/issuers?state=Rajasthan": 0,
+   "https://play.google.com/store/apps/details?id=com.digilocker.android": 0,
+   "https://apps.apple.com/in/app/digilocker/id1320618078": 0,
+   "https://support.digilocker.gov.in/": 0,
+   "https://www.digilocker.gov.in/web/about/credits": 0,
+   "https://negd.gov.in/": 0,
+   "https://play.google.com/store/apps/details?id=com.digilocker.android&pli=1": 0,
+   "https://apps.gov.in/app-info/2451": 0
+  }
+ }
+}

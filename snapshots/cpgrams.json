@@ -1,0 +1,467 @@
+{
+ "lines": [
+  "CPGRAMS-Home",
+  "भारत सरकार",
+  "Government of India",
+  "कार्मिक, लोक शिकायत और पेंशन मंत्रालय",
+  "Ministry of Personnel, Public Grievances & Pensions",
+  "Home",
+  "Download",
+  "Contact Us",
+  "About Us",
+  "FAQs/Help",
+  "Site Map",
+  "CPGRAMS",
+  "Centralized Public Grievance Redress And Monitoring System",
+  "EXPERIENCE CPGRAMS APP ON MOBILE",
+  "View Status",
+  "Grievance Status",
+  "Appeal Status",
+  "Nodal PG Officers",
+  "Central Government",
+  "State Government",
+  "Redress Process",
+  "Redress Process Flow",
+  "Grievance",
+  "Lodge Public Grievance",
+  "Lodge Pension Grievance",
+  "Nodal Authority for Appeal",
+  "(current)",
+  "Mobile App",
+  "Language :",
+  "English",
+  "हिंदी (Hindi)",
+  "ગુજરાતી (Gujarati)",
+  "मराठी (Marathi)",
+  "বাংলা (Bangala)",
+  "తెలుగు (Telugu)",
+  "অসমীয়া (Assamese)",
+  "ଓଡିଆ (Odia)",
+  "தமிழ் (Tamil)",
+  "മലയാളം (Malayalam)",
+  "(Urdu) اردو",
+  "Sindhi",
+  "बोडो (Bodo)",
+  "कोंकणी (Konkani)",
+  "नेपाली (Nepali)",
+  "Manipuri",
+  "ਪੰਜਾਬੀ (Punjabi)",
+  "ಕನ್ನಡ (Kannada)",
+  "डोगरी (Dogri)",
+  "मैथिली (Maithili)",
+  "کشمیر (Kashmiri)",
+  "संस्कृत (Sanskrit)",
+  "ᱥᱟᱱᱛᱟᱲᱤ (Santhali)",
+  "Sign In",
+  "Previous",
+  "Next",
+  "Any Grievance sent by email will not be attended to / entertained. Please lodge your grievance on this portal.",
+  "ABOUT CPGRAMS",
+  "Centralised Public Grievance Redress and Monitoring System (CPGRAMS) is an online platform available to the citizens 24x7 to lodge their grievances to the public authorities on any subject related to service delivery. It is a single portal connected to all the Ministries/Departments of Government of India and States. Every Ministry and States have role-based access to this system. CPGRAMS is also accessible to the citizens through standalone mobile application downloadable through Google Play store and mobile application integrated with UMANG.",
+  "The status of the grievance filed in CPGRAMS can be tracked with the unique registration ID provided at the time of registration of the complainant. CPGRAMS also provides appeal facility to the citizens if they are not satisfied with the resolution by the Grievance Officer. After closure of grievance if the complainant is not satisfied with the resolution, he/she can provide feedback. If the rating is ‘Poor’ the option to file an appeal is enabled. The status of the Appeal can also be tracked by the petitioner with the grievance registration number.",
+  "Issues which are not taken up for redress :",
+  "RTI Matters",
+  "Court related / Subjudice matters",
+  "Religious matters",
+  "Grievances of Government employees concerning their service matters including disciplinary proceedings etc. unless the aggrieved employee has already exhausted the prescribed channels keeping in view the",
+  "DoPT OM No. 11013/08/2013-Estt.(A-III) dated 31.08.2015",
+  "Note :",
+  "If you have not got a satifactory redress of your grievance within a reasonable period of time,relating to",
+  "Ministries/Departments and Organisations",
+  "under the purview of Directorate of Public Grievances(DPG), Cabinet Secretariat, GOI, you may seek help of DPG in resolution. Please",
+  "click here",
+  "for details.",
+  "Government is not charging fee from the public for filing grievances. All money being paid by the public for filing grievance is going only to M/s CSC only",
+  "WHAT'S NEW",
+  "July 2022",
+  "Strengthening of Machinery for Redressal of Public Grievance (CPGRAMS) (PDF - 1.05 MB)",
+  "August 2024",
+  "Comprehensive Guidelines for Handling the Public Grievances (PDF - 0.25 MB)",
+  "Register / Login",
+  "This site is designed, developed & hosted by National Informatics Centre, Ministry of Electronics & IT (MeitY), Government of India and Content owned by Department of Administrative Reforms & Public Grievances.",
+  "Portal is Compatible with all major Browsers like Google Chrome, Mozilla Firefox, Microsoft Edge, Safari etc.",
+  "Best Viewed in 1440 x 900 resolution",
+  "Disclaimer",
+  "Website Policies",
+  "Web Information Manager",
+  "Version 7.0.01092019.0.0, Copyright © 2026",
+  "(since 19-01-2024)"
+ ],
+ "links": [
+  {
+   "url": "https://pgportal.gov.in/",
+   "text": "Home"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/ContactUs",
+   "text": "Contact Us"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/AboutUs",
+   "text": "About Us"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/Faq",
+   "text": "FAQs/Help"
+  },
+  {
+   "url": "https://pgportal.gov.in/Sitemap",
+   "text": "Site Map"
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=nic.org.mygrievance&pcampaignid=web_share",
+   "text": ""
+  },
+  {
+   "url": "https://apps.apple.com/in/app/cpgrams/id6746528698",
+   "text": ""
+  },
+  {
+   "url": "https://pgportal.gov.in/Status",
+   "text": "Grievance Status"
+  },
+  {
+   "url": "https://pgportal.gov.in/Appeal/Status",
+   "text": "Appeal Status"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/NodalPgOfficers",
+   "text": "Central Government"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/NodalPgOfficersState",
+   "text": "State Government"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/ProcessFlow",
+   "text": "Redress Process Flow"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/LodgeGrievance",
+   "text": "Lodge Public Grievance"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/NodalAuthorityForAppeal",
+   "text": "Nodal Authority for Appeal (current)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/en",
+   "text": "English"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/hi",
+   "text": "हिंदी (Hindi)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/gu",
+   "text": "ગુજરાતી (Gujarati)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/mr",
+   "text": "मराठी (Marathi)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/bn",
+   "text": "বাংলা (Bangala)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/te",
+   "text": "తెలుగు (Telugu)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/as",
+   "text": "অসমীয়া (Assamese)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/or",
+   "text": "ଓଡିଆ (Odia)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ta",
+   "text": "தமிழ் (Tamil)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ml",
+   "text": "മലയാളം (Malayalam)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ur",
+   "text": "(Urdu) اردو"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/sd",
+   "text": "Sindhi"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/br",
+   "text": "बोडो (Bodo)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ko",
+   "text": "कोंकणी (Konkani)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ne",
+   "text": "नेपाली (Nepali)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/mn",
+   "text": "Manipuri"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/pa",
+   "text": "ਪੰਜਾਬੀ (Punjabi)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/kn",
+   "text": "ಕನ್ನಡ (Kannada)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/da",
+   "text": "डोगरी (Dogri)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/mt",
+   "text": "मैथिली (Maithili)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/ks",
+   "text": "کشمیر (Kashmiri)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/sa",
+   "text": "संस्कृत (Sanskrit)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Culture/Index/st",
+   "text": "ᱥᱟᱱᱛᱟᱲᱤ (Santhali)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Signin",
+   "text": "Sign In"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/Preview/RE9QVF9PTV9PblNlcnZpY2VNYXR0ZXJzKEVuZ2xpc2gpMzEtMDgtMjAxMy1Fc3R0LUEtSUlJLUVuZy5wZGY%3d",
+   "text": "DoPT OM No. 11013/08/2013-Estt.(A-III) dated 31.08.2015"
+  },
+  {
+   "url": "https://dpg.gov.in/AuthPages/OgCovered.aspx",
+   "text": "Ministries/Departments and Organisations"
+  },
+  {
+   "url": "https://dpg.gov.in/Default.aspx",
+   "text": "click here"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/Preview/U3RyZW5ndGhlbmluZ29mTWFjaGluZXJ5Zm9yUmVkcmVzc2Fsb2ZQdWJsaWNHcmlldmFuY2VDUEdSQU1TLnBkZg%3d%3d",
+   "text": "27 July 2022 Strengthening of Machinery for Redressal of Public Grievance (CPGRAMS) (PDF - 1.05 MB)"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/Preview/Q29tcHJlaGVuc2l2ZUd1aWRlbGluZXNGb3JIYW5kbGluZ1RoZVB1YmxpY0dyaWV2YW5jZXMucGRm",
+   "text": "23 August 2024 Comprehensive Guidelines for Handling the Public Grievances (PDF - 0.25 MB)"
+  },
+  {
+   "url": "https://www.facebook.com/DARPGIndia/",
+   "text": ""
+  },
+  {
+   "url": "https://twitter.com/DARPG_GoI",
+   "text": ""
+  },
+  {
+   "url": "https://youtube.com/%40darpg5380?si=Z2Va_V5kGY1dX_yb",
+   "text": ""
+  },
+  {
+   "url": "https://gandhi.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://digitalindiaawards.gov.in",
+   "text": ""
+  },
+  {
+   "url": "http://goidirectory.nic.in",
+   "text": ""
+  },
+  {
+   "url": "http://www.makeinindia.com",
+   "text": ""
+  },
+  {
+   "url": "https://www.digitalindia.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.india.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.nic.in/",
+   "text": ""
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/Disclaimer",
+   "text": "Disclaimer"
+  },
+  {
+   "url": "https://pgportal.gov.in/Home/WebsitePolicies",
+   "text": "Website Policies"
+  },
+  {
+   "url": "https://darpg.gov.in/en/web-information-manager",
+   "text": "Web Information Manager"
+  }
+ ],
+ "renderer": "static",
+ "fetched_at": "2026-12-08T17:50:24Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "CPGRAMS-Home": 0,
+   "भारत सरकार": 0,
+   "Government of India": 0,
+   "कार्मिक, लोक शिकायत और पेंशन मंत्रालय": 0,
+   "Ministry of Personnel, Public Grievances & Pensions": 0,
+   "Home": 0,
+   "Download": 0,
+   "Contact Us": 0,
+   "About Us": 0,
+   "FAQs/Help": 0,
+   "Site Map": 0,
+   "CPGRAMS": 0,
+   "Centralized Public Grievance Redress And Monitoring System": 0,
+   "EXPERIENCE CPGRAMS APP ON MOBILE": 0,
+   "View Status": 0,
+   "Grievance Status": 0,
+   "Appeal Status": 0,
+   "Nodal PG Officers": 0,
+   "Central Government": 0,
+   "State Government": 0,
+   "Redress Process": 0,
+   "Redress Process Flow": 0,
+   "Grievance": 0,
+   "Lodge Public Grievance": 0,
+   "Lodge Pension Grievance": 0,
+   "Nodal Authority for Appeal": 0,
+   "(current)": 0,
+   "Mobile App": 0,
+   "Language :": 0,
+   "English": 0,
+   "हिंदी (Hindi)": 0,
+   "ગુજરાતી (Gujarati)": 0,
+   "मराठी (Marathi)": 0,
+   "বাংলা (Bangala)": 0,
+   "తెలుగు (Telugu)": 0,
+   "অসমীয়া (Assamese)": 0,
+   "ଓଡିଆ (Odia)": 0,
+   "தமிழ் (Tamil)": 0,
+   "മലയാളം (Malayalam)": 0,
+   "(Urdu) اردو": 0,
+   "Sindhi": 0,
+   "बोडो (Bodo)": 0,
+   "कोंकणी (Konkani)": 0,
+   "नेपाली (Nepali)": 0,
+   "Manipuri": 0,
+   "ਪੰਜਾਬੀ (Punjabi)": 0,
+   "ಕನ್ನಡ (Kannada)": 0,
+   "डोगरी (Dogri)": 0,
+   "मैथिली (Maithili)": 0,
+   "کشمیر (Kashmiri)": 0,
+   "संस्कृत (Sanskrit)": 0,
+   "ᱥᱟᱱᱛᱟᱲᱤ (Santhali)": 0,
+   "Sign In": 0,
+   "Previous": 0,
+   "Next": 0,
+   "Any Grievance sent by email will not be attended to / entertained. Please lodge your grievance on this portal.": 0,
+   "ABOUT CPGRAMS": 0,
+   "Centralised Public Grievance Redress and Monitoring System (CPGRAMS) is an online platform available to the citizens 24x7 to lodge their grievances to the public authorities on any subject related to service delivery. It is a single portal connected to all the Ministries/Departments of Government of India and States. Every Ministry and States have role-based access to this system. CPGRAMS is also accessible to the citizens through standalone mobile application downloadable through Google Play store and mobile application integrated with UMANG.": 0,
+   "The status of the grievance filed in CPGRAMS can be tracked with the unique registration ID provided at the time of registration of the complainant. CPGRAMS also provides appeal facility to the citizens if they are not satisfied with the resolution by the Grievance Officer. After closure of grievance if the complainant is not satisfied with the resolution, he/she can provide feedback. If the rating is ‘Poor’ the option to file an appeal is enabled. The status of the Appeal can also be tracked by the petitioner with the grievance registration number.": 0,
+   "Issues which are not taken up for redress :": 0,
+   "RTI Matters": 0,
+   "Court related / Subjudice matters": 0,
+   "Religious matters": 0,
+   "Grievances of Government employees concerning their service matters including disciplinary proceedings etc. unless the aggrieved employee has already exhausted the prescribed channels keeping in view the": 0,
+   "DoPT OM No. 11013/08/2013-Estt.(A-III) dated 31.08.2015": 0,
+   "Note :": 0,
+   "If you have not got a satifactory redress of your grievance within a reasonable period of time,relating to": 0,
+   "Ministries/Departments and Organisations": 0,
+   "under the purview of Directorate of Public Grievances(DPG), Cabinet Secretariat, GOI, you may seek help of DPG in resolution. Please": 0,
+   "click here": 0,
+   "for details.": 0,
+   "Government is not charging fee from the public for filing grievances. All money being paid by the public for filing grievance is going only to M/s CSC only": 0,
+   "WHAT'S NEW": 0,
+   "July 2022": 0,
+   "Strengthening of Machinery for Redressal of Public Grievance (CPGRAMS) (PDF - 1.05 MB)": 0,
+   "August 2024": 0,
+   "Comprehensive Guidelines for Handling the Public Grievances (PDF - 0.25 MB)": 0,
+   "Register / Login": 0,
+   "This site is designed, developed & hosted by National Informatics Centre, Ministry of Electronics & IT (MeitY), Government of India and Content owned by Department of Administrative Reforms & Public Grievances.": 0,
+   "Portal is Compatible with all major Browsers like Google Chrome, Mozilla Firefox, Microsoft Edge, Safari etc.": 0,
+   "Best Viewed in 1440 x 900 resolution": 0,
+   "Disclaimer": 0,
+   "Website Policies": 0,
+   "Web Information Manager": 0,
+   "Version 7.0.01092019.0.0, Copyright © 2026": 0,
+   "(since 19-01-2024)": 0
+  },
+  "links": {
+   "https://pgportal.gov.in/": 0,
+   "https://pgportal.gov.in/Home/ContactUs": 0,
+   "https://pgportal.gov.in/Home/AboutUs": 0,
+   "https://pgportal.gov.in/Home/Faq": 0,
+   "https://pgportal.gov.in/Sitemap": 0,
+   "https://play.google.com/store/apps/details?id=nic.org.mygrievance&pcampaignid=web_share": 0,
+   "https://apps.apple.com/in/app/cpgrams/id6746528698": 0,
+   "https://pgportal.gov.in/Status": 0,
+   "https://pgportal.gov.in/Appeal/Status": 0,
+   "https://pgportal.gov.in/Home/NodalPgOfficers": 0,
+   "https://pgportal.gov.in/Home/NodalPgOfficersState": 0,
+   "https://pgportal.gov.in/Home/ProcessFlow": 0,
+   "https://pgportal.gov.in/Home/LodgeGrievance": 0,
+   "https://pgportal.gov.in/Home/NodalAuthorityForAppeal": 0,
+   "https://pgportal.gov.in/Culture/Index/en": 0,
+   "https://pgportal.gov.in/Culture/Index/hi": 0,
+   "https://pgportal.gov.in/Culture/Index/gu": 0,
+   "https://pgportal.gov.in/Culture/Index/mr": 0,
+   "https://pgportal.gov.in/Culture/Index/bn": 0,
+   "https://pgportal.gov.in/Culture/Index/te": 0,
+   "https://pgportal.gov.in/Culture/Index/as": 0,
+   "https://pgportal.gov.in/Culture/Index/or": 0,
+   "https://pgportal.gov.in/Culture/Index/ta": 0,
+   "https://pgportal.gov.in/Culture/Index/ml": 0,
+   "https://pgportal.gov.in/Culture/Index/ur": 0,
+   "https://pgportal.gov.in/Culture/Index/sd": 0,
+   "https://pgportal.gov.in/Culture/Index/br": 0,
+   "https://pgportal.gov.in/Culture/Index/ko": 0,
+   "https://pgportal.gov.in/Culture/Index/ne": 0,
+   "https://pgportal.gov.in/Culture/Index/mn": 0,
+   "https://pgportal.gov.in/Culture/Index/pa": 0,
+   "https://pgportal.gov.in/Culture/Index/kn": 0,
+   "https://pgportal.gov.in/Culture/Index/da": 0,
+   "https://pgportal.gov.in/Culture/Index/mt": 0,
+   "https://pgportal.gov.in/Culture/Index/ks": 0,
+   "https://pgportal.gov.in/Culture/Index/sa": 0,
+   "https://pgportal.gov.in/Culture/Index/st": 0,
+   "https://pgportal.gov.in/Signin": 0,
+   "https://pgportal.gov.in/Home/Preview/RE9QVF9PTV9PblNlcnZpY2VNYXR0ZXJzKEVuZ2xpc2gpMzEtMDgtMjAxMy1Fc3R0LUEtSUlJLUVuZy5wZGY%3d": 0,
+   "https://dpg.gov.in/AuthPages/OgCovered.aspx": 0,
+   "https://dpg.gov.in/Default.aspx": 0,
+   "https://pgportal.gov.in/Home/Preview/U3RyZW5ndGhlbmluZ29mTWFjaGluZXJ5Zm9yUmVkcmVzc2Fsb2ZQdWJsaWNHcmlldmFuY2VDUEdSQU1TLnBkZg%3d%3d": 0,
+   "https://pgportal.gov.in/Home/Preview/Q29tcHJlaGVuc2l2ZUd1aWRlbGluZXNGb3JIYW5kbGluZ1RoZVB1YmxpY0dyaWV2YW5jZXMucGRm": 0,
+   "https://www.facebook.com/DARPGIndia/": 0,
+   "https://twitter.com/DARPG_GoI": 0,
+   "https://youtube.com/%40darpg5380?si=Z2Va_V5kGY1dX_yb": 0,
+   "https://gandhi.gov.in/": 0,
+   "https://digitalindiaawards.gov.in": 0,
+   "http://goidirectory.nic.in": 0,
+   "http://www.makeinindia.com": 0,
+   "https://www.digitalindia.gov.in/": 0,
+   "https://www.india.gov.in/": 0,
+   "https://www.nic.in/": 0,
+   "https://pgportal.gov.in/Home/Disclaimer": 0,
+   "https://pgportal.gov.in/Home/WebsitePolicies": 0,
+   "https://darpg.gov.in/en/web-information-manager": 0
+  }
+ }
+}
