@@ -2,7 +2,7 @@
  "ministry-of-electronics-it-meity": {
   "name": "Ministry of Electronics & IT (MeitY)",
   "url": "https://meity.gov.in/",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-07-07T19:13:41Z",
   "last_change": "2026-12-08T17:22:53Z",
@@ -11,16 +11,16 @@
  "ministry-of-information-broadcasting-mib": {
   "name": "Ministry of Information & Broadcasting (MIB)",
   "url": "https://www.mib.gov.in/",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-07-07T19:13:41Z",
   "tier": "core",
-  "last_change": "2026-12-08T18:16:41Z"
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "telecom-regulatory-authority-of-india-trai": {
   "name": "Telecom Regulatory Authority of India (TRAI)",
   "url": "https://www.trai.gov.in/",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-07-07T19:13:41Z",
   "last_change": "2026-12-08T17:25:57Z",
@@ -29,7 +29,7 @@
  "department-of-telecommunications-dot": {
   "name": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-07-07T19:13:41Z",
   "last_change": "2026-12-08T17:32:47Z",
@@ -39,7 +39,7 @@
   "name": "IndiaAI (MeitY)",
   "url": "https://indiaai.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "baseline_at": "2026-12-08T17:28:45Z",
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://indiaai.gov.in/"
@@ -48,7 +48,7 @@
   "name": "Department of Personnel & Training",
   "url": "https://dopt.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:29:14Z"
  },
@@ -56,7 +56,7 @@
   "name": "CERT-In",
   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:36:33Z"
  },
@@ -64,15 +64,15 @@
   "name": "NCIIPC",
   "url": "https://www.nciipc.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.nciipc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nciipc.gov.in', port=443) at 0x797204c57050>, 'Connection to www.nciipc.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.nciipc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nciipc.gov.in', port=443) at 0x79532c54a9c0>, 'Connection to www.nciipc.gov.in timed out. (connect timeout=45)'))"
  },
  "wpc-wing-dot-spectrum": {
   "name": "WPC Wing (DoT) — spectrum",
   "url": "https://www.wpc.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='www.wpc.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.wpc.gov.in', port=443): Failed to resolve 'www.wpc.gov.in' ([Errno -2] Name or service not known)\"))"
  },
@@ -80,7 +80,7 @@
   "name": "Sanchar Saathi (DoT)",
   "url": "https://sancharsaathi.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "baseline_at": "2026-12-08T17:32:47Z",
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://sancharsaathi.gov.in/"
@@ -89,7 +89,7 @@
   "name": "C-DOT (telecom R&D)",
   "url": "https://cdot.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:32:47Z"
  },
@@ -97,7 +97,7 @@
   "name": "TDSAT",
   "url": "https://www.tdsat.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:32:47Z"
  },
@@ -105,16 +105,16 @@
   "name": "BSNL",
   "url": "https://www.bsnl.co.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "baseline_at": "2026-12-08T17:32:47Z",
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.bsnl.co.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bsnl.co.in', port=443) at 0x7972048877a0>, 'Connection to www.bsnl.co.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.bsnl.co.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bsnl.co.in', port=443) at 0x79532c279f10>, 'Connection to www.bsnl.co.in timed out. (connect timeout=45)'))"
  },
  "mtnl": {
   "name": "MTNL",
   "url": "https://www.mtnl.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "baseline_at": "2026-12-08T17:32:47Z",
   "error": "fetch failed after retries: HTTPSConnectionPool(host='www.mtnl.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.mtnl.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
@@ -123,15 +123,15 @@
   "name": "USOF (Universal Service Obligation Fund)",
   "url": "https://usof.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='usof.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='usof.gov.in', port=443) at 0x797204decf20>, 'Connection to usof.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='usof.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='usof.gov.in', port=443) at 0x79532c278830>, 'Connection to usof.gov.in timed out. (connect timeout=45)'))"
  },
  "nixi-national-internet-exchange-of-india": {
   "name": "NIXI (National Internet Exchange of India)",
   "url": "https://nixi.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -139,7 +139,7 @@
   "name": ".IN Registry",
   "url": "https://registry.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "page too thin to trust (3 lines, 1 links)"
  },
@@ -147,7 +147,7 @@
   "name": "UIDAI (Aadhaar)",
   "url": "https://uidai.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -155,7 +155,7 @@
   "name": "DigiLocker",
   "url": "https://www.digilocker.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -163,7 +163,7 @@
   "name": "National Health Authority (NHA / ABHA)",
   "url": "https://nha.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://nha.gov.in/"
  },
@@ -171,7 +171,7 @@
   "name": "India Semiconductor Mission",
   "url": "https://ism.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://ism.gov.in/"
  },
@@ -179,7 +179,7 @@
   "name": "IN-SPACe (space / satcom)",
   "url": "https://www.inspace.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -187,7 +187,7 @@
   "name": "ISRO",
   "url": "https://www.isro.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -195,15 +195,15 @@
   "name": "Cyber Crime Portal (I4C)",
   "url": "https://cybercrime.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='cybercrime.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cybercrime.gov.in', port=443) at 0x7971f2d26db0>, 'Connection to cybercrime.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='cybercrime.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cybercrime.gov.in', port=443) at 0x79531fc860c0>, 'Connection to cybercrime.gov.in timed out. (connect timeout=45)'))"
  },
  "i4c-indian-cyber-crime-coordination-centre": {
   "name": "I4C — Indian Cyber Crime Coordination Centre",
   "url": "https://i4c.mha.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='i4c.mha.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='i4c.mha.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
@@ -211,7 +211,7 @@
   "name": "NCRB",
   "url": "https://ncrb.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -219,24 +219,25 @@
   "name": "Press Information Bureau (PIB)",
   "url": "https://www.pib.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "e-gazette": {
   "name": "e-Gazette",
   "url": "https://egazette.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z",
-  "last_change": "2026-12-08T18:16:41Z"
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "legislative-department": {
   "name": "Legislative Department",
   "url": "https://legislative.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -244,7 +245,7 @@
   "name": "Ministry of Law & Justice",
   "url": "https://www.lawmin.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -252,7 +253,7 @@
   "name": "Ministry of Home Affairs",
   "url": "https://www.mha.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -260,7 +261,7 @@
   "name": "Ministry of External Affairs",
   "url": "https://www.mea.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://www.mea.gov.in/"
  },
@@ -268,7 +269,7 @@
   "name": "DPIIT",
   "url": "https://dpiit.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -276,15 +277,16 @@
   "name": "Ministry of Commerce & Industry",
   "url": "https://www.commerce.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "dgft": {
   "name": "DGFT",
   "url": "https://dgft.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://www.dgft.gov.in:443/"
  },
@@ -292,15 +294,15 @@
   "name": "Department of Consumer Affairs",
   "url": "https://consumeraffairs.nic.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x7971f27f5130>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=45"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x79531f7403e0>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=45"
  },
  "national-consumer-disputes-redressal-commission": {
   "name": "National Consumer Disputes Redressal Commission",
   "url": "https://ncdrc.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -308,7 +310,7 @@
   "name": "Ministry of Women & Child Development",
   "url": "https://wcd.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -316,7 +318,7 @@
   "name": "NCPCR",
   "url": "https://ncpcr.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -324,7 +326,7 @@
   "name": "National Commission for Women",
   "url": "https://ncw.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://ncw.gov.in/"
  },
@@ -332,7 +334,7 @@
   "name": "Competition Commission of India (CCI)",
   "url": "https://www.cci.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -340,15 +342,16 @@
   "name": "Reserve Bank of India (RBI)",
   "url": "https://www.rbi.org.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "sebi": {
   "name": "SEBI",
   "url": "https://www.sebi.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -356,7 +359,7 @@
   "name": "IRDAI",
   "url": "https://irdai.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -364,15 +367,16 @@
   "name": "PFRDA",
   "url": "https://www.pfrda.org.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "ifsca-gift-city": {
   "name": "IFSCA (GIFT City)",
   "url": "https://ifsca.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -380,15 +384,16 @@
   "name": "NPCI",
   "url": "https://www.npci.org.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T18:16:41Z"
+  "baseline_at": "2026-12-08T18:16:41Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "fiu-ind-crypto-aml": {
   "name": "FIU-IND (crypto / AML)",
   "url": "https://fiuindia.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -396,7 +401,7 @@
   "name": "CBFC (film certification)",
   "url": "https://cbfcindia.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -404,7 +409,7 @@
   "name": "NPPA (film / OTT certification)",
   "url": "https://nppa.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -412,7 +417,7 @@
   "name": "NFDC",
   "url": "https://nfdcindia.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='nfdcindia.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nfdcindia.gov.in', port=443): Failed to resolve 'nfdcindia.gov.in' ([Errno -2] Name or service not known)\"))"
  },
@@ -420,15 +425,16 @@
   "name": "Prasar Bharati",
   "url": "https://prasarbharati.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "registrar-of-newspapers-for-india-rni": {
   "name": "Registrar of Newspapers for India (RNI)",
   "url": "https://rni.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -436,39 +442,42 @@
   "name": "Press Council of India",
   "url": "https://presscouncil.nic.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='presscouncil.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='presscouncil.nic.in', port=443) at 0x797204dfb6e0>, 'Connection to presscouncil.nic.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='presscouncil.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='presscouncil.nic.in', port=443) at 0x79531f786930>, 'Connection to presscouncil.nic.in timed out. (connect timeout=45)'))"
  },
  "negd-national-e-governance-division": {
   "name": "NeGD (National e-Governance Division)",
   "url": "https://negd.gov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "umang": {
   "name": "UMANG",
   "url": "https://web.umang.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "mygov-consultations": {
   "name": "MyGov (consultations)",
   "url": "https://www.mygov.in/",
   "tier": "core",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "india-gov-in-national-portal": {
   "name": "India.gov.in — National Portal",
   "url": "https://www.india.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -476,15 +485,15 @@
   "name": "data.gov.in",
   "url": "https://data.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='data.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.gov.in', port=443) at 0x7972044fe030>, 'Connection to data.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='data.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.gov.in', port=443) at 0x79531ff785f0>, 'Connection to data.gov.in timed out. (connect timeout=45)'))"
  },
  "startup-india": {
   "name": "Startup India",
   "url": "https://www.startupindia.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -492,7 +501,7 @@
   "name": "Ministry of Defence",
   "url": "https://mod.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -500,7 +509,7 @@
   "name": "DRDO",
   "url": "https://drdo.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='drdo.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='drdo.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
@@ -508,7 +517,7 @@
   "name": "Department of Atomic Energy",
   "url": "https://dae.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -516,7 +525,7 @@
   "name": "Ministry of Finance",
   "url": "https://finmin.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='finmin.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='finmin.nic.in', port=443): Failed to resolve 'finmin.nic.in' ([Errno -2] Name or service not known)\"))"
  },
@@ -524,15 +533,16 @@
   "name": "Income Tax Department",
   "url": "https://www.incometaxindia.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T18:16:41Z"
+  "baseline_at": "2026-12-08T18:16:41Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "cbic-customs-gst": {
   "name": "CBIC (customs / GST)",
   "url": "https://www.cbic.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -540,7 +550,7 @@
   "name": "Ministry of Corporate Affairs",
   "url": "https://www.mca.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T18:16:41Z"
  },
@@ -548,7 +558,7 @@
   "name": "National Company Law Tribunal",
   "url": "https://nclt.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -556,7 +566,7 @@
   "name": "IBBI",
   "url": "https://ibbi.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -564,7 +574,7 @@
   "name": "Ministry of Education",
   "url": "https://www.education.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -572,7 +582,7 @@
   "name": "UGC",
   "url": "https://www.ugc.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -580,7 +590,7 @@
   "name": "AICTE",
   "url": "https://www.aicte-india.org/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='www.aicte-india.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.aicte-india.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
@@ -588,7 +598,7 @@
   "name": "CBSE",
   "url": "https://cbse.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -596,7 +606,7 @@
   "name": "NTA",
   "url": "https://nta.ac.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -604,7 +614,7 @@
   "name": "NCERT",
   "url": "https://www.ncert.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -612,7 +622,7 @@
   "name": "Ministry of Health & Family Welfare",
   "url": "https://mohfw.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -620,7 +630,7 @@
   "name": "CDSCO",
   "url": "https://cdsco.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='cdsco.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
@@ -628,7 +638,7 @@
   "name": "FSSAI",
   "url": "https://www.fssai.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -636,7 +646,7 @@
   "name": "Ministry of Labour & Employment",
   "url": "https://labour.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -644,7 +654,7 @@
   "name": "MSME",
   "url": "https://msme.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -652,7 +662,7 @@
   "name": "Ministry of Textiles",
   "url": "https://texmin.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -660,7 +670,7 @@
   "name": "Ministry of Tourism",
   "url": "https://tourism.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -668,15 +678,15 @@
   "name": "Ministry of Culture",
   "url": "https://indiaculture.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='indiaculture.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='indiaculture.gov.in', port=443) at 0x7972041cfdd0>, 'Connection to indiaculture.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='indiaculture.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='indiaculture.gov.in', port=443) at 0x79531fba0800>, 'Connection to indiaculture.gov.in timed out. (connect timeout=45)'))"
  },
  "ministry-of-social-justice-empowerment": {
   "name": "Ministry of Social Justice & Empowerment",
   "url": "https://socialjustice.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "page too thin to trust (12 lines, 1 links)"
  },
@@ -684,7 +694,7 @@
   "name": "Ministry of Tribal Affairs",
   "url": "https://tribal.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -692,15 +702,15 @@
   "name": "Ministry of Minority Affairs",
   "url": "https://www.minorityaffairs.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.minorityaffairs.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.minorityaffairs.gov.in', port=443) at 0x797204d725a0>, 'Connection to www.minorityaffairs.gov.in timed out. (connec"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='www.minorityaffairs.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.minorityaffairs.gov.in', port=443) at 0x79531f322390>, 'Connection to www.minorityaffairs.gov.in timed out. (connec"
  },
  "ministry-of-rural-development": {
   "name": "Ministry of Rural Development",
   "url": "https://rural.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -708,7 +718,7 @@
   "name": "Ministry of Panchayati Raj",
   "url": "https://panchayat.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -716,7 +726,7 @@
   "name": "Ministry of Jal Shakti",
   "url": "https://jalshakti-ddws.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -724,7 +734,7 @@
   "name": "Ministry of Housing & Urban Affairs",
   "url": "https://mohua.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -732,7 +742,7 @@
   "name": "Ministry of Road Transport & Highways",
   "url": "https://morth.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -740,7 +750,7 @@
   "name": "Ministry of Civil Aviation",
   "url": "https://www.civilaviation.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -748,7 +758,7 @@
   "name": "DGCA",
   "url": "https://www.dgca.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -756,7 +766,7 @@
   "name": "Ministry of Ports, Shipping & Waterways",
   "url": "https://shipmin.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -764,15 +774,15 @@
   "name": "Indian Railways",
   "url": "https://indianrailways.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='indianrailways.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='indianrailways.gov.in', port=443) at 0x797204c559a0>, 'Connection to indianrailways.gov.in timed out. (connect timeout=45)')"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='indianrailways.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='indianrailways.gov.in', port=443) at 0x79532c184ec0>, 'Connection to indianrailways.gov.in timed out. (connect timeout=45)')"
  },
  "ministry-of-power": {
   "name": "Ministry of Power",
   "url": "https://powermin.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -780,7 +790,7 @@
   "name": "MNRE",
   "url": "https://mnre.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -788,7 +798,7 @@
   "name": "Ministry of Coal",
   "url": "https://coal.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -796,7 +806,7 @@
   "name": "Ministry of Mines",
   "url": "https://mines.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -804,7 +814,7 @@
   "name": "Ministry of Steel",
   "url": "https://steel.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -812,7 +822,7 @@
   "name": "Department of Chemicals & Petrochemicals",
   "url": "https://chemicals.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -820,7 +830,7 @@
   "name": "Ministry of Agriculture & Farmers Welfare",
   "url": "https://agriwelfare.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: 403 Client Error: Forbidden for url: https://agriwelfare.gov.in/"
  },
@@ -828,7 +838,7 @@
   "name": "Ministry of AYUSH",
   "url": "https://ayush.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -836,7 +846,7 @@
   "name": "Department of Science & Technology",
   "url": "https://dst.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -844,7 +854,7 @@
   "name": "DSIR",
   "url": "https://dsir.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -852,7 +862,7 @@
   "name": "NITI Aayog",
   "url": "https://www.niti.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -860,7 +870,7 @@
   "name": "Ministry of Statistics (MoSPI)",
   "url": "https://www.mospi.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -868,7 +878,7 @@
   "name": "Census of India",
   "url": "https://censusindia.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPConnectionPool(host='censusindia.gov.in', port=80): Max retries exceeded with url: /census.website/ (Caused by NewConnectionError(\"HTTPConnection(host='censusindia.gov.in', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
@@ -876,7 +886,7 @@
   "name": "DBT Bharat",
   "url": "https://www.dbt.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -884,7 +894,7 @@
   "name": "Central Vigilance Commission",
   "url": "https://cvc.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
@@ -892,7 +902,7 @@
   "name": "National Investigation Agency",
   "url": "https://nia.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -900,31 +910,33 @@
   "name": "Central Bureau of Investigation",
   "url": "https://cbi.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='cbi.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cbi.gov.in', port=443) at 0x79720eb1e690>, 'Connection to cbi.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='cbi.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cbi.gov.in', port=443) at 0x79531f5c0d70>, 'Connection to cbi.gov.in timed out. (connect timeout=45)'))"
  },
  "nhrc": {
   "name": "NHRC",
   "url": "https://nhrc.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "last_change": "2026-12-09T07:52:37Z"
  },
  "election-commission-of-india": {
   "name": "Election Commission of India",
   "url": "https://eci.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
-  "ok": true,
-  "baseline_at": "2026-12-08T17:50:24Z"
+  "last_checked": "2026-12-09T07:52:37Z",
+  "ok": false,
+  "baseline_at": "2026-12-08T17:50:24Z",
+  "error": "browser render failed and no static copy"
  },
  "comptroller-auditor-general": {
   "name": "Comptroller & Auditor General",
   "url": "https://cag.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -932,7 +944,7 @@
   "name": "UPSC",
   "url": "https://upsc.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -940,7 +952,7 @@
   "name": "Staff Selection Commission",
   "url": "https://ssc.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -948,15 +960,15 @@
   "name": "RTI Online",
   "url": "https://rti.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
-  "error": "fetch failed after retries: HTTPSConnectionPool(host='rti.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rti.gov.in', port=443) at 0x7971f2e8d220>, 'Connection to rti.gov.in timed out. (connect timeout=45)'))"
+  "error": "fetch failed after retries: HTTPSConnectionPool(host='rti.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rti.gov.in', port=443) at 0x79531f82b920>, 'Connection to rti.gov.in timed out. (connect timeout=45)'))"
  },
  "central-information-commission": {
   "name": "Central Information Commission",
   "url": "https://cic.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -964,7 +976,7 @@
   "name": "Bureau of Indian Standards",
   "url": "https://www.bis.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -972,7 +984,7 @@
   "name": "GeM (Government e-Marketplace)",
   "url": "https://gem.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: HTTPSConnectionPool(host='gem.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gem.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
@@ -980,7 +992,7 @@
   "name": "CPPP eProcurement",
   "url": "https://eprocure.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "fetch failed after retries: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
@@ -988,7 +1000,7 @@
   "name": "CPGRAMS",
   "url": "https://pgportal.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -996,7 +1008,7 @@
   "name": "Parliament of India (Sansad)",
   "url": "https://sansad.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": false,
   "error": "page too thin to trust (2 lines, 0 links)"
  },
@@ -1004,7 +1016,7 @@
   "name": "NIELIT",
   "url": "https://www.nielit.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -1012,7 +1024,7 @@
   "name": "C-DAC",
   "url": "https://www.cdac.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -1020,7 +1032,7 @@
   "name": "STQC",
   "url": "https://www.stqc.gov.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  },
@@ -1028,7 +1040,7 @@
   "name": "NIC",
   "url": "https://www.nic.in/",
   "tier": "broad",
-  "last_checked": "2026-12-08T18:16:41Z",
+  "last_checked": "2026-12-09T07:52:37Z",
   "ok": true,
   "baseline_at": "2026-12-08T17:50:24Z"
  }

@@ -1,5 +1,313 @@
 [
  {
+  "id": "00dab5293906",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "स्वतंत्र सलाहकार के रूप में वाणिज्य विभाग में युवा पेशेवरों/सहयोगियों/सलाहकारों/वरिष्ठ सलाहकारों की नियुक्ति के लिए दिशानिर्देशों में संशोधन।"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "73f65fb2b719",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "09 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "6ad61840a083",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "2 new links, 1 new text block",
+  "added_lines": [
+   "Quiz on Raksha Shakti Atmanirbhar Bharat"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://xn--p5b3cgab9b4be4e.xn--45brj9c/",
+    "text": "বাংলা Bengali"
+   },
+   {
+    "url": "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat",
+    "text": "Take Quiz"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "a80fc2610e5d",
+  "site": "NPCI",
+  "url": "https://www.npci.org.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "5 new text blocks",
+  "added_lines": [
+   "Join Us and Inspire the Next Generation",
+   "of Business",
+   "We are firm believers that excellent technology can only be developed by a motivated and inspired team. Our culture is built on fostering growth opportunities and continuous advancement.",
+   "Join our team",
+   "Great Location to Work"
+  ],
+  "added_lines_total": 5,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "b0b2c61b80db",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "9th Dec, 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "0702f820ddfc",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "9th दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "7291ddb9c241",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "15 new links, 11 new text blocks",
+  "added_lines": [
+   "पीएम-सेतु के अंतर्गत आईटीआई के आधुनिकीकरण के लिए स्वीकृत निवेश योजनाओं का आंकड़ा 5,400 करोड़ रुपये के पार; राष्ट्रीय संच...",
+   "कृषि मंत्री श्री शिवराज सिंह चौहान ने जारी किए 11वीं कृषि गणना के शानदार आंकड़े",
+   "केंद्रीय शिक्षा मंत्री ने गरीबी उन्मूलन में शिक्षा की भूमिका पर संवाद का नेतृत्व किया",
+   "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के कार्यान्वयन को सुदृढ़ करने और अपने स...",
+   "निर्माण उपकरण विनिर्माण की दिशा में एक नया प्रयास",
+   "जनजातीय कार्य राज्य मंत्री श्री दुर्गादास उइके ने आईआईटी दिल्ली में जनजातीय प्रतिभा स...",
+   "“दिल्ली में कला और वास्तुकला के बिएनाले का आयोजन हर साल किया जाएगा, भारतीय ज्ञान परंप...",
+   "राष्ट्रीय प्राणी उद्यान की ओर से वन हेल्थ (एकीकृत स्वास्थ्य) के प्रति जागरूकता बढ़ाने...",
+   "शराब की लत से लेकर स्वस्थ होने तथा आर्थिक रूप से सशक्त बनने तक",
+   "केंद्रीय सामाजिक न्याय एवं अधिकारिता मंत्री डॉ. वीरेंद्र कुमार और भारत में पोलैंड के ...",
+   "09 Dec 2026 1:08 PM"
+  ],
+  "added_lines_total": 11,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346985",
+    "text": "पीएम-सेतु के अंतर्गत आईटीआई के आधुनिकीकरण के लिए स्वीकृत निवेश योजनाओं का आंकड़ा 5,400 करोड़ रुपये के पार; राष्ट्रीय संच..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347348",
+    "text": "कृषि मंत्री श्री शिवराज सिंह चौहान ने जारी किए 11वीं कृषि गणना के शानदार आंकड़े"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347349",
+    "text": "केंद्रीय शिक्षा मंत्री ने गरीबी उन्मूलन में शिक्षा की भूमिका पर संवाद का नेतृत्व किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347318",
+    "text": "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के कार्यान्वयन को सुदृढ़ करने और अपने स..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347302",
+    "text": "निर्माण उपकरण विनिर्माण की दिशा में एक नया प्रयास"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347351",
+    "text": "जनजातीय कार्य राज्य मंत्री श्री दुर्गादास उइके ने आईआईटी दिल्ली में जनजातीय प्रतिभा स..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347298",
+    "text": "“दिल्ली में कला और वास्तुकला के बिएनाले का आयोजन हर साल किया जाएगा, भारतीय ज्ञान परंप..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347297",
+    "text": "राष्ट्रीय प्राणी उद्यान की ओर से वन हेल्थ (एकीकृत स्वास्थ्य) के प्रति जागरूकता बढ़ाने..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347295",
+    "text": "शराब की लत से लेकर स्वस्थ होने तथा आर्थिक रूप से सशक्त बनने तक"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347296",
+    "text": "केंद्रीय सामाजिक न्याय एवं अधिकारिता मंत्री डॉ. वीरेंद्र कुमार और भारत में पोलैंड के ..."
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151272&NoteId=151272&ModuleId=16",
+    "text": "निर्माण उपकरण विनिर्माण की दिशा में एक नया प्रयास"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261209222695.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261209222694.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261209222693.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261209222692.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 15
+ },
+ {
+  "id": "ef2d3be5205c",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "2 new links, 10 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 09, 2026)",
+   "4.90% - 6.10%",
+   "December 08, 2026",
+   ": 6.9437% #",
+   ": 7.1451% #",
+   ": 7.2787% #",
+   ": 7.4434% #",
+   ": 7.7035% #",
+   "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+   "Publications Reports"
+  ],
+  "added_lines_total": 10,
+  "new_links": [
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+    "text": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology"
+   },
+   {
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewPublicationReport.aspx",
+    "text": "Publications Reports"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "d28d7a93af7b",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "8 new text blocks",
+  "added_lines": [
+   "Employees State Insurance Corporation",
+   "The following draft regulations, which the Co...",
+   "09-Dec-2026",
+   "CG-DL-E-09122026-278548",
+   "0.79 MB",
+   "CG-DL-E-09122026-278547",
+   "CG-DL-E-09122026-278546",
+   "CG-DL-E-09122026-278545"
+  ],
+  "added_lines_total": 8,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "3c5cc89e4c4c",
+  "site": "Income Tax Department",
+  "url": "https://www.incometaxindia.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.incometaxindia.gov.in/live-video-streaming",
+    "text": "Live Video Streaming"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "24e6400bcd1b",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "Click here for live streaming of Human Rights Day, 2026 on YouTube",
+   "Click here for the live streaming of 31st Central Armed Police Forces' Debate Competition 2026 on YouTube on 15.12.2026",
+   "Live streaming on YouTube:Human Rights Day 2026 and National Conference on Inheriting the Climate on 10.12.2026",
+   "Live streaming on YouTube: 31st Central Armed Police Forces' Debate Competition 2026 on 15.12.2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "4183bbb8d23f",
+  "site": "PFRDA",
+  "url": "https://www.pfrda.org.in/",
+  "tier": "broad",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "3 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps",
+    "text": "PRESS Release - PFRDA Sets Up ASCEND Panel to bridge Global Pension Funds with Indian Pension Funds of NPS 08-07-2026"
+   },
+   {
+    "url": "https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
+    "text": "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS 13-11-2026"
+   },
+   {
+    "url": "https://www.pfrda.org.in/w/limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-nps/nps-sanchay",
+    "text": "Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPS/NPS Sanchay 06-11-2026"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "3d8a4c9c79dd",
+  "site": "UMANG",
+  "url": "https://web.umang.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-09T07:52:37Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Create ABHA Number"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "1b952b5ce4d3",
   "site": "Ministry of Information & Broadcasting (MIB)",
   "url": "https://www.mib.gov.in/",

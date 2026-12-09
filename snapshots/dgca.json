@@ -409,7 +409,7 @@
   "STQC Web Application Security Certificate",
   "Subscribe for Updates",
   "This Website belongs to Directorate General of Civil Aviation, Ministry of Civil Aviation, Government of India",
-  "08 Dec 2026",
+  "09 Dec 2026",
   "Unless otherwise specifically stated,",
   "the information contained herein is made available to the public by",
   "Directorate General of Civil Aviation (DGCA), an agency of Ministry",
@@ -535,7 +535,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -965,7 +965,8 @@
    "of the originators expressed therein do not necessarily state or": 0,
    "reflect those of the DGCA, MCA, GOI, or any agency or entities": 0,
    "thereof.": 0,
-   "Close": 0
+   "Close": 0,
+   "09 Dec 2026": 0
   },
   "links": {
    "https://www.digitalindia.gov.in/": 0,

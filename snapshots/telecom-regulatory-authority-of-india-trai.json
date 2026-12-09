@@ -189,16 +189,16 @@
   "2nd December 2026",
   "TRAI releases Telecom Subscription Data as on October 2026",
   "1st December 2026",
-  "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
   "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
+  "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
   "30th November 2026",
   "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and Revenue Sharing (Amendment)(16 of 2026).",
   "27th November 2026",
   "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II",
   "26th November 2026",
-  "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services.",
   "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.",
+  "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services.",
   "25th November 2026",
   "TRAI Assesses Mobile Network Quality in Ghaziabad, Noida, Greater Noida and Nearby Areas.",
   "On-going Consultation",
@@ -911,19 +911,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
-   "text": "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
    "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
+   "text": "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
    "text": "Explore"
   },
   {
@@ -951,19 +951,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
-   "text": "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services."
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
    "text": "TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh."
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-una-mandi-joginder-nagar",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
+   "text": "Extension of last date to receive comments on TRAI's Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services."
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/extension-last-date-receive-comments-trais-draft-guidelines-responsible",
    "text": "Explore"
   },
   {
@@ -1224,7 +1224,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {

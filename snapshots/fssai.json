@@ -172,7 +172,7 @@
   "अधिक पढ़ें",
   "सामाजिक माध्यम",
   "जुड़े रहें",
-  "खोज, संलग्न और अन्वेषण करें",
+  "खोज करें, संलग्न करें और खोज करें",
   "फेसबुक",
   "यूट्यूब",
   "इंस्टाग्राम",
@@ -487,7 +487,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -693,7 +693,8 @@
    "© 2026 FSSAI. All Rights Reserved.": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "खोज करें, संलग्न करें और खोज करें": 0
   },
   "links": {
    "https://www.fssai.gov.in/consumers": 0,

@@ -210,17 +210,6 @@
   "Create Service Related Complaint",
   "Track/Update Service Related Complaint",
   "FeedBack/Suggestions",
-  "Document Related Services",
-  "View Public Documents V3",
-  "View Public Documents V3:",
-  "View Public Documents",
-  "My Cart",
-  "Workspace",
-  "Get Certified Copies",
-  "Get Certified Copies:",
-  "My Cart GCC",
-  "My Workspace GCC",
-  "Request For Scanned Documents",
   "Fee And Payment Services",
   "Pay Miscellaneous Fee",
   "Pay Stamp Duty",
@@ -555,7 +544,7 @@
   ", Government of India. All Rights Reserved.",
   "This site is best viewed at a screen resolution of 1366×768 using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge.",
   "Disclaimer",
-  "8 December, 2026",
+  "9 December, 2026",
   "Follow us:"
  ],
  "links": [
@@ -1298,42 +1287,6 @@
   {
    "url": "https://www.mca.gov.in/content/mca/global/en/mca/complaints/feedback-suggestions.html",
    "text": "FeedBack/Suggestions"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services.html",
-   "text": "Document Related Services"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3.html",
-   "text": "View Public Documents V3"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/view-public-documents.html",
-   "text": "View Public Documents"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/mycart.html",
-   "text": "My Cart"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/view-public-documents-v3/workspace.html",
-   "text": "Workspace"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3.html",
-   "text": "Get Certified Copies"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-cart-gcc.html",
-   "text": "My Cart GCC"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/get-certified-copies-v3/my-workspace-gcc.html",
-   "text": "My Workspace GCC"
-  },
-  {
-   "url": "https://www.mca.gov.in/content/mca/global/en/mca/document-related-services/request-for-scanned-documents-v3.html",
-   "text": "Request For Scanned Documents"
   },
   {
    "url": "https://www.mca.gov.in/content/mca/global/en/mca/fee-and-payment-services.html",
@@ -2205,7 +2158,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2765,7 +2718,8 @@
    "This site is best viewed at a screen resolution of 1366×768 using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge.": 0,
    "Disclaimer": 0,
    "8 December, 2026": 0,
-   "Follow us:": 0
+   "Follow us:": 0,
+   "9 December, 2026": 0
   },
   "links": {
    "https://www.mca.gov.in/content/mca/global/en/sitemap.html": 0,

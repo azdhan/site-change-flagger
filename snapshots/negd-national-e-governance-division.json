@@ -154,7 +154,7 @@
   "11 DEC, 2026",
   "DPDP Act Readiness Workshop in Assam",
   "Guwahati, Assam",
-  "8th Dec, 2026",
+  "9th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -321,9 +321,9 @@
   "First G-20 Infrastructure Working Group (IWG) Meeting in Pune",
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
+  "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts",
   "Have a #MedTechstartup idea but don't know where to begin?",
   "KYC update ke naam par APK file? That’s your cue to stop. 🚨📱",
-  "No Central Database maintained by Digi Yatra",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -1411,15 +1411,15 @@
    "text": ""
   },
   {
+   "url": "https://www.youtube.com/watch?v=HmiNOwWPZDM",
+   "text": ""
+  },
+  {
    "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/yYdCU1uvWf0",
    "text": ""
   },
   {
    "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/ZmwM1X8qGgM",
-   "text": ""
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=EOUGxbZd9E8",
    "text": ""
   },
   {
@@ -1472,7 +1472,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1823,7 +1823,9 @@
    "Helpline Number:": 0,
    "Powered by": 0,
    "© 2026 - Copyright NeGD. All rights reserved. Powered by NeGD | DIC | MeitY | Government of India": 0,
-   "Privacy Policy": 0
+   "Privacy Policy": 0,
+   "9th Dec, 2026": 0,
+   "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2105,7 +2107,8 @@
    "https://pgportal.gov.in/": 0,
    "https://negd.gov.in/terms-conditions/": 0,
    "https://negd.gov.in/terms-condition": 0,
-   "https://negd.gov.in/privacy-policy": 0
+   "https://negd.gov.in/privacy-policy": 0,
+   "https://www.youtube.com/watch?v=HmiNOwWPZDM": 0
   }
  }
 }

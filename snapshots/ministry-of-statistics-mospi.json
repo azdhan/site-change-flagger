@@ -194,7 +194,7 @@
   "webunit[dot]diid[at]mospi[dot]gov[dot]in",
   "हमसे जुड़ें",
   "Links to install GoIStats app",
-  "कुल आगंतुक: 3274911",
+  "कुल आगंतुक: 3279614",
   "Sourced from Google Analytics",
   "अंतिम बार अपडेट किया गया दिनांक: 08/12/2026 03:00AM",
   "गोपनीयता नीति",
@@ -452,10 +452,6 @@
    "text": "शोधकर्ता"
   },
   {
-   "url": "https://www.instagram.com/reel/DaxNbSEodlt/?utm_source=ig_embed&utm_campaign=loading",
-   "text": "View this post on Instagram"
-  },
-  {
    "url": "https://www.mospi.gov.in/national-sample-survey-office",
    "text": "राष्ट्रीय प्रतिदर्श सर्वेक्षण राष्ट्रीय प्रतिदर्श सर्वेक्षण (एनएसएस) पूरे भारत में सामाजिक-आर्थिक विषयों की एक विस्तृत श्रृंखला पर बड़े पैमाने पर नमूना सर्वेक्षण करता है"
   },
@@ -601,7 +597,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -809,7 +805,8 @@
    "साइट मैप": 0,
    "अस्वीकरण": 0,
    "This Website belong to Ministry of Statistics and Programme Implementation, Government of India": 0,
-   "© 2025 Ministry of Statistics & Programme Implementation": 0
+   "© 2025 Ministry of Statistics & Programme Implementation": 0,
+   "कुल आगंतुक: 3279614": 0
   },
   "links": {
    "https://www.mospi.gov.in/": 0,

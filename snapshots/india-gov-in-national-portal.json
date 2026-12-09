@@ -55,6 +55,18 @@
   "Share",
   "Colour",
   "Color",
+  "Loading ...",
+  "Toggle FAQ Section",
+  "Content Sources",
+  "India Portal 2.0 Brochure",
+  "View on Mobile",
+  "Follow Us",
+  "Translation",
+  "Disclaimer",
+  "Translations of the content into languages other than English are generated using automated tools and may not always be accurate. These translations are provided for informational purposes only and should not be considered authoritative.",
+  "National Informatics Centre (NIC) logo",
+  "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments.",
+  "01:42:20",
   "Scroll",
   "Where Government Information Converges",
   "Change Input to Keyboard",
@@ -183,18 +195,7 @@
   "Participate in nation-building activities",
   "UIDAI Tagline Contest",
   "Painting Contest on Samarth Bharat - Viksit Bharat",
-  "Essay Competition on Viksit Bharat – Samarthya aur Sankalp",
-  "Toggle FAQ Section",
-  "Content Sources",
-  "India Portal 2.0 Brochure",
-  "View on Mobile",
-  "Follow Us",
-  "Translation",
-  "Disclaimer",
-  "Translations of the content into languages other than English are generated using automated tools and may not always be accurate. These translations are provided for informational purposes only and should not be considered authoritative.",
-  "National Informatics Centre (NIC) logo",
-  "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments.",
-  "02:17:21"
+  "Essay Competition on Viksit Bharat – Samarthya aur Sankalp"
  ],
  "links": [
   {
@@ -208,6 +209,26 @@
   {
    "url": "https://pgportal.gov.in/",
    "text": "CPGRAMS"
+  },
+  {
+   "url": "https://www.india.gov.in/about-us",
+   "text": "Content Sources"
+  },
+  {
+   "url": "https://www.india.gov.in/india-portal-brochure",
+   "text": "India Portal 2.0 Brochure"
+  },
+  {
+   "url": "https://www.facebook.com/nationalportalofindia",
+   "text": ""
+  },
+  {
+   "url": "https://x.com/indiagovin",
+   "text": ""
+  },
+  {
+   "url": "https://www.india.gov.in/disclaimer",
+   "text": "Translation Disclaimer"
   },
   {
    "url": "https://www.pmindia.gov.in/en/info-quotes/",
@@ -432,30 +453,10 @@
   {
    "url": "https://www.india.gov.in/explore-india",
    "text": "Explore All"
-  },
-  {
-   "url": "https://www.india.gov.in/about-us",
-   "text": "Content Sources"
-  },
-  {
-   "url": "https://www.india.gov.in/india-portal-brochure",
-   "text": "India Portal 2.0 Brochure"
-  },
-  {
-   "url": "https://www.facebook.com/nationalportalofindia",
-   "text": ""
-  },
-  {
-   "url": "https://x.com/indiagovin",
-   "text": ""
-  },
-  {
-   "url": "https://www.india.gov.in/disclaimer",
-   "text": "Translation Disclaimer"
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -653,7 +654,9 @@
    "Translations of the content into languages other than English are generated using automated tools and may not always be accurate. These translations are provided for informational purposes only and should not be considered authoritative.": 0,
    "National Informatics Centre (NIC) logo": 0,
    "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments.": 0,
-   "02:17:21": 0
+   "02:17:21": 0,
+   "Loading ...": 0,
+   "01:42:20": 0
   },
   "links": {
    "https://www.india.gov.in/calendar": 0,

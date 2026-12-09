@@ -40,9 +40,10 @@
   "साझेदारी और सहयोग",
   "आयुष संबंधी महत्वपूर्ण विकास",
   "प्रकाशन: भारत में आयुष",
-  "अधिनियम",
+  "नियम और विनियम",
   "एनसीआईएसएम",
   "एनसीएच",
+  "अधिनियम",
   "आईटीआरए",
   "मीडिया",
   "प्रेस विज्ञप्ति",
@@ -331,6 +332,14 @@
   {
    "url": "https://ayush.gov.in/ayushinindiapublications",
    "text": "प्रकाशन: भारत में आयुष"
+  },
+  {
+   "url": "https://ayush.gov.in/rulesregulationsncism",
+   "text": "एनसीआईएसएम"
+  },
+  {
+   "url": "https://ayush.gov.in/rulesregulationsnch",
+   "text": "एनसीएच"
   },
   {
    "url": "https://ayush.gov.in/assets/pdf/ncism_act_2020.pdf",
@@ -762,7 +771,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -1007,7 +1016,8 @@
    "जमा करे": 0,
    "बंद करें": 0,
    "© कॉपीराइट आयुष मंत्रालय। सर्वाधिकार सुरक्षित": 0,
-   "द्वारा डिज़ाइन किया गया": 0
+   "द्वारा डिज़ाइन किया गया": 0,
+   "नियम और विनियम": 0
   },
   "links": {
    "https://ayush.gov.in/homehi": 0,
@@ -1138,7 +1148,9 @@
    "https://twitter.com/moayush": 0,
    "https://www.facebook.com/moayush": 0,
    "https://www.instagram.com/ministryofayush/": 0,
-   "https://www.youtube.com/@MinistryofAYUSHofficial/videos": 0
+   "https://www.youtube.com/@MinistryofAYUSHofficial/videos": 0,
+   "https://ayush.gov.in/rulesregulationsncism": 0,
+   "https://ayush.gov.in/rulesregulationsnch": 0
   }
  }
 }

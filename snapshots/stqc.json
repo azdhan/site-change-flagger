@@ -184,7 +184,7 @@
   "Copyright © 2026 STQC, Ministry of Electronics & Information Technology, Government",
   "of India.",
   "All Rights Reserved.",
-  "कुल आगंतुक: <em class=\"placeholder\">950809</em>"
+  "कुल आगंतुक: <em class=\"placeholder\">958375</em>"
  ],
  "links": [
   {
@@ -797,7 +797,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -985,7 +985,8 @@
    "Copyright © 2026 STQC, Ministry of Electronics & Information Technology, Government": 0,
    "of India.": 0,
    "All Rights Reserved.": 0,
-   "कुल आगंतुक: <em class=\"placeholder\">950809</em>": 0
+   "कुल आगंतुक: <em class=\"placeholder\">950809</em>": 0,
+   "कुल आगंतुक: <em class=\"placeholder\">958375</em>": 0
   },
   "links": {
    "https://www.stqc.gov.in/?themecolor=style": 0,

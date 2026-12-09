@@ -90,7 +90,7 @@
   },
   {
    "url": "https://student.nielit.gov.in/dashboard_new/RegisteredCandList.aspx",
-   "text": "1,31,38,314 Registered Candidates (As on 22 October 2026)"
+   "text": "1,39,76,930 Registered Candidates (As on 22 October 2026)"
   },
   {
    "url": "https://x.com/NIELITIndia",
@@ -114,7 +114,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {

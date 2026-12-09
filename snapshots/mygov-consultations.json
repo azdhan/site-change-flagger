@@ -342,7 +342,7 @@
   "QUIZ on Industrial R&D for Viksit Bharat 2047",
   "KASHI TAMIL SANGAMAM 5.0",
   "Last Date: Jan 14, 2027",
-  "Cyber Safety Quiz 2026",
+  "Quiz on Raksha Shakti Atmanirbhar Bharat",
   "Contribute to national development through technology and creative problem-solving solutions aimed for a progressive New India.",
   "Last Date:",
   "Poll & Survey",
@@ -486,7 +486,7 @@
    "text": "অসমীয়া Assamese"
   },
   {
-   "url": "https://xn--p5b3cgab9b4be4e.xn--45br5cyl/",
+   "url": "https://xn--p5b3cgab9b4be4e.xn--45brj9c/",
    "text": "বাংলা Bengali"
   },
   {
@@ -1170,7 +1170,7 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/cyber-safety-quiz-2026",
+   "url": "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat",
    "text": "Take Quiz"
   },
   {
@@ -1387,7 +1387,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1857,7 +1857,8 @@
    "Top": 0,
    "By clicking accept, you agree to the policies outlined in the": 0,
    "Cookie": 0,
-   "Settings": 0
+   "Settings": 0,
+   "Quiz on Raksha Shakti Atmanirbhar Bharat": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -2088,7 +2089,9 @@
    "https://www.meity.gov.in": 0,
    "https://digitalindia.gov.in": 0,
    "https://data.gov.in/": 0,
-   "https://www.mygov.in/cookie-settings": 0
+   "https://www.mygov.in/cookie-settings": 0,
+   "https://xn--p5b3cgab9b4be4e.xn--45brj9c/": 0,
+   "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat": 0
   }
  }
 }

@@ -126,9 +126,8 @@
   "Landmark judgements on Human Rights",
   "Complaints Dashboard",
   "Recent/ Upcoming Events",
-  "Registration for Human Rights Day Celebration and National Conference on Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India",
-  "Applications are invited from the eligible candidates to fill up the following existing/anticipated vacancies on deputation basis in the National Human Rights Commission (Deputation Vacancy Notice No. 07/2026)",
-  "Address by Smt. Droupadi Murmu, President of India on Human Rights Day celebration 2025",
+  "Click here for live streaming of Human Rights Day, 2026 on YouTube",
+  "Click here for the live streaming of 31st Central Armed Police Forces' Debate Competition 2026 on YouTube on 15.12.2026",
   "Download NHRC, India Mobile App from App Store (for iOS users)",
   "Download NHRC, India Mobile App from Google Play Store (for Android users only)",
   "Hon'ble Mr. Justice V. Ramasubramanian, Chairperson, NHRC India, met the Foreign Minister of Nigeria and the Minister of Justice and Attorney General, Hon’ble Lateef Olasunkanmi Fagbemi, SAN during visit to Abuja (10-11 Nov. 2026)",
@@ -144,6 +143,7 @@
   "NHRC, India’s one-day Conference of State Human Rights Commissions along with Special Rapporteurs and Special Monitors in hybrid mode on 18.05.2026",
   "NHRC conducted an online hearing on complaints related to bonded labour in brick kilns across various districts of Uttar Pradesh on 16.04.2026",
   "Click to watch the NHRC award-winning short film ‘Malati’- A story of resilience and initiative by Ms Falguni Bhakta from West Bengal",
+  "Address by Smt. Droupadi Murmu, President of India on Human Rights Day celebration 2025",
   "Human Rights Day on 10.12.2025",
   "Address by Justice V. Ramasubramanian, Chairperson, NHRC on Human Rights Day celebration 2025",
   "Launch of NHRC India Mobile App by Smt. Droupadi Murmu, President of India on 10.12.2025",
@@ -220,7 +220,8 @@
   "Conferences, Seminars and Workshops",
   "NHRC India Mobile App – Google Play Store",
   "NHRC India Mobile App – App Store",
-  "Live streaming on YouTube:Foundation Day and National Conference on Water as the Elixir of Life: Advancing Human Dignity through the Right to Water",
+  "Live streaming on YouTube:Human Rights Day 2026 and National Conference on Inheriting the Climate on 10.12.2026",
+  "Live streaming on YouTube: 31st Central Armed Police Forces' Debate Competition 2026 on 15.12.2026",
   "Analysis of Complaints",
   "View More",
   "Status of cases",
@@ -395,7 +396,8 @@
   "GPO Complex, INA, New Delhi - 110023, India",
   "011-24651330",
   "Toll Free- 14433",
-  "cr.nhrc@nic.in"
+  "cr.nhrc@nic.in",
+  "09-Dec-2026"
  ],
  "links": [
   {
@@ -739,16 +741,12 @@
    "text": "Recent/ Upcoming Events"
   },
   {
-   "url": "https://www.hrcnet.nic.in/einvite/registration.aspx",
-   "text": "Registration for Human Rights Day Celebration and National Conference on Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India"
+   "url": "https://www.youtube.com/watch?v=YLwVO0KkLwU",
+   "text": "Click here for live streaming of Human Rights Day, 2026 on YouTube"
   },
   {
-   "url": "https://nhrc.nic.in/assets/uploads/scroll_title/1785212217_e3fa0d6a19c5d273ccf9.pdf",
-   "text": "Applications are invited from the eligible candidates to fill up the following existing/anticipated vacancies on deputation basis in the National Human Rights Commission (Deputation Vacancy Notice No."
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Zq7t5znWvjk&t=1s",
-   "text": "Address by Smt. Droupadi Murmu, President of India on Human Rights Day celebration 2025"
+   "url": "https://www.youtube.com/watch?v=Lcq9g9OXqwc",
+   "text": "Click here for the live streaming of 31st Central Armed Police Forces' Debate Competition 2026 on YouTube on 15.12.2026"
   },
   {
    "url": "https://apps.apple.com/us/app/nhrc-india/id6756872332",
@@ -933,10 +931,6 @@
   {
    "url": "https://nhrc.nic.in/conferences,-seminars-and-workshops",
    "text": "Conferences, Seminars and Workshops"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=LUjeVbvilu8",
-   "text": "Live streaming on YouTube:Foundation Day and National Conference on Water as the Elixir of Life: Advancing Human Dignity through the Right to Water"
   },
   {
    "url": "https://nhrc.nic.in/assets/uploads/annual_reports/1755187700_d5bfef90db19872e5f9a.pdf",
@@ -1424,7 +1418,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1823,7 +1817,12 @@
    "GPO Complex, INA, New Delhi - 110023, India": 0,
    "011-24651330": 0,
    "Toll Free- 14433": 0,
-   "cr.nhrc@nic.in": 0
+   "cr.nhrc@nic.in": 0,
+   "Click here for live streaming of Human Rights Day, 2026 on YouTube": 0,
+   "Click here for the live streaming of 31st Central Armed Police Forces' Debate Competition 2026 on YouTube on 15.12.2026": 0,
+   "Live streaming on YouTube:Human Rights Day 2026 and National Conference on Inheriting the Climate on 10.12.2026": 0,
+   "Live streaming on YouTube: 31st Central Armed Police Forces' Debate Competition 2026 on 15.12.2026": 0,
+   "09-Dec-2026": 0
   },
   "links": {
    "https://nhrc.nic.in/": 0,
@@ -2081,7 +2080,9 @@
    "https://nhrc.nic.in/help": 0,
    "https://nhrc.nic.in/terms-&-conditions": 0,
    "https://nhrc.nic.in/website-policies": 0,
-   "https://nhrc.nic.in/sitemap": 0
+   "https://nhrc.nic.in/sitemap": 0,
+   "https://www.youtube.com/watch?v=YLwVO0KkLwU": 0,
+   "https://www.youtube.com/watch?v=Lcq9g9OXqwc": 0
   }
  }
 }

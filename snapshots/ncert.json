@@ -1035,6 +1035,7 @@
   "शैक्षणिक",
   "गैर-शैक्षणिक",
   "परियोजना स्टाफ",
+  "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती",
   "Recruitment of 01 Junior Project Fellow (JPF) at DEGSN, NCERT",
   "Recruitment of 01 Data Analyst at DEGSN, NCERT",
   "एनसीईआरटी के डीईएल (DEL) में 03 डीटीपी ऑपरेटरों की भर्ती।",
@@ -4507,6 +4508,10 @@
    "text": "एनटीएस योजना के आकलन के लिए एक्स्प्रेशन ऑफ इंट्रेस्ट (ईओआई)"
   },
   {
+   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf",
+   "text": "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/DEGSN_JPF_01_750.pdf",
    "text": "Recruitment of 01 Junior Project Fellow (JPF) at DEGSN, NCERT"
   },
@@ -4728,7 +4733,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5819,7 +5824,8 @@
    "यह वेबसाइट राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद (एनसीईआरटी), शिक्षा मंत्रालय, भारत सरकार की है।": 0,
    "एनसीईआरटी DPDP अधिनियम 2023 तथा CWSN मानकों हेतु GIGW का पालन करता है।": 0,
    "कॉपीराइट © 2026 NCERT | सीआईईटी, एनसीईआरटी द्वारा विकसित | एनआईसी द्वारा होस्ट किया गया": 0,
-   "अंतिम अद्यतन:": 0
+   "अंतिम अद्यतन:": 0,
+   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6730,7 +6736,8 @@
    "https://www.ncert.nic.in/ict-initiatives.php?ln=hi": 0,
    "https://dbimtoolkit.digifootprint.gov.in/": 0,
    "https://guidelines.india.gov.in/": 0,
-   "https://www.w3.org/TR/WCAG21/": 0
+   "https://www.w3.org/TR/WCAG21/": 0,
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf": 0
   }
  }
 }

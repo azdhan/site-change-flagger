@@ -713,11 +713,11 @@
    "text": "PRESS Release - StAR NPS: Taking NPS Distribution Across Every Socioeconomic Stratum 28-10-2026"
   },
   {
-   "url": "https://pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps",
+   "url": "https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps",
    "text": "PRESS Release - PFRDA Sets Up ASCEND Panel to bridge Global Pension Funds with Indian Pension Funds of NPS 08-07-2026"
   },
   {
-   "url": "https://pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-",
+   "url": "https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-",
    "text": "Government Extends Additional NPS Investment Choices to Employees of Central Autonomous Bodies (CABs) 07-07-2026"
   },
   {
@@ -729,7 +729,7 @@
    "text": "View All"
   },
   {
-   "url": "https://pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
+   "url": "https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
    "text": "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS 13-11-2026"
   },
   {
@@ -769,7 +769,7 @@
    "text": "GeM Bid for Supply, provisioning, configuration and activation of enterprise generative AI tool licenses to PFRDA 10-11-2026"
   },
   {
-   "url": "https://pfrda.org.in/w/limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-nps/nps-sanchay",
+   "url": "https://www.pfrda.org.in/w/limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-nps/nps-sanchay",
    "text": "Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPS/NPS Sanchay 06-11-2026"
   },
   {
@@ -777,7 +777,7 @@
    "text": "View All"
   },
   {
-   "url": "https://pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-marathi-",
+   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-marathi-",
    "text": "Online NPS Sanchay Awareness Session - November 2026 (Marathi)"
   },
   {
@@ -785,15 +785,15 @@
    "text": "Online NPS Sanchay Awareness Session - November 2026 (Punjabi)"
   },
   {
-   "url": "https://pfrda.org.in/w/online-apy-awareness-program-november-2026-hindi-",
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-november-2026-hindi-",
    "text": "Online APY Awareness Program - November 2026 (Hindi)"
   },
   {
-   "url": "https://pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-hindi-7",
+   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-hindi-7",
    "text": "Online NPS Sanchay Awareness Session - November 2026 (Hindi)"
   },
   {
-   "url": "https://pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-",
+   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-",
    "text": "Online NPS Sanchay Awareness Session - November 2026 (Bengali)"
   },
   {
@@ -1010,7 +1010,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1454,7 +1454,15 @@
    "https://www.pfrda.org.in/web/pfrda/disclaimer": 0,
    "https://www.pfrda.org.in/web/pfrda/help-support/sitemap": 0,
    "https://www.pfrda.org.in/web/pfrda/terms-and-conditions": 0,
-   "https://www.pfrda.org.in/web/pfrda/policies/privacy-policy": 0
+   "https://www.pfrda.org.in/web/pfrda/policies/privacy-policy": 0,
+   "https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps": 0,
+   "https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-": 0,
+   "https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps": 0,
+   "https://www.pfrda.org.in/w/limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-nps/nps-sanchay": 0,
+   "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-marathi-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-november-2026-hindi-": 0,
+   "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-hindi-7": 0,
+   "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-": 0
   }
  }
 }

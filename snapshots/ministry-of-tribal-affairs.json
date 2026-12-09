@@ -121,12 +121,12 @@
   "अभिकल्पित, विकसित और परिचारित",
   "राष्ट्रीय सूचना विज्ञान केन्द्र",
   "अंतिम अद्यतन:",
-  "08 Dec 2026",
+  "09 Dec 2026",
   "अनुसरण करें",
   "आगंतुक गिनती",
   "विषयवस्तु प्रबंधन",
   "जनजातीय कार्य मंत्रालय, भारत सरकार",
-  "08 Dec 2026 |",
+  "09 Dec 2026 |",
   "TriBot",
   "Official Assist",
   "Official Government Assistant. Your conversation is secure and private.",
@@ -600,7 +600,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -743,7 +743,9 @@
    "FRA Claims Process": 0,
    "Tribot is typing...": 0,
    "Ministry of Tribal Affairs ·": 0,
-   "AI Powered": 0
+   "AI Powered": 0,
+   "09 Dec 2026": 0,
+   "09 Dec 2026 |": 0
   },
   "links": {
    "https://tribal.nic.in/ScreenReaderAccessh.aspx": 0,

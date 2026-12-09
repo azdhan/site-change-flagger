@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "हिं",
+  "à¤¹à¤¿à¤‚",
   "About Us",
   "Products & Services",
   "R&D",
@@ -569,7 +569,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -709,7 +709,8 @@
    "This Website belong to Centre for Development of Advanced Computing (C-DAC)": 0,
    "C-DAC. All": 0,
    "rights reserved.": 0,
-   "Top": 0
+   "Top": 0,
+   "à¤¹à¤¿à¤‚": 0
   },
   "links": {
    "https://airawat.cdac.in/": 0,

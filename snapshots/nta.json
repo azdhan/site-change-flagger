@@ -71,6 +71,7 @@
   "National Testing Agency (NTA) has been established as a premier, specialist, autonomous and self-sustained testing organization to conduct entrance examinations for admission/fellowship in higher educational institutions.",
   "To assess competence of candidates for admissions has always been a challenge in terms of matching with research based international standards, efficiency, transparency and error free delivery.",
   "Latest @ NTA",
+  "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.",
   "Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg.",
   "Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026-Reg",
   "Release of Admit Card for UGC-NET December 2026-reg.",
@@ -1189,6 +1190,10 @@
   {
    "url": "https://examprepkaro.nta.gov.in/login",
    "text": "Exam Prep Karo"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
+   "text": "Read More"
   },
   {
    "url": "https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
@@ -4736,7 +4741,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-09T07:52:37Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5707,7 +5712,8 @@
    "011-69227700": 0,
    "genadmin[at]nta[dot]ac[dot]in": 0,
    "Location": 0,
-   "© All Rights Reserved - National Testing Agency": 0
+   "© All Rights Reserved - National Testing Agency": 0,
+   "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.": 0
   },
   "links": {
    "https://facebook.com/nta.exams": 0,
@@ -6650,7 +6656,8 @@
    "https://data.gov.in": 0,
    "https://nta.ac.in/Quiz": 0,
    "https://nta.ac.in/Download/NTARegistrationandMOA.pdf": 0,
-   "https://education.gov.in": 0
+   "https://education.gov.in": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf": 0
   }
  }
 }
