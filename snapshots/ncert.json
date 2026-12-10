@@ -191,6 +191,8 @@
   "Kaushal Bodh Grade 6th to 8th Activity Book",
   "Vocational Interest Inventory for students of Grade 8th",
   "महत्वपूर्ण दस्तावेज़",
+  "Revised Dates of 53",
+  "Rastriya Bal Vaigyanik Pradarshani (RBVP) - 2026",
   "Sapno KI Udaan (e-magazine) : June 2026 Issue - (",
   ") ---",
   "Archive",
@@ -1052,6 +1054,7 @@
   "Notice regarding screening of Applications for filling under Advt. No. 177/2026, NCERT",
   "Interview schedule Notice for the post of Professor in the subject area of Home Science (Home Science) Advt. No. 174/2024, NCERT",
   "Recruitment of Director, National Book Trust (India); New Delhi by Direct Recruitment (On contract) for five years",
+  "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT",
   "Request for Expression of Interest (EoI) For Network Upgradation and Internet Services at CIET-NCERT",
   "Corrigendum:- Date Extended upto 04.09.2026",
   "EOI for exploring agencies for AI-Enabled Digital Content Development",
@@ -1714,6 +1717,10 @@
   {
    "url": "https://psscive.ncerttech.in",
    "text": "Vocational Interest Inventory for students of Grade 8th"
+  },
+  {
+   "url": "https://www.ncert.nic.in/desm/pdf/revised_date_of_RBVP_794.pdf",
+   "text": "Revised Dates of 53 rd Rastriya Bal Vaigyanik Pradarshani (RBVP) - 2026"
   },
   {
    "url": "https://www.ncert.nic.in/pdf/Sapnon_ki_Udaan_Digital_June_2026.pdf",
@@ -4596,6 +4603,10 @@
    "text": "पुरालेख"
   },
   {
+   "url": "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf",
+   "text": "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/announcement/tender/EOI_Exploring_network.pdf",
    "text": "Request for Expression of Interest (EoI) For Network Upgradation and Internet Services at CIET-NCERT"
   },
@@ -4733,7 +4744,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5825,7 +5836,10 @@
    "एनसीईआरटी DPDP अधिनियम 2023 तथा CWSN मानकों हेतु GIGW का पालन करता है।": 0,
    "कॉपीराइट © 2026 NCERT | सीआईईटी, एनसीईआरटी द्वारा विकसित | एनआईसी द्वारा होस्ट किया गया": 0,
    "अंतिम अद्यतन:": 0,
-   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती": 0
+   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती": 0,
+   "Revised Dates of 53": 0,
+   "Rastriya Bal Vaigyanik Pradarshani (RBVP) - 2026": 0,
+   "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6737,7 +6751,9 @@
    "https://dbimtoolkit.digifootprint.gov.in/": 0,
    "https://guidelines.india.gov.in/": 0,
    "https://www.w3.org/TR/WCAG21/": 0,
-   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf": 0,
+   "https://www.ncert.nic.in/desm/pdf/revised_date_of_RBVP_794.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf": 0
   }
  }
 }

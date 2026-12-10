@@ -228,8 +228,8 @@
   "Report No.20 of 2017 - Compliance audit Union Government (Defence Services) Navy and Coast Guard",
   "Direct Tax",
   "12-August, 2026",
-  "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
   "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
+  "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
   "Report of the Comptroller and Auditor General of India for the year ended March 2024 Performance Audit Report ...",
   "Andhra Pradesh",
   "SFAR for the year ended 31 March 2019 (Report No. 4 of 2020)",
@@ -288,9 +288,9 @@
   "Report of the Comptroller and Auditor General of India for the period ended March 2024- Report No. 1 ...",
   "Report of the Comptroller and Auditor General of India on State Revenues for the period ended March 2024...",
   "Kerala",
+  "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...",
   "Report No. 4 of 2026 - Report of the Comptroller and Auditor General of India on Local Self-Government Institutions ...",
   "Report No. 3 of 2026-Report of the Comptroller and Auditor General of India for the period ended March 2024",
-  "Report No. 1 of 2026-Report of the Comptroller and Auditor General of India on State Finances for the ...",
   "Madhya Pradesh",
   "“Report of the Comptroller and Auditor General of India on Performance Audit on Implementation of Jal Jeevan ...",
   "Report No. 4 of 2026, Government of Madhya Pradesh- Report of the Comptroller and Auditor General of India on ...",
@@ -1113,12 +1113,12 @@
    "text": "View All Report"
   },
   {
-   "url": "https://cag.gov.in/en/audit-report/details/125840",
-   "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
-  },
-  {
    "url": "https://cag.gov.in/en/audit-report/details/125842",
    "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125840",
+   "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/125150",
@@ -1353,16 +1353,16 @@
    "text": "Viaw All Report"
   },
   {
+   "url": "https://cag.gov.in/en/audit-report/details/125866",
+   "text": "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ..."
+  },
+  {
    "url": "https://cag.gov.in/en/audit-report/details/125849",
    "text": "Report No. 4 of 2026 - Report of the Comptroller and Auditor General of India on Local Self-Government Institutions ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/125409",
    "text": "Report No. 3 of 2026-Report of the Comptroller and Auditor General of India for the period ended March 2024"
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/125399",
-   "text": "Report No. 1 of 2026-Report of the Comptroller and Auditor General of India on State Finances for the ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report?gt=49&state%5B0%5D=77",
@@ -2094,7 +2094,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2639,7 +2639,8 @@
    "Web Information Manager": 0,
    "Click here for Social Media Account of the CAG": 0,
    "Copyright © 2026 Comptroller and Auditor General of India. All Rights Reserved.": 0,
-   "Top": 0
+   "Top": 0,
+   "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...": 0
   },
   "links": {
    "https://cag.gov.in/en/page-cag-of-india": 0,
@@ -3028,7 +3029,8 @@
    "https://cag.gov.in/en/page-cag-help": 0,
    "https://cag.gov.in/en/page-contact-us": 0,
    "https://cag.gov.in/en/page-web-information-manager": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://cag.gov.in/en/audit-report/details/125866": 0
   }
  }
 }

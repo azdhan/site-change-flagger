@@ -155,12 +155,12 @@
   "Consolidated Pre Bid queries and responses on Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPSNPS Sanchay",
   "GeM Bid for Supply, provisioning, configuration and activation of enterprise generative AI tool licenses to PFRDA",
   "Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPS/NPS Sanchay",
-  "Online NPS Sanchay Awareness Session - November 2026 (Marathi)",
+  "Online APY Awareness Program - December 2026 (Marathi)",
   "Published on:",
-  "Online NPS Sanchay Awareness Session - November 2026 (Punjabi)",
-  "Online APY Awareness Program - November 2026 (Hindi)",
-  "Online NPS Sanchay Awareness Session - November 2026 (Hindi)",
-  "Online NPS Sanchay Awareness Session - November 2026 (Bengali)",
+  "Online APY Awareness Program - December 2026 (Telugu)",
+  "Online APY Awareness Program - December 2026 (Hindi)",
+  "Online APY Awareness Program - December 2026 (Gujarati)",
+  "Online APY Awareness Program - December 2026 (Kannada)",
   "Quick Links",
   "Join NPS",
   "Subscription",
@@ -180,9 +180,9 @@
   "National Pension System (NPS)",
   "Total Subscribers (in Cr)",
   "Total AUM (in Cr)",
-  "₹18,21,721",
-  "₹60,925",
-  "* Data as on 29-11-2026",
+  "₹18,32,191",
+  "₹61,199",
+  "* Data as on 30-11-2026",
   "# Figure pertains to active APY accounts only",
   "Pension Ecosystem",
   "CRAs",
@@ -777,24 +777,24 @@
    "text": "View All"
   },
   {
-   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-marathi-",
-   "text": "Online NPS Sanchay Awareness Session - November 2026 (Marathi)"
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-marathi-",
+   "text": "Online APY Awareness Program - December 2026 (Marathi)"
   },
   {
-   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-punjabi-",
-   "text": "Online NPS Sanchay Awareness Session - November 2026 (Punjabi)"
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-telugu-",
+   "text": "Online APY Awareness Program - December 2026 (Telugu)"
   },
   {
-   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-november-2026-hindi-",
-   "text": "Online APY Awareness Program - November 2026 (Hindi)"
+   "url": "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-",
+   "text": "Online APY Awareness Program - December 2026 (Hindi)"
   },
   {
-   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-hindi-7",
-   "text": "Online NPS Sanchay Awareness Session - November 2026 (Hindi)"
+   "url": "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-",
+   "text": "Online APY Awareness Program - December 2026 (Gujarati)"
   },
   {
-   "url": "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-",
-   "text": "Online NPS Sanchay Awareness Session - November 2026 (Bengali)"
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-kannada-",
+   "text": "Online APY Awareness Program - December 2026 (Kannada)"
   },
   {
    "url": "https://www.pfrda.org.in/web/pfrda/financial-literacy/trainings",
@@ -1010,7 +1010,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1263,7 +1263,15 @@
    "Visit our Privacy Policy": 0,
    "Configuration": 0,
    "Accept All": 0,
-   "Decline All": 0
+   "Decline All": 0,
+   "Online APY Awareness Program - December 2026 (Marathi)": 0,
+   "Online APY Awareness Program - December 2026 (Telugu)": 0,
+   "Online APY Awareness Program - December 2026 (Hindi)": 0,
+   "Online APY Awareness Program - December 2026 (Gujarati)": 0,
+   "Online APY Awareness Program - December 2026 (Kannada)": 0,
+   "₹18,32,191": 0,
+   "₹61,199": 0,
+   "* Data as on 30-11-2026": 0
   },
   "links": {
    "https://www.pfrda.org.in/home": 0,
@@ -1462,7 +1470,12 @@
    "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-marathi-": 0,
    "https://www.pfrda.org.in/w/online-apy-awareness-program-november-2026-hindi-": 0,
    "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-hindi-7": 0,
-   "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-": 0
+   "https://www.pfrda.org.in/w/online-nps-sanchay-awareness-session-november-2026-bengali-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-marathi-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-telugu-": 0,
+   "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-": 0,
+   "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-kannada-": 0
   }
  }
 }

@@ -409,7 +409,7 @@
   "STQC Web Application Security Certificate",
   "Subscribe for Updates",
   "This Website belongs to Directorate General of Civil Aviation, Ministry of Civil Aviation, Government of India",
-  "09 Dec 2026",
+  "10 Dec 2026",
   "Unless otherwise specifically stated,",
   "the information contained herein is made available to the public by",
   "Directorate General of Civil Aviation (DGCA), an agency of Ministry",
@@ -526,7 +526,7 @@
    "text": "› Website Quality Certificate"
   },
   {
-   "url": "https://www.dgca.gov.in/jsp/dgca/InventoryList/STQC WEBAPP/STQC web application security certificate.pdf",
+   "url": "https://www.dgca.gov.in/digigov-portal/jsp/dgca/homePage/viewPDF.jsp?page=InventoryList/STQC WEBAPP/STQC web application security certificate.pdf",
    "text": "› STQC Web Application Security Certificate"
   },
   {
@@ -535,7 +535,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -966,7 +966,8 @@
    "reflect those of the DGCA, MCA, GOI, or any agency or entities": 0,
    "thereof.": 0,
    "Close": 0,
-   "09 Dec 2026": 0
+   "09 Dec 2026": 0,
+   "10 Dec 2026": 0
   },
   "links": {
    "https://www.digitalindia.gov.in/": 0,
@@ -994,7 +995,8 @@
    "https://www.dgca.gov.in/jsp/dgca/footerLink/PrivacyPolicy.jsp": 0,
    "https://www.dgca.gov.in/jsp/dgca/InventoryList/STQC WEBAPP/DGCA GIGW STQC Compliance.pdf": 0,
    "https://www.dgca.gov.in/jsp/dgca/InventoryList/STQC WEBAPP/STQC web application security certificate.pdf": 0,
-   "https://x.com/DGCAIndia?lang=en": 0
+   "https://x.com/DGCAIndia?lang=en": 0,
+   "https://www.dgca.gov.in/digigov-portal/jsp/dgca/homePage/viewPDF.jsp?page=InventoryList/STQC WEBAPP/STQC web application security certificate.pdf": 0
   }
  }
 }

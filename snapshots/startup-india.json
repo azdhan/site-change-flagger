@@ -102,6 +102,7 @@
   "National Startup Awards 6.0",
   "Startup India x I-STEM",
   "TEJAS",
+  "UNDP Challenge",
   "National Startup Day 2026",
   "Bharat Startup Grand Challenge",
   "BRICS 2025",
@@ -534,6 +535,10 @@
    "text": "TEJAS"
   },
   {
+   "url": "https://www.startupindia.gov.in/content/sih/en/undp-challenge.html",
+   "text": "UNDP Challenge"
+  },
+  {
    "url": "https://www.startupindia.gov.in/national-startup-day-2026/",
    "text": "National Startup Day 2026"
   },
@@ -751,7 +756,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1081,7 +1086,8 @@
    "special character": 0,
    "Congratulations!": 0,
    "Your Password has been changed successfully.": 0,
-   "Login here": 0
+   "Login here": 0,
+   "UNDP Challenge": 0
   },
   "links": {
    "https://www.startupindia.gov.in/": 0,
@@ -1188,7 +1194,8 @@
    "https://www.startupindia.gov.in/content/sih/en/privacy-policy.html": 0,
    "https://www.startupindia.gov.in/content/sih/en/contact-us.html": 0,
    "https://www.startupindia.gov.in/content/sih/en/sitemap.html": 0,
-   "https://www.startupindia.gov.in/content/sih/en/registration.html": 0
+   "https://www.startupindia.gov.in/content/sih/en/registration.html": 0,
+   "https://www.startupindia.gov.in/content/sih/en/undp-challenge.html": 0
   }
  }
 }

@@ -130,12 +130,12 @@
   "अधिक पढ़ें",
   "What’s New at NITI",
   "नई पहल @ नीति",
+  "Trade Watch- Quarterly (July-September[Q2] FY27)",
+  "India Science and Technology (S&T) Scoreboard",
   "Compendium of Essays-Fighting Hunger and Malnutrition: The India Story",
   "Impact Assessment of PLI Schemes",
   "Public Notice - Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India",
   "Newsletter - NITISandhan October 2026",
-  "Data Centre Evaluation Framework to Help States Plan for Sustainable Growth",
-  "Trade Watch- Quarterly (April- June [Q1] FY27)",
   "View All",
   "नीति में नया क्या है",
   "NITI Divisions",
@@ -165,8 +165,7 @@
   "पर्यटन और संस्कृति",
   "ABP/ADP",
   "आकांक्षी जिला कार्यक्रम/आकांक्षी ब्लॉक कार्यक्रम",
-  "Energy",
-  "ऊर्जा",
+  "भारत विज्ञान एवं प्रौद्योगिकी (एस एंड टी) स्कोरबोर्ड",
   "Reports & Publications",
   "प्रभाग रिपोर्ट",
   "Work @ NITI",
@@ -342,7 +341,7 @@
   "rights reserved with NITI Aayog, Government of India",
   "स्वामित्व सूचना: वेबसाइट नीति आयोग से संबंधित। © 2026 इससे संबंधित सभी",
   "अधिकार, नीति आयोग, भारत सरकार के पास सुरक्षित है।",
-  "आगंतुक संख्या: 2127242",
+  "आगंतुक संख्या: 2161316",
   "Sitemap",
   "साइटमैप",
   "English",
@@ -707,6 +706,14 @@
    "text": "अधिक पढ़ें"
   },
   {
+   "url": "https://www.niti.gov.in/sites/default/files/2026-12/Trade-Watch-TW-Q2-FY27.pdf",
+   "text": "Trade Watch- Quarterly (July-September[Q2] FY27)"
+  },
+  {
+   "url": "https://sts.niti.gov.in/index.html",
+   "text": "India Science and Technology (S&T) Scoreboard"
+  },
+  {
    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf",
    "text": "Compendium of Essays-Fighting Hunger and Malnutrition: The India Story"
   },
@@ -721,14 +728,6 @@
   {
    "url": "https://www.niti.gov.in/sites/default/files/2026-10/NITIsandhan-October-2026.pdf",
    "text": "Newsletter - NITISandhan October 2026"
-  },
-  {
-   "url": "https://www.niti.gov.in/sites/default/files/2026-10/Data-Centre-Evaluation-Framework-to-Help-States-Plan-for-Sustainable-Growth.pdf",
-   "text": "Data Centre Evaluation Framework to Help States Plan for Sustainable Growth"
-  },
-  {
-   "url": "https://www.niti.gov.in/sites/default/files/2026-09/Trade-Watch-Quarterly-January-March-Q4-FY26.pdf",
-   "text": "Trade Watch- Quarterly (April- June [Q1] FY27)"
   },
   {
    "url": "https://www.niti.gov.in/all-whats-new",
@@ -793,10 +792,6 @@
   {
    "url": "https://www.niti.gov.in/divisions/division/tourism-and-culture",
    "text": "Tourism & Culture पर्यटन और संस्कृति"
-  },
-  {
-   "url": "https://www.niti.gov.in/divisions/division/energy",
-   "text": "Energy ऊर्जा"
   },
   {
    "url": "https://www.niti.gov.in/key-initiatives/life",
@@ -952,7 +947,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1303,7 +1298,11 @@
    "साइटमैप": 0,
    "English": 0,
    "हिंदी": 0,
-   "Skip to main content": 0
+   "Skip to main content": 0,
+   "Trade Watch- Quarterly (July-September[Q2] FY27)": 0,
+   "India Science and Technology (S&T) Scoreboard": 0,
+   "भारत विज्ञान एवं प्रौद्योगिकी (एस एंड टी) स्कोरबोर्ड": 0,
+   "आगंतुक संख्या: 2161316": 0
   },
   "links": {
    "https://www.niti.gov.in/": 0,
@@ -1455,7 +1454,9 @@
    "https://www.whatsapp.com/channel/0029VaRpG5S2Jl8C43ayRX1j": 0,
    "https://www.niti.gov.in/sitemap": 0,
    "https://www.niti.gov.in/hi/sitemap": 0,
-   "https://www.niti.gov.in/hi": 0
+   "https://www.niti.gov.in/hi": 0,
+   "https://www.niti.gov.in/sites/default/files/2026-12/Trade-Watch-TW-Q2-FY27.pdf": 0,
+   "https://sts.niti.gov.in/index.html": 0
   }
  }
 }

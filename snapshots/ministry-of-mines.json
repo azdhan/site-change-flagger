@@ -154,9 +154,9 @@
   "Key Offerings",
   "Schemes & Services",
   "Tender",
+  "Non-Ferrous Metal Import Monitoring System (NFMIMS)",
   "Auction",
   "National Critical Mineral Mission (NCMM)",
-  "Non-Ferrous Metal Import Monitoring System (NFMIMS)",
   "District Mineral Fund (DMF)/Pradhan Mantri Khanij Kshetra Kalyan Yojana (PMKKKY)",
   "Maintenance/repair of various Electrical items, fittings and appliance ,etc., belonging to…",
   "For award of annual maintenance contract for carrying out general repairs, polishing , ren…",
@@ -190,13 +190,6 @@
   "Digital India : Government of India",
   "Data.gov.in : Government of India",
   "In Social Media",
-  "Union Minister of Coal and Mines, Shri G. Kishan Reddy, in his address at the 4th Conference of Mining Ministers in Goa, emphasised strengthening India’s mineral security and self-reliance through Centre-State collaboration. Highlighting the sector’s progress, he noted that domestic coal production has crossed 1 billion tonnes and the production value of major minerals reached ₹1.89 lakh crore in FY 2025–26. He urged States to expedite the operationalisation of auctioned mines, accelerate exploration and strengthen the critical minerals ecosystem, including processing, refining and recycling. He also emphasised scientific mine closure, rehabilitation of mined-out areas and environmental sustainability, alongside rationalisation of mining taxes and adoption of advanced technologies. He called for collective efforts in the spirit of Cooperative Federalism to achieve the vision of Viksit Bharat. #MinistryOfMines @DrPramodPSawant @jayanta_malla @DrPramod4BJP @arjunmodhwadia @barinder_goyal @pintso_lepcha @saurabhsinghcg",
-  "— Ministry of Mines (@MinesMinIndia)",
-  "November 5, 2026",
-  "The Seraikela state was established in 1620. The rocks beneath it hold minerals. Swipe → #Jharkhand #District #SaraikelaKharsawan #State #Series https://t.co/W7bXZPCAxr",
-  "November 16, 2026",
-  "X · @MinesMinIndia",
-  "Loading X content…",
   "View all posts on X",
   "(opens in a new tab)",
   "(External site that opens in a new tab)",
@@ -230,7 +223,7 @@
   "Contact Number",
   "+91-11-26773640",
   "This Website belongs to the Ministry of Mines, Government of India.",
-  "09 Dec 2026",
+  "10 Dec 2026",
   "Rate this translation",
   "Do you like to give feedback",
   "Submit"
@@ -513,16 +506,16 @@
    "text": "Shri Satish Chandra Dubey"
   },
   {
+   "url": "https://mines.gov.in/content/nfmims",
+   "text": "Non-Ferrous Metal Import Monitoring System (NFMIMS)"
+  },
+  {
    "url": "https://mines.gov.in/content/auctions",
    "text": "Auction"
   },
   {
    "url": "https://mines.gov.in/content/national-critical-mineral-mission",
    "text": "National Critical Mineral Mission (NCMM)"
-  },
-  {
-   "url": "https://imports.mines.gov.in/IMS/index",
-   "text": "Non-Ferrous Metal Import Monitoring System (NFMIMS)"
   },
   {
    "url": "https://dmfindia.mines.gov.in/login",
@@ -625,14 +618,6 @@
    "text": "Data.gov.in : Government of India"
   },
   {
-   "url": "https://x.com/MinesMinIndia/status/2118299417795309629?ref_src=twsrc%5Etfw",
-   "text": "November 5, 2026"
-  },
-  {
-   "url": "https://x.com/MinesMinIndia/status/2122309339855917397?ref_src=twsrc%5Etfw",
-   "text": "November 16, 2026"
-  },
-  {
    "url": "https://x.com/MinesMinIndia",
    "text": "View all posts on X (opens in a new tab) (External site that opens in a new tab)"
   },
@@ -702,7 +687,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -940,7 +925,8 @@
    "November 16, 2026": 0,
    "X · @MinesMinIndia": 0,
    "Loading X content…": 0,
-   "09 Dec 2026": 0
+   "09 Dec 2026": 0,
+   "10 Dec 2026": 0
   },
   "links": {
    "https://mines.gov.in/": 0,
@@ -1058,7 +1044,8 @@
    "https://www.threads.net/@minesminindia": 0,
    "https://instagram.com/minesminindia?igshid=MzRlODBiNWFlZA==": 0,
    "https://x.com/MinesMinIndia/status/2118299417795309629?ref_src=twsrc%5Etfw": 0,
-   "https://x.com/MinesMinIndia/status/2122309339855917397?ref_src=twsrc%5Etfw": 0
+   "https://x.com/MinesMinIndia/status/2122309339855917397?ref_src=twsrc%5Etfw": 0,
+   "https://mines.gov.in/content/nfmims": 0
   }
  }
 }

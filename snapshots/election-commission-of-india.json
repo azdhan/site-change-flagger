@@ -105,12 +105,12 @@
   "Tuesday 06 Oct 2026, 9:15 PM | PDF | 123 KB",
   "Wednesday 30 Sep 2026, 7:35 PM | PDF | 123 KB",
   "Saturday 26 Sep 2026, 5:06 PM | PDF | 185 KB",
+  "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.",
+  "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB",
   "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Telangana regarding.",
   "Wednesday 02 Dec 2026, 5:06 PM | PDF | 347 KB",
   "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Jharkhand regarding.",
   "Wednesday 02 Dec 2026, 5:04 PM | PDF | 333 KB",
-  "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Haryana regarding.",
-  "Wednesday 02 Dec 2026, 5:03 PM | PDF | 338 KB",
   "Inviting applications for engagement of content writers and communication executives in SVEEP Division of the Election Commission of India",
   "Tuesday 03 Nov 2026, 4:29 PM | PDF | 353 KB",
   "Notice regarding Bid floated on GeM portal for procurement of Wi-Fi Access Points and its Centralized Management Appliances in IIIDEM.",
@@ -538,16 +538,16 @@
    "text": "View More"
   },
   {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17573",
+   "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding. Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB"
+  },
+  {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17568",
    "text": "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Telangana regarding. Wednesday 02 Dec 2026, 5:06 PM | PDF | 347 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17567",
    "text": "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Jharkhand regarding. Wednesday 02 Dec 2026, 5:04 PM | PDF | 333 KB"
-  },
-  {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17566",
-   "text": "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Haryana regarding. Wednesday 02 Dec 2026, 5:03 PM | PDF | 338 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17553",
@@ -743,7 +743,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-08T18:16:41Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -961,7 +961,9 @@
    "Hide Images": 0,
    "Reset All Settings": 0,
    "Created by": 0,
-   "Open the accessibility tools": 0
+   "Open the accessibility tools": 0,
+   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.": 0,
+   "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB": 0
   },
   "links": {
    "https://eci.gov.in/": 0,
@@ -1094,7 +1096,8 @@
    "https://eci.gov.in/terms-and-conditions": 0,
    "https://eci.gov.in/site-map": 0,
    "https://ngsp.eci.gov.in/": 0,
-   "https://www.ux4g.gov.in": 0
+   "https://www.ux4g.gov.in": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17573": 0
   }
  }
 }

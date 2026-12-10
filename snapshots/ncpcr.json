@@ -54,6 +54,7 @@
   "POCSO e-Box",
   "Citizen Portal",
   "Baalswaraj Portal",
+  "Maitri Portal",
   "Children represent the future of the country. We will do everything to support and protect the Children.",
   "About NCPCR (NCPCR, Govt. of India)",
   "The National Commission for Protection of Child Rights (NCPCR) was constituted by Ministry of Women & Child Development as a statutory body under Section 3 of the Commissions for Protection of Child Rights (CPCR) Act, 2005, to protect, promote and defend child rights in the country. NCPCR is mandated for monitoring of implementation of laws relating to children such as Juvenile Justice (Care and Protection) Act, 2015; Protection of Children from Sexual Offences (POCSO) Act, 2012; and Right of Children to Free and Compulsory Education (RTE) Act, 2009.",
@@ -260,6 +261,10 @@
    "text": "Baalswaraj Portal"
   },
   {
+   "url": "https://ncpcr.gov.in/index_maitri.php",
+   "text": "Maitri Portal"
+  },
+  {
    "url": "https://ncpcr.gov.in/public/smt-annpurna-devi",
    "text": "Read More about Smt. Annpurna Devi"
   },
@@ -385,7 +390,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -513,7 +518,8 @@
    "Third-Party Media": 0,
    "Allows content from services such as YouTube and other third-party platforms.": 0,
    "Save Preferences": 0,
-   "Back to top": 0
+   "Back to top": 0,
+   "Maitri Portal": 0
   },
   "links": {
    "https://ncpcr.gov.in/public": 0,
@@ -579,7 +585,8 @@
    "https://ncpcr.gov.in/public/contact-us": 0,
    "https://ncpcr.gov.in/public/web-information-manager": 0,
    "https://ncpcr.gov.in/public/help": 0,
-   "https://ncpcr.gov.in/public/viewPdf/STQC.pdf": 0
+   "https://ncpcr.gov.in/public/viewPdf/STQC.pdf": 0,
+   "https://ncpcr.gov.in/index_maitri.php": 0
   }
  }
 }

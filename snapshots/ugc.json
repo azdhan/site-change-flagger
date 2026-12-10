@@ -97,6 +97,7 @@
   "UGC Fellowship and Research Grants",
   "UGC Ph.D. Excellence Citation Portal",
   "UGC NET",
+  "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |",
   "Alert: Students/Parents can verify the authenticity of Higher Educational Institutions (HEIs) before taking admission (Please check under Main Menu Tab (HEIs)) |",
   "Invitation of applications from eligible colleges for Deemed to be University status, may apply on the portal at https://deemed.ugc.ac.in/ |",
   "Invitation of applications from eligible colleges for conferment/extension of Autonomous status, colleges may apply on the portal at https://aucollege.ugc.ac.in",
@@ -144,9 +145,11 @@
   "Star Performer",
   "of the Month",
   "Notices",
+  "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS).",
+  "Published on : 09/12/2026",
   "UGC Public Notice regarding: Draft Nasha Mukt Campus Framework.",
   "Published on : 08/12/2026",
-  "UGC Public Notice regarding: UGC (Promotion of Equity in Higher Education Institutions) Regulations",
+  "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026",
   "UGC Public Notice regarding: Result of Ishan Uday Scholarship for NER for the Academic year 2025-26",
   "Published on : 07/12/2026",
   "UGC letter regarding: Participation of Students in the Online Thirukkural Quiz under Kashi Tamil Sangamam (KTS 5.0)",
@@ -177,8 +180,6 @@
   "Published on : 08/10/2026",
   "UGC Advisory observance of Swachhata Hi Seva (SHS) Campaign 2026 from 17th September to 17th October, 2026",
   "Published on : 30/09/2026",
-  "UGC Public Notice regarding UGC Notification regarding Specification of Degrees Fifth Amendment.",
-  "Published on : 17/09/2026",
   "Circulars",
   "UGC Circular regarding: Grant of Dearness Relief to Central Government pensioners/family pensioners revised rate effective from 01-07-2024 shall be enhanced from 50% to 53%.",
   "Published on : 19/11/2024",
@@ -632,6 +633,10 @@
    "text": "UGC NET"
   },
   {
+   "url": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
+   "text": "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |"
+  },
+  {
    "url": "https://deemed.ugc.ac.in/",
    "text": "Invitation of applications from eligible colleges for Deemed to be University status, may apply on the portal at https://deemed.ugc.ac.in/ |"
   },
@@ -812,12 +817,12 @@
    "text": "View All"
   },
   {
-   "url": "https://www.ugc.gov.in/pdfnews/5806859_Public-Notice-Nasha-Mukt-Campus.pdf",
-   "text": "UGC Public Notice regarding: Draft Nasha Mukt Campus Framework."
+   "url": "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf",
+   "text": "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS)."
   },
   {
-   "url": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
-   "text": "UGC Public Notice regarding: UGC (Promotion of Equity in Higher Education Institutions) Regulations"
+   "url": "https://www.ugc.gov.in/pdfnews/5806859_Public-Notice-Nasha-Mukt-Campus.pdf",
+   "text": "UGC Public Notice regarding: Draft Nasha Mukt Campus Framework."
   },
   {
    "url": "https://www.ugc.gov.in/pdfnews/9006250_Ishan-Uday-Scholarship-for-NER.pdf",
@@ -886,10 +891,6 @@
   {
    "url": "https://www.ugc.gov.in/pdfnews/Swachhata-Hi-Seva-Campaign-2026.pdf",
    "text": "UGC Advisory observance of Swachhata Hi Seva (SHS) Campaign 2026 from 17th September to 17th October, 2026"
-  },
-  {
-   "url": "https://www.ugc.gov.in/pdfnews/3b94684bb3344fd5aa26ee2035ad23c3.pdf",
-   "text": "UGC Public Notice regarding UGC Notification regarding Specification of Degrees Fifth Amendment."
   },
   {
    "url": "https://www.ugc.gov.in/Notices",
@@ -1197,7 +1198,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1513,7 +1514,11 @@
    "Email: contact.ugc@nic.in": 0,
    "Copyright © 2023 University Grants Commission New Delhi, India": 0,
    "Disclaimer": 0,
-   "Privacy Policy": 0
+   "Privacy Policy": 0,
+   "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |": 0,
+   "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS).": 0,
+   "Published on : 09/12/2026": 0,
+   "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0
   },
   "links": {
    "https://twitter.com/ugc_india?ref_src=twsrc%5Etfw": 0,
@@ -1735,7 +1740,8 @@
    "https://www.ugc.gov.in/web_information_manager": 0,
    "http://www.goidirectory.gov.in/index.php": 0,
    "https://www.ugc.gov.in/Home/Disclaimer": 0,
-   "https://www.ugc.gov.in/Home/PrivacyPolicy": 0
+   "https://www.ugc.gov.in/Home/PrivacyPolicy": 0,
+   "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": 0
   }
  }
 }

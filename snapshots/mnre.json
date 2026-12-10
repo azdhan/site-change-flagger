@@ -135,16 +135,16 @@
   "New Solar Power Scheme (for PVTG Habitations/Villages) under PM JANMAN",
   "View more",
   "What’s New",
+  "Invitation for proposals/applications under Human Resource Development Scheme of MNRE",
   "BRESE final round quiz result for Young Professionals",
   "BRESE final round quiz result for School Students",
   "Revision 52 dated 27.11.2026 to ALMM List-I for Solar PV Modules",
   "Feedback on Mission Director NGHM Recruitment Rules 2026",
-  "15th Revision of ALMM List-II for Solar PV Cells – dated",
   "Recent Documents",
-  "Monthly Updates",
-  "Guidelines",
-  "Physical Achievements",
-  "सूर्य शक्ति: आराधना से आत्मनिर्भरता (Surya Shakti: Aaradhana Se Aatmanirbharta)",
+  "State-wise Renewable Energy Installed Capacity",
+  "State-wise Non-Fossil Power Installed Capacity",
+  "Share of Renewable Energy, Nuclear and Thermal Power",
+  "Overall Pipeline Status of Non-Fossil Power Capacity",
   "Explore User Personas",
   "Citizen",
   "Industry / Developer",
@@ -253,7 +253,7 @@
    "text": "Statistics"
   },
   {
-   "url": "https://mnre.gov.in/documents/orders-and-notices/mnre-open-dataset-kjM5MjMtQWa",
+   "url": "https://mnre.gov.in/documents/reports/mnre-open-dataset-2-QDNxQjMtQWa?pageTitle=MNRE-Open-Dataset",
    "text": "MNRE Open Dataset"
   },
   {
@@ -329,6 +329,10 @@
    "text": "New Solar Power Scheme (for PVTG Habitations/Villages) under PM JANMAN"
   },
   {
+   "url": "https://mnre.gov.in/static/uploads/2026/12/3535ae05f8cc29cce15fe834b738a531.pdf",
+   "text": "Invitation for proposals/applications under Human Resource Development Scheme of MNRE"
+  },
+  {
    "url": "https://mnre.gov.in/static/uploads/2026/12/f0975672ff7ee22c6fbe226b8eb4f843.pdf",
    "text": "BRESE final round quiz result for Young Professionals"
   },
@@ -345,28 +349,24 @@
    "text": "Feedback on Mission Director NGHM Recruitment Rules 2026"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/11/b52514ff612b849ab830d15cc86a8e53.pdf",
-   "text": "15th Revision of ALMM List-II for Solar PV Cells – dated"
-  },
-  {
    "url": "https://mnre.gov.in/whats-new",
    "text": "View more"
   },
   {
-   "url": "https://mnre.gov.in/documents/reports/mnre-open-dataset-kjM5MjMtQWa?pageTitle=MNRE-Open-Dataset",
-   "text": "Reports MNRE Open Dataset"
+   "url": "https://mnre.gov.in/documents/reports/state-wise-renewable-energy-installed-capacity-MTOyQjMtQWa?pageTitle=State-wise-Renewable-Energy-Installed-Capacity",
+   "text": "Reports State-wise Renewable Energy Installed Capacity"
   },
   {
-   "url": "https://mnre.gov.in/documents/acts-and-policies/monthly-updates-EzN4YTMtQWa?pageTitle=Monthly-Updates",
-   "text": "Acts and Policies Monthly Updates"
+   "url": "https://mnre.gov.in/documents/reports/state-wise-non-fossil-power-installed-capacity-YjNyQjMtQWa?pageTitle=State-wise-Non-Fossil-Power-Installed-Capacity",
+   "text": "Reports State-wise Non-Fossil Power Installed Capacity"
   },
   {
-   "url": "https://mnre.gov.in/documents/guidelines/physical-achievements-kzN2kTMtQWa?pageTitle=Physical-Achievements",
-   "text": "Guidelines Physical Achievements"
+   "url": "https://mnre.gov.in/documents/reports/share-of-renewable-energy-nuclear-and-thermal-power-kzMyQjMtQWa?pageTitle=Share-of-Renewable-Energy,-Nuclear-and-Thermal-Power",
+   "text": "Reports Share of Renewable Energy, Nuclear and Thermal Power"
   },
   {
-   "url": "https://mnre.gov.in/documents/publications/surya-shakti-aaradhana-se-aatmanirbharta-gjNwMjMtQWa?pageTitle=%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF:-%E0%A4%86%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A5%87-%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A4%B0%E0%A4%A4%E0%A4%BE-(Surya-Shakti:-Aaradhana-Se-Aatmanirbharta)",
-   "text": "Publications सूर्य शक्ति: आराधना से आत्मनिर्भरता (Surya Shakti: Aaradhana Se Aatmanirbharta)"
+   "url": "https://mnre.gov.in/documents/reports/overall-pipeline-status-of-non-fossil-power-capacity-EjMyQjMtQWa?pageTitle=Overall-Pipeline-Status-of-Non-Fossil-Power-Capacity",
+   "text": "Reports Overall Pipeline Status of Non-Fossil Power Capacity"
   },
   {
    "url": "https://mnre.gov.in/persona/Citizen-ADOwAjMtQWa",
@@ -482,7 +482,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -655,7 +655,12 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Invitation for proposals/applications under Human Resource Development Scheme of MNRE": 0,
+   "State-wise Renewable Energy Installed Capacity": 0,
+   "State-wise Non-Fossil Power Installed Capacity": 0,
+   "Share of Renewable Energy, Nuclear and Thermal Power": 0,
+   "Overall Pipeline Status of Non-Fossil Power Capacity": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -734,7 +739,13 @@
    "https://www.facebook.com/MNREMinistry/": 0,
    "https://www.instagram.com/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://mnre.gov.in/documents/reports/mnre-open-dataset-2-QDNxQjMtQWa?pageTitle=MNRE-Open-Dataset": 0,
+   "https://mnre.gov.in/static/uploads/2026/12/3535ae05f8cc29cce15fe834b738a531.pdf": 0,
+   "https://mnre.gov.in/documents/reports/state-wise-renewable-energy-installed-capacity-MTOyQjMtQWa?pageTitle=State-wise-Renewable-Energy-Installed-Capacity": 0,
+   "https://mnre.gov.in/documents/reports/state-wise-non-fossil-power-installed-capacity-YjNyQjMtQWa?pageTitle=State-wise-Non-Fossil-Power-Installed-Capacity": 0,
+   "https://mnre.gov.in/documents/reports/share-of-renewable-energy-nuclear-and-thermal-power-kzMyQjMtQWa?pageTitle=Share-of-Renewable-Energy,-Nuclear-and-Thermal-Power": 0,
+   "https://mnre.gov.in/documents/reports/overall-pipeline-status-of-non-fossil-power-capacity-EjMyQjMtQWa?pageTitle=Overall-Pipeline-Status-of-Non-Fossil-Power-Capacity": 0
   }
  }
 }

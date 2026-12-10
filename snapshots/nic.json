@@ -387,6 +387,10 @@
    "text": ""
   },
   {
+   "url": "https://e-jagriti.gov.in/",
+   "text": ""
+  },
+  {
    "url": "https://napix.gov.in/",
    "text": ""
   },
@@ -888,7 +892,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1279,7 +1283,8 @@
    "https://www.youtube.com/nationalinformaticscentre": 0,
    "https://www.instagram.com/nicmeity/": 0,
    "https://www.linkedin.com/company/nicmeity/": 0,
-   "https://www.threads.net/@nicmeity": 0
+   "https://www.threads.net/@nicmeity": 0,
+   "https://e-jagriti.gov.in/": 0
   }
  }
 }

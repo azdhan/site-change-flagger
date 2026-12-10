@@ -127,8 +127,8 @@
   "INR / 1 AED",
   "INR / 10000 IDR",
   "INR / 1 RUB*",
-  "(As at 1.00pm of December 09, 2026)",
-  "*(As at 3.00pm of December 08, 2026)",
+  "(As at 1.00pm of December 10, 2026)",
+  "*(As at 3.00pm of December 10, 2026)",
   "(Source : FBIL)",
   "Archives",
   "Lending / Deposit Rates",
@@ -143,26 +143,26 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.90% - 6.10%",
+  "4.80% - 6.00%",
   "as on",
-  "December 08, 2026",
+  "December 09, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
-  ": 6.9437% #",
+  ": 6.9520% #",
   "6.53% GS 2031",
-  ": 7.1451% #",
+  ": 7.1004% #",
   "6.94% GS 2036",
-  ": 7.2787% #",
+  ": 7.2519% #",
   "7.06% GS 2041",
-  ": 7.4434% #",
+  ": 7.4122% #",
   "7.63% GS 2056",
-  ": 7.7035% #",
+  ": 7.6816% #",
   "91 day T-bills",
-  "6.1081%*",
+  "6.1449%*",
   "182 day T-bills",
-  "6.6413%*",
+  "6.6486%*",
   "364 day T-bills",
-  "6.7450%*",
+  "6.7478%*",
   "cut-off at the last auction",
   "Capital Market",
   "S&P BSE Sensex",
@@ -178,6 +178,8 @@
   "Updated Today",
   "Citizen's Corner",
   "ReKYC",
+  "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+  "Second Meeting of Payments Regulatory Board",
   "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
   "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
   "A Supervisory Perspective on Innovation, Resilience and Public Trust - Keynote Address by Shri Swaminathan J, Deputy Governor, Reserve Bank of India, at the Microsoft Asia Financial Services AI Innovation and Regulatory Summit in Singapore on November 20, 2026",
@@ -234,7 +236,7 @@
   "View",
   "More",
   "what’s new items",
-  "Publications Reports",
+  "Tenders Awarded",
   "Tenders",
   "RBI Kehta Hai",
   "Indian Currency",
@@ -658,6 +660,14 @@
    "text": "ReKYC"
   },
   {
+   "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "text": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026"
+  },
+  {
+   "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+   "text": "Second Meeting of Payments Regulatory Board"
+  },
+  {
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
    "text": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology"
   },
@@ -874,8 +884,8 @@
    "text": "View More what’s new items"
   },
   {
-   "url": "https://www.rbi.org.in/Scripts/BS_ViewPublicationReport.aspx",
-   "text": "Publications Reports"
+   "url": "https://www.rbi.org.in/Scripts/Bs_ViewTendersAwarded_New.aspx",
+   "text": "Tenders Awarded"
   },
   {
    "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx",
@@ -1587,7 +1597,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1942,7 +1952,21 @@
    ": 7.4434% #": 0,
    ": 7.7035% #": 0,
    "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology": 0,
-   "Publications Reports": 0
+   "Publications Reports": 0,
+   "(As at 1.00pm of December 10, 2026)": 0,
+   "*(As at 3.00pm of December 10, 2026)": 0,
+   "4.80% - 6.00%": 0,
+   "December 09, 2026": 0,
+   ": 6.9520% #": 0,
+   ": 7.1004% #": 0,
+   ": 7.2519% #": 0,
+   ": 7.4122% #": 0,
+   ": 7.6816% #": 0,
+   "6.1449%*": 0,
+   "6.6486%*": 0,
+   "6.7478%*": 0,
+   "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026": 0,
+   "Second Meeting of Payments Regulatory Board": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,
@@ -2255,7 +2279,9 @@
    "https://rbidocs.rbi.org.in/rdocs/content/pdfs/Accessibility20012026.pdf": 0,
    "https://www.rbi.org.in/scripts/ScreenReader.aspx": 0,
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154": 0,
-   "https://www.rbi.org.in/Scripts/BS_ViewPublicationReport.aspx": 0
+   "https://www.rbi.org.in/Scripts/BS_ViewPublicationReport.aspx": 0,
+   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170": 0,
+   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": 0
   }
  }
 }

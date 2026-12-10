@@ -1,5 +1,610 @@
 [
  {
+  "id": "b56452c5f96c",
+  "site": "C-DOT (telecom R&D)",
+  "url": "https://cdot.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "HMoC’s Special Message – November 2026 Edition"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.cdot.in/cdotweb/assets/docs/misc/hmoc_message_nov2026.pdf",
+    "text": "New HMoC’s Special Message – November 2026 Edition 09-12-2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "029f9e3ddbb2",
+  "site": "DPIIT",
+  "url": "https://dpiit.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "The Jan Vishwas (Amendment of Provisions) Act, 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "08f2e3399a3f",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "\"Nomination of ITS officers for MCTP Phase-II (Management Component) Batch-02\" scheduled during 4th January 2027 to 16th January 2027",
+   "Department of Telecommunications to Celebrate Telecommunications’ Contribution to India’s Historic Milestone of Lifting Nearly 50 Crore Citizens Out of Poverty",
+   "Updating of Stay Particulars Career History and Career Progression etc of ITS Gr A officers posted in various Units of DoT on SancharVHR portal",
+   "Union Home Minister and Minister of Cooperation Shri Amit Shah to grace Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "3a82eef16610",
+  "site": "IFSCA (GIFT City)",
+  "url": "https://ifsca.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "Dec 10, 2026",
+   "Additional Safeguards for Global Access Providers and Introducing Brokers in IFSC",
+   "Dec 09, 2026",
+   "PRESS RELEASE - FATF Public Statement - 30 October, 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://ifsca.gov.in/ReportPublication/Index?MId=mUuWUTrCUrI=",
+    "text": "Additional Safeguards for Global Access Providers and Introducing Brokers in IFSC"
+   },
+   {
+    "url": "https://ifsca.gov.in/PressRelease/Index?MId=F5XI 3B1kU8=",
+    "text": "PRESS RELEASE - FATF Public Statement - 30 October, 2026"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "50a0897a90ea",
+  "site": "Legislative Department",
+  "url": "https://legislative.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909",
+   "List of Repealed Acts from 1950 to May, 2014"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909",
+    "text": "Acts and Policies Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "d3fae8eb0273",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "स्वतंत्र सलाहकारों (युवा पेशेवरों/सहयोगियों/सलाहकारों) के रूप में नियुक्ति के लिए सामान्य प्रबंधन स्ट्रीम में शॉर्टलिस्ट किए गए आवेदकों का साक्षात्कार कार्यक्रम।",
+   "अंतिम बार अद्यतन किया गयाः 10-12-2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&amp;type=group_issue&amp;nid=6018",
+    "text": "."
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "581c07b57bcd",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "सरकार चंडीगढ़ और अहमदाबाद में सीबीएफसी के दो नए कार्यालय खोलेगी; 30 वर्षों के बाद नेटवर्क का पहली बार विस्तार",
+   "10 दिसम्बर 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347595&reg=3&lang=2",
+    "text": "सरकार चंडीगढ़ और अहमदाबाद में सीबीएफसी के दो नए कार्यालय खोलेगी; 30 वर्षों के बाद नेटवर्क का पहली बार विस्तार"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "60ac3c6ac77f",
+  "site": "Ministry of Women & Child Development",
+  "url": "https://wcd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 13 new text blocks",
+  "added_lines": [
+   "Invitation of comments/suggestions on the Protection of Children from Sexual Offences Act (POCSO) Act, 2012",
+   "आज ही करें इस नंबर को सेव, जो कल बने आपका सहारा,",
+   "जागरूकता से मिले मदद का किनारा",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/33FpgqPVPK",
+   "December 9, 2026",
+   "A marriage too soon, doesn't end your right to a future bright",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/vtab1a3pY5",
+   "Little Stars, Achievements Grand,",
+   "Making India Proud Across the Land!",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/oWa7VPTs34",
+   "जागरूकता से मिले मदद का किनारा…",
+   "A marriage too soon, doesn't end your right to a future bright …",
+   "Making India Proud Across the Land!…"
+  ],
+  "added_lines_total": 13,
+  "new_links": [
+   {
+    "url": "https://wcd.gov.in/images/uploaded/1796814755_EuuCK8YkHZ.pdf",
+    "text": "Invitation of comments/suggestions on the Protection of Children from Sexual Offences Act (POCSO) Act, 2012"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "98555d02ba2b",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/campaigns/republic-day-2027",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "5c7ffbea8941",
+  "site": "NCPCR",
+  "url": "https://ncpcr.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Maitri Portal"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://ncpcr.gov.in/index_maitri.php",
+    "text": "Maitri Portal"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "b17811a59cb9",
+  "site": "NPPA (film / OTT certification)",
+  "url": "https://nppa.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nppa.gov.in/storage/uploads/library/pdf/Aushadh_Sandesh_October_2026.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "0c4d41ffe592",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link, 4 new text blocks",
+  "added_lines": [
+   "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam",
+   "9 DEC - 11 DEC",
+   "10th Dec, 2026",
+   "Don’t trust the face. Verify the facts"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/",
+    "text": "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "a06cbb9097a7",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "10 दिसम्बर 2026",
+   "Invitation for Budgetary Quotations for procurement of Cables and Connectors (including LED type ON-AIR Display) compatible with AEV ACUO MB Digital Console for 25 Stations in West Zone",
+   "NOTICE INVITING TENDERS for Repair and Maintanance of 1 No. defective 11 KV 1500 KVA HT AVR, Andrew Yule Make, Including Supply Of Materials/Spares, Testing And Commissioning including servicing of VCB’s at HPT, Akashvani Itanagar",
+   "10th दिसम्बर 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/signed-BQ-for-Digital-console-items.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NEW-BIDS-HT-AVR22.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "a601847dfb3c",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "22 new links, 18 new text blocks",
+  "added_lines": [
+   "लोक सभा और राज्य विधान सभाओं में महिलाओं को एक-तिहाई प्रतिनिधित्व प्रदान करने वाला भारत का ऐतिहासिक कानून समावेशी लोकतंत...",
+   "साइबर अपराध के खिलाफ बड़े अभियान में गृह मंत्रालय के I4C ने राज्य पुलिस बलों के समन्व...",
+   "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने श्री सी. राजगोपालाचारी को उनकी जयंती पर श्रद्...",
+   "भारतीय दूरसंचार नियामक प्राधिकरण ने राजस्थान में पाली शहर और निकटवर्ती क्षेत्रों के स...",
+   "सामाजिक न्याय एवं अधिकारिता विभाग की अपर सचिव ने बेलगावी दौरे के समय विकास कार्यों और...",
+   "राष्ट्रीय भूमि मुद्रीकरण निगम ने नई दिल्ली में महानगर टेलीफोन निगम लिमिटेड की तीन संप...",
+   "वर्षांत समीक्षा 2026: परमाणु ऊर्जा विभाग (डीएई)",
+   "मानवाधिकार दिवस के अवसर पर राष्‍ट्रीय मानव अधिकार आयोग के कार्यक्रम में उपराष्ट्रपति ...",
+   "रोग निगरानी से पूर्वानुमान आधारित विश्लेषण तक: आईसीएआर-एनआईपीईडीआई ने केन्या के प्रति...",
+   "लगभग 50 करोड़ भारतीय पिछले 12 वर्षों में गरीबी से बाहर आए: नवीन एवं नवीकरणीय ऊर्जा मं...",
+   "प्रधानमंत्री ने शहीद दिवस पर असम आंदोलन के शहीदों को श्रद्धांजलि अर्पित की",
+   "प्रधानमंत्री नरेन्‍द्र मोदी ने श्री सी. राजगोपालाचारी को श्रद्धांजलि अर्पित की",
+   "प्रधानमंत्री नरेन्‍द्र मोदी ने धर्मनिष्ठा, निःस्वार्थ भाव और कर्तव्य का बोध देने वाला...",
+   "प्रधानमंत्री का प्रस्थान वक्तव्य",
+   "सामाजिक उपेक्षा से आर्थिक सशक्तिकरण की ओर",
+   "राष्ट्रीय विरासत सार्वजनिक-निजी भागीदारी नीति",
+   "खोपरा के लिए न्यूनतम समर्थन मूल्य 2027",
+   "10 Dec 2026 4:58 PM"
+  ],
+  "added_lines_total": 18,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347572",
+    "text": "लोक सभा और राज्य विधान सभाओं में महिलाओं को एक-तिहाई प्रतिनिधित्व प्रदान करने वाला भारत का ऐतिहासिक कानून समावेशी लोकतंत..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347848",
+    "text": "साइबर अपराध के खिलाफ बड़े अभियान में गृह मंत्रालय के I4C ने राज्य पुलिस बलों के समन्व..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347840",
+    "text": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने श्री सी. राजगोपालाचारी को उनकी जयंती पर श्रद्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347859",
+    "text": "भारतीय दूरसंचार नियामक प्राधिकरण ने राजस्थान में पाली शहर और निकटवर्ती क्षेत्रों के स..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347857",
+    "text": "सामाजिक न्याय एवं अधिकारिता विभाग की अपर सचिव ने बेलगावी दौरे के समय विकास कार्यों और..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347839",
+    "text": "राष्ट्रीय भूमि मुद्रीकरण निगम ने नई दिल्ली में महानगर टेलीफोन निगम लिमिटेड की तीन संप..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347841",
+    "text": "वर्षांत समीक्षा 2026: परमाणु ऊर्जा विभाग (डीएई)"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347834",
+    "text": "मानवाधिकार दिवस के अवसर पर राष्‍ट्रीय मानव अधिकार आयोग के कार्यक्रम में उपराष्ट्रपति ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347842",
+    "text": "रोग निगरानी से पूर्वानुमान आधारित विश्लेषण तक: आईसीएआर-एनआईपीईडीआई ने केन्या के प्रति..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347832",
+    "text": "लगभग 50 करोड़ भारतीय पिछले 12 वर्षों में गरीबी से बाहर आए: नवीन एवं नवीकरणीय ऊर्जा मं..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347824",
+    "text": "प्रधानमंत्री ने शहीद दिवस पर असम आंदोलन के शहीदों को श्रद्धांजलि अर्पित की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347830",
+    "text": "प्रधानमंत्री नरेन्‍द्र मोदी ने श्री सी. राजगोपालाचारी को श्रद्धांजलि अर्पित की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347823",
+    "text": "प्रधानमंत्री नरेन्‍द्र मोदी ने धर्मनिष्ठा, निःस्वार्थ भाव और कर्तव्य का बोध देने वाला..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347807",
+    "text": "प्रधानमंत्री का प्रस्थान वक्तव्य"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347790",
+    "text": "सामाजिक उपेक्षा से आर्थिक सशक्तिकरण की ओर"
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151279&NoteId=151279&ModuleId=16",
+    "text": "राष्ट्रीय विरासत सार्वजनिक-निजी भागीदारी नीति"
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151281&NoteId=151281&ModuleId=16",
+    "text": "खोपरा के लिए न्यूनतम समर्थन मूल्य 2027"
+   },
+   {
+    "url": "https://www.pib.gov.in/WebcastMore.aspx?webcast_tempID=1251",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261210222841.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261210222840.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261210222839.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261210222838.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 22
+ },
+ {
+  "id": "f90cffabf73b",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "2 new links, 14 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 10, 2026)",
+   "*(As at 3.00pm of December 10, 2026)",
+   "4.80% - 6.00%",
+   "December 09, 2026",
+   ": 6.9520% #",
+   ": 7.1004% #",
+   ": 7.2519% #",
+   ": 7.4122% #",
+   ": 7.6816% #",
+   "6.1449%*",
+   "6.6486%*",
+   "6.7478%*",
+   "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "Second Meeting of Payments Regulatory Board"
+  ],
+  "added_lines_total": 14,
+  "new_links": [
+   {
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+    "text": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026"
+   },
+   {
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+    "text": "Second Meeting of Payments Regulatory Board"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "ccd8a565a127",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "3 new links, 5 new text blocks",
+  "added_lines": [
+   "10th December 2026",
+   "TRAI Assesses Mobile Network Quality across Pali City & Surrounding Areas and Jaipur to Jodhpur Rail Route (in Rajasthan LSA)",
+   "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
+   "Kasganj, Uttar Pradesh",
+   "10 December, 2026"
+  ],
+  "added_lines_total": 5,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-pali-city-surrounding-areas",
+    "text": "TRAI Assesses Mobile Network Quality across Pali City & Surrounding Areas and Jaipur to Jodhpur Rail Route (in Rajasthan LSA)"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti",
+    "text": "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti"
+   },
+   {
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/Accessibility_Certificate_2025.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "864bfad91048",
+  "site": "UIDAI (Aadhaar)",
+  "url": "https://uidai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://backend.uidai.gov.in/get/files/media/document/2026-11/UIDAI-Citizens-Charter-2026.pdf",
+    "text": "Citizens Charter"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "50c8285fee18",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "17 new text blocks",
+  "added_lines": [
+   "M/o Information and Broadcasting",
+   "Information and Broadcasting",
+   "Dr Rajendra Prasad Central Agricultural University",
+   "Consequent upon the approval accorded by the ...",
+   "10-Dec-2026",
+   "CG-DL-E-10122026-278583",
+   "0.51 MB",
+   "Bureau of Indian Standards",
+   "In pursuance of Sub rule (1) of Rule (15) of ...",
+   "CG-DL-E-10122026-278580",
+   "0.67 MB",
+   "CG-DL-E-10122026-278579",
+   "0.72 MB",
+   "CG-DL-E-10122026-278578",
+   "0.71 MB",
+   "CG-DL-W-09122026-278549",
+   "Contents are provided, uploaded and approved by Dept. of Publication, M/o Information and Broadcasting, Government of India"
+  ],
+  "added_lines_total": 17,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "369319cd028d",
+  "site": "Ministry of Coal",
+  "url": "https://coal.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "782f9f0d4309",
+  "site": "Ministry of Steel",
+  "url": "https://steel.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "3 new links, 3 new text blocks",
+  "added_lines": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1",
+    "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd",
+    "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2",
+    "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "09d45f6d9f2b",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "4 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/vice-president-of-india,-shri-c.-p.-radhakrishnan-graces-as-chief-guest-the-human-rights-day-function-of-nhrc,-india",
+    "text": "10 Dec 2026 Vice President of India, Shri C. P. Radhakrishnan graces as Chief Guest the Human Rights Day function of NHRC, India"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-delivery-of-a-baby-by-a-pregnant-woman-outside-a-locked-government-health-centre-in-barnala-district-of-punjab",
+    "text": "09 Dec 2026 NHRC, India takes suo motu cognizance of the reported delivery of a baby by a pregnant woman outside a locked Government health centre in Barnala district of Punjab"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-42-students-during-last-3-years-in-the-residential-schools,-colleges-and-hostels-run-by-karnataka-government",
+    "text": "09 Dec 2026 NHRC, India takes suo motu cognizance of the reported deaths of 42 students during last 3 years in the residential schools, colleges and hostels run by Karnataka Government"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/message-of-the-nhrc,-india-chairperson,-justice-v.-ramasubramanian-on-the-eve-of-human-rights-day",
+    "text": "09 Dec 2026 Message of the NHRC, India Chairperson, Justice V. Ramasubramanian on the eve of Human Rights Day"
+   }
+  ],
+  "new_links_total": 4
+ },
+ {
+  "id": "02d502ef1b4e",
+  "site": "Staff Selection Commission",
+  "url": "https://ssc.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "08abe692f907",
+  "site": "Startup India",
+  "url": "https://www.startupindia.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-10T11:30:58Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.startupindia.gov.in/content/sih/en/undp-challenge.html",
+    "text": "UNDP Challenge"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
   "id": "00dab5293906",
   "site": "Ministry of Commerce & Industry",
   "url": "https://www.commerce.gov.in/",

@@ -199,7 +199,7 @@
    "text": "Aadhaar Dashboard"
   },
   {
-   "url": "https://backend.uidai.gov.in/get/files/media/document/2026-05/Citizen_Charter_Jan24.pdf",
+   "url": "https://backend.uidai.gov.in/get/files/media/document/2026-11/UIDAI-Citizens-Charter-2026.pdf",
    "text": "Citizens Charter"
   },
   {
@@ -292,7 +292,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -480,7 +480,8 @@
    "https://uidai.gov.in/hi/website-help": 0,
    "https://apps.apple.com/in/app/aadhaar/id6744029871": 0,
    "https://uidai.gov.in/hi/how-to-videos": 0,
-   "https://uidai.gov.in/hi/faq": 0
+   "https://uidai.gov.in/hi/faq": 0,
+   "https://backend.uidai.gov.in/get/files/media/document/2026-11/UIDAI-Citizens-Charter-2026.pdf": 0
   }
  }
 }

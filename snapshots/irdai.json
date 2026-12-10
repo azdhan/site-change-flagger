@@ -430,7 +430,7 @@
   "irdandro@irdai.gov.in",
   "Website Policies",
   "Terms & Conditions",
-  "December 06, 2026",
+  "December 09, 2026",
   "Copyright © 2026 Insurance Regulatory and Development Authority of India. All Rights Reserved",
   "This site is best viewed in 1024 * 768 resolution with Chrome, Firefox, Safari and Microsoft Edge."
  ],
@@ -1704,28 +1704,48 @@
    "text": "Consultation Paper on Insurance Distribution reforms"
   },
   {
-   "url": "https://irdai.gov.in/related-links",
+   "url": "https://policyholder.gov.in/web/guest/career-at-irdai",
+   "text": "Careers"
+  },
+  {
+   "url": "https://policyholder.gov.in/web/guest/tenders",
+   "text": "Tenders"
+  },
+  {
+   "url": "https://policyholder.gov.in/web/guest/related-links",
    "text": "Related Links"
   },
   {
-   "url": "https://irdai.gov.in/ebooks",
+   "url": "https://policyholder.gov.in/web/guest/ebooks",
    "text": "Ebooks"
   },
   {
-   "url": "https://irdai.gov.in/screen-reader",
+   "url": "https://policyholder.gov.in/web/guest/screen-reader",
    "text": "Screen Reader"
   },
   {
-   "url": "https://irdai.gov.in/archive",
+   "url": "https://policyholder.gov.in/web/guest/faqs1",
+   "text": "FAQs"
+  },
+  {
+   "url": "https://policyholder.gov.in/web/guest/archive",
    "text": "Archives"
   },
   {
-   "url": "https://irdai.gov.in/sitemap",
+   "url": "https://policyholder.gov.in/web/guest/sitemap",
    "text": "Sitemap"
   },
   {
-   "url": "https://irdai.gov.in/help",
+   "url": "https://policyholder.gov.in/web/guest/help",
    "text": "Help"
+  },
+  {
+   "url": "https://policyholder.gov.in/web/guest/register-for-email-alerts",
+   "text": "Push Notifications"
+  },
+  {
+   "url": "https://policyholder.gov.in/web/guest/rti",
+   "text": "RTI"
   },
   {
    "url": "https://irdai.gov.in/web/guest/feedback",
@@ -1736,16 +1756,16 @@
    "text": "Contact Us"
   },
   {
-   "url": "https://irdai.gov.in/website-policies",
+   "url": "https://policyholder.gov.in/web/guest/website-policies",
    "text": "Website Policies"
   },
   {
-   "url": "https://irdai.gov.in/terms-conditions",
+   "url": "https://policyholder.gov.in/web/guest/terms-conditions",
    "text": "Terms & Conditions"
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2181,7 +2201,8 @@
    "Terms & Conditions": 0,
    "December 06, 2026": 0,
    "Copyright © 2026 Insurance Regulatory and Development Authority of India. All Rights Reserved": 0,
-   "This site is best viewed in 1024 * 768 resolution with Chrome, Firefox, Safari and Microsoft Edge.": 0
+   "This site is best viewed in 1024 * 768 resolution with Chrome, Firefox, Safari and Microsoft Edge.": 0,
+   "December 09, 2026": 0
   },
   "links": {
    "https://irdai.gov.in": 0,
@@ -2510,7 +2531,20 @@
    "https://irdai.gov.in/web/guest/feedback": 0,
    "https://irdai.gov.in/web/guest/contact-us": 0,
    "https://irdai.gov.in/website-policies": 0,
-   "https://irdai.gov.in/terms-conditions": 0
+   "https://irdai.gov.in/terms-conditions": 0,
+   "https://policyholder.gov.in/web/guest/career-at-irdai": 0,
+   "https://policyholder.gov.in/web/guest/tenders": 0,
+   "https://policyholder.gov.in/web/guest/related-links": 0,
+   "https://policyholder.gov.in/web/guest/ebooks": 0,
+   "https://policyholder.gov.in/web/guest/screen-reader": 0,
+   "https://policyholder.gov.in/web/guest/faqs1": 0,
+   "https://policyholder.gov.in/web/guest/archive": 0,
+   "https://policyholder.gov.in/web/guest/sitemap": 0,
+   "https://policyholder.gov.in/web/guest/help": 0,
+   "https://policyholder.gov.in/web/guest/register-for-email-alerts": 0,
+   "https://policyholder.gov.in/web/guest/rti": 0,
+   "https://policyholder.gov.in/web/guest/website-policies": 0,
+   "https://policyholder.gov.in/web/guest/terms-conditions": 0
   }
  }
 }

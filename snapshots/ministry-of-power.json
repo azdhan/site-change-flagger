@@ -127,16 +127,16 @@
   "Energy Conservation and Energy Transition",
   "View more",
   "What’s New",
+  "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding",
   "Seeking comments on Draft National Load Despatch Centre (Amendment) Rules, 2026",
   "Seeking comments on the revised Draft Electricity (Rights of Consumer) Amendment Rules, 2026",
   "Seeking Comments on Amendment to the Guidelines for Tariff Based Competitive Bidding Process for Procurement of Power from Grid connected Power Projects and for Procurement of Battery Energy Storage Systems - Regarding.",
   "Advisory to States regarding alignment of commissioning schedules for Thermal Power Plants under the Long-Term Power Procurement Bidding Framework",
-  "Seeking comments on draft amendment of the Electricity (Late Payment Surcharge and Related Matters) Rules, 2022 to extend their applicability to standalone Energy Storage Systems",
   "Recent Documents",
   "Weekly News Bulletin",
+  "ASSESSMENT OF NATIONAL POWER GRID",
+  "Grid Stability and Energy Storage",
   "Current Notices/Orders",
-  "Damodar Valley Corporation Act, 1948",
-  "Energy Conservation Act, 2001",
   "Explore User Personas",
   "Citizen",
   "Industry",
@@ -295,6 +295,10 @@
    "text": "Energy Conservation and Energy Transition"
   },
   {
+   "url": "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf",
+   "text": "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding"
+  },
+  {
    "url": "https://powermin.gov.in/static/uploads/2026/12/c010da6486d7df9b8bca933d3e57e3df.pdf",
    "text": "Seeking comments on Draft National Load Despatch Centre (Amendment) Rules, 2026"
   },
@@ -309,10 +313,6 @@
   {
    "url": "https://powermin.gov.in/static/uploads/2026/11/1e01a276967f8999375b348f39cd8db7.pdf",
    "text": "Advisory to States regarding alignment of commissioning schedules for Thermal Power Plants under the Long-Term Power Procurement Bidding Framework"
-  },
-  {
-   "url": "https://powermin.gov.in/static/uploads/2026/11/42590a09f827b2c9ac99fd0d7c01f3e1.pdf",
-   "text": "Seeking comments on draft amendment of the Electricity (Late Payment Surcharge and Related Matters) Rules, 2022 to extend their applicability to standalone Energy Storage Systems"
   },
   {
    "url": "https://powermin.gov.in/whats-new",
@@ -412,7 +412,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -583,7 +583,10 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding": 0,
+   "ASSESSMENT OF NATIONAL POWER GRID": 0,
+   "Grid Stability and Energy Storage": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -645,7 +648,8 @@
    "https://www.facebook.com/PowerMinistryIndia/?ref_typea": 0,
    "https://www.instagram.com/minofpower/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf": 0
   }
  }
 }

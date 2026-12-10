@@ -127,10 +127,10 @@
   "Recruitment to the post of Proof Reader by deputation in the Official Languages Wing, Legislative Department, Ministry of Law and Justice.",
   "Filling up of one post of Cash Officer in the Legislative Department on Deputation Basis",
   "Recent Documents",
-  "Annual Reports",
   "RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department",
   "List of Repealed Laws From June, 2014 To June, 2026",
-  "Important Announcements",
+  "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909",
+  "List of Repealed Acts from 1950 to May, 2014",
   "Explore User Personas",
   "For External Faculty Members",
   "Administrative Ministry/Department Representative",
@@ -318,12 +318,8 @@
    "text": "View more"
   },
   {
-   "url": "https://legislative.gov.in/documents/reports/annual-reports-MTN0EjMtQWa?pageTitle=Annual-Reports",
-   "text": "Reports Annual Reports"
-  },
-  {
-   "url": "https://legislative.gov.in/documents/orders-and-notices/important-announcements-UTO1EjMtQWa?pageTitle=Important-Announcements",
-   "text": "Orders and Notices Important Announcements"
+   "url": "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909",
+   "text": "Acts and Policies Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909"
   },
   {
    "url": "https://legislative.gov.in/persona/External%20Faculty%20Members-ITNwAjMtQWa",
@@ -415,7 +411,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -581,7 +577,9 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909": 0,
+   "List of Repealed Acts from 1950 to May, 2014": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -645,7 +643,8 @@
    "https://www.facebook.com/MLJ.GovIndia": 0,
    "https://www.instagram.com/mlj_goi/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909": 0
   }
  }
 }

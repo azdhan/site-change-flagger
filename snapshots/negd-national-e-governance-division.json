@@ -140,9 +140,9 @@
   "November 4, 2024",
   "Office Renovation, Fire, HVAC, Electrical, Furniture works and other related works at office of NeGD on 1st floor of Scope Complex, CGO Complex – Tender ID 2024_DIT_830806_1 dated 15.10.2024 on CPP Portal.",
   "Events of NeGD",
-  "AOE on Future Ready Governance",
+  "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam",
   "Delhi",
-  "9 DEC, 2026",
+  "9 DEC - 11 DEC",
   "View more",
   "DPDP Act Implementation Workshop",
   "Arunachal Pradesh",
@@ -154,7 +154,7 @@
   "11 DEC, 2026",
   "DPDP Act Readiness Workshop in Assam",
   "Guwahati, Assam",
-  "9th Dec, 2026",
+  "10th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -322,8 +322,8 @@
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
   "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts",
+  "Don’t trust the face. Verify the facts",
   "Have a #MedTechstartup idea but don't know where to begin?",
-  "KYC update ke naam par APK file? That’s your cue to stop. 🚨📱",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -723,8 +723,8 @@
    "text": "View All"
   },
   {
-   "url": "https://negd.gov.in/events/aoe-on-future-ready-governance/",
-   "text": "AOE on Future Ready Governance"
+   "url": "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/",
+   "text": "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam"
   },
   {
    "url": "https://negd.gov.in/events/dpdp-act-implementation-workshop-2/",
@@ -1415,11 +1415,11 @@
    "text": ""
   },
   {
-   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/yYdCU1uvWf0",
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs",
    "text": ""
   },
   {
-   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/ZmwM1X8qGgM",
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/yYdCU1uvWf0",
    "text": ""
   },
   {
@@ -1472,7 +1472,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1825,7 +1825,11 @@
    "© 2026 - Copyright NeGD. All rights reserved. Powered by NeGD | DIC | MeitY | Government of India": 0,
    "Privacy Policy": 0,
    "9th Dec, 2026": 0,
-   "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts": 0
+   "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts": 0,
+   "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam": 0,
+   "9 DEC - 11 DEC": 0,
+   "10th Dec, 2026": 0,
+   "Don’t trust the face. Verify the facts": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2108,7 +2112,9 @@
    "https://negd.gov.in/terms-conditions/": 0,
    "https://negd.gov.in/terms-condition": 0,
    "https://negd.gov.in/privacy-policy": 0,
-   "https://www.youtube.com/watch?v=HmiNOwWPZDM": 0
+   "https://www.youtube.com/watch?v=HmiNOwWPZDM": 0,
+   "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/": 0,
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs": 0
   }
  }
 }

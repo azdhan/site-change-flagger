@@ -339,9 +339,9 @@
   "Last Date: Dec 31, 2026",
   "WDRA Awareness Quiz",
   "Khet Bachao Abhiyan Quiz 2026",
-  "QUIZ on Industrial R&D for Viksit Bharat 2047",
   "KASHI TAMIL SANGAMAM 5.0",
   "Last Date: Jan 14, 2027",
+  "QUIZ on Industrial R&D for Viksit Bharat 2047",
   "Quiz on Raksha Shakti Atmanirbhar Bharat",
   "Contribute to national development through technology and creative problem-solving solutions aimed for a progressive New India.",
   "Last Date:",
@@ -862,7 +862,7 @@
    "text": ""
   },
   {
-   "url": "https://www.mygov.in/campaigns/republic-day-2026",
+   "url": "https://www.mygov.in/campaigns/republic-day-2027",
    "text": ""
   },
   {
@@ -1162,11 +1162,11 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/quiz-on-industrial-rd-for-viksit-bharat-2047",
+   "url": "https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0",
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0",
+   "url": "https://quiz.mygov.in/quiz/quiz-on-industrial-rd-for-viksit-bharat-2047",
    "text": "Take Quiz"
   },
   {
@@ -1387,7 +1387,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2091,7 +2091,8 @@
    "https://data.gov.in/": 0,
    "https://www.mygov.in/cookie-settings": 0,
    "https://xn--p5b3cgab9b4be4e.xn--45brj9c/": 0,
-   "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat": 0
+   "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat": 0,
+   "https://www.mygov.in/campaigns/republic-day-2027": 0
   }
  }
 }

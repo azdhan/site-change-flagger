@@ -87,11 +87,11 @@
   "View More : Featured News",
   "Latest Updates",
   "New",
+  "HMoC’s Special Message – November 2026 Edition",
   "Syllabus for the Written Examination for Various Posts under Advertisement No. C-DOT/HR/REC/2026/05/01.",
   "Provisional Result for the exam conducted on 19/09/2026 under C-DOT Growth Policy",
   "Answer Keys for the exam conducted on 19/09/2026 under C-DOT Growth Policy",
   "Question Papers for the exam conducted on 19/09/2026 under C-DOT Growth Policy",
-  "Report on Quantum-Safe Ecosystem in India.",
   "Our Products",
   "Disaster Management Solution",
   "Security Solution",
@@ -388,6 +388,10 @@
    "text": ""
   },
   {
+   "url": "https://www.cdot.in/cdotweb/assets/docs/misc/hmoc_message_nov2026.pdf",
+   "text": "New HMoC’s Special Message – November 2026 Edition 09-12-2026"
+  },
+  {
    "url": "https://www.cdot.in/cdotweb/assets/docs/curr_openings/adv/Syllabus.pdf",
    "text": "New Syllabus for the Written Examination for Various Posts under Advertisement No. C-DOT/HR/REC/2026/05/01. 06-11-2026"
   },
@@ -402,10 +406,6 @@
   {
    "url": "https://cdot.in/assets/docs/curr_openings/adv/GrowthPolicy2026-QP.pdf",
    "text": "New Question Papers for the exam conducted on 19/09/2026 under C-DOT Growth Policy 19-09-2026"
-  },
-  {
-   "url": "https://www.cdot.in/cdotweb/ppts/Quantum_Safe_Ecosystem_India.pdf",
-   "text": "New Report on Quantum-Safe Ecosystem in India. 14-05-2026"
   },
   {
    "url": "https://www.instagram.com/p/DNyWlS63tzS/?utm_source=ig_embed&utm_campaign=loading",
@@ -517,7 +517,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -693,7 +693,8 @@
    "Safe to host": 0,
    "VAPT audited": 0,
    "WCAG 2.2": 0,
-   "Level AA conformant": 0
+   "Level AA conformant": 0,
+   "HMoC’s Special Message – November 2026 Edition": 0
   },
   "links": {
    "https://www.youtube.com/channel/UCUFfgbC3R-No6TY5NkWfcIw": 0,
@@ -780,7 +781,8 @@
    "https://cdot.in/contactus.php?lang=en": 0,
    "https://cdot.in/termsOfUse.php?lang=en": 0,
    "https://mis.cdot.in/pdf/Safe-To-Host_Certificate.pdf": 0,
-   "https://mis.cdot.in/pdf/IAAP_Certificate.pdf": 0
+   "https://mis.cdot.in/pdf/IAAP_Certificate.pdf": 0,
+   "https://www.cdot.in/cdotweb/assets/docs/misc/hmoc_message_nov2026.pdf": 0
   }
  }
 }

@@ -631,7 +631,7 @@
    "text": ""
   },
   {
-   "url": "https://nppa.gov.in/storage/uploads/library/pdf/NPPA-30-Years.pdf",
+   "url": "https://nppa.gov.in/storage/uploads/library/pdf/Aushadh_Sandesh_October_2026.pdf",
    "text": ""
   },
   {
@@ -744,7 +744,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1072,7 +1072,8 @@
    "https://nppa.gov.in/wim": 0,
    "https://www.facebook.com/india.nppa/": 0,
    "https://x.com/nppa_india?lang=en": 0,
-   "https://www.youtube.com/@nppaindia1433": 0
+   "https://www.youtube.com/@nppaindia1433": 0,
+   "https://nppa.gov.in/storage/uploads/library/pdf/Aushadh_Sandesh_October_2026.pdf": 0
   }
  }
 }

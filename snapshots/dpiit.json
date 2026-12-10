@@ -141,8 +141,8 @@
   "Recent Documents",
   "Re-constitution of the Internal Complaints Committee",
   "FDI Factsheet for 2nd quarter of FY 2026-27",
-  "FDI NEWSLETTER VOL. XXXIV No. 1 - JULY, 2025",
   "Press Note 4 (2026)",
+  "The Jan Vishwas (Amendment of Provisions) Act, 2026",
   "Explore User Personas",
   "For Researcher",
   "For Business Owner",
@@ -366,10 +366,6 @@
    "text": "View more"
   },
   {
-   "url": "https://dpiit.gov.in/documents/publications/fdi-newsletter-vol-xxxiv-no-1-july-2025-YjMxMzNtQWa?pageTitle=FDI-NEWSLETTER-VOL.-XXXIV-No.-1-JULY,-2025",
-   "text": "Publications FDI NEWSLETTER VOL. XXXIV No. 1 - JULY, 2025"
-  },
-  {
    "url": "https://dpiit.gov.in/persona/Researcher-MzNzATMtQWa",
    "text": "For Researcher"
   },
@@ -475,7 +471,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -653,7 +649,8 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "The Jan Vishwas (Amendment of Provisions) Act, 2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

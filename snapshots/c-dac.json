@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "à¤¹à¤¿à¤‚",
+  "हिं",
   "About Us",
   "Products & Services",
   "R&D",
@@ -496,6 +496,10 @@
    "text": "Products Service Solution Interactive book"
   },
   {
+   "url": "https://amritmahotsav.nic.in/",
+   "text": ""
+  },
+  {
    "url": "https://www.bhimupi.org.in/",
    "text": ""
   },
@@ -569,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {

@@ -141,12 +141,11 @@
   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
   "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)",
   "Recent Documents",
+  "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants",
+  "Smart molecular films controlled by pH and ions can help targeted drug delivery",
   "New computational method maps drug escape routes to help understand resistance",
   "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate Quantum teaching laboratories in institutions across India",
-  "Four new climate-resilient wheat varieties can address farmer’s challenges in Peninsular and Central India",
-  "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
   "Explore User Personas",
-  "For Women",
   "For Students/ Research fellows",
   "For Researchers",
   "For Media",
@@ -154,6 +153,7 @@
   "For Overseas Connect",
   "For Institutions",
   "For Innovators/ Startups/ Industries",
+  "For Women",
   "Important Links",
   "e-Office DST",
   "DST Dashboard",
@@ -392,10 +392,6 @@
    "text": "View more"
   },
   {
-   "url": "https://dst.gov.in/persona/For%20Women-UDN2UTMtQWa",
-   "text": "For Women"
-  },
-  {
    "url": "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa",
    "text": "For Students/ Research fellows"
   },
@@ -422,6 +418,10 @@
   {
    "url": "https://dst.gov.in/persona/For%20Innovators%7CStartups%7CIndustries-czM1UTMtQWa",
    "text": "For Innovators/ Startups/ Industries"
+  },
+  {
+   "url": "https://dst.gov.in/persona/For%20Women-UDN2UTMtQWa",
+   "text": "For Women"
   },
   {
    "url": "https://parichay.nic.in/pnv1/assets/login?sid=eOfficeDST",
@@ -501,7 +501,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -685,7 +685,9 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants": 0,
+   "Smart molecular films controlled by pH and ions can help targeted drug delivery": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

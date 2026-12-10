@@ -163,10 +163,8 @@
   "Circulars / Notifications flip card",
   "What's New",
   "flip",
-  "Notification No. 165/2026 [F. No. 503/1/1997-FTD-I] / SO 6663(E) : Rescission of Notification No. S.O. 96(E) dated 7th January, 2009",
-  "Order under section 258(1) of the Income-tax Act, 2025 (Notification No.163/2026 dated 4.12.2026)",
-  "Order under section 258(1) of the Income-tax Act, 2025 (Notification No. 164 dated 4.12.2026)",
-  "Notification No. 161/2026 [F. No.370142/40/2026-TPL] / G.S.R. 1032(E) : Income tax (Eleventh Amendment) Rules, 2026",
+  "No Result Found",
+  "Please adjust filters",
   "Tax Calendar",
   "15th December, 2026",
   "25th December, 2026",
@@ -579,7 +577,7 @@
    "text": "Governments of India and France sign the Amending Protocol to amend the India-France Double Taxation Avoidance Convention"
   },
   {
-   "url": "https://www.youtube.com/live/oIhKcWvGpYA",
+   "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026",
    "text": ""
   },
   {
@@ -772,7 +770,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1024,7 +1022,9 @@
    "previous": 0,
    "1of3": 0,
    "Next": 0,
-   "Notification No. 165/2026 [F. No. 503/1/1997-FTD-I] / SO 6663(E) : Rescission of Notification No. S.O. 96(E) dated 7th January, 2009": 0
+   "Notification No. 165/2026 [F. No. 503/1/1997-FTD-I] / SO 6663(E) : Rescission of Notification No. S.O. 96(E) dated 7th January, 2009": 0,
+   "No Result Found": 0,
+   "Please adjust filters": 0
   },
   "links": {
    "https://www.incometaxindia.gov.in/": 0,
@@ -1211,7 +1211,8 @@
    "https://www.incometaxindia.gov.in/disclaimer": 0,
    "https://www.incometaxindia.gov.in/accessibility": 0,
    "https://www.incometaxindia.gov.in/terms-conditions": 0,
-   "https://www.incometaxindia.gov.in/website-certifications": 0
+   "https://www.incometaxindia.gov.in/website-certifications": 0,
+   "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026": 0
   }
  }
 }

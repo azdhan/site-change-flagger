@@ -75,9 +75,12 @@
   "Subscribe",
   "Company Specific Subscription",
   "Pause",
+  "10th December, 2026",
+  "Approval of Resolution Plan - Shirpur Gold Refinery Limited [IA (IBC) (Plan) No. 5 of 2026 in CP (IB) 250 of 2022]",
+  "PDF",
+  "(301.02 KB)",
   "07th December, 2026",
   "Approval of Resolution Plann - Cubatics Industries Private Limited [I.A. (IBC) (Plan) 39 of 2026 in C.P.(IB)/370 (MB)/C-III/2025]",
-  "PDF",
   "(967.95 KB)",
   "Approval of Resolution Plan - AKS Alloys Private Limited [IB(IBC)/Plan/5(CHE)/2026 in CP(IB)/144(CHE)/2023]",
   "(1.16 MB)",
@@ -3043,7 +3046,7 @@
   "Copyright © 2026.",
   "All Rights Reserved.",
   "This is the Official Website of the Insolvency and Bankruptcy Board of India designed and developed by IBBI & hosted by National Informatics Centre (NIC).",
-  "04 Dec 2026",
+  "07 Dec 2026",
   "Social Media:-",
   "Subscribe Us",
   "Manage your newsletter subscriptions",
@@ -3104,7 +3107,7 @@
    "text": "BOARD MEETINGS"
   },
   {
-   "url": "https://ibbi.gov.in/uploads/structure/Organization_Chart_26112026.pdf",
+   "url": "https://ibbi.gov.in/uploads/structure/Organization_Chart_09122026.pdf",
    "text": "ORGANIZATIONAL STRUCTURE"
   },
   {
@@ -3306,6 +3309,10 @@
   {
    "url": "https://ibbi.gov.in/contact-us",
    "text": "CONTACT US"
+  },
+  {
+   "url": "https://ibbi.gov.in/uploads/order/4a1211ded86203a41012cc649d51e0c2.pdf",
+   "text": "10th December, 2026 Approval of Resolution Plan - Shirpur Gold Refinery Limited [IA (IBC) (Plan) No. 5 of 2026 in CP (IB) 250 of 2022] PDF (301.02 KB)"
   },
   {
    "url": "https://ibbi.gov.in/uploads/order/78b9c15e99007099a39621bdbec4131d.pdf",
@@ -8289,7 +8296,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -11353,7 +11360,11 @@
    "Not Now": 0,
    "CIN Specific Subscription": 0,
    "CIN.": 0,
-   "Company CIN": 0
+   "Company CIN": 0,
+   "10th December, 2026": 0,
+   "Approval of Resolution Plan - Shirpur Gold Refinery Limited [IA (IBC) (Plan) No. 5 of 2026 in CP (IB) 250 of 2022]": 0,
+   "(301.02 KB)": 0,
+   "07 Dec 2026": 0
   },
   "links": {
    "https://ibbi.gov.in/": 0,
@@ -12661,7 +12672,9 @@
    "https://ibbi.gov.in/archive": 0,
    "https://ibbi.gov.in/home/wim": 0,
    "https://www.youtube.com/@ibbichannel9450": 0,
-   "https://twitter.com/IBBIlive": 0
+   "https://twitter.com/IBBIlive": 0,
+   "https://ibbi.gov.in/uploads/structure/Organization_Chart_09122026.pdf": 0,
+   "https://ibbi.gov.in/uploads/order/4a1211ded86203a41012cc649d51e0c2.pdf": 0
   }
  }
 }

@@ -31,7 +31,6 @@
   "Vision and Mission",
   "Activities",
   "Organisation Structure",
-  "Units",
   "Meet The Secretary",
   "Former Secretaries",
   "Who’s Who",
@@ -46,7 +45,6 @@
   "Crisis Management Group-DAE (CMG-DAE)",
   "Vigilance",
   "Accounts",
-  "Recruitment Rules",
   "Important Agreements",
   "Documents",
   "Patents",
@@ -166,7 +164,7 @@
   "National Informatics Centre",
   "Ministry of Electronics & Information Technology",
   ", Government of India",
-  "December 06, 2026 11:07 AM",
+  "December 10, 2026 04:09 PM",
   "Certified Quality Website",
   "Go to top"
  ],
@@ -232,10 +230,6 @@
    "text": "Organisation Structure"
   },
   {
-   "url": "https://dae.gov.in/units/",
-   "text": "Units"
-  },
-  {
    "url": "https://dae.gov.in/meet-the-secretary/",
    "text": "Meet The Secretary"
   },
@@ -286,10 +280,6 @@
   {
    "url": "https://dae.gov.in/accounts/",
    "text": "Accounts"
-  },
-  {
-   "url": "https://dae.gov.in/recruitment-rules/",
-   "text": "Recruitment Rules"
   },
   {
    "url": "https://dae.gov.in/important-agreements/",
@@ -757,7 +747,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -929,7 +919,8 @@
    ", Government of India": 0,
    "December 06, 2026 11:07 AM": 0,
    "Certified Quality Website": 0,
-   "Go to top": 0
+   "Go to top": 0,
+   "December 10, 2026 04:09 PM": 0
   },
   "links": {
    "https://www.facebook.com/dae.connect": 0,

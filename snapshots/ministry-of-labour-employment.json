@@ -129,16 +129,18 @@
   "E-Shram",
   "View more",
   "What’s New",
+  "Draft Directorate General Occupational Safety and Health (DGOSH) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026",
+  "Draft Directorate General of Mines Safety (DGMS) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026",
   "Cabinet Approves Higher EPFO Wage Ceiling of Rs. 25,000, Expanding Mandatory Coverage",
   "Corrigendum dated 19 Dec 2025 of S.O. No.5319(E), dated the 21st November, 2025 published in the Gazette of India",
   "Recent Documents",
-  "Ministry of Labour & Employment to Celebrate Contribution of Key Stakeholders in India’s Historic Milestone of Uplifting 50 Crore Citizens Out of Poverty",
-  "Shram Samvad: District Level Capacity-Building Session on Labour Codes & Pradhan Mantri Viksit Bharat Rozgar Yojana in Pune",
-  "Shram Samvad: Mumbai Suburban (East) & (West) Regional Level Capacity-Building and Awareness Programme on Labour Codes",
-  "Shram Samvad: Nagpur District Level Capacity-Building and Awareness Programme on Labour Codes",
+  "Chief Labour Commissioner (Central) engaged with Food Corporation of India to strengthen implementation of Labour Codes and enhance labour compliance across its establishments",
+  "Chief Labour Commissioner (Central) Field Officers Get First-Hand Exposure to Technology-Driven Airport Operations at GMR Aero Towers on International Civil Aviation Day",
+  "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty",
+  "Shram Samvad: Nandurbar and Dhule Region Level Capacity-Building and Awareness Programme on Labour Codes in Maharashtra on December 7",
   "Explore User Personas",
-  "For IT Professional",
   "For Researcher",
+  "For IT Professional",
   "For Media",
   "Important Links",
   "Unified Shram Suvidha Portal",
@@ -296,6 +298,14 @@
    "text": "Labour Codes"
   },
   {
+   "url": "https://www.labour.gov.in/static/uploads/2026/12/b37dde4fde1537c228fca2153329247b.pdf",
+   "text": "Draft Directorate General Occupational Safety and Health (DGOSH) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026"
+  },
+  {
+   "url": "https://www.labour.gov.in/static/uploads/2026/12/c775a1a7e35cdbb7d1b49f8d8e3c32c5.pdf",
+   "text": "Draft Directorate General of Mines Safety (DGMS) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026"
+  },
+  {
    "url": "https://www.labour.gov.in/static/uploads/2026/09/4f607a88c5342aeb980c6b999997caab.pdf",
    "text": "Cabinet Approves Higher EPFO Wage Ceiling of Rs. 25,000, Expanding Mandatory Coverage"
   },
@@ -308,12 +318,12 @@
    "text": "View more"
   },
   {
-   "url": "https://labour.gov.in/persona/For%20IT%20Professional-ATMyATMtQWa",
-   "text": "For IT Professional"
-  },
-  {
    "url": "https://labour.gov.in/persona/For%20Researcher-cjN0cjMtQWa",
    "text": "For Researcher"
+  },
+  {
+   "url": "https://labour.gov.in/persona/For%20IT%20Professional-ATMyATMtQWa",
+   "text": "For IT Professional"
   },
   {
    "url": "https://labour.gov.in/persona/For%20Media-MDN2cjMtQWa",
@@ -397,7 +407,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -569,7 +579,13 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Draft Directorate General Occupational Safety and Health (DGOSH) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026": 0,
+   "Draft Directorate General of Mines Safety (DGMS) Facilitation, Compliance and Inspection Scheme (FCI Scheme), 2026": 0,
+   "Chief Labour Commissioner (Central) engaged with Food Corporation of India to strengthen implementation of Labour Codes and enhance labour compliance across its establishments": 0,
+   "Chief Labour Commissioner (Central) Field Officers Get First-Hand Exposure to Technology-Driven Airport Operations at GMR Aero Towers on International Civil Aviation Day": 0,
+   "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty": 0,
+   "Shram Samvad: Nandurbar and Dhule Region Level Capacity-Building and Awareness Programme on Labour Codes in Maharashtra on December 7": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -627,7 +643,9 @@
    "https://www.facebook.com/LabourMinistry/": 0,
    "https://www.instagram.com/labourministry": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://www.labour.gov.in/static/uploads/2026/12/b37dde4fde1537c228fca2153329247b.pdf": 0,
+   "https://www.labour.gov.in/static/uploads/2026/12/c775a1a7e35cdbb7d1b49f8d8e3c32c5.pdf": 0
   }
  }
 }

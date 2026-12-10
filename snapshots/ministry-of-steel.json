@@ -118,6 +118,12 @@
   "Document",
   "Link",
   "Image",
+  "Ministry of Steel Organises Seminar on “Digitalization in Steel Sector” to Strengthen Startup-CPSE Collaboration",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1",
+  "50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraordinary Achievement Under PM Narendra Modi’s Leadership",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd",
+  "Ministry of Steel Organises Workshop on Corporate Social Responsibility to Strengthen Community Development",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2",
   "Domestic Steel Demand Remains Strong during Apr-Oct 2026 as Prices Show Month-on-Month Stability",
   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341960&reg=48&lang=1",
   "India’s Finished Steel Consumption Nears 100 Mt in Seven Months (April-October 2026)",
@@ -132,12 +138,6 @@
   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2327351&reg=48&lang=1",
   "Ministry of Steel to hold Open House on Steel Import Issues on 28th October",
   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2327140&reg=48&lang=1",
-  "Ministry of Steel Organises Mini Chintan Shivir on ‘Peace of Mind at Workplace’",
-  "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2320302&reg=48&lang=1",
-  "India's Steel Sector Posts Steady Growth in H1 FY 2026–27",
-  "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2319469&reg=48&lang=1",
-  "Ministry of Steel undertakes Special Campaign for Disposal of Pending Matters 6",
-  "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2318047&reg=48&lang=1",
   "Pagination",
   "Page 1",
   "Next page",
@@ -449,6 +449,18 @@
    "text": "Young Professional/ Consultant/Trainee etc. ›"
   },
   {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1",
+   "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd",
+   "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2",
+   "text": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2"
+  },
+  {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341960&reg=48&lang=1",
    "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341960&reg=48&lang=1"
   },
@@ -475,18 +487,6 @@
   {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2327140&reg=48&lang=1",
    "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2327140&reg=48&lang=1"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2320302&reg=48&lang=1",
-   "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2320302&reg=48&lang=1"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2319469&reg=48&lang=1",
-   "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2319469&reg=48&lang=1"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2318047&reg=48&lang=1",
-   "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2318047&reg=48&lang=1"
   },
   {
    "url": "https://steel.gov.in/node?page=1",
@@ -666,7 +666,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -867,7 +867,13 @@
    "Web Information Manager": 0,
    "Feedback": 0,
    "Stay Connected": 0,
-   "Copyright © 2025 All Rights Reserved.": 0
+   "Copyright © 2025 All Rights Reserved.": 0,
+   "Ministry of Steel Organises Seminar on “Digitalization in Steel Sector” to Strengthen Startup-CPSE Collaboration": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1": 0,
+   "50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraordinary Achievement Under PM Narendra Modi’s Leadership": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd": 0,
+   "Ministry of Steel Organises Workshop on Corporate Social Responsibility to Strengthen Community Development": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0
   },
   "links": {
    "https://steel.gov.in/": 0,
@@ -985,7 +991,10 @@
    "https://steel.gov.in/contact-us": 0,
    "https://steel.gov.in/web-information-manager": 0,
    "https://steel.gov.in/feedback": 0,
-   "https://www.instagram.com/steelminindia/?hl=en": 0
+   "https://www.instagram.com/steelminindia/?hl=en": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0
   }
  }
 }

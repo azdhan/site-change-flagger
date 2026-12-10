@@ -64,7 +64,7 @@
   "Resources",
   "Connect",
   "Home page - Department of Biotechnology",
-  "Slide 9 of 13",
+  "Slide 9 of 14",
   "(opens in new tab)",
   "Announcements",
   "Public Notice: Regulatory protocol for Stem Cell Research in ASD",
@@ -375,7 +375,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -513,7 +513,8 @@
    "हिन्दी": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Slide 9 of 14": 0
   },
   "links": {
    "https://www.dbt.gov.in/": 0,

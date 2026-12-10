@@ -18,9 +18,9 @@
   "State",
   "Registrations",
   "Total",
-  "12.94 Crores",
+  "12.95 Crores",
   "Transactions",
-  "816.39 Crores",
+  "816.74 Crores",
   "What's New ?",
   "Citizens may explore the newly added services on UMANG!",
   "SAMPANN - Comprehensive Pension Management System (CPMS)",
@@ -37,7 +37,6 @@
   "Explore the popularly used government services!",
   "UAN Allotment and Activation",
   "Create ABHA Number",
-  "Recent Contribution",
   "Claim Status",
   "Current Holding",
   "Verify Email/Mobile",
@@ -50,8 +49,8 @@
   "EPFO",
   "Goods & Service Tax Network",
   "Aadhaar",
-  "Online Recruitment Application(ORA)",
   "Bharat Aadhaar Seeding Enabler",
+  "Online Recruitment Application(ORA)",
   "Jan Aushadhi Sugam",
   "Indian Railways",
   "Mera Ration",
@@ -326,7 +325,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-10T11:30:58Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -547,7 +546,9 @@
    "Refill Order (Cash on delivery)": 0,
    "Generate Life Certificate": 0,
    "Track your NSP Payment": 0,
-   "Register Grievance": 0
+   "Register Grievance": 0,
+   "12.95 Crores": 0,
+   "816.74 Crores": 0
   },
   "links": {
    "https://web.umang.gov.in/landing/": 0,
