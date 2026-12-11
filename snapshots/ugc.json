@@ -152,6 +152,7 @@
   "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026",
   "UGC Public Notice regarding: Result of Ishan Uday Scholarship for NER for the Academic year 2025-26",
   "Published on : 07/12/2026",
+  "UGC Office Memorandum regarding Review of the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026",
   "UGC letter regarding: Participation of Students in the Online Thirukkural Quiz under Kashi Tamil Sangamam (KTS 5.0)",
   "Published on : 04/12/2026",
   "Public Notice regarding: National Eligibility Test (NET) as an Entrance Test Admission to Ph.D.",
@@ -178,8 +179,6 @@
   "UGC letter regarding Participation in \"Jago Grahak Jago Quiz 2026\"",
   "UGC letter regarding Promotion of \"Innovation for Bharat\" 2027 - Design for Bharat. Hack for Social Cause and Youth Entrepreneurs Challenge under Viksit Bharat Young leader's Dialogue (VBYLD) 2027.",
   "Published on : 08/10/2026",
-  "UGC Advisory observance of Swachhata Hi Seva (SHS) Campaign 2026 from 17th September to 17th October, 2026",
-  "Published on : 30/09/2026",
   "Circulars",
   "UGC Circular regarding: Grant of Dearness Relief to Central Government pensioners/family pensioners revised rate effective from 01-07-2024 shall be enhanced from 50% to 53%.",
   "Published on : 19/11/2024",
@@ -825,8 +824,16 @@
    "text": "UGC Public Notice regarding: Draft Nasha Mukt Campus Framework."
   },
   {
+   "url": "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf",
+   "text": "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026"
+  },
+  {
    "url": "https://www.ugc.gov.in/pdfnews/9006250_Ishan-Uday-Scholarship-for-NER.pdf",
    "text": "UGC Public Notice regarding: Result of Ishan Uday Scholarship for NER for the Academic year 2025-26"
+  },
+  {
+   "url": "https://www.ugc.gov.in/pdfnews/6877347_Office-Memorandum--committee-constitution.pdf",
+   "text": "UGC Office Memorandum regarding Review of the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026"
   },
   {
    "url": "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf",
@@ -887,10 +894,6 @@
   {
    "url": "https://www.ugc.gov.in/pdfnews/0f8572b9adac47a5b7977b8043921ab8.pdf",
    "text": "UGC letter regarding Promotion of \"Innovation for Bharat\" 2027 - Design for Bharat. Hack for Social Cause and Youth Entrepreneurs Challenge under Viksit Bharat Young leader's Dialogue (VBYLD) 2027."
-  },
-  {
-   "url": "https://www.ugc.gov.in/pdfnews/Swachhata-Hi-Seva-Campaign-2026.pdf",
-   "text": "UGC Advisory observance of Swachhata Hi Seva (SHS) Campaign 2026 from 17th September to 17th October, 2026"
   },
   {
    "url": "https://www.ugc.gov.in/Notices",
@@ -1198,7 +1201,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1518,7 +1521,8 @@
    "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |": 0,
    "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS).": 0,
    "Published on : 09/12/2026": 0,
-   "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0
+   "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0,
+   "UGC Office Memorandum regarding Review of the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0
   },
   "links": {
    "https://twitter.com/ugc_india?ref_src=twsrc%5Etfw": 0,
@@ -1741,7 +1745,9 @@
    "http://www.goidirectory.gov.in/index.php": 0,
    "https://www.ugc.gov.in/Home/Disclaimer": 0,
    "https://www.ugc.gov.in/Home/PrivacyPolicy": 0,
-   "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": 0
+   "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": 0,
+   "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": 0,
+   "https://www.ugc.gov.in/pdfnews/6877347_Office-Memorandum--committee-constitution.pdf": 0
   }
  }
 }

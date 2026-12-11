@@ -462,6 +462,10 @@
    "text": ""
   },
   {
+   "url": "https://www.dpiit.gov.in/static/uploads/2025/06/e54992186aa90b44b2b025ccd99fa9a4.pdf",
+   "text": ""
+  },
+  {
    "url": "https://www.mygov.in/",
    "text": ""
   },
@@ -471,7 +475,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -726,7 +730,8 @@
    "https://www.facebook.com/DPIITIndia": 0,
    "https://www.instagram.com/dpiit_moci/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://www.dpiit.gov.in/static/uploads/2025/06/e54992186aa90b44b2b025ccd99fa9a4.pdf": 0
   }
  }
 }

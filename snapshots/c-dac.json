@@ -224,6 +224,10 @@
    "text": "Cyber Security & Forensics"
   },
   {
+   "url": "https://forms.gle/JYAc24393saL1jYA7",
+   "text": ""
+  },
+  {
    "url": "https://www.cdac.in/index.aspx?id=edu_acts_PGDiplomaAdmission",
    "text": ""
   },
@@ -496,10 +500,6 @@
    "text": "Products Service Solution Interactive book"
   },
   {
-   "url": "https://amritmahotsav.nic.in/",
-   "text": ""
-  },
-  {
    "url": "https://www.bhimupi.org.in/",
    "text": ""
   },
@@ -573,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -824,7 +824,8 @@
    "https://www.cdac.in/index.aspx?id=legal_notice": 0,
    "https://www.cdac.in/index.aspx?id=terms_conditions": 0,
    "https://www.cdac.in/index.aspx?id=reach_us": 0,
-   "https://www.cdac.in/index.aspx?id=sitemap": 0
+   "https://www.cdac.in/index.aspx?id=sitemap": 0,
+   "https://forms.gle/JYAc24393saL1jYA7": 0
   }
  }
 }

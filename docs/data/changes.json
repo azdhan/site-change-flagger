@@ -1,5 +1,495 @@
 [
  {
+  "id": "d3dc2db2d897",
+  "site": "C-DOT (telecom R&D)",
+  "url": "https://cdot.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new link, 3 new text blocks",
+  "added_lines": [
+   "Call for Partner Empanelment is Now Live - Click here for More. Last date for submission of application has been extended to 17th December 2026.",
+   "Type your question",
+   "Your feedback"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://www.tec.gov.in/quantum-conclave",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "e6a3e750b5de",
+  "site": "DPIIT",
+  "url": "https://dpiit.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.dpiit.gov.in/static/uploads/2025/06/e54992186aa90b44b2b025ccd99fa9a4.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "a11ccfe22654",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "8188c4acd312",
+  "site": "IFSCA (GIFT City)",
+  "url": "https://ifsca.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Dec 11, 2026",
+   "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://ifsca.gov.in/Tender/Index?MId=G09hfzkEi6M=",
+    "text": "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "93266ea98eb4",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "आर. टी. आई"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "5d6fc6bfbf1c",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "11 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "16e5f62d144a",
+  "site": "Ministry of Women & Child Development",
+  "url": "https://wcd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Extension of the Last Date for inviting applications for the post of Chairperson and Members of NCPCR"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://wcd.gov.in/images/uploaded/1796967229_RVUa3IGrtw.pdf",
+    "text": "Extension of the Last Date for inviting applications for the post of Chairperson and Members of NCPCR"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "2c45530331e9",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "4 new links, 10 new text blocks",
+  "added_lines": [
+   "Dec 11, 2026 - Dec 20, 2026",
+   "Swatantrata Ke Swar - National Audio Map of Folk Songs Contest",
+   "Ministry of Tribal Affairs",
+   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in Swatantrata Ke Swar, a National Audio Map of Folk Songs. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Our Constitution, Our Identity, Our Future.\"Theme: Spirit of Freedom, National Pride, and Cultural Heritage",
+   "Video Making Contest on The People's Constitution - One Preamble, Many Voices",
+   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in The People's Constitution (One Preamble, Many Voices), a national short-video initiative. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Our Constitution, Our Identity, Our Future.\"",
+   "Meri Kahani aur Mera Gantantra - Reel-Making Competition 2027",
+   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens to participate in Meri Kahani aur Mera Gantantra, a National Reel-Making Competition. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Our Constitution, Our Identity, Our Future.\"",
+   "Bharat 2047 - A Letter to the Future Letter-Writing Competition",
+   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in Bharat 2047: A Letter to the Future, a national letter-writing initiative. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Dear India @2047.\"This initiative aims to:Encourage citizens to imagine the India of 2047, the centenary of IndependencePromote awareness of constitutional values and the idea of a Republic"
+  ],
+  "added_lines_total": 10,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/task/swatantrata-ke-swar-national-audio-map-folk-songs-contest",
+    "text": "Swatantrata Ke Swar - National Audio Map of Folk Songs Contest"
+   },
+   {
+    "url": "https://www.mygov.in/task/video-making-contest-peoples-constitution-one-preamble-many-voices",
+    "text": "Video Making Contest on The People's Constitution - One Preamble, Many Voices"
+   },
+   {
+    "url": "https://www.mygov.in/task/meri-kahani-aur-mera-gantantra-reel-making-competition-2027",
+    "text": "Meri Kahani aur Mera Gantantra - Reel-Making Competition 2027"
+   },
+   {
+    "url": "https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition",
+    "text": "Bharat 2047 - A Letter to the Future Letter-Writing Competition"
+   }
+  ],
+  "new_links_total": 4
+ },
+ {
+  "id": "06d629ad700b",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "2 new links, 7 new text blocks",
+  "added_lines": [
+   "DPDP Act Readiness Workshop in Daman & Diu",
+   "Daman & Diu",
+   "17 DEC, 2026",
+   "DPDP Act Readiness Workshop in Chennai",
+   "Chennai",
+   "18 DEC, 2026",
+   "11th Dec, 2026"
+  ],
+  "added_lines_total": 7,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/",
+    "text": "DPDP Act Readiness Workshop in Daman & Diu"
+   },
+   {
+    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
+    "text": "DPDP Act Readiness Workshop in Chennai"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "6a628cde8954",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "11 दिसम्बर 2026",
+   "Repair and renovation work in Quarter E-2 (Type-II) in Radio Colony, Rajbagh, Srinagar",
+   "RMO DG set at Soochna Bhawan New Delhi. (SH: Annual maintenance of 2×320 KVA, 1×380 KVA & 1×500 KVA Cummins make DG sets)",
+   "11th दिसम्बर 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "ba9b668f2c44",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "20 new links, 16 new text blocks",
+  "added_lines": [
+   "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+   "रोमानिया के संसदीय प्रतिनिधिमंडल ने राष्‍ट्रपति से मुलाकात की",
+   "भारत और इजराइल के बीच मुक्त व्यापार समझौते की वार्ता का तीसरा दौर संपन्न",
+   "भारत सरकार और एडीबी ने कर्नाटक, नगालैंड और सिक्किम में विकास परियोजनाओं के लिए 366 मि...",
+   "प्रधानमंत्री ने चेक गणराज्य के राष्ट्रपति से मुलाकात की",
+   "संयुक्त राष्ट्र पर्यटन ने गुजरात के धोलावीरा को वर्ष 2026 के सर्वश्रेष्ठ पर्यटन गांव ...",
+   "भारत की राष्ट्रपति ने श्री प्रणब मुखर्जी की जयंती पर पुष्पांजलि अर्पित की",
+   "भारत की राष्ट्रपति ने वर्ष 2025 के राष्ट्रीय हस्तशिल्प पुरस्कार प्रदान किए",
+   "जनजातीय कार्य मंत्रालय 12-13 दिसंबर, 2026 को तमिलनाडु के ऊटी में जनजातीय खाद्य महोत्स...",
+   "मिजोरम में 1.75 लाख टन आवश्यक वस्तुओं का परिवहन",
+   "राष्ट्रीय ऊर्जा संरक्षण दिवस 2026, 14 दिसंबर को मनाया जाएगा",
+   "कार्मिक एवं प्रशिक्षण विभाग द्वारा विशेष अभियान 6.0 का सफल समापन",
+   "केंद्र और राज्य सरकार राजस्थान में औद्योगिक विकास को गति देने के लिए मिलकर कार्य कर र...",
+   "भारत में “माइस”(MICE) पर्यटन",
+   "सागरमाला 2.0: भारत की समुद्री विकास यात्रा को नई दिशा",
+   "11 Dec 2026 5:40 PM"
+  ],
+  "added_lines_total": 16,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/content/3715_5_pib.gov.in.aspx?reg=3&lang=2",
+    "text": "मुख्यालय के पीआईबी अधिकारियों के टेलीफोन नं"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348113",
+    "text": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348413",
+    "text": "रोमानिया के संसदीय प्रतिनिधिमंडल ने राष्‍ट्रपति से मुलाकात की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348448",
+    "text": "भारत और इजराइल के बीच मुक्त व्यापार समझौते की वार्ता का तीसरा दौर संपन्न"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348438",
+    "text": "भारत सरकार और एडीबी ने कर्नाटक, नगालैंड और सिक्किम में विकास परियोजनाओं के लिए 366 मि..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348364",
+    "text": "प्रधानमंत्री ने चेक गणराज्य के राष्ट्रपति से मुलाकात की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348366",
+    "text": "संयुक्त राष्ट्र पर्यटन ने गुजरात के धोलावीरा को वर्ष 2026 के सर्वश्रेष्ठ पर्यटन गांव ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348281",
+    "text": "भारत की राष्ट्रपति ने श्री प्रणब मुखर्जी की जयंती पर पुष्पांजलि अर्पित की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348287",
+    "text": "भारत की राष्ट्रपति ने वर्ष 2025 के राष्ट्रीय हस्तशिल्प पुरस्कार प्रदान किए"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348373",
+    "text": "जनजातीय कार्य मंत्रालय 12-13 दिसंबर, 2026 को तमिलनाडु के ऊटी में जनजातीय खाद्य महोत्स..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348363",
+    "text": "मिजोरम में 1.75 लाख टन आवश्यक वस्तुओं का परिवहन"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348298",
+    "text": "राष्ट्रीय ऊर्जा संरक्षण दिवस 2026, 14 दिसंबर को मनाया जाएगा"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348326",
+    "text": "कार्मिक एवं प्रशिक्षण विभाग द्वारा विशेष अभियान 6.0 का सफल समापन"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348323",
+    "text": "केंद्र और राज्य सरकार राजस्थान में औद्योगिक विकास को गति देने के लिए मिलकर कार्य कर र..."
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161033&NoteId=161033&ModuleId=3",
+    "text": "भारत में “माइस”(MICE) पर्यटन"
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151283&NoteId=151283&ModuleId=16",
+    "text": "सागरमाला 2.0: भारत की समुद्री विकास यात्रा को नई दिशा"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261211223002.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261211223001.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261211223000.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261211222999.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 20
+ },
+ {
+  "id": "0ba36e360bf3",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "3 new links, 13 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 11, 2026)",
+   "*(As at 3.00pm of December 11, 2026)",
+   "7.85% - 8.20%",
+   "4.80% - 5.95%",
+   "December 10, 2026",
+   ": 6.9468% #",
+   ": 7.0999% #",
+   ": 7.4036% #",
+   ": 7.6757% #",
+   "Final Directions on Concentration Norms of RCBs",
+   "Developments in India’s Balance of Payments for the Month of October 2026",
+   "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "Publications Weekly"
+  ],
+  "added_lines_total": 13,
+  "new_links": [
+   {
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+    "text": "Final Directions on Concentration Norms of RCBs"
+   },
+   {
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+    "text": "Developments in India’s Balance of Payments for the Month of October 2026"
+   },
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+    "text": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "73b93f37279a",
+  "site": "Sanchar Saathi (DoT)",
+  "url": "https://sancharsaathi.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new link, 41 new text blocks",
+  "added_lines": [
+   "65.66 lakh",
+   "40.46 lakh",
+   "467.72 lakh",
+   "435.51 lakh",
+   "14.59 lakh",
+   "62.38 lakh",
+   "2.8Cr+ downloads",
+   "61.41%",
+   "57.64%",
+   "50.56%",
+   "25.84%",
+   "28.3%",
+   "31.31%",
+   "43.98%",
+   "44.67%",
+   "38.3%",
+   "19.71%",
+   "49.33%",
+   "29.58%",
+   "49.11%",
+   "38.82%",
+   "30.21%",
+   "51.64%",
+   "45.81%",
+   "42.84%"
+  ],
+  "added_lines_total": 41,
+  "new_links": [
+   {
+    "url": "https://www.telecomquiz.in",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "4379bf8c4ae5",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "2 new links, 7 new text blocks",
+  "added_lines": [
+   "Consumer Awareness Program at Serchhip (Mizoram) by Serchhip District Consumers Association",
+   "06:00 PM",
+   "Serchhip, Mizoram",
+   "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
+   "10:00 AM",
+   "Kheri, Uttar Pradesh",
+   "11 December, 2026"
+  ],
+  "added_lines_total": 7,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-serchhip-mizoram-serchhip-district-consumers-association",
+    "text": "Consumer Awareness Program at Serchhip (Mizoram) by Serchhip District Consumers Association"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute",
+    "text": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "b8f1fed767ed",
+  "site": "IRDAI",
+  "url": "https://irdai.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "3 new text blocks",
+  "added_lines": [
+   "बीमा वितरण कार्मिकों के लिए पाठ्यक्रम, प्रशिक्षण और परीक्षा के ढाँचे में सुधारों के लिए समिति का गठन / constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel",
+   "प्रेस विज्ञप्ति - जनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / press release - order in matter of generali central insurance company limited",
+   "प्रेस विज्ञप्ति-चोलामंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड और लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामलों में आदेश / press release orders in the matter of cholamandalam ms general insurance company ltd and landmark insurance brokers pvt ltd"
+  ],
+  "added_lines_total": 3,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "569c237ca9fb",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "3 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-sale-and-trafficking-of-a-newborn-baby-of-a-minor-rape-survivor-from-chhattisgarh-to-andhra-pradesh",
+    "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported sale and trafficking of a newborn baby of a minor rape survivor from Chhattisgarh to Andhra Pradesh"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-brothers-after-inhaling-toxic-gases-while-cleaning-a-sewer-tank-in-faridabad-district,-haryana",
+    "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported death of two brothers after inhaling toxic gases while cleaning a sewer tank in Faridabad district, Haryana"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-organises-a-national-conference-on-inheriting-the-climate:-child-rights,-intergenerational-equity-and-climate-justice-in-india",
+    "text": "10 Dec 2026 NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "47242c0f0427",
+  "site": "UMANG",
+  "url": "https://web.umang.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-11T12:16:53Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Download ABHA Card"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "b56452c5f96c",
   "site": "C-DOT (telecom R&D)",
   "url": "https://cdot.in/",

@@ -79,14 +79,15 @@
   "Appeal of the Secretary, Ministry of Panchayati Raj, on the occasion of ‘Hindi Diwas’, 14 September 2026.",
   "Best Practices of Awardee Panchayats -2025",
   "Recent Documents",
+  "PAI (3.0)",
+  "Handbook PAI (3.0)",
+  "Published On:",
+  "LIF - PAI 3.0",
+  "Local Indicators Framework for PAI (3.0)",
+  "SOP",
+  "Panchayat Advancement Index PAI (3.0)_SOP",
   "Press Release",
   "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
-  "Published On:",
-  "Office Orders",
-  "Standing Committee",
-  "Report",
-  "National Study Report LOW PARTICIPATION IN GRAM SABHA across the States &UTs (Volume-I)",
-  "National Study Report LOW PARTICIPATION IN GRAM SABHA across the States &UTs (Volume-II)",
   "Explore User Personas",
   "For Media",
   "Local Leader",
@@ -261,20 +262,20 @@
    "text": "Best Practices of Awardee Panchayats -2025"
   },
   {
+   "url": "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
+   "text": "PAI (3.0) Handbook PAI (3.0) Published On: 11.12.2026"
+  },
+  {
+   "url": "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
+   "text": "LIF - PAI 3.0 Local Indicators Framework for PAI (3.0) Published On: 11.12.2026"
+  },
+  {
+   "url": "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
+   "text": "SOP Panchayat Advancement Index PAI (3.0)_SOP Published On: 11.12.2026"
+  },
+  {
    "url": "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/",
    "text": "Press Release Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31 Published On: 29.10.2026"
-  },
-  {
-   "url": "https://panchayat.gov.in/document/standing-committee/",
-   "text": "Office Orders Standing Committee Published On: 17.09.2026"
-  },
-  {
-   "url": "https://panchayat.gov.in/document/national-study-report-low-participation-in-gram-sabha-across-the-states-uts-volume-i-3/",
-   "text": "Report National Study Report LOW PARTICIPATION IN GRAM SABHA across the States &UTs (Volume-I) Published On: 16.09.2026"
-  },
-  {
-   "url": "https://panchayat.gov.in/document/national-study-report-low-participation-in-gram-sabha-across-the-states-uts-volume-ii-2/",
-   "text": "Report National Study Report LOW PARTICIPATION IN GRAM SABHA across the States &UTs (Volume-II) Published On: 16.09.2026"
   },
   {
    "url": "https://panchayat.gov.in/persona/for-media/",
@@ -386,7 +387,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -503,7 +504,13 @@
    "Ministry of Electronics & Information Technology": 0,
    ", Government of India": 0,
    "Follow Us": 0,
-   "Go to top": 0
+   "Go to top": 0,
+   "PAI (3.0)": 0,
+   "Handbook PAI (3.0)": 0,
+   "LIF - PAI 3.0": 0,
+   "Local Indicators Framework for PAI (3.0)": 0,
+   "SOP": 0,
+   "Panchayat Advancement Index PAI (3.0)_SOP": 0
   },
   "links": {
    "https://panchayat.gov.in/": 0,
@@ -572,7 +579,10 @@
    "https://instagram.com/ministryofpanchayatiraj?utm_medium=copy_link": 0,
    "https://www.youtube.com/@MinistryOfPanchayatiRaj": 0,
    "https://s3waas.gov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://panchayat.gov.in/document/handbook-pai-3-0-english/": 0,
+   "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/": 0,
+   "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/": 0
   }
  }
 }

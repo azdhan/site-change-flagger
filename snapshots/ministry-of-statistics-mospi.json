@@ -193,9 +193,9 @@
   "webunit[dot]diid[at]mospi[dot]gov[dot]in",
   "हमसे जुड़ें",
   "Links to install GoIStats app",
-  "कुल आगंतुक: 3290638",
+  "कुल आगंतुक: 3300643",
   "Sourced from Google Analytics",
-  "अंतिम बार अपडेट किया गया दिनांक: 10/12/2026 03:00AM",
+  "अंतिम बार अपडेट किया गया दिनांक: 11/12/2026 10:32AM",
   "गोपनीयता नीति",
   "नियम एवं शर्तें",
   "कॉपीराइट नीति",
@@ -212,10 +212,6 @@
   },
   {
    "url": "https://pmindiawebcast.nic.in/",
-   "text": ""
-  },
-  {
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVRtHueNlRSZVQFmzHAWi7JWe7a6cAJ27a_-vM8Je_m9_5pA/viewform",
    "text": ""
   },
   {
@@ -600,7 +596,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -811,7 +807,9 @@
    "© 2025 Ministry of Statistics & Programme Implementation": 0,
    "कुल आगंतुक: 3279614": 0,
    "कुल आगंतुक: 3290638": 0,
-   "अंतिम बार अपडेट किया गया दिनांक: 10/12/2026 03:00AM": 0
+   "अंतिम बार अपडेट किया गया दिनांक: 10/12/2026 03:00AM": 0,
+   "कुल आगंतुक: 3300643": 0,
+   "अंतिम बार अपडेट किया गया दिनांक: 11/12/2026 10:32AM": 0
   },
   "links": {
    "https://www.mospi.gov.in/": 0,

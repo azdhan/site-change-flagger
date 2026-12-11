@@ -107,6 +107,8 @@
   "Menu",
   "Home, (2 of 2)",
   "Latest Updates:",
+  "Candidate Response Sheet and Answers for Departmental Examination - 2026 for Ministerial Staff (MS), Income Tax Inspectors (ITIs), Income Tax Officers (ITOs)",
+  "Declaration of Results Of Departmental Examination—2026 for Ministerial Staff",
   "Declaration of Results of Departmental Examination-2026 for Income Tax Inspectors (ITIs) and Income Tax Officers (ITOs)",
   "Allocation of Region to the Candidates Selected to the post of Stenographer Gr. II in CBDT through Stenographer Grade C & D, Examination, 2025",
   "Informational brochures are available in English and Hindi On national website i.e.www.incometaxindia.gov.in",
@@ -137,8 +139,6 @@
   "to view details.",
   "Notification No. 22/2026 [F. No. 370142/41/2025-TPL] / GSR 198(E) - Income-tax Rules, 2026",
   "Invitation to OEMs for Pre-RFP Industry Consultation for Project IEC 3.0",
-  "Income tax Department carries out nation-wide verification exercise on Restaurants suppressing turnover",
-  "Governments of India and France sign the Amending Protocol to amend the India-France Double Taxation Avoidance Convention",
   "Search across all content",
   "Find sections, forms, circulars and notifications instantly. Try \"Section 80D\" or \"Form 26AS\".",
   "1 of 1",
@@ -163,8 +163,8 @@
   "Circulars / Notifications flip card",
   "What's New",
   "flip",
-  "No Result Found",
-  "Please adjust filters",
+  "Notification No. 166/2026 [F. No. 370142/37/2026-TPL] / G.S.R. 1046(E) : Corrigendum to Notification bearing G.S.R. 1011(E) dated 27.11.2026",
+  "Notification No. 165/2026 [F. No. 503/1/1997-FTD-I] / SO 6663(E) : Rescission of Notification No. S.O. 96(E) dated 7th January, 2009",
   "Tax Calendar",
   "15th December, 2026",
   "25th December, 2026",
@@ -469,6 +469,14 @@
    "text": "Form 1"
   },
   {
+   "url": "https://ito2026.cbtexam.in/",
+   "text": "Candidate Response Sheet and Answers for Departmental Examination - 2026 for Ministerial Staff (MS), Income Tax Inspectors (ITIs), Income Tax Officers (ITOs)"
+  },
+  {
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/declaration-of-results-of-departmental-examination-2026-for-ministerial-staff",
+   "text": "Declaration of Results Of Departmental Examination—2026 for Ministerial Staff"
+  },
+  {
    "url": "https://www.incometaxindia.gov.in/documents/d/guest/notice-result-de-2026-iti-ito",
    "text": "Declaration of Results of Departmental Examination-2026 for Income Tax Inspectors (ITIs) and Income Tax Officers (ITOs)"
   },
@@ -567,14 +575,6 @@
   {
    "url": "https://www.incometaxindia.gov.in/documents/d/guest/final-invite-for-pre-rfp-industry-consultation-oems",
    "text": "Invitation to OEMs for Pre-RFP Industry Consultation for Project IEC 3.0"
-  },
-  {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/itd-carries-out-nation-wide-verification-exercise-on-restaurants-suppressing-turnover",
-   "text": "Income tax Department carries out nation-wide verification exercise on Restaurants suppressing turnover"
-  },
-  {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/governments-of-india-and-france-sign-the-amending-protocol-to-amend-the-india-france-double-taxation-avoidance-convention-1",
-   "text": "Governments of India and France sign the Amending Protocol to amend the India-France Double Taxation Avoidance Convention"
   },
   {
    "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026",
@@ -770,7 +770,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1024,7 +1024,10 @@
    "Next": 0,
    "Notification No. 165/2026 [F. No. 503/1/1997-FTD-I] / SO 6663(E) : Rescission of Notification No. S.O. 96(E) dated 7th January, 2009": 0,
    "No Result Found": 0,
-   "Please adjust filters": 0
+   "Please adjust filters": 0,
+   "Candidate Response Sheet and Answers for Departmental Examination - 2026 for Ministerial Staff (MS), Income Tax Inspectors (ITIs), Income Tax Officers (ITOs)": 0,
+   "Declaration of Results Of Departmental Examination—2026 for Ministerial Staff": 0,
+   "Notification No. 166/2026 [F. No. 370142/37/2026-TPL] / G.S.R. 1046(E) : Corrigendum to Notification bearing G.S.R. 1011(E) dated 27.11.2026": 0
   },
   "links": {
    "https://www.incometaxindia.gov.in/": 0,
@@ -1212,7 +1215,9 @@
    "https://www.incometaxindia.gov.in/accessibility": 0,
    "https://www.incometaxindia.gov.in/terms-conditions": 0,
    "https://www.incometaxindia.gov.in/website-certifications": 0,
-   "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026": 0
+   "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026": 0,
+   "https://ito2026.cbtexam.in/": 0,
+   "https://www.incometaxindia.gov.in/documents/d/guest/declaration-of-results-of-departmental-examination-2026-for-ministerial-staff": 0
   }
  }
 }

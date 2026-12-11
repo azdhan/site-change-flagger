@@ -131,11 +131,11 @@
   "Assistant Secretary Programme",
   "View more",
   "What’s New",
+  "02nd One Year Post Graduate Program for Executives in Public Policy Management [PGPEx(PPM)] by Indian Institute of Management, Mumbai – 2026-27 – extension of last date",
   "One-Week In-Service Training Programme during the year 2026-27- Rescheduled",
   "Extension of last date for submission of proposals for One- Week In-Service Training (IST) programmes for 2027–28",
   "Nomination of the recommended candidates to AIS and other Central Services Group ‘A’ for the 101st Common Foundation Course (CFC) to be held from 7th December, 2026 at LBSNAA, Mussoorie – reg.",
   "One-Week In-Service Training Programme during the year 2026-27 -Cancelled.",
-  "Engagement of Retired Government Servants in National Commission for Safai Karamcharis on short term Contract basis - reg.",
   "Recent Documents",
   "Union Minister Dr Jitendra Singh joins an e-waste disposal activity at DoPT under Special Campaign 6.0",
   "Union Minister Jitendra Singh inaugurates workplace Creche and Blood Donation Camp",
@@ -326,6 +326,10 @@
    "text": "Assistant Secretary Programme"
   },
   {
+   "url": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/f2cb9a9a82b96ba0e11bef5732c54af0.pdf",
+   "text": "02nd One Year Post Graduate Program for Executives in Public Policy Management [PGPEx(PPM)] by Indian Institute of Management, Mumbai – 2026-27 – extension of last date"
+  },
+  {
    "url": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/ad23983eb4ecfef5e78251229e111c35.pdf",
    "text": "One-Week In-Service Training Programme during the year 2026-27- Rescheduled"
   },
@@ -340,10 +344,6 @@
   {
    "url": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/14d9e769e9b4c91d690a5900919fa9f8.pdf",
    "text": "One-Week In-Service Training Programme during the year 2026-27 -Cancelled."
-  },
-  {
-   "url": "https://documents.doptcirculars.nic.in/D2/D02csd/NCSK%20Circular%20dated%2020th%20November%202026kE36G.pdf",
-   "text": "Engagement of Retired Government Servants in National Commission for Safai Karamcharis on short term Contract basis - reg."
   },
   {
    "url": "https://dopt.gov.in/whats-new",
@@ -447,7 +447,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -625,7 +625,8 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "02nd One Year Post Graduate Program for Executives in Public Policy Management [PGPEx(PPM)] by Indian Institute of Management, Mumbai – 2026-27 – extension of last date": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -694,7 +695,8 @@
    "https://www.facebook.com/DOPTNewDelhi/": 0,
    "https://www.instagram.com/DoPTGoI/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/f2cb9a9a82b96ba0e11bef5732c54af0.pdf": 0
   }
  }
 }

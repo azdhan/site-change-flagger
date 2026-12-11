@@ -69,9 +69,9 @@
   "Ensuring Connectivity Till The Last Mile",
   "Securing The Nation's Digital Frontiers",
   "Connecting India To The Future",
-  "Next",
   "Pause",
-  "Call for Partner Empanelment is Now Live - Click here for More. Last date for submission of application has been extended to 10th December 2026.",
+  "Next",
+  "Call for Partner Empanelment is Now Live - Click here for More. Last date for submission of application has been extended to 17th December 2026.",
   "ELCINA Defennovation Award 2024",
   "C-DOT received First prize for ASTR – Excellence in R&D ...",
   "14th Aegis Graham Bell Awards 2024",
@@ -112,7 +112,6 @@
   "Your Telecom Guide",
   "CIVA",
   "CDOT intelligent virtual assistant",
-  "हिंदी",
   "Export Options",
   "💬 Export Chat",
   "📄 Export Chat",
@@ -137,11 +136,13 @@
   "R&D",
   "Innovation & telecom research at C-DOT.",
   "Latest updates & announcements.",
+  "Type your question",
   "Powered by",
   "C-DOT",
   "· CIVA v2.0",
   "📝 Share your feedback",
   "Help us improve CIVA with your thoughts.",
+  "Your feedback",
   "Submit Feedback",
   "Notice",
   "Our Offices",
@@ -372,6 +373,10 @@
    "text": "Collaborative Programs"
   },
   {
+   "url": "https://www.tec.gov.in/quantum-conclave",
+   "text": ""
+  },
+  {
    "url": "https://innovateindia1.mygov.in/",
    "text": ""
   },
@@ -517,7 +522,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -694,7 +699,10 @@
    "VAPT audited": 0,
    "WCAG 2.2": 0,
    "Level AA conformant": 0,
-   "HMoC’s Special Message – November 2026 Edition": 0
+   "HMoC’s Special Message – November 2026 Edition": 0,
+   "Call for Partner Empanelment is Now Live - Click here for More. Last date for submission of application has been extended to 17th December 2026.": 0,
+   "Type your question": 0,
+   "Your feedback": 0
   },
   "links": {
    "https://www.youtube.com/channel/UCUFfgbC3R-No6TY5NkWfcIw": 0,
@@ -782,7 +790,8 @@
    "https://cdot.in/termsOfUse.php?lang=en": 0,
    "https://mis.cdot.in/pdf/Safe-To-Host_Certificate.pdf": 0,
    "https://mis.cdot.in/pdf/IAAP_Certificate.pdf": 0,
-   "https://www.cdot.in/cdotweb/assets/docs/misc/hmoc_message_nov2026.pdf": 0
+   "https://www.cdot.in/cdotweb/assets/docs/misc/hmoc_message_nov2026.pdf": 0,
+   "https://www.tec.gov.in/quantum-conclave": 0
   }
  }
 }

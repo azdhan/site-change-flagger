@@ -165,11 +165,11 @@
   "AMC - UPSs",
   "View All Schemes Services",
   "What's New",
+  "Revised vacancy circular for filling various posts in the National Mineral Exploration and...",
   "Circular for seeking comments of stakeholders on draft proposal for revision of Recruitment Rules...",
   "Capex Support Scheme to Promote Critical Mineral Processing",
   "M/s Aptabhumi Metals & Minerals Private Limited",
   "Hiring of project management unit to establish National Core repository for National Mineral...",
-  "vacancy circular for the various posts on deputation basis in National Mineral Exploration and...",
   "View all latest updates",
   "Recent Documents",
   "Mines and Minerals (Development and Regulation) Act, 1957",
@@ -189,6 +189,7 @@
   "My Gov: A Platform for Citizen Engagement towards Good Governance in India",
   "Digital India : Government of India",
   "Data.gov.in : Government of India",
+  "DISHA Portal",
   "In Social Media",
   "View all posts on X",
   "(opens in a new tab)",
@@ -542,6 +543,10 @@
    "text": "AMC - UPSs"
   },
   {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b1b99f9b9b861796971001.pdf",
+   "text": "Revised vacancy circular for filling various posts in the National Mineral Exploration and..."
+  },
+  {
    "url": "https://mines.gov.in/admin/imgview?filename=6b0fc7dcb40fd1796196316.pdf",
    "text": "Circular for seeking comments of stakeholders on draft proposal for revision of Recruitment Rules..."
   },
@@ -556,10 +561,6 @@
   {
    "url": "https://mines.gov.in/admin/imgview?filename=6afc29ac6f9741794910636.pdf",
    "text": "Hiring of project management unit to establish National Core repository for National Mineral..."
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6aeb0bfc2ffcd1793788924.pdf",
-   "text": "vacancy circular for the various posts on deputation basis in National Mineral Exploration and..."
   },
   {
    "url": "https://mines.gov.in/whatsnew",
@@ -616,6 +617,10 @@
   {
    "url": "https://data.gov.in/",
    "text": "Data.gov.in : Government of India"
+  },
+  {
+   "url": "https://mines.gov.in/dishaportal",
+   "text": "DISHA Portal"
   },
   {
    "url": "https://x.com/MinesMinIndia",
@@ -687,7 +692,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -926,7 +931,9 @@
    "X · @MinesMinIndia": 0,
    "Loading X content…": 0,
    "09 Dec 2026": 0,
-   "10 Dec 2026": 0
+   "10 Dec 2026": 0,
+   "Revised vacancy circular for filling various posts in the National Mineral Exploration and...": 0,
+   "DISHA Portal": 0
   },
   "links": {
    "https://mines.gov.in/": 0,
@@ -1045,7 +1052,9 @@
    "https://instagram.com/minesminindia?igshid=MzRlODBiNWFlZA==": 0,
    "https://x.com/MinesMinIndia/status/2118299417795309629?ref_src=twsrc%5Etfw": 0,
    "https://x.com/MinesMinIndia/status/2122309339855917397?ref_src=twsrc%5Etfw": 0,
-   "https://mines.gov.in/content/nfmims": 0
+   "https://mines.gov.in/content/nfmims": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b1b99f9b9b861796971001.pdf": 0,
+   "https://mines.gov.in/dishaportal": 0
   }
  }
 }

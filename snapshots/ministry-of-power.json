@@ -127,7 +127,7 @@
   "Energy Conservation and Energy Transition",
   "View more",
   "What’s New",
-  "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding",
+  "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector-Revision dated 10.12.2026",
   "Seeking comments on Draft National Load Despatch Centre (Amendment) Rules, 2026",
   "Seeking comments on the revised Draft Electricity (Rights of Consumer) Amendment Rules, 2026",
   "Seeking Comments on Amendment to the Guidelines for Tariff Based Competitive Bidding Process for Procurement of Power from Grid connected Power Projects and for Procurement of Battery Energy Storage Systems - Regarding.",
@@ -295,8 +295,8 @@
    "text": "Energy Conservation and Energy Transition"
   },
   {
-   "url": "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf",
-   "text": "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding"
+   "url": "https://powermin.gov.in/static/uploads/2026/12/0189fd6be434cfbffc5bf862d010db80.pdf",
+   "text": "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector-Revision dated 10.12.2026"
   },
   {
    "url": "https://powermin.gov.in/static/uploads/2026/12/c010da6486d7df9b8bca933d3e57e3df.pdf",
@@ -412,7 +412,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -586,7 +586,8 @@
    "Submit": 0,
    "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding": 0,
    "ASSESSMENT OF NATIONAL POWER GRID": 0,
-   "Grid Stability and Energy Storage": 0
+   "Grid Stability and Energy Storage": 0,
+   "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector-Revision dated 10.12.2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -649,7 +650,8 @@
    "https://www.instagram.com/minofpower/": 0,
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
-   "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf": 0
+   "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf": 0,
+   "https://powermin.gov.in/static/uploads/2026/12/0189fd6be434cfbffc5bf862d010db80.pdf": 0
   }
  }
 }

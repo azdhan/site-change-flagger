@@ -144,17 +144,18 @@
   "Delhi",
   "9 DEC - 11 DEC",
   "View more",
-  "DPDP Act Implementation Workshop",
-  "Arunachal Pradesh",
-  "10 DEC, 2026",
-  "DPDP Act Readiness Workshop in Itanagar Arunachal Pradesh",
-  "Itanagar Arunachal Pradesh",
   "Awareness & Sensitization Workshop on User Experience and Design System",
   "EDC Building, IT Park, Chandigarh",
   "11 DEC, 2026",
   "DPDP Act Readiness Workshop in Assam",
   "Guwahati, Assam",
-  "10th Dec, 2026",
+  "DPDP Act Readiness Workshop in Daman & Diu",
+  "Daman & Diu",
+  "17 DEC, 2026",
+  "DPDP Act Readiness Workshop in Chennai",
+  "Chennai",
+  "18 DEC, 2026",
+  "11th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -727,20 +728,20 @@
    "text": "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam"
   },
   {
-   "url": "https://negd.gov.in/events/dpdp-act-implementation-workshop-2/",
-   "text": "DPDP Act Implementation Workshop"
-  },
-  {
-   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-itanagar-arunachal-pradesh/",
-   "text": "DPDP Act Readiness Workshop in Itanagar Arunachal Pradesh"
-  },
-  {
    "url": "https://negd.gov.in/events/awareness-sensitization-workshop-on-user-experience-and-design-system-6/",
    "text": "Awareness & Sensitization Workshop on User Experience and Design System"
   },
   {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-assam/",
    "text": "DPDP Act Readiness Workshop in Assam"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/",
+   "text": "DPDP Act Readiness Workshop in Daman & Diu"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
+   "text": "DPDP Act Readiness Workshop in Chennai"
   },
   {
    "url": "https://negd.gov.in/photos",
@@ -1472,7 +1473,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1829,7 +1830,14 @@
    "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam": 0,
    "9 DEC - 11 DEC": 0,
    "10th Dec, 2026": 0,
-   "Don’t trust the face. Verify the facts": 0
+   "Don’t trust the face. Verify the facts": 0,
+   "DPDP Act Readiness Workshop in Daman & Diu": 0,
+   "Daman & Diu": 0,
+   "17 DEC, 2026": 0,
+   "DPDP Act Readiness Workshop in Chennai": 0,
+   "Chennai": 0,
+   "18 DEC, 2026": 0,
+   "11th Dec, 2026": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2114,7 +2122,9 @@
    "https://negd.gov.in/privacy-policy": 0,
    "https://www.youtube.com/watch?v=HmiNOwWPZDM": 0,
    "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/": 0,
-   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs": 0
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs": 0,
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/": 0,
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/": 0
   }
  }
 }

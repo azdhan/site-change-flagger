@@ -127,15 +127,15 @@
   "INR / 1 AED",
   "INR / 10000 IDR",
   "INR / 1 RUB*",
-  "(As at 1.00pm of December 10, 2026)",
-  "*(As at 3.00pm of December 10, 2026)",
+  "(As at 1.00pm of December 11, 2026)",
+  "*(As at 3.00pm of December 11, 2026)",
   "(Source : FBIL)",
   "Archives",
   "Lending / Deposit Rates",
   "Base Rate",
   "8.40% - 10.00%",
   "MCLR (Overnight)",
-  "7.85% - 8.10%",
+  "7.85% - 8.20%",
   "Savings Deposit Rate",
   "2.50%",
   "Term Deposit Rate > 1 Year",
@@ -143,20 +143,20 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.80% - 6.00%",
+  "4.80% - 5.95%",
   "as on",
-  "December 09, 2026",
+  "December 10, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
-  ": 6.9520% #",
+  ": 6.9468% #",
   "6.53% GS 2031",
-  ": 7.1004% #",
+  ": 7.0999% #",
   "6.94% GS 2036",
   ": 7.2519% #",
   "7.06% GS 2041",
-  ": 7.4122% #",
+  ": 7.4036% #",
   "7.63% GS 2056",
-  ": 7.6816% #",
+  ": 7.6757% #",
   "91 day T-bills",
   "6.1449%*",
   "182 day T-bills",
@@ -178,6 +178,9 @@
   "Updated Today",
   "Citizen's Corner",
   "ReKYC",
+  "Final Directions on Concentration Norms of RCBs",
+  "Developments in India’s Balance of Payments for the Month of October 2026",
+  "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
   "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
   "Second Meeting of Payments Regulatory Board",
   "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
@@ -236,6 +239,7 @@
   "View",
   "More",
   "what’s new items",
+  "Publications Weekly",
   "Tenders Awarded",
   "Tenders",
   "RBI Kehta Hai",
@@ -658,6 +662,18 @@
   {
    "url": "https://www.rbi.org.in/rekyc/",
    "text": "ReKYC"
+  },
+  {
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "text": "Final Directions on Concentration Norms of RCBs"
+  },
+  {
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "text": "Developments in India’s Balance of Payments for the Month of October 2026"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "text": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”"
   },
   {
    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
@@ -1597,7 +1613,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1966,7 +1982,20 @@
    "6.6486%*": 0,
    "6.7478%*": 0,
    "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026": 0,
-   "Second Meeting of Payments Regulatory Board": 0
+   "Second Meeting of Payments Regulatory Board": 0,
+   "(As at 1.00pm of December 11, 2026)": 0,
+   "*(As at 3.00pm of December 11, 2026)": 0,
+   "7.85% - 8.20%": 0,
+   "4.80% - 5.95%": 0,
+   "December 10, 2026": 0,
+   ": 6.9468% #": 0,
+   ": 7.0999% #": 0,
+   ": 7.4036% #": 0,
+   ": 7.6757% #": 0,
+   "Final Directions on Concentration Norms of RCBs": 0,
+   "Developments in India’s Balance of Payments for the Month of October 2026": 0,
+   "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”": 0,
+   "Publications Weekly": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,
@@ -2281,7 +2310,10 @@
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154": 0,
    "https://www.rbi.org.in/Scripts/BS_ViewPublicationReport.aspx": 0,
    "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170": 0,
-   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": 0
+   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": 0,
+   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173": 0,
+   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172": 0,
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": 0
   }
  }
 }

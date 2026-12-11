@@ -249,13 +249,13 @@
   "New",
   "कार्यालय आदेश / Office Order",
   "1.1 MB",
-  "constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel",
+  "बीमा वितरण कार्मिकों के लिए पाठ्यक्रम, प्रशिक्षण और परीक्षा के ढाँचे में सुधारों के लिए समिति का गठन / constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel",
   "प्रेस विज्ञप्ति / Press Release",
-  "प्रेस विज्ञप्ति - जेनेराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश press release - order in matter of generali central insurance company limited",
+  "प्रेस विज्ञप्ति - जनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / press release - order in matter of generali central insurance company limited",
   "चोलमंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में अंतिम आदेश / final order in the matter of cholamandalam ms general insurance co. ltd",
   "मैसर्स लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामले में अंतिम आदेश / final order in the matter of m/s. landmark insurance brokers pvt ltd",
   "प्रेस विज्ञप्ति / Press release",
-  "press release orders in the matter of cholamandalam ms general insurance company limited and landmark insurance brokers private limited",
+  "प्रेस विज्ञप्ति-चोलामंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड और लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामलों में आदेश / press release orders in the matter of cholamandalam ms general insurance company ltd and landmark insurance brokers pvt ltd",
   "मैसर्स जेनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश /order in the matter of m/s generali central insurance company limited",
   "प्रेस प्रकाशनी / Press Release",
   "शिकायत निवारण माह के दौरान बीमा उद्योग द्वारा 1 लाख से अधिक शिकायतों का समाधान किया गया / over 1 lakh grievances resolved by the insurance industry during grievance resolution month",
@@ -1765,7 +1765,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2202,7 +2202,10 @@
    "December 06, 2026": 0,
    "Copyright © 2026 Insurance Regulatory and Development Authority of India. All Rights Reserved": 0,
    "This site is best viewed in 1024 * 768 resolution with Chrome, Firefox, Safari and Microsoft Edge.": 0,
-   "December 09, 2026": 0
+   "December 09, 2026": 0,
+   "बीमा वितरण कार्मिकों के लिए पाठ्यक्रम, प्रशिक्षण और परीक्षा के ढाँचे में सुधारों के लिए समिति का गठन / constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel": 0,
+   "प्रेस विज्ञप्ति - जनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / press release - order in matter of generali central insurance company limited": 0,
+   "प्रेस विज्ञप्ति-चोलामंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड और लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामलों में आदेश / press release orders in the matter of cholamandalam ms general insurance company ltd and landmark insurance brokers pvt ltd": 0
   },
   "links": {
    "https://irdai.gov.in": 0,

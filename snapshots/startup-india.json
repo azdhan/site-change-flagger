@@ -715,10 +715,6 @@
    "text": ""
   },
   {
-   "url": "https://www.startupindia.gov.in/content/sih/en/nsa2026.html",
-   "text": ""
-  },
-  {
    "url": "https://dpiit.gov.in/",
    "text": ""
   },
@@ -756,7 +752,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {

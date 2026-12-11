@@ -114,9 +114,9 @@
   "प्रसार भारती के अंतर्गत कार्य करते हुए, दूरदर्शन और आकाशवाणी देश-विदेश की खबरों का व्यापक कवरेज प्रदान करते हैं। हमारे कार्यक्रमों में शिक्षा, साक्षरता, कृषि, ग्रामीण विकास, पर्यावरण, स्वास्थ्य एवं परिवार कल्याण और विज्ञान एवं प्रौद्योगिकी जैसे महत्वपूर्...",
   "और ज्यादा खोजें",
   "निविदाए",
-  "10 दिसम्बर 2026",
-  "Invitation for Budgetary Quotations for procurement of Cables and Connectors (including LED type ON-AIR Display) compatible with AEV ACUO MB Digital Console for 25 Stations in West Zone",
-  "NOTICE INVITING TENDERS for Repair and Maintanance of 1 No. defective 11 KV 1500 KVA HT AVR, Andrew Yule Make, Including Supply Of Materials/Spares, Testing And Commissioning including servicing of VCB’s at HPT, Akashvani Itanagar",
+  "11 दिसम्बर 2026",
+  "Repair and renovation work in Quarter E-2 (Type-II) in Radio Colony, Rajbagh, Srinagar",
+  "RMO DG set at Soochna Bhawan New Delhi. (SH: Annual maintenance of 2×320 KVA, 1×380 KVA & 1×500 KVA Cummins make DG sets)",
   "सम्पूर्ण जानकारी",
   "20 नवम्बर 2026",
   "Medical Policy for Prasar Bharati Employees-regarding",
@@ -158,7 +158,7 @@
   "कॉपीराइट © 2026 प्रसारभारती, भारत सरकार। सर्वाधिकार सुरक्षित।",
   "आगंतुकों:",
   "आखरी अपडेट:",
-  "10th दिसम्बर 2026"
+  "11th दिसम्बर 2026"
  ],
  "links": [
   {
@@ -566,11 +566,11 @@
    "text": "और ज्यादा खोजें"
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/signed-BQ-for-Digital-console-items.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf",
    "text": ""
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NEW-BIDS-HT-AVR22.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf",
    "text": ""
   },
   {
@@ -679,7 +679,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -847,7 +847,11 @@
    "10 दिसम्बर 2026": 0,
    "Invitation for Budgetary Quotations for procurement of Cables and Connectors (including LED type ON-AIR Display) compatible with AEV ACUO MB Digital Console for 25 Stations in West Zone": 0,
    "NOTICE INVITING TENDERS for Repair and Maintanance of 1 No. defective 11 KV 1500 KVA HT AVR, Andrew Yule Make, Including Supply Of Materials/Spares, Testing And Commissioning including servicing of VCB’s at HPT, Akashvani Itanagar": 0,
-   "10th दिसम्बर 2026": 0
+   "10th दिसम्बर 2026": 0,
+   "11 दिसम्बर 2026": 0,
+   "Repair and renovation work in Quarter E-2 (Type-II) in Radio Colony, Rajbagh, Srinagar": 0,
+   "RMO DG set at Soochna Bhawan New Delhi. (SH: Annual maintenance of 2×320 KVA, 1×380 KVA & 1×500 KVA Cummins make DG sets)": 0,
+   "11th दिसम्बर 2026": 0
   },
   "links": {
    "https://prasarbharati.gov.in": 0,
@@ -980,7 +984,9 @@
    "https://prasarbharati.gov.in/sitemap/": 0,
    "https://shebox.wcd.gov.in": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/signed-BQ-for-Digital-console-items.pdf": 0,
-   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NEW-BIDS-HT-AVR22.pdf": 0
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NEW-BIDS-HT-AVR22.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf": 0
   }
  }
 }

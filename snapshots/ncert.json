@@ -357,6 +357,8 @@
   "सीजीएचएस",
   "पेंशन / वेतन",
   "विविध",
+  "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027",
+  "Results of Selection Test of the DCGC 2027 Session",
   "एन.सी.ई.आर.टी. डॉक्टरल फेलोशिप 2026 (",
   ") ||",
   "Advertisement",
@@ -364,7 +366,6 @@
   "Order Regarding Prof. Y Sreekanth, NCERT",
   "Order Regarding Prof. Sridhar Srivastava and Professor Sandhya Singh , NCERT",
   "Order Regarding Additional Charge of Prof. Dr. Shipra Vaidya",
-  "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027",
   "Online Application Form",
   "Online Diploma Course in Teaching of Science at Middle Stage 2026-27",
   "Date extended till 15 December 2026",
@@ -1042,6 +1043,7 @@
   "Recruitment of 01 Data Analyst at DEGSN, NCERT",
   "एनसीईआरटी के डीईएल (DEL) में 03 डीटीपी ऑपरेटरों की भर्ती।",
   "संशोधन सूचना",
+  "संशोधन सूचना - 2",
   "पीएसी/पीएबी द्वारा अनुमोदित कार्यक्रमों में पूर्णतः संविदा (कॉन्ट्रैक्ट) के आधार पर डीटीपी ऑपरेटर की नियुक्ति हेतु कौशल परीक्षण (स्किल टेस्ट)।",
   "basis",
   "Recruitment of 01 Semi Professional Assistant (SPA) at DEL, NCERT",
@@ -2247,6 +2249,14 @@
    "text": "वैकल्पिक अकादमिक कैलंडर"
   },
   {
+   "url": "https://ncert.nic.in/dcgc.php?ln=en",
+   "text": "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027"
+  },
+  {
+   "url": "https://www.ncert.nic.in/pdf/announcement/notices/DCGC(2027)_Final_Results.pdf",
+   "text": "Results of Selection Test of the DCGC 2027 Session"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/notice/NDF_Advt_ENG_2026.pdf",
    "text": "English"
   },
@@ -2277,10 +2287,6 @@
   {
    "url": "https://www.ncert.nic.in/pdf/announcement/notices/oder_reg_NPEP_AEP_2136.pdf",
    "text": "Order Regarding Additional Charge of Prof. Dr. Shipra Vaidya"
-  },
-  {
-   "url": "https://ncert.nic.in/dcgc.php?ln=en",
-   "text": "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027"
   },
   {
    "url": "https://dcgc.ncert.org.in/login",
@@ -4535,6 +4541,10 @@
    "text": "संशोधन सूचना"
   },
   {
+   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf",
+   "text": "संशोधन सूचना - 2"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/19_post_dtp_operator_del_276_hi.pdf",
    "text": "पीएसी/पीएबी द्वारा अनुमोदित कार्यक्रमों में पूर्णतः संविदा (कॉन्ट्रैक्ट) के आधार पर डीटीपी ऑपरेटर की नियुक्ति हेतु कौशल परीक्षण (स्किल टेस्ट)। basis"
   },
@@ -4744,7 +4754,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5839,7 +5849,9 @@
    "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती": 0,
    "Revised Dates of 53": 0,
    "Rastriya Bal Vaigyanik Pradarshani (RBVP) - 2026": 0,
-   "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT": 0
+   "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT": 0,
+   "Results of Selection Test of the DCGC 2027 Session": 0,
+   "संशोधन सूचना - 2": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6753,7 +6765,9 @@
    "https://www.w3.org/TR/WCAG21/": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf": 0,
    "https://www.ncert.nic.in/desm/pdf/revised_date_of_RBVP_794.pdf": 0,
-   "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/notices/DCGC(2027)_Final_Results.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0
   }
  }
 }

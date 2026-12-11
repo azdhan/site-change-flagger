@@ -141,10 +141,10 @@
   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
   "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)",
   "Recent Documents",
+  "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere",
   "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants",
   "Smart molecular films controlled by pH and ions can help targeted drug delivery",
   "New computational method maps drug escape routes to help understand resistance",
-  "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate Quantum teaching laboratories in institutions across India",
   "Explore User Personas",
   "For Students/ Research fellows",
   "For Researchers",
@@ -501,7 +501,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -687,7 +687,8 @@
    "Do you like to give feedback": 0,
    "Submit": 0,
    "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants": 0,
-   "Smart molecular films controlled by pH and ions can help targeted drug delivery": 0
+   "Smart molecular films controlled by pH and ions can help targeted drug delivery": 0,
+   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

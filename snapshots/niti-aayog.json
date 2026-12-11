@@ -148,15 +148,15 @@
   "E-Mobility",
   "Economics & Finance-I (E&F-I)",
   "प्रेस विज्ञप्ति",
+  "10 December, 2026",
+  "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
+  "2 December, 2026",
+  "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”",
   "17 November, 2026",
   "Cabinet Secretary launches Karmayogi Sankalpa at NITI Aayog’s National Workshop on “Leadership as a Mission”",
   "NITI Aayog holds first National Workshop on “Leadership as a Mission” on the completion of 25 years of Prime Minister Shri Narendra Modi as Head of Government",
   "15 November, 2026",
   "NITI Aayog to launch National Workshop Series drawing lessons for the nation from 25 years of Prime Minister Shri Narendra Modi as Head of Government",
-  "12 November, 2026",
-  "NITI Aayog Launches Report on “Impact Assessment of PLI Schemes”",
-  "4 November, 2026",
-  "NITI Aayog and GIZ India Sign Implementation Agreement under Nationally Determined Contribution-Transport Initiative for Asia Phase II (NDC-TIA II) to Accelerate Road Freight Decarbonisation",
   "सभी प्रेस विज्ञप्तियां देखें",
   "Quick Links",
   "क्विक लिंक्स",
@@ -341,7 +341,7 @@
   "rights reserved with NITI Aayog, Government of India",
   "स्वामित्व सूचना: वेबसाइट नीति आयोग से संबंधित। © 2026 इससे संबंधित सभी",
   "अधिकार, नीति आयोग, भारत सरकार के पास सुरक्षित है।",
-  "आगंतुक संख्या: 2161316",
+  "आगंतुक संख्या: 2174910",
   "Sitemap",
   "साइटमैप",
   "English",
@@ -766,6 +766,14 @@
    "text": "Read More"
   },
   {
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347893&reg=48&lang=1",
+   "text": "Read More"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&reg=48&lang=1",
+   "text": "Read More"
+  },
+  {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2337664&reg=48&lang=1",
    "text": "Read More"
   },
@@ -775,14 +783,6 @@
   },
   {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2336457&reg=48&lang=1",
-   "text": "Read More"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335594&reg=48&lang=1",
-   "text": "Read More"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2332576&reg=48&lang=1",
    "text": "Read More"
   },
   {
@@ -947,7 +947,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1302,7 +1302,12 @@
    "Trade Watch- Quarterly (July-September[Q2] FY27)": 0,
    "India Science and Technology (S&T) Scoreboard": 0,
    "भारत विज्ञान एवं प्रौद्योगिकी (एस एंड टी) स्कोरबोर्ड": 0,
-   "आगंतुक संख्या: 2161316": 0
+   "आगंतुक संख्या: 2161316": 0,
+   "10 December, 2026": 0,
+   "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”": 0,
+   "2 December, 2026": 0,
+   "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”": 0,
+   "आगंतुक संख्या: 2174910": 0
   },
   "links": {
    "https://www.niti.gov.in/": 0,
@@ -1456,7 +1461,9 @@
    "https://www.niti.gov.in/hi/sitemap": 0,
    "https://www.niti.gov.in/hi": 0,
    "https://www.niti.gov.in/sites/default/files/2026-12/Trade-Watch-TW-Q2-FY27.pdf": 0,
-   "https://sts.niti.gov.in/index.html": 0
+   "https://sts.niti.gov.in/index.html": 0,
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347893&reg=48&lang=1": 0,
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&reg=48&lang=1": 0
   }
  }
 }

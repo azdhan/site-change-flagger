@@ -133,35 +133,35 @@
   "Sagarmala Wing",
   "What's New",
   "1 )",
+  "MoPSW - Monthly Summary for the month of November 2026",
+  "- (195.04 KB)",
+  "2 )",
   "Monthly Summary for the month of October 2026",
   "- (210.1 KB)",
-  "2 )",
+  "3 )",
   "Monthly Summary for the month of September 2026",
   "- (355.33 KB)",
-  "3 )",
+  "4 )",
   "Monthly Summary for the month of August 2026",
   "- (390.5 KB)",
-  "4 )",
+  "5 )",
   "मंत्रालय की गृह पत्रिका नौतरणी का 7वां अंक",
   "- (9.89 MB)",
-  "5 )",
+  "6 )",
   "Captive Policy 2026 for waterfront and associated land allotment at ports",
   "- (440.52 KB)",
-  "6 )",
+  "7 )",
   "Monthly Summary for the month of July 2026",
   "- (213.52 KB)",
-  "7 )",
+  "8 )",
   "Monthly Summary for the month of June 2026",
   "- (206.7 KB)",
-  "8 )",
+  "9 )",
   "the draft amendments / revision in the Recruitment Rules for the post of Development Adviser (Ports) in the Development Wing, Ministry of Ports, Shipping and Waterways on the website of this Ministry - regarding.",
   "- (1.7 MB)",
-  "9 )",
+  "10 )",
   "Draft National Water Metro Guidelines 2026 - Public comments/suggestions/inputs are invited till 03.07.2026 at sip-psw[at]gov[dot]in",
   "- (1.19 MB)",
-  "10 )",
-  "Monthly Summary for the month of May, 2026",
-  "- (354.19 KB)",
   "Facebook",
   "Like us on Facebook",
   "X (formerly Twitter)",
@@ -525,7 +525,7 @@
    "text": "Who's Who"
   },
   {
-   "url": "https://www.youtube.com/live/oIhKcWvGpYA",
+   "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=g",
    "text": ""
   },
   {
@@ -625,6 +625,10 @@
    "text": "Sagarmala Wing"
   },
   {
+   "url": "https://shipmin.gov.in/sites/default/files/Monthly%20Summary%20for%20the%20month%20of%20November%202026.pdf",
+   "text": "MoPSW - Monthly Summary for the month of November 2026"
+  },
+  {
    "url": "https://shipmin.gov.in/sites/default/files/Monthly%20Summary%20for%20the%20month%20of%20October%202026.pdf",
    "text": "Monthly Summary for the month of October 2026"
   },
@@ -659,10 +663,6 @@
   {
    "url": "https://shipmin.gov.in/sites/default/files/OM%20No.%20SIP-0412026-SIP%281%29%20dated%2024.06.2026-combined.pdf",
    "text": "Draft National Water Metro Guidelines 2026 - Public comments/suggestions/inputs are invited till 03.07.2026 at sip-psw[at]gov[dot]in"
-  },
-  {
-   "url": "https://shipmin.gov.in/sites/default/files/Monthly%20Summary%20for%20the%20month%20of%20May%202026.pdf",
-   "text": "Monthly Summary for the month of May, 2026"
   },
   {
    "url": "https://shipmin.gov.in/highlights",
@@ -738,7 +738,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -935,7 +935,9 @@
    "Please update your bookmarks and use the new URL": 0,
    "for future access to SPARROW.": 0,
    "Visit New SPARROW": 0,
-   "Continue to Ministry Website": 0
+   "Continue to Ministry Website": 0,
+   "MoPSW - Monthly Summary for the month of November 2026": 0,
+   "- (195.04 KB)": 0
   },
   "links": {
    "https://shipmin.gov.in/en": 0,
@@ -1072,7 +1074,9 @@
    "https://youtube.com/@ministryofportsshipping_goi?si=51pgFOm0q2eU17VV": 0,
    "https://www.nic.in/": 0,
    "https://shipmin.gov.in/": 0,
-   "https://sparrow.shipmin.gov.in": 0
+   "https://sparrow.shipmin.gov.in": 0,
+   "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=g": 0,
+   "https://shipmin.gov.in/sites/default/files/Monthly%20Summary%20for%20the%20month%20of%20November%202026.pdf": 0
   }
  }
 }

@@ -90,6 +90,8 @@
   "Instructions",
   "Tender & Vacancies",
   "Court Orders",
+  "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur",
+  "Thursday 10 Dec 2026, 6:36 PM | PDF | 124 KB",
   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – regarding.",
   "Friday 04 Dec 2026, 2:50 PM | PDF | 965 KB",
   "India hands over Chairship of International IDEA to the Republic of South Africa",
@@ -98,13 +100,12 @@
   "Thursday 03 Dec 2026, 10:23 AM | PDF | 3 MB",
   "Biennial Election to the Uttar Pradesh Legislative Council from Agra Division Teachers' Constituency- Re-poll at PS No. 20, 21 and 26- Disciplinary Action",
   "Monday 26 Oct 2026, 8:43 PM | PDF | 977 KB",
+  "View More",
   "Bye Election to the Council of States from Madhya Pradesh- reg.",
   "Thursday 22 Oct 2026, 10:22 AM | PDF | 517 KB",
-  "View More",
   "PRESS NOTE",
   "Tuesday 06 Oct 2026, 9:15 PM | PDF | 123 KB",
   "Wednesday 30 Sep 2026, 7:35 PM | PDF | 123 KB",
-  "Saturday 26 Sep 2026, 5:06 PM | PDF | 185 KB",
   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.",
   "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB",
   "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Telangana regarding.",
@@ -498,6 +499,10 @@
    "text": "Video Gallery"
   },
   {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17575",
+   "text": "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur Thursday 10 Dec 2026, 6:36 PM | PDF | 124 KB"
+  },
+  {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17570",
    "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – regarding. Friday 04 Dec 2026, 2:50 PM | PDF | 965 KB"
   },
@@ -514,12 +519,12 @@
    "text": "Biennial Election to the Uttar Pradesh Legislative Council from Agra Division Teachers' Constituency- Re-poll at PS No. 20, 21 and 26- Disciplinary Action Monday 26 Oct 2026, 8:43 PM | PDF | 977 KB"
   },
   {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17548",
-   "text": "Bye Election to the Council of States from Madhya Pradesh- reg. Thursday 22 Oct 2026, 10:22 AM | PDF | 517 KB"
-  },
-  {
    "url": "https://eci.gov.in/issue-details-page/current-issue",
    "text": "View More"
+  },
+  {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17548",
+   "text": "Bye Election to the Council of States from Madhya Pradesh- reg. Thursday 22 Oct 2026, 10:22 AM | PDF | 517 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17544",
@@ -528,10 +533,6 @@
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17539",
    "text": "PRESS NOTE Wednesday 30 Sep 2026, 7:35 PM | PDF | 123 KB"
-  },
-  {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17536",
-   "text": "PRESS NOTE Saturday 26 Sep 2026, 5:06 PM | PDF | 185 KB"
   },
   {
    "url": "https://eci.gov.in/issue-details-page/press-releases",
@@ -743,7 +744,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -963,7 +964,9 @@
    "Created by": 0,
    "Open the accessibility tools": 0,
    "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.": 0,
-   "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB": 0
+   "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB": 0,
+   "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur": 0,
+   "Thursday 10 Dec 2026, 6:36 PM | PDF | 124 KB": 0
   },
   "links": {
    "https://eci.gov.in/": 0,
@@ -1097,7 +1100,8 @@
    "https://eci.gov.in/site-map": 0,
    "https://ngsp.eci.gov.in/": 0,
    "https://www.ux4g.gov.in": 0,
-   "https://www.eci.gov.in/eci/public/api/document?id=17573": 0
+   "https://www.eci.gov.in/eci/public/api/document?id=17573": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17575": 0
   }
  }
 }

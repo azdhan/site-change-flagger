@@ -284,9 +284,9 @@
   "Report No. 4 of 2025 : Report of the Comptroller and Auditor General of India on Management of Minor Minerals ...",
   "Report No. 2 of 2025 : State Finances Audit Report of the Comptroller and Auditor General of India for the ...",
   "Karnataka",
+  "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ...",
   "Report No. 4 of The Comptroller and Auditor General of India for the period ended March 2024",
   "Report of the Comptroller and Auditor General of India for the period ended March 2024- Report No. 1 ...",
-  "Report of the Comptroller and Auditor General of India on State Revenues for the period ended March 2024...",
   "Kerala",
   "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...",
   "Report No. 4 of 2026 - Report of the Comptroller and Auditor General of India on Local Self-Government Institutions ...",
@@ -1337,16 +1337,16 @@
    "text": "Viaw All Report"
   },
   {
+   "url": "https://cag.gov.in/en/audit-report/details/125868",
+   "text": "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ..."
+  },
+  {
    "url": "https://cag.gov.in/en/audit-report/details/125386",
    "text": "Report No. 4 of The Comptroller and Auditor General of India for the period ended March 2024"
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/124960",
    "text": "Report of the Comptroller and Auditor General of India for the period ended March 2024- Report No. 1 ..."
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/124949",
-   "text": "Report of the Comptroller and Auditor General of India on State Revenues for the period ended March 2024..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report?gt=49&state%5B0%5D=76",
@@ -2094,7 +2094,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2640,7 +2640,8 @@
    "Click here for Social Media Account of the CAG": 0,
    "Copyright © 2026 Comptroller and Auditor General of India. All Rights Reserved.": 0,
    "Top": 0,
-   "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...": 0
+   "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...": 0,
+   "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ...": 0
   },
   "links": {
    "https://cag.gov.in/en/page-cag-of-india": 0,
@@ -3030,7 +3031,8 @@
    "https://cag.gov.in/en/page-contact-us": 0,
    "https://cag.gov.in/en/page-web-information-manager": 0,
    "https://www.india.gov.in/": 0,
-   "https://cag.gov.in/en/audit-report/details/125866": 0
+   "https://cag.gov.in/en/audit-report/details/125866": 0,
+   "https://cag.gov.in/en/audit-report/details/125868": 0
   }
  }
 }

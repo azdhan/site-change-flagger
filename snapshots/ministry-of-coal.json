@@ -183,6 +183,8 @@
   "View More",
   "Advertisement block",
   "What’s New",
+  "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC",
+  "67.89 KB (11/12/2026)",
   "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
   "738.33 KB (04/12/2026)",
   "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg.",
@@ -221,8 +223,6 @@
   "1.79 MB (05/11/2026)",
   "Methodology for Auction of Coal Mines/Blocks for sale of coal under the Coal Mines (Special Provisions) Act, 2015 and the Mines and Minerals (Development and Regulation) Act, 1957",
   "6.94 MB (30/10/2026)",
-  "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC(LT) No. 04/2026",
-  "7.16 MB (28/10/2026)",
   "Recent Documents",
   "Press Release",
   "CCO's SUVIKALP Initiative Advances Sustainable Mine Repurposing, Receives SKOCH Gold Award 2026",
@@ -687,6 +687,10 @@
    "text": "View More"
   },
   {
+   "url": "https://coal.gov.in/sites/default/files/2026-12/11-12-2026a-wn.pdf",
+   "text": "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC"
+  },
+  {
    "url": "https://coal.gov.in/sites/default/files/2026-12/04-12-2026a-wn.pdf",
    "text": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026"
   },
@@ -761,10 +765,6 @@
   {
    "url": "https://coal.gov.in/sites/default/files/2026-10/30-10-2026a-wn.pdf",
    "text": "Methodology for Auction of Coal Mines/Blocks for sale of coal under the Coal Mines (Special Provisions) Act, 2015 and the Mines and Minerals (Development and Regulation) Act, 1957"
-  },
-  {
-   "url": "https://coal.gov.in/sites/default/files/2026-10/28-10-2026a-wn.pdf",
-   "text": "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC(LT) No. 04/2026"
   },
   {
    "url": "https://coal.gov.in/whats-new",
@@ -928,7 +928,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1202,7 +1202,9 @@
    "By clicking accept, you agree to the policies outlined in the": 0,
    "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026": 0,
    "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC(LT) No. 04/2026": 0,
-   "7.16 MB (28/10/2026)": 0
+   "7.16 MB (28/10/2026)": 0,
+   "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC": 0,
+   "67.89 KB (11/12/2026)": 0
   },
   "links": {
    "https://coal.gov.in/": 0,
@@ -1369,7 +1371,8 @@
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
    "https://coal.gov.in/cookie-policy": 0,
-   "https://coal.gov.in/sites/default/files/2026-10/28-10-2026a-wn.pdf": 0
+   "https://coal.gov.in/sites/default/files/2026-10/28-10-2026a-wn.pdf": 0,
+   "https://coal.gov.in/sites/default/files/2026-12/11-12-2026a-wn.pdf": 0
   }
  }
 }

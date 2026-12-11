@@ -54,6 +54,9 @@
   "NCLT Calender",
   "Press Release",
   "Public Notice regading launch of NCLT Connect VC application",
+  "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)",
+  "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)",
+  "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)",
   "Components",
   "e-Filing",
   "Cause List",
@@ -108,6 +111,8 @@
   "Mumbai",
   "New Delhi",
   "Photo Gallery",
+  "Capacity Building Programme of National Company Law Tribunal – Module I",
+  "Farewell Reference to Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT",
   "Inauguration Ceremony of the e-certified copy and e- Inspection Services at NCLT",
   "NCLT Colloquium, Bengaluru-2026",
   "NCLT Colloquium, Jaipur-2025",
@@ -118,8 +123,6 @@
   "12th Batch of Indian Corporate Law Services at NCLT on 03.08.2023",
   "Sixth Annual Day, IBBI October 2023",
   "8th International Yoga Day-2022",
-  "NCLT Colloquium, New Delhi - March 2022",
-  "Mock drill",
   "View All",
   "Events",
   "Tenders",
@@ -191,7 +194,7 @@
    "text": "Benches"
   },
   {
-   "url": "https://nclt.gov.in/diary-number-wise",
+   "url": "https://nclt.gov.in/case-number-wise",
    "text": "Case Information"
   },
   {
@@ -263,6 +266,18 @@
    "text": "Public Notice regading of NCLT Connect VC application"
   },
   {
+   "url": "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20of%20Defect%20%E2%80%94%20NCLT%2C%20New%20Delhi%20Bench%20%28up%20to%2030.09.2026%29.pdf",
+   "text": "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)"
+  },
+  {
+   "url": "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20Defect%20%E2%80%94%20NCLT%2C%20New%20Kochi%20Bench%20for%20the%20period%20ending%2030.10.2026.%20.pdf",
+   "text": "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)"
+  },
+  {
+   "url": "https://nclt.gov.in/sites/default/files/objection_list/Notic%20Under%20Rule%2028%283%29%20of%20NCLT%20Rules%2C2016.pdf",
+   "text": "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)"
+  },
+  {
    "url": "https://efiling.nclt.gov.in/mainPage.drt",
    "text": "e-Filing"
   },
@@ -295,7 +310,7 @@
    "text": "Roster Orders"
   },
   {
-   "url": "https://nclt.gov.in/order-date-wise",
+   "url": "https://nclt.gov.in/order-cp-wise",
    "text": "Orders & Judgements"
   },
   {
@@ -451,6 +466,14 @@
    "text": "New Delhi"
   },
   {
+   "url": "https://nclt.gov.in/taxonomy/term/188",
+   "text": "Capacity Building Programme of National Company Law Tribunal – Module I"
+  },
+  {
+   "url": "https://nclt.gov.in/taxonomy/term/189",
+   "text": "Farewell Reference to Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT"
+  },
+  {
    "url": "https://nclt.gov.in/taxonomy/term/160",
    "text": "Inauguration Ceremony of the e-certified copy and e- Inspection Services at NCLT"
   },
@@ -489,14 +512,6 @@
   {
    "url": "https://nclt.gov.in/taxonomy/term/132",
    "text": "8th International Yoga Day-2022"
-  },
-  {
-   "url": "https://nclt.gov.in/taxonomy/term/133",
-   "text": "NCLT Colloquium, New Delhi - March 2022"
-  },
-  {
-   "url": "https://nclt.gov.in/taxonomy/term/134",
-   "text": "Mock drill"
   },
   {
    "url": "https://nclt.gov.in/photos-gallery",
@@ -592,7 +607,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-10T11:30:58Z",
+ "fetched_at": "2026-12-11T12:16:53Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -739,7 +754,12 @@
    "NEW": 0,
    "Transfer the matter in C.P. No. 300-MB-2026- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4": 0,
    "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench": 0,
-   "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench": 0
+   "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench": 0,
+   "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)": 0,
+   "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)": 0,
+   "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)": 0,
+   "Capacity Building Programme of National Company Law Tribunal – Module I": 0,
+   "Farewell Reference to Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT": 0
   },
   "links": {
    "https://nclt.gov.in/screen-reader": 0,
@@ -857,7 +877,14 @@
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matters%20NCLT%20Mumbai%20%20Bench%20court%20no.%206%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%205%20%20%20.pdf": 0,
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20300-MB-2026-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%20%20%20.pdf": 0,
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%203%20%20to%20Court%20no.%204%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf": 0,
-   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Third%20Member%20Bench%20in%20CP%20No.%20%28IB%29-19-9-JPR-2026-%20Nirmanvridhi%20Constructions%20India%20LLP%20Vs.%20%20AAC%20Mining%20Executors%20India%20Limited%20at%20NCLT%20Jaipur%20Bench%20%20.pdf": 0
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Third%20Member%20Bench%20in%20CP%20No.%20%28IB%29-19-9-JPR-2026-%20Nirmanvridhi%20Constructions%20India%20LLP%20Vs.%20%20AAC%20Mining%20Executors%20India%20Limited%20at%20NCLT%20Jaipur%20Bench%20%20.pdf": 0,
+   "https://nclt.gov.in/case-number-wise": 0,
+   "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20of%20Defect%20%E2%80%94%20NCLT%2C%20New%20Delhi%20Bench%20%28up%20to%2030.09.2026%29.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20Defect%20%E2%80%94%20NCLT%2C%20New%20Kochi%20Bench%20for%20the%20period%20ending%2030.10.2026.%20.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/objection_list/Notic%20Under%20Rule%2028%283%29%20of%20NCLT%20Rules%2C2016.pdf": 0,
+   "https://nclt.gov.in/order-cp-wise": 0,
+   "https://nclt.gov.in/taxonomy/term/188": 0,
+   "https://nclt.gov.in/taxonomy/term/189": 0
   }
  }
 }
