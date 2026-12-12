@@ -115,8 +115,8 @@
   "और ज्यादा खोजें",
   "निविदाए",
   "11 दिसम्बर 2026",
+  "Enquiry letter inviting quotations from reputed firms for Erecting the DG shed for Kirloskar DG with the available Material and Replacement of roof sheets of Greaves Cotton DG shed at Akashvani",
   "Repair and renovation work in Quarter E-2 (Type-II) in Radio Colony, Rajbagh, Srinagar",
-  "RMO DG set at Soochna Bhawan New Delhi. (SH: Annual maintenance of 2×320 KVA, 1×380 KVA & 1×500 KVA Cummins make DG sets)",
   "सम्पूर्ण जानकारी",
   "20 नवम्बर 2026",
   "Medical Policy for Prasar Bharati Employees-regarding",
@@ -566,11 +566,11 @@
    "text": "और ज्यादा खोजें"
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/DGSHED-PDF.pdf",
    "text": ""
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf",
    "text": ""
   },
   {
@@ -679,7 +679,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -851,7 +851,8 @@
    "11 दिसम्बर 2026": 0,
    "Repair and renovation work in Quarter E-2 (Type-II) in Radio Colony, Rajbagh, Srinagar": 0,
    "RMO DG set at Soochna Bhawan New Delhi. (SH: Annual maintenance of 2×320 KVA, 1×380 KVA & 1×500 KVA Cummins make DG sets)": 0,
-   "11th दिसम्बर 2026": 0
+   "11th दिसम्बर 2026": 0,
+   "Enquiry letter inviting quotations from reputed firms for Erecting the DG shed for Kirloskar DG with the available Material and Replacement of roof sheets of Greaves Cotton DG shed at Akashvani": 0
   },
   "links": {
    "https://prasarbharati.gov.in": 0,
@@ -986,7 +987,8 @@
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/signed-BQ-for-Digital-console-items.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NEW-BIDS-HT-AVR22.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT20262739.pdf": 0,
-   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf": 0
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/CamScanner-12-11-2026-11.34.40.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/DGSHED-PDF.pdf": 0
   }
  }
 }

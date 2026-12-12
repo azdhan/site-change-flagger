@@ -111,8 +111,8 @@
   "Mumbai",
   "New Delhi",
   "Photo Gallery",
-  "Capacity Building Programme of National Company Law Tribunal – Module I",
   "Farewell Reference to Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT",
+  "Capacity Building Programme of National Company Law Tribunal – Module I",
   "Inauguration Ceremony of the e-certified copy and e- Inspection Services at NCLT",
   "NCLT Colloquium, Bengaluru-2026",
   "NCLT Colloquium, Jaipur-2025",
@@ -371,15 +371,15 @@
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20300-MB-2026-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%20%20%20.pdf",
-   "text": "Transfer the matter in C.P. No. 300-MB-2026- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4 NEW"
+   "text": "Transfer the matter in C.P. No. 300-MB-2026- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%203%20%20to%20Court%20no.%204%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf",
-   "text": "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench NEW"
+   "text": "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Third%20Member%20Bench%20in%20CP%20No.%20%28IB%29-19-9-JPR-2026-%20Nirmanvridhi%20Constructions%20India%20LLP%20Vs.%20%20AAC%20Mining%20Executors%20India%20Limited%20at%20NCLT%20Jaipur%20Bench%20%20.pdf",
-   "text": "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench NEW"
+   "text": "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20IB-979-MB-2022-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%20%20%20.pdf",
@@ -466,12 +466,12 @@
    "text": "New Delhi"
   },
   {
-   "url": "https://nclt.gov.in/taxonomy/term/188",
-   "text": "Capacity Building Programme of National Company Law Tribunal – Module I"
-  },
-  {
    "url": "https://nclt.gov.in/taxonomy/term/189",
    "text": "Farewell Reference to Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT"
+  },
+  {
+   "url": "https://nclt.gov.in/taxonomy/term/188",
+   "text": "Capacity Building Programme of National Company Law Tribunal – Module I"
   },
   {
    "url": "https://nclt.gov.in/taxonomy/term/160",
@@ -607,7 +607,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {

@@ -247,8 +247,9 @@
   "PRESS RELEASES",
   "CIRCULARS",
   "New",
-  "कार्यालय आदेश / Office Order",
   "1.1 MB",
+  "मैसर्स एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश order in the matter of ms. hdfc ergo general insurance company limited",
+  "कार्यालय आदेश / Office Order",
   "बीमा वितरण कार्मिकों के लिए पाठ्यक्रम, प्रशिक्षण और परीक्षा के ढाँचे में सुधारों के लिए समिति का गठन / constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel",
   "प्रेस विज्ञप्ति / Press Release",
   "प्रेस विज्ञप्ति - जनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / press release - order in matter of generali central insurance company limited",
@@ -276,8 +277,6 @@
   "आईआरडीएआई शिकायत समाधान माह 2026 के दौरान देश भर में 16 शिकायत निवारण शिविर आयोजित करेगा / irdai to organise 16 grievance redressal camps across the country during grievance resolution month 2026",
   "एक्सपोज़र ड्राफ्ट/ Exposure Draft",
   "आईआरडीएआई (सहायक अनुदेश और परामर्शदात्री समितियाँ) विनियम, 2026 पर एक्सपोज़र प्रारूप / exposure draft on the irdai - subsidiary instructions and consultative committees regulations 2026",
-  "परिपत्र / Circular",
-  "चार-स्तरीय संरचना - मोटर बीमा पॉलिसी / four layer structure-motor insurance policy",
   "VIEW ALL",
   "सभी बीमाकर्ताओं, पुनर्बीमाकर्ताओं, जीवन बीमा परिषद और साधारण बीमा परिषद के लिए परामर्शक / Advisory to All Insurers, Reinsurers, Life Insurance Council and General Insurance Council",
   "0.24 MB",
@@ -1424,6 +1423,10 @@
    "text": "LEARN MORE"
   },
   {
+   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10125984",
+   "text": "Regulatory Actions"
+  },
+  {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10118324",
    "text": "कार्यालय आदेश / Office Order"
   },
@@ -1498,10 +1501,6 @@
   {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=9986094",
    "text": "एक्सपोज़र ड्राफ्ट/ Exposure Draft"
-  },
-  {
-   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=9987995",
-   "text": "परिपत्र / Circular"
   },
   {
    "url": "https://irdai.gov.in/web/guest/whats-new",
@@ -1765,7 +1764,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2205,7 +2204,8 @@
    "December 09, 2026": 0,
    "बीमा वितरण कार्मिकों के लिए पाठ्यक्रम, प्रशिक्षण और परीक्षा के ढाँचे में सुधारों के लिए समिति का गठन / constitution of committee for reforms in curriculum, training and examination framework for insurance distrubution personnel": 0,
    "प्रेस विज्ञप्ति - जनराली सेंट्रल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / press release - order in matter of generali central insurance company limited": 0,
-   "प्रेस विज्ञप्ति-चोलामंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड और लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामलों में आदेश / press release orders in the matter of cholamandalam ms general insurance company ltd and landmark insurance brokers pvt ltd": 0
+   "प्रेस विज्ञप्ति-चोलामंडलम एमएस जनरल इंश्योरेंस कंपनी लिमिटेड और लैंडमार्क इंश्योरेंस ब्रोकर्स प्राइवेट लिमिटेड के मामलों में आदेश / press release orders in the matter of cholamandalam ms general insurance company ltd and landmark insurance brokers pvt ltd": 0,
+   "मैसर्स एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश order in the matter of ms. hdfc ergo general insurance company limited": 0
   },
   "links": {
    "https://irdai.gov.in": 0,
@@ -2547,7 +2547,8 @@
    "https://policyholder.gov.in/web/guest/register-for-email-alerts": 0,
    "https://policyholder.gov.in/web/guest/rti": 0,
    "https://policyholder.gov.in/web/guest/website-policies": 0,
-   "https://policyholder.gov.in/web/guest/terms-conditions": 0
+   "https://policyholder.gov.in/web/guest/terms-conditions": 0,
+   "https://irdai.gov.in/web/guest/document-detail?documentId=10125984": 0
   }
  }
 }

@@ -173,20 +173,20 @@
   "Cancellation notice of Online Short Term Internship Programme (OSTI) – November 2026",
   "List of Selected Candidates for Winter Internship Programme 2026",
   "More...",
+  "NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha",
   "NHRC, India takes suo motu cognizance of the reported sale and trafficking of a newborn baby of a minor rape survivor from Chhattisgarh to Andhra Pradesh",
   "NHRC, India takes suo motu cognizance of the reported death of two brothers after inhaling toxic gases while cleaning a sewer tank in Faridabad district, Haryana",
   "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’",
   "Vice President of India, Shri C. P. Radhakrishnan graces as Chief Guest the Human Rights Day function of NHRC, India",
   "09 Dec 2026",
   "NHRC, India takes suo motu cognizance of the reported delivery of a baby by a pregnant woman outside a locked Government health centre in Barnala district of Punjab",
-  "NHRC, India takes suo motu cognizance of the reported deaths of 42 students during last 3 years in the residential schools, colleges and hostels run by Karnataka Government",
   "Nov 2026",
   "PDF (8.41 MB)",
   "Flipbook",
   "PDF (5.35 MB)",
+  "12-Dec-2026",
+  "राष्ट्रीय मानव अधिकार आयोग, भारत ने ओडिशा के सुबरनापुर जिले के एक सरकारी विद्यालय के छात्रावास में संदिग्ध परिस्थितियों में दो विद्यार्थियों की मृत्यु होने संबंधी खबर का स्वतः संज्ञान लिया",
   "11-Dec-2026",
-  "हरियाणा के फरीदाबाद जिले में सीवर टैंक की सफाई के दौरान जहरीली गैसों के संपर्क में आने से दो सगे भाइयों की कथित मृत्यु के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया",
-  "छत्तीसगढ़ की नाबालिग बलात्कार पीड़िता के नवजात शिशु की आंध्र प्रदेश में कथित बिक्री एवं दुर्व्यापार के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया",
   "2026-11-23",
   "2026-10-29",
   "Newsletter October, 2026",
@@ -849,6 +849,10 @@
    "text": "More..."
   },
   {
+   "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha",
+   "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha"
+  },
+  {
    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-sale-and-trafficking-of-a-newborn-baby-of-a-minor-rape-survivor-from-chhattisgarh-to-andhra-pradesh",
    "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported sale and trafficking of a newborn baby of a minor rape survivor from Chhattisgarh to Andhra Pradesh"
   },
@@ -867,10 +871,6 @@
   {
    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-delivery-of-a-baby-by-a-pregnant-woman-outside-a-locked-government-health-centre-in-barnala-district-of-punjab",
    "text": "09 Dec 2026 NHRC, India takes suo motu cognizance of the reported delivery of a baby by a pregnant woman outside a locked Government health centre in Barnala district of Punjab"
-  },
-  {
-   "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-42-students-during-last-3-years-in-the-residential-schools,-colleges-and-hostels-run-by-karnataka-government",
-   "text": "09 Dec 2026 NHRC, India takes suo motu cognizance of the reported deaths of 42 students during last 3 years in the residential schools, colleges and hostels run by Karnataka Government"
   },
   {
    "url": "https://nhrc.nic.in/assets/uploads/news_letter/1795407153_7183e320e7b57de360c2.pdf",
@@ -1430,7 +1430,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1857,7 +1857,10 @@
    "NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Climate Justice in India’": 0,
    "11-Dec-2026": 0,
    "हरियाणा के फरीदाबाद जिले में सीवर टैंक की सफाई के दौरान जहरीली गैसों के संपर्क में आने से दो सगे भाइयों की कथित मृत्यु के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया": 0,
-   "छत्तीसगढ़ की नाबालिग बलात्कार पीड़िता के नवजात शिशु की आंध्र प्रदेश में कथित बिक्री एवं दुर्व्यापार के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया": 0
+   "छत्तीसगढ़ की नाबालिग बलात्कार पीड़िता के नवजात शिशु की आंध्र प्रदेश में कथित बिक्री एवं दुर्व्यापार के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया": 0,
+   "NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha": 0,
+   "12-Dec-2026": 0,
+   "राष्ट्रीय मानव अधिकार आयोग, भारत ने ओडिशा के सुबरनापुर जिले के एक सरकारी विद्यालय के छात्रावास में संदिग्ध परिस्थितियों में दो विद्यार्थियों की मृत्यु होने संबंधी खबर का स्वतः संज्ञान लिया": 0
   },
   "links": {
    "https://nhrc.nic.in/": 0,
@@ -2131,7 +2134,8 @@
    "https://nhrc.nic.in/flipbook/vacancies_results/441": 0,
    "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-sale-and-trafficking-of-a-newborn-baby-of-a-minor-rape-survivor-from-chhattisgarh-to-andhra-pradesh": 0,
    "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-brothers-after-inhaling-toxic-gases-while-cleaning-a-sewer-tank-in-faridabad-district,-haryana": 0,
-   "https://nhrc.nic.in/media/press-release/nhrc,-india-organises-a-national-conference-on-inheriting-the-climate:-child-rights,-intergenerational-equity-and-climate-justice-in-india": 0
+   "https://nhrc.nic.in/media/press-release/nhrc,-india-organises-a-national-conference-on-inheriting-the-climate:-child-rights,-intergenerational-equity-and-climate-justice-in-india": 0,
+   "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha": 0
   }
  }
 }

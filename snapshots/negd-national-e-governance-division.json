@@ -140,22 +140,23 @@
   "November 4, 2024",
   "Office Renovation, Fire, HVAC, Electrical, Furniture works and other related works at office of NeGD on 1st floor of Scope Complex, CGO Complex – Tender ID 2024_DIT_830806_1 dated 15.10.2024 on CPP Portal.",
   "Events of NeGD",
-  "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam",
-  "Delhi",
-  "9 DEC - 11 DEC",
-  "View more",
-  "Awareness & Sensitization Workshop on User Experience and Design System",
-  "EDC Building, IT Park, Chandigarh",
-  "11 DEC, 2026",
-  "DPDP Act Readiness Workshop in Assam",
-  "Guwahati, Assam",
   "DPDP Act Readiness Workshop in Daman & Diu",
   "Daman & Diu",
   "17 DEC, 2026",
+  "View more",
   "DPDP Act Readiness Workshop in Chennai",
   "Chennai",
   "18 DEC, 2026",
-  "11th Dec, 2026",
+  "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry",
+  "Puducherry",
+  "21 DEC, 2026",
+  "DPDP Act Readiness Workshop in Coimbatore",
+  "Coimbatore",
+  "7 JAN, 2027",
+  "DPDP Act Readiness Workshop in Pune",
+  "Pune",
+  "18 JAN, 2027",
+  "12th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -724,24 +725,24 @@
    "text": "View All"
   },
   {
-   "url": "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/",
-   "text": "MeitY’s pavilion at the Municipalika Exhibition at Bharat Mandapam"
-  },
-  {
-   "url": "https://negd.gov.in/events/awareness-sensitization-workshop-on-user-experience-and-design-system-6/",
-   "text": "Awareness & Sensitization Workshop on User Experience and Design System"
-  },
-  {
-   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-assam/",
-   "text": "DPDP Act Readiness Workshop in Assam"
-  },
-  {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/",
    "text": "DPDP Act Readiness Workshop in Daman & Diu"
   },
   {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
    "text": "DPDP Act Readiness Workshop in Chennai"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-puducherry-ut-of-puducherry/",
+   "text": "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-coimbatore/",
+   "text": "DPDP Act Readiness Workshop in Coimbatore"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-pune/",
+   "text": "DPDP Act Readiness Workshop in Pune"
   },
   {
    "url": "https://negd.gov.in/photos",
@@ -1473,7 +1474,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1837,7 +1838,17 @@
    "DPDP Act Readiness Workshop in Chennai": 0,
    "Chennai": 0,
    "18 DEC, 2026": 0,
-   "11th Dec, 2026": 0
+   "11th Dec, 2026": 0,
+   "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry": 0,
+   "Puducherry": 0,
+   "21 DEC, 2026": 0,
+   "DPDP Act Readiness Workshop in Coimbatore": 0,
+   "Coimbatore": 0,
+   "7 JAN, 2027": 0,
+   "DPDP Act Readiness Workshop in Pune": 0,
+   "Pune": 0,
+   "18 JAN, 2027": 0,
+   "12th Dec, 2026": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2124,7 +2135,10 @@
    "https://negd.gov.in/events/meitys-pavilion-at-the-municipalika-exhibition-at-bharat-mandapam/": 0,
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs": 0,
    "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/": 0,
-   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/": 0
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/": 0,
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-puducherry-ut-of-puducherry/": 0,
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-coimbatore/": 0,
+   "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-pune/": 0
   }
  }
 }

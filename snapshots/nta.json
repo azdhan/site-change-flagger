@@ -53,8 +53,9 @@
   "Contact Us",
   "Visit New Website",
   "NEW",
-  "AISSEE Correction Window is Open!",
+  "Joint CSIR UGC-NET December 2026 Admit Card released!",
   "Know More →",
+  "AISSEE Correction Window is Open!",
   "UGC NET Dec 2026 Admit Card Released!",
   "RMSs CET 2026 Admit Card Released!",
   "SHRESHTA (NETS) 2027 Portal Re-opens",
@@ -71,6 +72,7 @@
   "National Testing Agency (NTA) has been established as a premier, specialist, autonomous and self-sustained testing organization to conduct entrance examinations for admission/fellowship in higher educational institutions.",
   "To assess competence of candidates for admissions has always been a challenge in terms of matching with research based international standards, efficiency, transparency and error free delivery.",
   "Latest @ NTA",
+  "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination",
   "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027",
   "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations.",
   "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.",
@@ -1192,6 +1194,10 @@
   {
    "url": "https://examprepkaro.nta.gov.in/login",
    "text": "Exam Prep Karo"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
+   "text": "Read More"
   },
   {
    "url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
@@ -4751,7 +4757,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5726,7 +5732,9 @@
    "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.": 0,
    "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027": 0,
    "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations.": 0,
-   "AISSEE Correction Window is Open!": 0
+   "AISSEE Correction Window is Open!": 0,
+   "Joint CSIR UGC-NET December 2026 Admit Card released!": 0,
+   "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination": 0
   },
   "links": {
    "https://facebook.com/nta.exams": 0,
@@ -6672,7 +6680,8 @@
    "https://education.gov.in": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf": 0,
-   "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf": 0
+   "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf": 0
   }
  }
 }

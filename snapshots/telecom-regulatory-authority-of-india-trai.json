@@ -222,18 +222,17 @@
   "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
   "01:00 PM",
   "Tiruppur, Tamil Nadu",
+  "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh",
+  "10:00 AM",
+  "Chandigarh , Chandigarh",
   "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association",
   "Prakasam, Andhra Pradesh",
   "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
   "Paschim Medinipur, West Bengal",
   "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
-  "10:00 AM",
   "Kheri, Uttar Pradesh",
   "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
   "Kasganj, Uttar Pradesh",
-  "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
-  "02:00 PM",
-  "Kamareddy , Telangana",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -1003,6 +1002,10 @@
    "text": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group"
   },
   {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-chandigarh-chandigarh-citizens-awarness-group-2",
+   "text": "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh"
+  },
+  {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-prakasam-andhra-pradesh-spandana-social-service",
    "text": "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association"
   },
@@ -1017,10 +1020,6 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti",
    "text": "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kamareddy-telangana-society-health-and-agriculture-rural",
-   "text": "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1228,7 +1227,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1613,7 +1612,8 @@
    "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute": 0,
    "10:00 AM": 0,
    "Kheri, Uttar Pradesh": 0,
-   "11 December, 2026": 0
+   "11 December, 2026": 0,
+   "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh": 0
   },
   "links": {
    "https://www.trai.gov.in/user/login": 0,
@@ -1892,7 +1892,8 @@
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti": 0,
    "https://www.trai.gov.in/sites/default/files/2026-12/Accessibility_Certificate_2025.pdf": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-serchhip-mizoram-serchhip-district-consumers-association": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute": 0
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-chandigarh-chandigarh-citizens-awarness-group-2": 0
   },
   "grave_lines": {},
   "grave_links": {}

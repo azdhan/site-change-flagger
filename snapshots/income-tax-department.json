@@ -91,6 +91,9 @@
   "Form No. 137",
   "(Income-tax Rules, 2026) by an office of the Government where TDS/TCS for the month of November 2026 has been paid without the production of a challan.",
   "Third instalment of advance tax for the Tax Year 2026-27",
+  "Statement in",
+  "Form 1",
+  "(Income-tax Rules, 2026) by the stock exchange for the month of November 2026, in respect of transactions in which client codes have been modified after registering in the system.",
   "Issue of certificate in",
   "Form No. 132",
   "(Income-tax Rules, 2026) under",
@@ -98,9 +101,6 @@
   "of the Income-tax Act 2025 for tax deducted at source under",
   "section 393(1)",
   "[Table Sl. No. 2(i), 3(i), 6(ii) & 8(vi)] of the Income-tax Act 2025 in the month of October, 2026",
-  "Statement in",
-  "Form 1",
-  "(Income-tax Rules, 2026) by the stock exchange for the month of November 2026, in respect of transactions in which client codes have been modified after registering in the system.",
   "25 December 2026",
   "Christmas Day",
   "Go to Tax Calendar",
@@ -461,12 +461,12 @@
    "text": "Form No. 137"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-132-1",
-   "text": "Form No. 132"
-  },
-  {
    "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-1",
    "text": "Form 1"
+  },
+  {
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-132-1",
+   "text": "Form No. 132"
   },
   {
    "url": "https://ito2026.cbtexam.in/",
@@ -770,7 +770,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {

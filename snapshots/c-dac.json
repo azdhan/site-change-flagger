@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "हिं",
+  "à¤¹à¤¿à¤‚",
   "About Us",
   "Products & Services",
   "R&D",
@@ -49,7 +49,7 @@
   "SKOCH Award 2026 – Gold",
   "Technology Sabha Awards 2026 for AI category",
   "Expression of Interestfor transfer of technology (ToT) implement C-V2X Communication ...",
-  "Selection of hardware design and development partner for HPC Server Platform",
+  "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ...",
   "Achievements",
   "High Performance Computing, Grid & Cloud Computing",
   "Cyber Security & Cyber Forensics",
@@ -304,8 +304,8 @@
    "text": "Expression of Interestfor transfer of technology (ToT) implement C-V2X Communication ..."
   },
   {
-   "url": "http://cdac.in/index.aspx?id=tenders_details&token=ODUzNDc1OTU=",
-   "text": "Selection of hardware design and development partner for HPC Server Platform"
+   "url": "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=",
+   "text": "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ..."
   },
   {
    "url": "https://www.cdac.in/index.aspx?id=download",
@@ -573,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -714,7 +714,8 @@
    "C-DAC. All": 0,
    "rights reserved.": 0,
    "Top": 0,
-   "à¤¹à¤¿à¤‚": 0
+   "à¤¹à¤¿à¤‚": 0,
+   "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ...": 0
   },
   "links": {
    "https://airawat.cdac.in/": 0,
@@ -825,7 +826,8 @@
    "https://www.cdac.in/index.aspx?id=terms_conditions": 0,
    "https://www.cdac.in/index.aspx?id=reach_us": 0,
    "https://www.cdac.in/index.aspx?id=sitemap": 0,
-   "https://forms.gle/JYAc24393saL1jYA7": 0
+   "https://forms.gle/JYAc24393saL1jYA7": 0,
+   "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=": 0
   }
  }
 }

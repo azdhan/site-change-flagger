@@ -206,10 +206,9 @@
   "Paint the Weather Portray the Future",
   "Ministry of Earth Sciences",
   "The India Meteorological Department (IMD), Ministry of Earth Sciences, Government of India was established in 1875. Since then, IMD has evolved from conventional weather observations to advanced forecasting, climate services and multi-hazard early warning systems. With the adoption of satellite technology, Doppler Weather Radars, high performance computing, AI and advanced forecasting models, IMD continues to strengthen weather services and contribute to disaster management, agriculture and public safety.",
-  "Nov 27, 2026 - Dec 11, 2026",
-  "UIDAI Tagline Contest",
-  "Department of Electronics and Information Technology (DeitY)",
-  "The Unique Identification Authority of India (UIDAI), under the Ministry of Electronics and Information Technology, Government of India, invites citizens to participate in the Tagline Contest for UIDAI through the MyGov platform.",
+  "Nov 20, 2026 - Dec 31, 2026",
+  "Essay Competition on Viksit Bharat – Samarthya aur Sankalp",
+  "As a part of Republic Day Celebrations 2027, an Essay Writing Competition on the topic \"Viksit Bharat – Samarthya aur Sankalp\" is being conducted by Ministry of Defence in coordination with MyGov and MYBharat during 20th Nov to 31st December, 2026 in order to create patriotic feeling among youth and School Students.",
   "View More",
   "View All",
   "Mann Ki Baat",
@@ -296,12 +295,10 @@
   "Winner Announcement for Stay Cool, Stay Safe Poster Competition",
   "Trending In MyGov",
   "Be the Trend. Drive the Change",
-  "Inviting Ideas on How Can We Protect the Soil Health and Save Our Crops through Better Farm Management",
-  "The Ministry of Agriculture & Farmers Welfare, in collaboration with MyGov, invites farmers, citizens, agricultural experts and stakeholders to share their innovative ideas, suggestions and practical solutions on protecting soil health and safeguarding agricultural land through better farm management practices. Participants are encouraged to propose actionable measures for soil and water conservation, sustainable agricultural practices, efficient utilisation of natural resources, and improving crop productivity.",
+  "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.",
   "Start Date",
-  "Nov 06, 2026",
+  "Dec 07, 2026",
   "End Date",
-  "Dec 15, 2026",
   "Share your Views",
   "How Cyber Safe Are You–National Poll Series",
   "In an increasingly digital world, cyber safety is everyone’s responsibility. Participate in MyGov’s National Poll Series to assess your awareness of online threats, digital fraud, safe browsing practices, and cybersecurity measures. Share your views and help promote a safer and more secure digital India.",
@@ -316,6 +313,7 @@
   "Survey",
   "Jago Grahak Jago Quiz 2026",
   "Aug 25, 2026",
+  "Dec 15, 2026",
   "Play Now",
   "The Ministry of Agriculture and Farmers Welfare, in collaboration with MyGov, invites participants to showcase innovative ideas, solutions, and practical knowle...",
   "Nov 17, 2026",
@@ -330,11 +328,11 @@
   "E-Certificate",
   "Blue Economy and Fisheries Quiz 2026",
   "Last Date: Dec 22, 2026",
-  "Last Date: Dec 31, 2026",
   "KASHI TAMIL SANGAMAM 5.0",
   "Last Date: Jan 14, 2027",
-  "WDRA Awareness Quiz",
+  "Last Date: Dec 31, 2026",
   "Khet Bachao Abhiyan Quiz 2026",
+  "WDRA Awareness Quiz",
   "QUIZ on Industrial R&D for Viksit Bharat 2047",
   "Quiz on Raksha Shakti Atmanirbhar Bharat",
   "Contribute to national development through technology and creative problem-solving solutions aimed for a progressive New India.",
@@ -952,15 +950,15 @@
    "text": "X"
   },
   {
-   "url": "https://www.mygov.in/task/uidai-tagline-contest",
-   "text": "UIDAI Tagline Contest"
+   "url": "https://www.mygov.in/task/essay-competition-viksit-bharat-%E2%80%93-samarthya-aur-sankalp",
+   "text": "Essay Competition on Viksit Bharat – Samarthya aur Sankalp"
   },
   {
-   "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/uidai-tagline-contest",
+   "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/essay-competition-viksit-bharat-%E2%80%93-samarthya-aur-sankalp",
    "text": "Facebook"
   },
   {
-   "url": "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/uidai-tagline-contest",
+   "url": "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/essay-competition-viksit-bharat-%E2%80%93-samarthya-aur-sankalp",
    "text": "X"
   },
   {
@@ -1104,10 +1102,6 @@
    "text": "Winner Announcement for Stay Cool, Stay Safe Poster Competition"
   },
   {
-   "url": "https://www.mygov.in/group-issue/inviting-ideas-how-can-we-protect-soil-health-and-save-our-crops-through-better-farm",
-   "text": "Share your Views"
-  },
-  {
    "url": "https://www.mygov.in/group-poll/how-cyber-safe-are-you-national-poll-series",
    "text": "Vote"
   },
@@ -1136,11 +1130,11 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/wdra-awareness-quiz-2",
+   "url": "https://quiz.mygov.in/quiz/khet-bachao-abhiyan-quiz-2026",
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/khet-bachao-abhiyan-quiz-2026",
+   "url": "https://quiz.mygov.in/quiz/wdra-awareness-quiz-2",
    "text": "Take Quiz"
   },
   {
@@ -1365,7 +1359,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1846,7 +1840,9 @@
    "Meri Kahani aur Mera Gantantra - Reel-Making Competition 2027": 0,
    "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens to participate in Meri Kahani aur Mera Gantantra, a National Reel-Making Competition. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Our Constitution, Our Identity, Our Future.\"": 0,
    "Bharat 2047 - A Letter to the Future Letter-Writing Competition": 0,
-   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in Bharat 2047: A Letter to the Future, a national letter-writing initiative. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Dear India @2047.\"This initiative aims to:Encourage citizens to imagine the India of 2047, the centenary of IndependencePromote awareness of constitutional values and the idea of a Republic": 0
+   "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in Bharat 2047: A Letter to the Future, a national letter-writing initiative. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Dear India @2047.\"This initiative aims to:Encourage citizens to imagine the India of 2047, the centenary of IndependencePromote awareness of constitutional values and the idea of a Republic": 0,
+   "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.": 0,
+   "Dec 07, 2026": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,

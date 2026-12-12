@@ -9,6 +9,7 @@
   "Search",
   "Citizen Charter",
   "News Updates",
+  "Publication of Statement of Marks for the Departmental Examination for Confirmation of Direct Recruit Inspectors of Central Tax (5th to 8th August 2026)",
   "Republic Day Celebrations (RDC)-2027- Details of official invitee data in the prescribed Excel templates",
   "Republic Day Celebrations (RDC)-2027 - Official Ministry",
   "Republic Day Celebrations (RDC)-2027 - Other Guest",
@@ -23,7 +24,6 @@
   "Nomination for 03 days course on \"AI Champions Programme for Digital Transformation\" conducted by LBSNAA, Mussoorie.",
   "Publishing of Marklist - Promotion Examination of Tax Assistant of Central Tax, Central Excise and Customs to the grade of Executive Assistant, held from 16/09/2026 – 18/09/2026",
   "Press Release of decisions of the 57th GST Council.",
-  "97th Fellowship Programme of the World Customs Organization (WCO)",
   "View All",
   "☰ Menu",
   "Home",
@@ -106,7 +106,7 @@
   "GoI",
   "SOCIAL MEDIA",
   ": 29-10-2026",
-  ": 27049032",
+  ": 27060624",
   "© This is the official website of Central Board of Indirect Taxes and Customs (CBIC), Department of Revenue, Ministry of Finance, Government of India.",
   "Web Info Manager",
   "WIM Details",
@@ -403,7 +403,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -565,7 +565,9 @@
    ": 26998722": 0,
    ": 27007801": 0,
    ": 27030292": 0,
-   ": 27049032": 0
+   ": 27049032": 0,
+   "Publication of Statement of Marks for the Departmental Examination for Confirmation of Direct Recruit Inspectors of Central Tax (5th to 8th August 2026)": 0,
+   ": 27060624": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,

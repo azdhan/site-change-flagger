@@ -1,36 +1,8 @@
 {
  "lines": [
   "Home | National Portal of India",
-  "says",
   "Okay",
   "Cancel",
-  "Close",
-  "Search",
-  "Area/ Topics",
-  "All",
-  "Citizen Engagements",
-  "Directory",
-  "Explore India",
-  "Government Datasets",
-  "Helplines",
-  "News",
-  "Public Utilities",
-  "Schemes",
-  "Services",
-  "Others",
-  "All Categories",
-  "Skip to main content",
-  "Current year text/heading,",
-  "December",
-  "SUN",
-  "MON",
-  "TUE",
-  "WED",
-  "THU",
-  "FRI",
-  "SAT",
-  "Select a holiday",
-  "View More",
   "Accessibility Tools",
   "Contrast Adjustment",
   "High Contrast",
@@ -39,424 +11,82 @@
   "Increase Text",
   "Decrease Text",
   "Reset Text",
-  "Text",
-  "Spacing",
-  "Line",
-  "Height",
-  "Hide",
-  "Images",
-  "Big",
-  "Cursor",
+  "Text Spacing",
+  "Line Height",
+  "Others",
+  "Hide Images",
+  "Big Cursor",
   "Screen Reader",
-  "Loading...",
-  "Translation Feedback",
-  "CPGRAMS",
-  "Calendar",
-  "Share",
-  "Colour",
-  "Color",
-  "Loading ...",
-  "Toggle FAQ Section",
-  "Content Sources",
-  "India Portal 2.0 Brochure",
-  "View on Mobile",
-  "Follow Us",
-  "Translation",
-  "Disclaimer",
-  "Translations of the content into languages other than English are generated using automated tools and may not always be accurate. These translations are provided for informational purposes only and should not be considered authoritative.",
-  "National Informatics Centre (NIC) logo",
-  "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments.",
-  "01:42:20",
   "Scroll",
   "Where Government Information Converges",
-  "Change Input to Keyboard",
-  "Change Input to Phonetic",
-  "Trending Searches :",
-  "Apply Aadhaar",
-  "DigiLocker",
-  "New Voter Registration",
-  "Tatkaal Passport Service",
-  "Apply for Driving Licence",
-  "India's Digital Public Infrastructure has demonstrated how technology can expand opportunity, improve governance, boost financial inclusion and deliver services for hundreds of millions of people.",
-  "National Assembly of Seychelles",
-  "28 June 2026",
   "Online Services",
   "Government Schemes",
-  "Tourist Places",
+  "Citizen Engagements",
   "ODOP Products",
-  "Information Categories",
-  "Previous slide",
-  "Next slide",
-  "129+",
-  "Central Government",
-  "829+",
-  "State Government",
-  "Important Services",
-  "Write to National Water Development Agency",
-  "Online textbooks of National Council of Educational Research and Training",
-  "Check prices and arrivals of agricultural commodities",
-  "Interact with Hon'ble Prime Minister",
-  "National Career Service for Job Seekers and Employers",
-  "eSanjeevani - National Telemedicine Service",
-  "BHAVISHYA - Pension Sanction and Payment Tracking System",
-  "Apply for New Ujjwala 2.0 Connection",
-  "Previous slide - Online Services",
-  "Next slide - Online Services",
-  "Avail online Services & Save time",
-  "View All",
-  "Agriculture, Rural & Environment",
-  "Agriculture is central to India's economy, particularly in rural areas where it enhances GDP and livelihoods. This sector employs sustainable practices such as soil conservation and promotes biodiversity through initiatives like the green, white, yellow, and blue revolutions. It encompasses produce, resources, research, marketing, animal husbandry, fisheries, and environmental management.",
-  "Benefits & Social development",
-  "This section focuses on enhancing citizen welfare by providing information on benefits, subsidies, and support for various social groups, ensuring equitable access to opportunities, and enhancing social well-being.",
-  "Business & Self-employed",
-  "Details on India’s trade infrastructure, regulations, and policies are provided to support both domestic and international commerce. This includes information on Special Economic Zones (SEZs) and trade promotion strategies.",
-  "Citizenship, Visa & Passports",
-  "Covering India’s diplomatic engagements, this section provides detailed information on visa and passport services and offers support for Indians living abroad.",
-  "Defence & Foreign affairs",
-  "This section addresses India's defence and foreign affairs, which are crucial for national security and global diplomacy. It provides insights into the vast, well-equipped defence forces and the policies guided by the Ministry of External Affairs.",
-  "Driving & Transport",
-  "This section offers key information on driving and transport, essential for the country's growth. It covers aviation, railways, roads, waterways, and shipping, as well as registration, licensing, and public transport details.",
-  "Education & Learning",
-  "This section provides extensive information on education and learning, which are crucial for human resource development and achieving socio-economic balance. It includes details on apprenticeships, training, grants, loans, scholarships, and resources for school education, higher education, and adult learning.",
-  "Governance & Planning",
-  "This section provides insights into India's governance and planning, detailing schemes, services, and open data from government entities at central, state, and local levels, aimed at promoting socio-economic development.",
-  "Health & Wellness",
-  "The Health & Wellness section offers extensive resources on health initiatives, lifestyle tips, and preventive care. It covers health resources, children’s health and immunisation, diseases, conditions, and health promotion.",
-  "Housing & Local services",
-  "This section details diverse local services and housing insights, addressing the dynamics of India's housing market influenced by population growth, rising incomes, and rapid urbanization. It includes information on utilities like electricity and water and housing programmes for various economic sections.",
-  "Infrastructure & Industries",
-  "The Infrastructure & Industries section highlights India's developmental backbone, providing key insights into infrastructure and various industries such as agriculture, manufacturing, retail, MSMEs, mining, oil, gas, chemicals, pharmaceuticals, and corporate governance.",
-  "Jobs",
-  "The Jobs section explores India's dynamic employment landscape, highlighting opportunities across sectors like IT, manufacturing, and healthcare. It includes career paths, employee-employer relations, the unorganized sector, and relevant laws and regulations. Government initiatives like Make in India and Skill India are also discussed to support job growth and skill enhancement.",
-  "Justice, Law & Grievances",
-  "This section details information on courts, tribunals, online safety, prisons, rights, legal institutions, and grievance mechanisms, with a focus on legal aid for marginalised groups.",
-  "Money & Taxes",
-  "The Money & Taxes section provides crucial information on banking, insurance, economic promotion, taxes, personal finance, investments, and regulations essential for India's economic growth. It details India's tax system, including GST, and initiatives for enhancing tax compliance and financial stability.",
-  "Science, IT & Communication",
-  "The Science, IT, and Communication section offers comprehensive details on India's dynamic roles in global IT, telecommunications, and science. It covers innovations, technological advancements, and their contributions to GDP through sectors such as software development, cybersecurity, space research, and digital media.",
-  "Travel & Tourism",
-  "The Travel & Tourism section details India's role as a top tourism destination, influenced by its rich history and diverse landscapes. It highlights initiatives like 'Incredible India' and e-visa facilities, aiming to boost accessibility and promote sustainable tourism.",
-  "Welfare of Families",
-  "The Welfare of Families section provides insights into services and schemes enhancing family welfare, including legal documentation like birth, marriage, and death certificates. It discusses initiatives for parenting, marriage counselling, and family welfare programmes focusing on reproductive health and child care.",
-  "Youth sports & Culture",
-  "The Youth, Sports, and Culture section provides comprehensive details on initiatives for India's youth, focusing on development through sports, cultural engagement, and government support. It covers schemes, welfare programmes, sports infrastructure, and cultural events, reflecting India’s diverse cultural heritage and youthful demographic. This section covers games and sports infrastructure, youth affairs, fairs and festivals, arts and crafts, and heritage and monuments.",
-  "Previous slide - Information Categories",
-  "Next slide - Information Categories",
-  "Slide 1 Selected",
-  "Slide 2",
-  "Slide 3",
-  "Slide 4",
-  "Slide 5",
-  "Slide 6",
-  "Mann Ki Baat on 29th November 2026",
-  "Search Schemes",
   "Find Personalised Schemes",
   "Check Your Eligibility",
-  "Powered by :",
   "News / Press Release",
-  "Your Gateway to Authentic News",
   "Press Information Bureau",
+  "News on All India Radio",
   "Doordarshan News",
-  "News on Air",
-  "Explore the latest insights from our key partners.",
-  "Spotlight",
-  "Stories from the Core of Our Nation",
-  "November 2026",
-  "BHARAT TULIP Expands Market Access for Traditional Artisans Through Digital Platforms",
-  "The Ministry of Social Justice and Empowerment, through the National Backward Classes Finance and Development Corporation (NBCFDC), is implementing BHARAT TULIP (Traditional Artisans' Upliftment Livelihood Programme) to strengthen the livelihoods of traditional artisans by expanding market access, improving product visibility and creating opportunities to connect with customers in India and abroad.",
-  "Launched on November 5, 2024, BHARAT TULIP was introduced to connect traditional artisans with wider markets and provide opportunities to showcase and sell their products through digital and other marketing channels. The initiative seeks to support the economic empowerment of artisans from eligible target groups while preserving India's rich cultural heritage and traditional craftsmanship.",
-  "Through the programme, traditional products are branded as BHARAT TULIP to enhance their visibility and facilitate online sales. The initiative aims to address the market-access challenges faced by artisans and help their products reach consumers beyond local markets. By promoting products under a common brand, it seeks to improve recognition for traditional crafts and create opportunities for sustainable livelihoods.",
-  "October 2026",
-  "Prime Minister - Road Accident Victims' Hospitalisation and Assured Treatment Scheme (PM-RAHAT)",
-  "September 2026",
-  "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE)",
-  "August 2026",
-  "Vibrant Villages Programme",
-  "July 2026",
-  "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
-  "Government Directories",
-  "Who's Who",
-  "Contact Directory",
   "Web Directory",
-  "Help Line",
-  "Hawa Mahal",
-  "Culinary Delights",
-  "Daal Baati",
-  "One District One Product",
-  "Facts of India",
-  "Bengal Tiger",
-  "Previous slide - Explore Bharat",
-  "Next slide - Explore Bharat",
-  "Culinary Delight",
-  "One District",
-  "One Product",
-  "Explore All",
-  "MyGov Connect",
-  "Participate in nation-building activities",
-  "UIDAI Tagline Contest",
-  "Painting Contest on Samarth Bharat - Viksit Bharat",
-  "Essay Competition on Viksit Bharat – Samarthya aur Sankalp"
+  "India.gov.in is currently under maintenance",
+  "Some sections of the portal are temporarily unavailable while we carry out scheduled maintenance. We apologise for the inconvenience and appreciate your patience.",
+  "National Informatics Centre (NIC) logo",
+  "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments."
  ],
  "links": [
-  {
-   "url": "https://www.india.gov.in/calendar",
-   "text": "View More"
-  },
   {
    "url": "https://www.india.gov.in/help",
    "text": "Screen Reader"
   },
   {
-   "url": "https://pgportal.gov.in/",
-   "text": "CPGRAMS"
+   "url": "https://web.umang.gov.in/landing/services",
+   "text": "Online Services"
   },
   {
-   "url": "https://www.india.gov.in/about-us",
-   "text": "Content Sources"
+   "url": "https://www.myscheme.gov.in/search",
+   "text": "Government Schemes"
   },
   {
-   "url": "https://www.india.gov.in/india-portal-brochure",
-   "text": "India Portal 2.0 Brochure"
+   "url": "https://www.mygov.in/",
+   "text": "Citizen Engagements"
   },
   {
-   "url": "https://www.facebook.com/nationalportalofindia",
-   "text": ""
-  },
-  {
-   "url": "https://x.com/indiagovin",
-   "text": ""
-  },
-  {
-   "url": "https://www.india.gov.in/disclaimer",
-   "text": "Translation Disclaimer"
-  },
-  {
-   "url": "https://www.pmindia.gov.in/en/info-quotes/",
-   "text": "National Assembly of Seychelles"
-  },
-  {
-   "url": "https://www.india.gov.in/services",
-   "text": "958 Online Services"
-  },
-  {
-   "url": "https://www.india.gov.in/my-government/schemes/search",
-   "text": "5,816 Government Schemes"
-  },
-  {
-   "url": "https://www.india.gov.in/mygov-activities",
-   "text": "2,382 Citizen Engagements"
-  },
-  {
-   "url": "https://www.india.gov.in/explore-india/travel-and-tourism",
-   "text": "4,041 Tourist Places"
-  },
-  {
-   "url": "https://www.india.gov.in/explore-india/odop",
-   "text": "1,207 ODOP Products"
-  },
-  {
-   "url": "https://www.india.gov.in/category",
-   "text": "18 Information Categories"
-  },
-  {
-   "url": "https://www.india.gov.in/services/ministry",
-   "text": "129+ Central Government"
-  },
-  {
-   "url": "https://www.india.gov.in/services/state",
-   "text": "829+ State Government"
-  },
-  {
-   "url": "https://www.india.gov.in/services/category",
-   "text": "18 Information Categories"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/write-to-national-water-development-agency",
-   "text": "Write to National Water Development Agency"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/online-textbooks-of-national-council-of-educational-research-and-training",
-   "text": "Online textbooks of National Council of Educational Research and Training"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/check-prices-and-arrivals-of-agricultural-commodities",
-   "text": "Check prices and arrivals of agricultural commodities"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/interact-with-honble-prime-minister",
-   "text": "Interact with Hon'ble Prime Minister"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/national-career-service-for-job-seekers-and-employers",
-   "text": "National Career Service for Job Seekers and Employers"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/esanjeevani-national-telemedicine-service",
-   "text": "eSanjeevani - National Telemedicine Service"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/bhavishya-pension-sanction-and-payment-tracking-system",
-   "text": "BHAVISHYA - Pension Sanction and Payment Tracking System"
-  },
-  {
-   "url": "https://www.india.gov.in/services/details/apply-for-new-ujjwala-20-connection",
-   "text": "Apply for New Ujjwala 2.0 Connection"
-  },
-  {
-   "url": "https://www.india.gov.in/category/agriculture-rural-environment",
-   "text": "Loading... Agriculture, Rural & Environment Agriculture is central to India's economy, particularly in rural areas where it enhances GDP and livelihoods. This sector employs sustainable practices such"
-  },
-  {
-   "url": "https://www.india.gov.in/category/benefits-social-development",
-   "text": "Loading... Benefits & Social development This section focuses on enhancing citizen welfare by providing information on benefits, subsidies, and support for various social groups, ensuring equitable ac"
-  },
-  {
-   "url": "https://www.india.gov.in/category/business-self-employed",
-   "text": "Loading... Business & Self-employed Details on India’s trade infrastructure, regulations, and policies are provided to support both domestic and international commerce. This includes information on Sp"
-  },
-  {
-   "url": "https://www.india.gov.in/category/citizenship-visa-passports",
-   "text": "Loading... Citizenship, Visa & Passports Covering India’s diplomatic engagements, this section provides detailed information on visa and passport services and offers support for Indians living abroad."
-  },
-  {
-   "url": "https://www.india.gov.in/category/defence-foreign-affairs",
-   "text": "Loading... Defence & Foreign affairs This section addresses India's defence and foreign affairs, which are crucial for national security and global diplomacy. It provides insights into the vast, well-"
-  },
-  {
-   "url": "https://www.india.gov.in/category/driving-transport",
-   "text": "Loading... Driving & Transport This section offers key information on driving and transport, essential for the country's growth. It covers aviation, railways, roads, waterways, and shipping, as well a"
-  },
-  {
-   "url": "https://www.india.gov.in/category/education-learning",
-   "text": "Loading... Education & Learning This section provides extensive information on education and learning, which are crucial for human resource development and achieving socio-economic balance. It include"
-  },
-  {
-   "url": "https://www.india.gov.in/category/governance-planning",
-   "text": "Loading... Governance & Planning This section provides insights into India's governance and planning, detailing schemes, services, and open data from government entities at central, state, and local l"
-  },
-  {
-   "url": "https://www.india.gov.in/category/health-wellness",
-   "text": "Loading... Health & Wellness The Health & Wellness section offers extensive resources on health initiatives, lifestyle tips, and preventive care. It covers health resources, children’s health and immu"
-  },
-  {
-   "url": "https://www.india.gov.in/category/housing-local-services",
-   "text": "Loading... Housing & Local services This section details diverse local services and housing insights, addressing the dynamics of India's housing market influenced by population growth, rising incomes,"
-  },
-  {
-   "url": "https://www.india.gov.in/category/infrastructure-industries",
-   "text": "Loading... Infrastructure & Industries The Infrastructure & Industries section highlights India's developmental backbone, providing key insights into infrastructure and various industries such as agri"
-  },
-  {
-   "url": "https://www.india.gov.in/category/jobs",
-   "text": "Loading... Jobs The Jobs section explores India's dynamic employment landscape, highlighting opportunities across sectors like IT, manufacturing, and healthcare. It includes career paths, employee-emp"
-  },
-  {
-   "url": "https://www.india.gov.in/category/justice-law-grievances",
-   "text": "Loading... Justice, Law & Grievances This section details information on courts, tribunals, online safety, prisons, rights, legal institutions, and grievance mechanisms, with a focus on legal aid for "
-  },
-  {
-   "url": "https://www.india.gov.in/category/money-taxes",
-   "text": "Loading... Money & Taxes The Money & Taxes section provides crucial information on banking, insurance, economic promotion, taxes, personal finance, investments, and regulations essential for India's e"
-  },
-  {
-   "url": "https://www.india.gov.in/category/science-it-communication",
-   "text": "Loading... Science, IT & Communication The Science, IT, and Communication section offers comprehensive details on India's dynamic roles in global IT, telecommunications, and science. It covers innovat"
-  },
-  {
-   "url": "https://www.india.gov.in/category/travel-tourism",
-   "text": "Loading... Travel & Tourism The Travel & Tourism section details India's role as a top tourism destination, influenced by its rich history and diverse landscapes. It highlights initiatives like 'Incre"
-  },
-  {
-   "url": "https://www.india.gov.in/category/welfare-of-families",
-   "text": "Loading... Welfare of Families The Welfare of Families section provides insights into services and schemes enhancing family welfare, including legal documentation like birth, marriage, and death certi"
-  },
-  {
-   "url": "https://www.india.gov.in/category/youth-sports-culture",
-   "text": "Loading... Youth sports & Culture The Youth, Sports, and Culture section provides comprehensive details on initiatives for India's youth, focusing on development through sports, cultural engagement, a"
+   "url": "https://www.investindia.gov.in/one-district-one-product",
+   "text": "ODOP Products"
   },
   {
    "url": "https://cbpssubscriber.mygov.in/aff/9dlO5d9OlWeVIZCG",
    "text": ""
   },
   {
-   "url": "https://www.india.gov.in/my-government/schemes",
+   "url": "https://www.myscheme.gov.in/find-scheme",
    "text": "Check Your Eligibility"
   },
   {
-   "url": "https://pib.gov.in/",
+   "url": "https://www.myscheme.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
    "text": "Press Information Bureau"
+  },
+  {
+   "url": "https://newsonair.gov.in/",
+   "text": "News on All India Radio"
   },
   {
    "url": "https://ddnews.gov.in/en/",
    "text": "Doordarshan News"
   },
   {
-   "url": "https://www.newsonair.gov.in/",
-   "text": "News on Air"
-  },
-  {
-   "url": "https://www.india.gov.in/news/news-on-air",
-   "text": "View All"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight/details/bharat-tulip-expands-market-access-for-traditional-artisans-through-digital-platforms",
-   "text": "BHARAT TULIP Expands Market Access for Traditional Artisans Through Digital Platforms"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight/details/prime-minister-road-accident-victims-hospitalisation-and-assured-treatment-scheme-pm-rahat",
-   "text": "October 2026 Prime Minister - Road Accident Victims' Hospitalisation and Assured Treatment Scheme (PM-RAHAT)"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight/details/support-for-marginalized-individuals-for-livelihood-and-enterprise-smile",
-   "text": "September 2026 Support for Marginalized Individuals for Livelihood and Enterprise (SMILE)"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight/details/vibrant-villages-programme",
-   "text": "August 2026 Vibrant Villages Programme"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight/details/pradhan-mantri-anusuchit-jaati-abhyuday-yojana-pm-ajay",
-   "text": "July 2026 Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
-  },
-  {
-   "url": "https://www.india.gov.in/spotlight",
-   "text": "View All"
-  },
-  {
-   "url": "https://www.india.gov.in/directory/whos-who",
-   "text": "Who's Who"
-  },
-  {
-   "url": "https://www.india.gov.in/directory/contact-directory",
-   "text": "Contact Directory"
-  },
-  {
-   "url": "https://www.india.gov.in/directory/web-directory",
+   "url": "https://igod.gov.in/",
    "text": "Web Directory"
-  },
-  {
-   "url": "https://www.india.gov.in/directory/public-utilities",
-   "text": "Public Utilities"
-  },
-  {
-   "url": "https://www.india.gov.in/directory/helpline",
-   "text": "Help Line"
-  },
-  {
-   "url": "https://www.india.gov.in/explore-india/culinary-delights",
-   "text": "Culinary Delight"
-  },
-  {
-   "url": "https://www.india.gov.in/explore-india/facts-of-india",
-   "text": "Facts of India"
-  },
-  {
-   "url": "https://www.india.gov.in/explore-india",
-   "text": "Explore All"
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-09T07:52:37Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -656,7 +286,14 @@
    "India Portal is developed under the Digital India Programme to provide citizens with open and easy access to information. It is designed, developed, and maintained by the National Informatics Centre (NIC), under the Ministry of Electronics & Information Technology, Government of India. The content available on India Portal is owned and managed by the respective Ministries and Departments.": 0,
    "02:17:21": 0,
    "Loading ...": 0,
-   "01:42:20": 0
+   "01:42:20": 0,
+   "Text Spacing": 0,
+   "Line Height": 0,
+   "Hide Images": 0,
+   "Big Cursor": 0,
+   "News on All India Radio": 0,
+   "India.gov.in is currently under maintenance": 0,
+   "Some sections of the portal are temporarily unavailable while we carry out scheduled maintenance. We apologise for the inconvenience and appreciate your patience.": 0
   },
   "links": {
    "https://www.india.gov.in/calendar": 0,
@@ -722,7 +359,16 @@
    "https://www.india.gov.in/india-portal-brochure": 0,
    "https://www.facebook.com/nationalportalofindia": 0,
    "https://x.com/indiagovin": 0,
-   "https://www.india.gov.in/disclaimer": 0
+   "https://www.india.gov.in/disclaimer": 0,
+   "https://web.umang.gov.in/landing/services": 0,
+   "https://www.myscheme.gov.in/search": 0,
+   "https://www.mygov.in/": 0,
+   "https://www.investindia.gov.in/one-district-one-product": 0,
+   "https://www.myscheme.gov.in/find-scheme": 0,
+   "https://www.myscheme.gov.in/": 0,
+   "https://www.pib.gov.in/index.aspx?reg=48&lang=2": 0,
+   "https://newsonair.gov.in/": 0,
+   "https://igod.gov.in/": 0
   }
  }
 }

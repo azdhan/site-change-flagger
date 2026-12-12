@@ -1,5 +1,389 @@
 [
  {
+  "id": "4239bd36e2f4",
+  "site": "IFSCA (GIFT City)",
+  "url": "https://ifsca.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new links, 2 new text blocks",
+  "added_lines": [
+   "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
+   "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=",
+    "text": "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries"
+   },
+   {
+    "url": "https://ifsca.gov.in/Legal/Index?MId= w72ZIpGQb0=",
+    "text": "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "55e324867342",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "भारत की जी-20 अध्यक्षता के दौरान वाणिज्य विभाग की रसद गतिविधियों के लिए कार्यान्वयन भागीदार एजेंसी (आई. पी. ए.) की संक्षिप्त सूची के लिए रुचि की अभिव्यक्ति (ई. ओ. आई.)",
+   "भारत की जी-20 अध्यक्षता के दौरान वाणिज्य विभाग की रसद गतिविधियों के लिए कार्यान्वयन भागीदार एजेंसी (आई. पी. ए.) की संक्षिप्त सूची के लिए रुचि की अभिव्यक्ति (ई. ओ. आई.) में शुद्धिपत्र"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "1e344e2c8fae",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.",
+   "Dec 07, 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "f0e81dcc397e",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "3 new links, 10 new text blocks",
+  "added_lines": [
+   "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry",
+   "Puducherry",
+   "21 DEC, 2026",
+   "DPDP Act Readiness Workshop in Coimbatore",
+   "Coimbatore",
+   "7 JAN, 2027",
+   "DPDP Act Readiness Workshop in Pune",
+   "Pune",
+   "18 JAN, 2027",
+   "12th Dec, 2026"
+  ],
+  "added_lines_total": 10,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-puducherry-ut-of-puducherry/",
+    "text": "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry"
+   },
+   {
+    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-coimbatore/",
+    "text": "DPDP Act Readiness Workshop in Coimbatore"
+   },
+   {
+    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-pune/",
+    "text": "DPDP Act Readiness Workshop in Pune"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "ab7b54794f21",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Enquiry letter inviting quotations from reputed firms for Erecting the DG shed for Kirloskar DG with the available Material and Replacement of roof sheets of Greaves Cotton DG shed at Akashvani"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/DGSHED-PDF.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "5c9345c2e991",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "20 new links, 24 new text blocks",
+  "added_lines": [
+   "तमिलनाडु के मदुरै में लोगों द्वारा प्रधानमंत्री श्री नरेन्द्र मोदी का गर्मजोशी से स्वागत किया गया।",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी ने तमिलनाडु के मदुरै स्थित सुब्रमण्यम स्वामी मंदिर में दर्शन और पूजा-अर्चना की।",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी ने तमिलनाडु के अरुलमिगु सुब्रमण्यम स्वामी मंदिर की तिरुपरनकुंद्रम पहाड़ी पर स्थित पवित्र दीपथून स्तंभ पर हेलीकॉप्टर से पुष्पवर्षा की।",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी तमिलनाडु के मदुरै हवाई अड्डे पर पहुंचे।",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी ने आंध्र प्रदेश के तिरुपति में डॉ. बाबासाहेब बी.आर. आंबेडकर के महापरिनिर्वाण दिवस पर उन्हें पुष्पांजलि अर्पित की।",
+   "आंध्र प्रदेश के तिरुपति में आयोजित 61वें अखिल भारतीय पुलिस महानिदेशक एवं पुलिस महानिरीक्षक सम्मेलन (डीजीपी/आईजीपी) 2026 के दौरान समूह तस्वीर में प्रधानमंत्री श्री नरेन्द्र मोदी।",
+   "वेलस्पन के विश्व के सबसे बड़े होम टेक्सटाइल संयंत्र के शिलान्यास समारोह में प्रधानमंत्री श्री नरेन्द्र मोदी ने वीडियो कॉन्फ्रेंसिंग के माध्यम से अपना संदेश दिया।",
+   "भारतीय सेना ने ‘इनो-योद्धा 2026-27’ के दौरान सैनिकों द्वारा विकसित नवाचारों का प्रदर्शन किया",
+   "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज पटना में बिहार पुलिस को राष्ट्र...",
+   "केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने सिक्किम के गंगटोक...",
+   "केन्द्रीय अल्पसंख्यक कार्य मंत्री श्री किरेन रिजिजू ने 815वें सालाना उर्स के दौरान स...",
+   "मिट्टी के संरक्षण और टिकाऊ भूमि प्रबंधन को बढ़ावा देने के लिए 'सॉइलथॉन 2026' का आयोजन...",
+   "विधि एवं न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने अहमदाबाद में आयकर अपीलीय न्याया...",
+   "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें...",
+   "एयर फोर्स अकादमी में संयुक्त ग्रेजुएशन परेड",
+   "आत्मनिर्भर भारत की दहाड़ : पूरी तरह से स्वदेशी एके-203 असॉल्ट राइफल 'शेर' रक्षा मंत्र...",
+   "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के र...",
+   "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
+   "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापू...",
+   "भारत ने वैज्ञानिक प्रजनन और पशुपालन विकास को सुदृढ़ करने के उद्देश्य से भूटान को पांच...",
+   "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया",
+   "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन",
+   "परिवारों के लिए किफायती स्वास्थ्य देखभाल",
+   "12 Dec 2026 5:49 PM"
+  ],
+  "added_lines_total": 24,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348589",
+    "text": "भारतीय सेना ने ‘इनो-योद्धा 2026-27’ के दौरान सैनिकों द्वारा विकसित नवाचारों का प्रदर्शन किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348810",
+    "text": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज पटना में बिहार पुलिस को राष्ट्र..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348814",
+    "text": "केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने सिक्किम के गंगटोक..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348804",
+    "text": "केन्द्रीय अल्पसंख्यक कार्य मंत्री श्री किरेन रिजिजू ने 815वें सालाना उर्स के दौरान स..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348803",
+    "text": "मिट्टी के संरक्षण और टिकाऊ भूमि प्रबंधन को बढ़ावा देने के लिए 'सॉइलथॉन 2026' का आयोजन..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348811",
+    "text": "विधि एवं न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने अहमदाबाद में आयकर अपीलीय न्याया..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348746",
+    "text": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348791",
+    "text": "एयर फोर्स अकादमी में संयुक्त ग्रेजुएशन परेड"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348767",
+    "text": "आत्मनिर्भर भारत की दहाड़ : पूरी तरह से स्वदेशी एके-203 असॉल्ट राइफल 'शेर' रक्षा मंत्र..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348747",
+    "text": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के र..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348736",
+    "text": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348737",
+    "text": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापू..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348762",
+    "text": "भारत ने वैज्ञानिक प्रजनन और पशुपालन विकास को सुदृढ़ करने के उद्देश्य से भूटान को पांच..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348681",
+    "text": "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348666",
+    "text": "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161042&NoteId=161042&ModuleId=3",
+    "text": "परिवारों के लिए किफायती स्वास्थ्य देखभाल"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261212223082.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261212223081.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261212223080.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261212223079.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 20
+ },
+ {
+  "id": "33fd93e8e102",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new links, 3 new text blocks",
+  "added_lines": [
+   "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "Links :",
+   "(652 KB)"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+    "text": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’"
+   },
+   {
+    "url": "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx",
+    "text": "Recruitment related Announcements"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "5a54d5a619af",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-chandigarh-chandigarh-citizens-awarness-group-2",
+    "text": "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "cb0c76a9fd37",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "18 new text blocks",
+  "added_lines": [
+   "Ministry of Law and Justice",
+   "THE CONSTITUTION (ONE HUNDRED AND SEVENTH AME...",
+   "12-Dec-2026",
+   "CG-DL-E-12122026-278682",
+   "0.38 MB",
+   "THE DELIMITATION ACT, 2026...",
+   "CG-DL-E-12122026-278681",
+   "0.45 MB",
+   "THE U TERRITORIES LAWS (AMENDMENT) ACT, 2026...",
+   "CG-DL-E-12122026-278680",
+   "CG-DL-E-12122026-278679",
+   "1.33 MB",
+   "CG-DL-W-12122026-278666",
+   "2.43 MB",
+   "CG-DL-W-12122026-278653",
+   "2.15 MB",
+   "CG-DL-W-12122026-278652",
+   "1.82 MB"
+  ],
+  "added_lines_total": 18,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "c293bbee6969",
+  "site": "C-DAC",
+  "url": "https://www.cdac.in/",
+  "tier": "broad",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ..."
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=",
+    "text": "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ..."
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "04dfa3fb064a",
+  "site": "Department of Science & Technology",
+  "url": "https://dst.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new links, 1 new text block",
+  "added_lines": [
+   "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
+    "text": "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”"
+   },
+   {
+    "url": "https://dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
+    "text": "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "202032a4ea6f",
+  "site": "India.gov.in — National Portal",
+  "url": "https://www.india.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "2 new links, 1 new text block",
+  "added_lines": [
+   "News on All India Radio"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "text": "Press Information Bureau"
+   },
+   {
+    "url": "https://newsonair.gov.in/",
+    "text": "News on All India Radio"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "532c549b5fd9",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-12T12:27:20Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha",
+    "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
   "id": "d3dc2db2d897",
   "site": "C-DOT (telecom R&D)",
   "url": "https://cdot.in/",

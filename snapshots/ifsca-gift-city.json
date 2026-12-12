@@ -161,7 +161,9 @@
   "View All",
   "Sprint 08 - GFIN Greenwashing TechSprint",
   "Dec 11, 2026",
+  "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
   "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building",
+  "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
   "Dec 10, 2026",
   "Additional Safeguards for Global Access Providers and Introducing Brokers in IFSC",
   "Press Release",
@@ -171,18 +173,16 @@
   "Consultation paper on proposed change in the definition of ‘Re-invoicing’ in the Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres",
   "Inviting Bids: Shared In-Building Mobile Network Solution (IBS) (GEM/2026/B/8331693)",
   "Nov 30, 2026",
-  "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679",
-  "IFSCA Bulletin Jul-Sep 2026",
-  "Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services",
   "IFSCA Releases Q2 FY 2026-27 Bulletin",
+  "IFSCA Bulletin Jul-Sep 2026",
+  "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679",
   "International Financial Services Centres Authority, India and Danish Financial Supervisory Authority, Denmark exchange Memorandum of Understanding (MoU)",
+  "Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services",
   "Nov 27, 2026",
-  "Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions",
   "Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building",
+  "Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions",
   "Nov 25, 2026",
-  "Request for Informal Guidance by way of Interpretative Letter under the IFSCA (Informal Guidance) Scheme, 2024 by JPMorgan Chase Bank, N.A., in relation to regulatory framework for Distributors",
   "Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)",
-  "Amendment to the \"Master Circular for recognised Stock Exchanges and recognised Clearing Corporations\"",
   "GIFT IFSC - KEY HIGHLIGHTS",
   "IFSCA Registrations/ Authorisations (Final)",
   "(As on Sep 2026)",
@@ -668,11 +668,19 @@
   },
   {
    "url": "https://ifsca.gov.in/javascript",
-   "text": "Tender Dec 11, 2026"
+   "text": "Circular Dec 11, 2026"
+  },
+  {
+   "url": "https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=",
+   "text": "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries"
   },
   {
    "url": "https://ifsca.gov.in/Tender/Index?MId=G09hfzkEi6M=",
    "text": "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building"
+  },
+  {
+   "url": "https://ifsca.gov.in/Legal/Index?MId= w72ZIpGQb0=",
+   "text": "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025"
   },
   {
    "url": "https://ifsca.gov.in/ReportPublication/Index?MId=mUuWUTrCUrI=",
@@ -691,44 +699,36 @@
    "text": "Inviting Bids: Shared In-Building Mobile Network Solution (IBS) (GEM/2026/B/8331693)"
   },
   {
-   "url": "https://ifsca.gov.in/Tender/Index?MId=uLkruHtX7Iw=",
-   "text": "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679"
+   "url": "https://ifsca.gov.in/PressRelease/Index?MId=8p4C9t5GKC4=",
+   "text": "IFSCA Releases Q2 FY 2026-27 Bulletin"
   },
   {
    "url": "https://ifsca.gov.in/ReportPublication/Index?MId=tf8-Si -1R4=",
    "text": "IFSCA Bulletin Jul-Sep 2026"
   },
   {
-   "url": "https://ifsca.gov.in/PressRelease/Index?MId=oqT036SQBVw=",
-   "text": "Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services"
-  },
-  {
-   "url": "https://ifsca.gov.in/PressRelease/Index?MId=8p4C9t5GKC4=",
-   "text": "IFSCA Releases Q2 FY 2026-27 Bulletin"
+   "url": "https://ifsca.gov.in/Tender/Index?MId=uLkruHtX7Iw=",
+   "text": "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679"
   },
   {
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=3qEh9Tw8Eng=",
    "text": "International Financial Services Centres Authority, India and Danish Financial Supervisory Authority, Denmark exchange Memorandum of Understanding (MoU)"
   },
   {
-   "url": "https://ifsca.gov.in/Legal/Index?MId=5Wq cbnMLQo=",
-   "text": "Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions"
+   "url": "https://ifsca.gov.in/PressRelease/Index?MId=oqT036SQBVw=",
+   "text": "Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services"
   },
   {
    "url": "https://ifsca.gov.in/Tender/Index?MId=VVtP8RKkDCY=",
    "text": "Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building"
   },
   {
-   "url": "https://ifsca.gov.in/InformalGuidance/Index?MId=MEdJSLhva0M=",
-   "text": "Request for Informal Guidance by way of Interpretative Letter under the IFSCA (Informal Guidance) Scheme, 2024 by JPMorgan Chase Bank, N.A., in relation to regulatory framework for Distributors"
+   "url": "https://ifsca.gov.in/Legal/Index?MId=5Wq cbnMLQo=",
+   "text": "Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions"
   },
   {
    "url": "https://ifsca.gov.in/Legal/Index?MId=DFLOIsPqR10=",
    "text": "Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)"
-  },
-  {
-   "url": "https://ifsca.gov.in/Legal/Index?MId=7mer 1NZ3CQ=",
-   "text": "Amendment to the \"Master Circular for recognised Stock Exchanges and recognised Clearing Corporations\""
   },
   {
    "url": "https://ifsca.gov.in/Pages/Contents/About_Us",
@@ -772,7 +772,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1037,7 +1037,9 @@
    "Dec 09, 2026": 0,
    "PRESS RELEASE - FATF Public Statement - 30 October, 2026": 0,
    "Dec 11, 2026": 0,
-   "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building": 0
+   "Date Corrigendum Notice - Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building": 0,
+   "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries": 0,
+   "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025": 0
   },
   "links": {
    "https://ifsca.gov.in/": 0,
@@ -1170,7 +1172,9 @@
    "https://ifsca.gov.in/Home/CookieSettings": 0,
    "https://ifsca.gov.in/ReportPublication/Index?MId=mUuWUTrCUrI=": 0,
    "https://ifsca.gov.in/PressRelease/Index?MId=F5XI 3B1kU8=": 0,
-   "https://ifsca.gov.in/Tender/Index?MId=G09hfzkEi6M=": 0
+   "https://ifsca.gov.in/Tender/Index?MId=G09hfzkEi6M=": 0,
+   "https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=": 0,
+   "https://ifsca.gov.in/Legal/Index?MId= w72ZIpGQb0=": 0
   }
  }
 }

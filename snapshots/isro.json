@@ -27,13 +27,15 @@
   "related activities of all ISRO Centres spread across the country. It will be a frequently updated",
   "portal.",
   "Latest News",
+  "Call for Registration: ISRO START 2027 Programme for Academic Institutions",
   "Update on GSLV-F18/NVS-03 Mission",
   "Golden Jubilee Celebrations of RESPOND and ISRO Academia Day 2026",
   "ISRO successfully tests Gas Generator for high thrust LOX-Methane engine",
   "ISRO’s Participation in the Thirtieth Session of the Intergovernmental Consultative Committee",
   "(ICC-30) on 26",
   "& 27",
-  "October, 2026 and Fifth Ministerial Conference on Space Applications for",
+  "October, 2026 and Fifth Ministerial Conference on",
+  "Space Applications for",
   "Sustainable Development in Asia and the Pacific (MC-5) on 28",
   "& 29",
   "October 2026.",
@@ -532,6 +534,10 @@
   {
    "url": "https://www.isro.gov.in/Tenders.html",
    "text": "More Info."
+  },
+  {
+   "url": "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html",
+   "text": "Call for Registration: ISRO START 2027 Programme for Academic Institutions"
   },
   {
    "url": "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
@@ -1667,7 +1673,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2161,7 +2167,10 @@
    "हिंदी": 0,
    "स्वागत है": 0,
    "English": 0,
-   "Welcome": 0
+   "Welcome": 0,
+   "Call for Registration: ISRO START 2027 Programme for Academic Institutions": 0,
+   "October, 2026 and Fifth Ministerial Conference on": 0,
+   "Space Applications for": 0
   },
   "links": {
    "https://www.isro.gov.in/Mission_GSLVF18.html": 0,
@@ -2456,7 +2465,8 @@
    "https://www.isro.gov.in/Chandrayaan_2.html": 0,
    "https://www.isro.gov.in/MonthlySummary.html": 0,
    "https://www.isro.gov.in/IndiaSpacePolicy.html": 0,
-   "https://www.isro.gov.in/Website_Policy.html": 0
+   "https://www.isro.gov.in/Website_Policy.html": 0,
+   "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html": 0
   }
  }
 }

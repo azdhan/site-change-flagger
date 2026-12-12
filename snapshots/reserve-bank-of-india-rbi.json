@@ -178,6 +178,7 @@
   "Updated Today",
   "Citizen's Corner",
   "ReKYC",
+  "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
   "Final Directions on Concentration Norms of RCBs",
   "Developments in India’s Balance of Payments for the Month of October 2026",
   "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
@@ -239,9 +240,6 @@
   "View",
   "More",
   "what’s new items",
-  "Publications Weekly",
-  "Tenders Awarded",
-  "Tenders",
   "RBI Kehta Hai",
   "Indian Currency",
   "Citizen's Charter",
@@ -322,7 +320,7 @@
   "Research Portal",
   "Top",
   "Back to previous page",
-  "Links",
+  "Links :",
   "COVID-19 Measures",
   "E-LMS",
   "Events",
@@ -332,7 +330,8 @@
   "Opportunities",
   "RBI Clarifications",
   "RBI’s Vision and Values",
-  "(652 kb)",
+  "(652 KB)",
+  "Tenders",
   "Follow",
   "RSS",
   "Twitter",
@@ -664,6 +663,10 @@
    "text": "ReKYC"
   },
   {
+   "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "text": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’"
+  },
+  {
    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
    "text": "Final Directions on Concentration Norms of RCBs"
   },
@@ -892,24 +895,12 @@
    "text": "Finances of Panchayati Raj Institutions"
   },
   {
-   "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "url": "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx",
    "text": "Recruitment related Announcements"
   },
   {
    "url": "https://www.rbi.org.in/scripts/NewLinkDetails.aspx",
    "text": "View More what’s new items"
-  },
-  {
-   "url": "https://www.rbi.org.in/Scripts/Bs_ViewTendersAwarded_New.aspx",
-   "text": "Tenders Awarded"
-  },
-  {
-   "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx",
-   "text": "Tenders"
-  },
-  {
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-   "text": "Press Releases"
   },
   {
    "url": "https://rbikehtahai.rbi.org.in/",
@@ -1553,7 +1544,7 @@
   },
   {
    "url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf",
-   "text": "RBI’s Vision and Values (652 kb)"
+   "text": "RBI’s Vision and Values (652 KB)"
   },
   {
    "url": "https://www.rbi.org.in/Scripts/Righttoinfoact.aspx",
@@ -1613,7 +1604,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1995,7 +1986,10 @@
    "Final Directions on Concentration Norms of RCBs": 0,
    "Developments in India’s Balance of Payments for the Month of October 2026": 0,
    "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”": 0,
-   "Publications Weekly": 0
+   "Publications Weekly": 0,
+   "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’": 0,
+   "Links :": 0,
+   "(652 KB)": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,
@@ -2313,7 +2307,9 @@
    "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": 0,
    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173": 0,
    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172": 0,
-   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": 0
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": 0,
+   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187": 0,
+   "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx": 0
   }
  }
 }

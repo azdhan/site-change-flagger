@@ -18,9 +18,9 @@
   "State",
   "Registrations",
   "Total",
-  "12.96 Crores",
+  "12.97 Crores",
   "Transactions",
-  "817.1 Crores",
+  "817.46 Crores",
   "What's New ?",
   "Citizens may explore the newly added services on UMANG!",
   "SAMPANN - Comprehensive Pension Management System (CPMS)",
@@ -36,13 +36,13 @@
   "Explore the popularly used government services!",
   "UAN Allotment and Activation",
   "Claim Status",
-  "Create ABHA Number",
   "Current Holding",
+  "Create ABHA Number",
   "Refill Order (Cash on delivery)",
   "Verify Email/Mobile",
+  "Generate Life Certificate",
   "Track your NSP Payment",
   "Register Grievance",
-  "Download ABHA Card",
   "Trending",
   "Discover the most popular services UMANG has to offer. These services are the most used services on the platform.",
   "EPFO",
@@ -324,7 +324,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -550,7 +550,9 @@
    "816.74 Crores": 0,
    "12.96 Crores": 0,
    "817.1 Crores": 0,
-   "Download ABHA Card": 0
+   "Download ABHA Card": 0,
+   "12.97 Crores": 0,
+   "817.46 Crores": 0
   },
   "links": {
    "https://web.umang.gov.in/landing/": 0,

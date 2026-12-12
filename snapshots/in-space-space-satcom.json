@@ -49,8 +49,8 @@
   "next",
   "slide 1 of 32",
   "slide 2 of 32",
-  "slide 3 of 32",
   ", currently active",
+  "slide 3 of 32",
   "slide 4 of 32",
   "slide 5 of 32",
   "slide 6 of 32",
@@ -261,7 +261,7 @@
   "Sitemap",
   "Feedback",
   "© 2022 IN-SPACe All Rights Reserved",
-  "Visits : 949049"
+  "Visits : 951137"
  ],
  "links": [
   {
@@ -798,7 +798,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1067,7 +1067,8 @@
    "Visits : 943195": 0,
    "Visits : 943556": 0,
    "Visits : 946654": 0,
-   "Visits : 949049": 0
+   "Visits : 949049": 0,
+   "Visits : 951137": 0
   },
   "links": {
    "https://www.inspace.gov.in/inspace_hin": 0,

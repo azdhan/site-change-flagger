@@ -114,7 +114,8 @@
   "chevron_left",
   "chevron_right",
   "Announcements",
-  "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research",
+  "Upcoming Call for Proposals on Establishment of Centres Policy Research",
+  "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”",
   "Advertisement for the position of Post-doctoral Fellow under the DST-RAL Project",
   "List of shortlisted candidates for the online examination for the 2nd Batch of WISE-IPR",
   "Call for applications for ASEAN-India Research Training Fellowships",
@@ -139,7 +140,6 @@
   "View more",
   "What’s New",
   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
-  "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)",
   "Recent Documents",
   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere",
   "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants",
@@ -317,7 +317,11 @@
   },
   {
    "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
-   "text": "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research"
+   "text": "Upcoming Call for Proposals on Establishment of Centres Policy Research"
+  },
+  {
+   "url": "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
+   "text": "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”"
   },
   {
    "url": "https://www.jncasr.ac.in/announcements/advertisement-post-doc-position-ral-project-0",
@@ -376,16 +380,16 @@
    "text": "Promotion of University Research and Scientific Excellence (PURSE)"
   },
   {
+   "url": "https://dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
+   "text": "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”"
+  },
+  {
    "url": "https://dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
-   "text": "Online Webinar on the Upcoming Call for Proposals on Establishment of Centres Policy Research"
+   "text": "Upcoming Call for Proposals on Establishment of Centres Policy Research"
   },
   {
    "url": "https://dst.gov.in/offerings/vacancies/details/filling-up-the-02-posts-of-scientist-c-and-01-post-of-scientist-d-in-the-department-of-science-and-technology-on-direct-recruitment-basis-IDNzgTMtQWa",
    "text": "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis"
-  },
-  {
-   "url": "https://www.dst.gov.in/static/uploads/2025/10/dc010545a5ca04ed43e44fada17b3ad7.pdf",
-   "text": "Advertisement for various posts of Institute of Pesticides Formulation Technology (IPFT)"
   },
   {
    "url": "https://dst.gov.in/whats-new",
@@ -501,7 +505,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-12T12:27:20Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -688,7 +692,9 @@
    "Submit": 0,
    "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants": 0,
    "Smart molecular films controlled by pH and ions can help targeted drug delivery": 0,
-   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere": 0
+   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere": 0,
+   "Upcoming Call for Proposals on Establishment of Centres Policy Research": 0,
+   "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -769,7 +775,9 @@
    "https://www.instagram.com/indiadst/": 0,
    "https://www.linkedin.com/in/indiadst/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa": 0,
+   "https://dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa": 0
   }
  }
 }
