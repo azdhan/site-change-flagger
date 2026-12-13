@@ -184,17 +184,17 @@
   "Call the Helpline",
   "Regulatory Updates",
   "Circular",
-  "53/2026-27",
-  "Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
+  "44/2026-27",
+  "Procedure for obtaining Registration Certificate for duty-free import of raw sugar (Exim Code 170114) under the monitoring-based mechanism up to 31.07.2027 – reg.",
   "Download (Type : PDF)",
+  "54/2026-27",
+  "Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of ITC (HS), 2022 – reg.",
   "52/2026-27",
   "Amendment in Import Policy Condition of Specific items covered under Chapter 29 of ITC (HS) 2022, Schedule-I (Import Policy)-reg.",
+  "53/2026-27",
+  "Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
   "43/2026-27",
   "Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.",
-  "51/2026-27",
-  "Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.",
-  "42/2026-27",
-  "Allocation of 8606 MTRV of raw cane sugar to USA under TRQ scheme for US fiscal year 2027",
   "No records found!",
   "QUICK LINKS",
   "Import of Pets",
@@ -780,7 +780,11 @@
    "text": "@DEH_DGFT"
   },
   {
-   "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification 53 in english_0001.pdf",
+   "url": "https://content.dgft.gov.in/Website/dgftprod/a648e4de-2f0c-4465-b1d7-28d503665321/Public Notice No-44 (2).pdf",
+   "text": "Download (Type : PDF)"
+  },
+  {
+   "url": "https://content.dgft.gov.in/Website/dgftprod/f134410a-4c01-4324-aace-fc0503d1b733/Notification No-54 (1).pdf",
    "text": "Download (Type : PDF)"
   },
   {
@@ -788,15 +792,11 @@
    "text": "Download (Type : PDF)"
   },
   {
+   "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification 53 in english_0001.pdf",
+   "text": "Download (Type : PDF)"
+  },
+  {
    "url": "https://content.dgft.gov.in/Website/dgftprod/2cadc777-2b3a-4430-9519-f991e4a01b1e/Public Notice No. 43_0001.pdf",
-   "text": "Download (Type : PDF)"
-  },
-  {
-   "url": "https://content.dgft.gov.in/Website/dgftprod/fa1ec280-9b46-4147-8346-278db70085c1/Notification No. 51_0001.pdf",
-   "text": "Download (Type : PDF)"
-  },
-  {
-   "url": "https://content.dgft.gov.in/Website/dgftprod/d4721628-51ce-4811-a6d2-27754ca6d236/Public Notice-42 dt 23-11-2026 En.pdf",
    "text": "Download (Type : PDF)"
   },
   {
@@ -981,7 +981,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1329,7 +1329,11 @@
    "Urdu (اردو)": 0,
    "Powered by": 0,
    "Rate this translation": 0,
-   "Would you like to provide feedback": 0
+   "Would you like to provide feedback": 0,
+   "44/2026-27": 0,
+   "Procedure for obtaining Registration Certificate for duty-free import of raw sugar (Exim Code 170114) under the monitoring-based mechanism up to 31.07.2027 – reg.": 0,
+   "54/2026-27": 0,
+   "Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of ITC (HS), 2022 – reg.": 0
   },
   "links": {
    "https://india.gov.in/hi/": 0,
@@ -1489,7 +1493,9 @@
    "https://play.google.com/store/apps/details?id=com.dgft.dgftapp": 0,
    "https://dgft.gov.in/website-policy": 0,
    "https://dgft.gov.in/terms-conditions": 0,
-   "https://dgft.gov.in/Disclaimer": 0
+   "https://dgft.gov.in/Disclaimer": 0,
+   "https://content.dgft.gov.in/Website/dgftprod/a648e4de-2f0c-4465-b1d7-28d503665321/Public Notice No-44 (2).pdf": 0,
+   "https://content.dgft.gov.in/Website/dgftprod/f134410a-4c01-4324-aace-fc0503d1b733/Notification No-54 (1).pdf": 0
   }
  }
 }

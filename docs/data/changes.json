@@ -1,5 +1,276 @@
 [
  {
+  "id": "8685760968e0",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "aa5bd546ca1e",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "3 new links, 4 new text blocks",
+  "added_lines": [
+   "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (फ्रांसीसी)",
+   "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (हिंदी)",
+   "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (अंग्रेजी)",
+   "अंतिम बार अद्यतन किया गयाः 13-12-2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/India%20CEPA%20-%20MINT%20Joint%20Statement%20FR.pdf",
+    "text": "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (फ्रांसीसी)"
+   },
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/India%20CEPA%20-%20MINT%20Joint%20Statement%20HN.pdf",
+    "text": "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (हिंदी)"
+   },
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/India%20CEPA%20-%20MINT%20Joint%20Statement%20EN.pdf",
+    "text": "भारत कनाडा सी. ई. पी. ए.-एम. आई. एन. टी. संयुक्त वक्तव्य (अंग्रेजी)"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "19f4a1e849ed",
+  "site": "Ministry of External Affairs",
+  "url": "https://www.mea.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "11 December, 2026",
+   "Special Briefing by MEA on the visit of PM to the Czech Republic"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "97e37bfcdaf5",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "2 new links, 2 new text blocks",
+  "added_lines": [
+   "Winner Announcement for Online Quiz on Cyber Hygiene Practices",
+   "Ministry of Electronics and Information Technology"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://static.mygov.in/static/resources/s3fs-public/2026-12/mygov_1797149119_90601b6a.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://www.mygov.in/blog/winner-announcement-online-quiz-cyber-hygiene-practices-1",
+    "text": "Winner Announcement for Online Quiz on Cyber Hygiene Practices"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "8f7206522218",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "13th Dec, 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "ee3d359250c2",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "21 new links, 16 new text blocks",
+  "added_lines": [
+   "परिसीमन और महिला आरक्षण",
+   "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदो...",
+   "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संप...",
+   "वैश्विक देखभाल अर्थव्यवस्था",
+   "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की",
+   "प्रधानमंत्री की कनाडा यात्रा",
+   "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची",
+   "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्ट...",
+   "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य",
+   "पीएलआई 2.0 पर विशेष सत्र में भारत के चिकित्सा उपकरण विनिर्माण पारिस्थितिकी तंत्र को म...",
+   "केंद्रीय मंत्री श्री जे.पी. नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने ...",
+   "उपराष्ट्रपति ने लाल किले में गुरु तेग बहादुर साहिब जी के 350 वें शहीदी वर्ष के समापन ...",
+   "डीआरआई ने दो अभियानों में भारत में प्रतिबंधित चीनी कृषि उत्पादों की तस्करी करने वाले ...",
+   "पंजाब में डीआरआई ने 259 किलोग्राम से अधिक गांजा जब्त किया; दो शख्स गिरफ्तार",
+   "जयपुर में आयोजित 71वें अति विशिष्ट रेल सेवा पुरस्कार-2026 समारोह में केंद्रीय रेल, सू...",
+   "13 Dec 2026 3:14 PM"
+  ],
+  "added_lines_total": 16,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348835",
+    "text": "परिसीमन और महिला आरक्षण"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349031",
+    "text": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदो..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349028",
+    "text": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संप..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348969",
+    "text": "वैश्विक देखभाल अर्थव्यवस्था"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348976",
+    "text": "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348967",
+    "text": "प्रधानमंत्री की कनाडा यात्रा"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348977",
+    "text": "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348955",
+    "text": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्ट..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348953",
+    "text": "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348974",
+    "text": "पीएलआई 2.0 पर विशेष सत्र में भारत के चिकित्सा उपकरण विनिर्माण पारिस्थितिकी तंत्र को म..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348971",
+    "text": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348973",
+    "text": "उपराष्ट्रपति ने लाल किले में गुरु तेग बहादुर साहिब जी के 350 वें शहीदी वर्ष के समापन ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348972",
+    "text": "डीआरआई ने दो अभियानों में भारत में प्रतिबंधित चीनी कृषि उत्पादों की तस्करी करने वाले ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348970",
+    "text": "पंजाब में डीआरआई ने 259 किलोग्राम से अधिक गांजा जब्त किया; दो शख्स गिरफ्तार"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348923",
+    "text": "जयपुर में आयोजित 71वें अति विशिष्ट रेल सेवा पुरस्कार-2026 समारोह में केंद्रीय रेल, सू..."
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161050&NoteId=161050&ModuleId=3",
+    "text": "वैश्विक देखभाल अर्थव्यवस्था"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161046&NoteId=161046&ModuleId=3",
+    "text": "परिसीमन और महिला आरक्षण"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261213223151.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261213223150.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261213223149.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261213223148.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 21
+ },
+ {
+  "id": "56d476ded674",
+  "site": "Sanchar Saathi (DoT)",
+  "url": "https://sancharsaathi.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "39 new text blocks",
+  "added_lines": [
+   "65.78 lakh",
+   "40.53 lakh",
+   "468.77 lakh",
+   "436.52 lakh",
+   "14.65 lakh",
+   "62.52 lakh",
+   "61.38%",
+   "57.63%",
+   "50.49%",
+   "46.15%",
+   "25.89%",
+   "49.12%",
+   "31.35%",
+   "44.15%",
+   "50.69%",
+   "44.62%",
+   "38.33%",
+   "19.66%",
+   "49.29%",
+   "29.57%",
+   "38.91%",
+   "30.27%",
+   "51.28%",
+   "45.82%",
+   "53.91%"
+  ],
+  "added_lines_total": 39,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "d141d8bab369",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-13T10:13:31Z",
+  "summary": "9 new text blocks",
+  "added_lines": [
+   "CG-DL-E-12122026-278722",
+   "1.7 MB",
+   "CG-DL-E-12122026-278721",
+   "1.61 MB",
+   "Publication of notification under Section 3D...",
+   "CG-DL-E-12122026-278720",
+   "1.29 MB",
+   "CG-DL-E-12122026-278719",
+   "1.55 MB"
+  ],
+  "added_lines_total": 9,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "4239bd36e2f4",
   "site": "IFSCA (GIFT City)",
   "url": "https://ifsca.gov.in/",

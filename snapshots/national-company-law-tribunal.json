@@ -84,7 +84,6 @@
   "View More",
   "Registry Notifications",
   "Transfer the matters NCLT Mumbai Bench court no. 6 to NCLT Mumbai Bench court no. 4 5",
-  "NEW",
   "Transfer the matter in C.P. No. 300-MB-2026- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4",
   "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench",
   "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench",
@@ -367,7 +366,7 @@
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matters%20NCLT%20Mumbai%20%20Bench%20court%20no.%206%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%205%20%20%20.pdf",
-   "text": "Transfer the matters NCLT Mumbai Bench court no. 6 to NCLT Mumbai Bench court no. 4 5 NEW"
+   "text": "Transfer the matters NCLT Mumbai Bench court no. 6 to NCLT Mumbai Bench court no. 4 5"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20300-MB-2026-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%20%20%20.pdf",
@@ -607,7 +606,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-12T12:27:20Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {

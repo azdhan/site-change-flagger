@@ -224,8 +224,8 @@
   "2003-2026 [Till June 2026]",
   "View All Media Releases",
   "View All",
-  "08 December, 2026",
-  "Special Briefing by MEA on the Visit of PM to Czech Republic, Canada, United States and Belgium",
+  "11 December, 2026",
+  "Special Briefing by MEA on the visit of PM to the Czech Republic",
   "Citizen's Corner",
   "Indian Missions",
   "e-Migrate Portal",
@@ -859,7 +859,7 @@
    "text": "View Dashboard"
   },
   {
-   "url": "https://www.youtube.com/watch?v=sD7Cn0cHXno",
+   "url": "https://www.youtube.com/watch?v=CRIUGhjTefg",
    "text": ""
   },
   {
@@ -1024,7 +1024,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-11T12:16:53Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1299,7 +1299,9 @@
    "Google Chrome 149.x or higher": 0,
    "Microsoft Edge 149.x or higher": 0,
    "Safari 26.x or higher": 0,
-   "Opera 133.x or higher": 0
+   "Opera 133.x or higher": 0,
+   "11 December, 2026": 0,
+   "Special Briefing by MEA on the visit of PM to the Czech Republic": 0
   },
   "links": {
    "https://www.mea.gov.in/": 0,
@@ -1488,7 +1490,8 @@
    "https://www.india.gov.in/": 0,
    "https://www.mea.gov.in/images/MEA-STQC.pdf": 0,
    "https://play.google.com/store/apps/details?id=com.mea": 0,
-   "https://itunes.apple.com/in/app/meaindia/id673095668?mt=8": 0
+   "https://itunes.apple.com/in/app/meaindia/id673095668?mt=8": 0,
+   "https://www.youtube.com/watch?v=CRIUGhjTefg": 0
   }
  }
 }

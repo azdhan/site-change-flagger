@@ -20,7 +20,7 @@
   "Total",
   "12.97 Crores",
   "Transactions",
-  "817.46 Crores",
+  "817.79 Crores",
   "What's New ?",
   "Citizens may explore the newly added services on UMANG!",
   "SAMPANN - Comprehensive Pension Management System (CPMS)",
@@ -41,7 +41,7 @@
   "Refill Order (Cash on delivery)",
   "Verify Email/Mobile",
   "Generate Life Certificate",
-  "Track your NSP Payment",
+  "Know your Payment Status",
   "Register Grievance",
   "Trending",
   "Discover the most popular services UMANG has to offer. These services are the most used services on the platform.",
@@ -53,8 +53,8 @@
   "Jan Aushadhi Sugam",
   "Indian Railways",
   "Mera Ration",
-  "Pradhan Mantri Awas Yojana - Gramin",
   "PFMS",
+  "Pradhan Mantri Awas Yojana - Gramin",
   "ESIC",
   "Bhashini",
   "Delhi",
@@ -324,7 +324,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-12T12:27:20Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -552,7 +552,9 @@
    "817.1 Crores": 0,
    "Download ABHA Card": 0,
    "12.97 Crores": 0,
-   "817.46 Crores": 0
+   "817.46 Crores": 0,
+   "817.79 Crores": 0,
+   "Know your Payment Status": 0
   },
   "links": {
    "https://web.umang.gov.in/landing/": 0,

@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "à¤¹à¤¿à¤‚",
+  "हिं",
   "About Us",
   "Products & Services",
   "R&D",
@@ -573,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-12T12:27:20Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {

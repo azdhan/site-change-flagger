@@ -289,10 +289,10 @@
   "Dec 5, 2026",
   "Size: 2.41 MB",
   "Let's take part in this and be a changemaker",
-  "Activity : Do/Tasks",
   "Read More",
   "Activity : Blog",
-  "Winner Announcement for Stay Cool, Stay Safe Poster Competition",
+  "Winner Announcement for Online Quiz on Cyber Hygiene Practices",
+  "Activity : Do/Tasks",
   "Trending In MyGov",
   "Be the Trend. Drive the Change",
   "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.",
@@ -390,10 +390,10 @@
   "MG Groups",
   "Check out the Activities based on Groups",
   "Group Icon",
+  "Ministry of Electronics and Information Technology",
   "Blogs",
   "Talks",
   "Ministry of Home Affairs",
-  "Ministry of Consumer Affairs, Food and Public Distribution",
   "watch Now",
   "Transfer of 24th installment to more than 9.34 Crore PM-KISAN beneficiaries",
   "30th October 2026 10:00 AM",
@@ -858,7 +858,7 @@
    "text": ""
   },
   {
-   "url": "https://www.mygov.in/campaigns/khet-bachao-abhiyan",
+   "url": "https://static.mygov.in/static/resources/s3fs-public/2026-12/mygov_1797149119_90601b6a.pdf",
    "text": ""
   },
   {
@@ -1094,12 +1094,12 @@
    "text": "View All"
   },
   {
-   "url": "https://blog.mygov.in/winner-announcement-for-stay-cool-stay-safe-poster-competition/",
+   "url": "https://blog.mygov.in/winner-announcement-for-online-quiz-on-cyber-hygiene-practices-2/",
    "text": "Read More"
   },
   {
-   "url": "https://www.mygov.in/blog/winner-announcement-stay-cool-stay-safe-poster-competition",
-   "text": "Winner Announcement for Stay Cool, Stay Safe Poster Competition"
+   "url": "https://www.mygov.in/blog/winner-announcement-online-quiz-cyber-hygiene-practices-1",
+   "text": "Winner Announcement for Online Quiz on Cyber Hygiene Practices"
   },
   {
    "url": "https://www.mygov.in/group-poll/how-cyber-safe-are-you-national-poll-series",
@@ -1359,7 +1359,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-12T12:27:20Z",
+ "fetched_at": "2026-12-13T10:13:31Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1842,7 +1842,9 @@
    "Bharat 2047 - A Letter to the Future Letter-Writing Competition": 0,
    "The Ministry of Tribal Affairs, Government of India, in collaboration with MyGov, invites citizens across India to participate in Bharat 2047: A Letter to the Future, a national letter-writing initiative. It is being held in the run-up to Republic Day Celebrations 2027 under the theme \"Dear India @2047.\"This initiative aims to:Encourage citizens to imagine the India of 2047, the centenary of IndependencePromote awareness of constitutional values and the idea of a Republic": 0,
    "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.": 0,
-   "Dec 07, 2026": 0
+   "Dec 07, 2026": 0,
+   "Winner Announcement for Online Quiz on Cyber Hygiene Practices": 0,
+   "Ministry of Electronics and Information Technology": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -2088,7 +2090,10 @@
    "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/meri-kahani-aur-mera-gantantra-reel-making-competition-2027": 0,
    "https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition": 0,
    "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition": 0,
-   "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition": 0
+   "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition": 0,
+   "https://static.mygov.in/static/resources/s3fs-public/2026-12/mygov_1797149119_90601b6a.pdf": 0,
+   "https://blog.mygov.in/winner-announcement-for-online-quiz-on-cyber-hygiene-practices-2/": 0,
+   "https://www.mygov.in/blog/winner-announcement-online-quiz-cyber-hygiene-practices-1": 0
   }
  }
 }
