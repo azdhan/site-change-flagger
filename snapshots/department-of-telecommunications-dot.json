@@ -136,10 +136,10 @@
   "Adoption of TSDSI transposed 3GPP specifications from Release 13 to 18 as national standards, as an outcome of TSG107 - total 347 documents",
   "National Frequency Allocation Plan-2025",
   "Recent Documents",
+  "SIM binding directions to messaging app providers effective from 1.1.2027",
   "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty",
   "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)",
   "\"Nomination of ITS officers for MCTP Phase-II (Management Component) Batch-02\" scheduled during 4th January 2027 to 16th January 2027",
-  "Department of Telecommunications to Celebrate Telecommunications’ Contribution to India’s Historic Milestone of Lifting Nearly 50 Crore Citizens Out of Poverty",
   "Explore User Personas",
   "FOR MEDIA",
   "For Industry Professional",
@@ -360,6 +360,10 @@
    "text": "View more"
   },
   {
+   "url": "https://dot.gov.in/[object Object]",
+   "text": "Press Release SIM binding directions to messaging app providers effective from 1.1.2027"
+  },
+  {
    "url": "https://dot.gov.in/persona/FOR%20MEDIA-EDOzUzMtQWa",
    "text": "FOR MEDIA"
   },
@@ -453,7 +457,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -716,7 +720,8 @@
    "Updating of Stay Particulars Career History and Career Progression etc of ITS Gr A officers posted in various Units of DoT on SancharVHR portal": 0,
    "Union Home Minister and Minister of Cooperation Shri Amit Shah to grace Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026": 0,
    "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)": 0,
-   "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty": 0
+   "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty": 0,
+   "SIM binding directions to messaging app providers effective from 1.1.2027": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -806,7 +811,8 @@
    "https://www.dot.gov.in/static/uploads/2026/02/b110cdc386d3a4e41c8483d7ffd7c410.pdf": 0,
    "https://dot.gov.in/persona/For%20Business%20Owner-ETO0UzMtQWa": 0,
    "https://eservices.dot.gov.in/mandatory-testing-certification-telecommunication-equipment-mtcte": 0,
-   "https://eservices.dot.gov.in/pm-wani-service-authorisation": 0
+   "https://eservices.dot.gov.in/pm-wani-service-authorisation": 0,
+   "https://dot.gov.in/[object Object]": 0
   },
   "grave_lines": {
    "Public Procurement-Preference to Make in India": "2026-07-07T19:59:58Z",

@@ -344,6 +344,10 @@
    "text": "Prime Minister Employment Generation Programme, PMEGP"
   },
   {
+   "url": "https://dcmsme.gov.in/CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Scheme_Guidelines.aspx",
+   "text": "Credit Guarantee Trust Fund for Micro & Small Enterprises (CGTMSE)"
+  },
+  {
    "url": "https://msme.gov.in/offerings/schemes-and-services/details/prime-minister-employment-generation-programme-and-other-credit-support-schemes-gDOwMTMtQWa",
    "text": "Interest Subsidy Eligibility Certificate (ISEC)"
   },
@@ -378,6 +382,10 @@
   {
    "url": "https://msme.gov.in/whats-new",
    "text": "View more"
+  },
+  {
+   "url": "https://msme.gov.in/[object Object]",
+   "text": "Publications उद्यमी मित्र (अंक 2)"
   },
   {
    "url": "https://msme.gov.in/persona/FOR%20POLICY%20MAKER-kzN5ITMtQWa",
@@ -469,7 +477,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -724,7 +732,9 @@
    "https://www.facebook.com/minmsme/": 0,
    "https://www.instagram.com/minmsme/": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://dcmsme.gov.in/CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Scheme_Guidelines.aspx": 0,
+   "https://msme.gov.in/[object Object]": 0
   }
  }
 }

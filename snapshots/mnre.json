@@ -317,12 +317,20 @@
    "text": "View Event"
   },
   {
+   "url": "https://pmsuryaghar.gov.in/",
+   "text": "PM Surya Ghar: Muft Bijli Yojana"
+  },
+  {
    "url": "https://mnre.gov.in/offerings/schemes-and-services/details/national-green-hydrogen-mission-gjNwYTMtQWa",
    "text": "National Green Hydrogen Mission"
   },
   {
    "url": "https://mnre.gov.in/offerings/schemes-and-services/details/solar-pv-module-pli-scheme-kjNwYTMtQWa",
    "text": "SOLAR PV MODULE PLI SCHEME"
+  },
+  {
+   "url": "https://isolaralliance.org/",
+   "text": "INTERNATIONAL SOLAR ALLIANCE"
   },
   {
    "url": "https://mnre.gov.in/offerings/schemes-and-services/details/new-solar-power-scheme-for-pvtg-habitations-villages-under-pm-janman-cTN2IjMtQWa",
@@ -397,19 +405,11 @@
    "text": "Call for Proposal for Innovative Projects Component under PMSG"
   },
   {
-   "url": "https://isolaralliance.org/",
-   "text": "INTERNATIONAL SOLAR ALLIANCE"
-  },
-  {
    "url": "https://mnre.gov.in/important-links",
    "text": "View more"
   },
   {
    "url": "https://akshayurja.gov.in/",
-   "text": ""
-  },
-  {
-   "url": "https://pmsuryaghar.gov.in/",
    "text": ""
   },
   {
@@ -482,7 +482,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {

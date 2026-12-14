@@ -801,9 +801,6 @@
   "01st January, 2026",
   "Approval of Resolution Plan - Koshika Bioscience Private Limited [I.A. 13/2025 in C.P. NO. 247 (IB)/MB/2023]",
   "(298.05 KB)",
-  "29th December, 2025",
-  "Circular- Format for “Statement of Beneficial Ownership” and Affidavit under Regulation 38(3A) of the CIRP Regulations",
-  "(363.47 KB)",
   "24th December, 2025",
   "Approval of Resolution Plan - Indian Refrigerator Company Limited [I.A. 37/2024 in C.P. No. 252(IB)/MB/2024]",
   "Approval of Resolution Plan - Riverbank Developers Private Limited [IA (IBC) (Plan) No. 22/(KB)/2025 in CP(IB) No. 345/(KB)/2022]",
@@ -4570,10 +4567,6 @@
    "text": "01st January, 2026 Approval of Resolution Plan - Koshika Bioscience Private Limited [I.A. 13/2025 in C.P. NO. 247 (IB)/MB/2023] PDF (298.05 KB)"
   },
   {
-   "url": "https://ibbi.gov.in/uploads/legalframwork/5c12fc0543280761fec1424710116fc9.pdf",
-   "text": "29th December, 2025 Circular- Format for “Statement of Beneficial Ownership” and Affidavit under Regulation 38(3A) of the CIRP Regulations PDF (363.47 KB)"
-  },
-  {
    "url": "https://ibbi.gov.in/uploads/order/a876f7f32ac506e2d7726b9dde0d0f41.pdf",
    "text": "24th December, 2025 Approval of Resolution Plan - Indian Refrigerator Company Limited [I.A. 37/2024 in C.P. No. 252(IB)/MB/2024] PDF (1.24 MB)"
   },
@@ -8303,7 +8296,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {

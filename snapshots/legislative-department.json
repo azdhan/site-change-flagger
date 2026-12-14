@@ -318,6 +318,10 @@
    "text": "View more"
   },
   {
+   "url": "https://legislative.gov.in/[object Object]",
+   "text": "Orders and Notices RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department"
+  },
+  {
    "url": "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909",
    "text": "Acts and Policies Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909"
   },
@@ -411,7 +415,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -644,7 +648,8 @@
    "https://www.instagram.com/mlj_goi/": 0,
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
-   "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909": 0
+   "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909": 0,
+   "https://legislative.gov.in/[object Object]": 0
   }
  }
 }

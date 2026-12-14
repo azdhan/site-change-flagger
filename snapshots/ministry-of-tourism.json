@@ -137,7 +137,7 @@
   "14th International Tourism Mart Inaugurated in Tawang, Arunachal Pradesh",
   "India Tourism Statistics 2026",
   "Recent Documents",
-  "Bharat Parv 2026 Showcases India’s Rich Cultural Heritage and Diversity at Ekta Nagar, Gujarat",
+  "Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism",
   "Explore User Personas",
   "For Tourism Stakeholders",
   "For Students",
@@ -355,6 +355,10 @@
    "text": "View more"
   },
   {
+   "url": "https://tourism.gov.in/[object Object]",
+   "text": "Press Release Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism"
+  },
+  {
    "url": "https://tourism.gov.in/persona/Tourism%20Industry%20Professional-MTM3kTMtQWa",
    "text": "For Tourism Stakeholders"
   },
@@ -424,7 +428,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -591,7 +595,8 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -657,7 +662,8 @@
    "https://www.facebook.com/incredibleindia/": 0,
    "https://www.instagram.com/tourismgoi/?hl=en": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://tourism.gov.in/[object Object]": 0
   }
  }
 }

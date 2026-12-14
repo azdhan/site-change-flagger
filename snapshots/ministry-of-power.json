@@ -323,6 +323,10 @@
    "text": "Press Release Weekly News Bulletin"
   },
   {
+   "url": "https://powermin.gov.in/[object Object]",
+   "text": "Press Release ASSESSMENT OF NATIONAL POWER GRID"
+  },
+  {
    "url": "https://powermin.gov.in/documents/orders-and-notices/new-notices-orders-cDO4QjMtQWa?pageTitle=Current-Notices/Orders",
    "text": "Orders and Notices Current Notices/Orders"
   },
@@ -412,7 +416,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -651,7 +655,8 @@
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
    "https://powermin.gov.in/static/uploads/2026/12/47f5e3df4313781d170229ecbb8f4756.pdf": 0,
-   "https://powermin.gov.in/static/uploads/2026/12/0189fd6be434cfbffc5bf862d010db80.pdf": 0
+   "https://powermin.gov.in/static/uploads/2026/12/0189fd6be434cfbffc5bf862d010db80.pdf": 0,
+   "https://powermin.gov.in/[object Object]": 0
   }
  }
 }

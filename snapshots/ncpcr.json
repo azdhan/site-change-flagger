@@ -54,7 +54,8 @@
   "POCSO e-Box",
   "Citizen Portal",
   "Baalswaraj Portal",
-  "Maitri Portal",
+  "MAITRI Portal",
+  "Mediation Cell Portal",
   "Children represent the future of the country. We will do everything to support and protect the Children.",
   "About NCPCR (NCPCR, Govt. of India)",
   "The National Commission for Protection of Child Rights (NCPCR) was constituted by Ministry of Women & Child Development as a statutory body under Section 3 of the Commissions for Protection of Child Rights (CPCR) Act, 2005, to protect, promote and defend child rights in the country. NCPCR is mandated for monitoring of implementation of laws relating to children such as Juvenile Justice (Care and Protection) Act, 2015; Protection of Children from Sexual Offences (POCSO) Act, 2012; and Right of Children to Free and Compulsory Education (RTE) Act, 2009.",
@@ -205,6 +206,10 @@
    "text": "Annual Report"
   },
   {
+   "url": "https://ncpcr.gov.in/public/media",
+   "text": "Media"
+  },
+  {
    "url": "https://ncpcr.gov.in/public/news-clippings",
    "text": "News Clippings"
   },
@@ -215,10 +220,6 @@
   {
    "url": "https://ncpcr.gov.in/public/video-gallery",
    "text": "Video Gallery"
-  },
-  {
-   "url": "https://ncpcr.gov.in/public/media",
-   "text": "Social Media"
   },
   {
    "url": "https://ncpcr.gov.in/public/Activities",
@@ -262,7 +263,7 @@
   },
   {
    "url": "https://ncpcr.gov.in/index_maitri.php",
-   "text": "Maitri Portal"
+   "text": "MAITRI Portal Mediation Cell Portal"
   },
   {
    "url": "https://ncpcr.gov.in/public/smt-annpurna-devi",
@@ -390,7 +391,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -519,7 +520,9 @@
    "Allows content from services such as YouTube and other third-party platforms.": 0,
    "Save Preferences": 0,
    "Back to top": 0,
-   "Maitri Portal": 0
+   "Maitri Portal": 0,
+   "MAITRI Portal": 0,
+   "Mediation Cell Portal": 0
   },
   "links": {
    "https://ncpcr.gov.in/public": 0,

@@ -352,6 +352,10 @@
    "text": "View more"
   },
   {
+   "url": "https://dsir.gov.in/[object Object]",
+   "text": "DSIR Internal Committee (IC) - Women DSIR Internal Committee (IC) - Women"
+  },
+  {
    "url": "https://dsir.gov.in/persona/Industrial%20R&D%20personals-kTOxITMtQWa",
    "text": "Industrial R&D personals"
   },
@@ -437,7 +441,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -677,7 +681,8 @@
    "https://dsir.gov.in/feedback": 0,
    "https://master-dsir.digifootprint.gov.in/static/uploads/2025/12/2ffd4aae7335386651493e140958558f.pdf": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://dsir.gov.in/[object Object]": 0
   }
  }
 }

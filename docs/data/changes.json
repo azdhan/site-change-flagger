@@ -1,5 +1,648 @@
 [
  {
+  "id": "dbf4d286fda0",
+  "site": "DPIIT",
+  "url": "https://dpiit.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://dpiit.gov.in/[object Object]",
+    "text": "Orders and Notices Re-constitution of the Internal Complaints Committee"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "649a5399ae76",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "SIM binding directions to messaging app providers effective from 1.1.2027"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://dot.gov.in/[object Object]",
+    "text": "Press Release SIM binding directions to messaging app providers effective from 1.1.2027"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "094a592f9016",
+  "site": "Legislative Department",
+  "url": "https://legislative.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://legislative.gov.in/[object Object]",
+    "text": "Orders and Notices RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "01edd2abd2e9",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Call for project proposals in Cyber Security"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa",
+    "text": "Call for project proposals in Cyber Security"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "2f7c267ed4f0",
+  "site": "Ministry of Home Affairs",
+  "url": "https://www.mha.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "33 new links, 8 new text blocks",
+  "added_lines": [
+   "Advertisement for filling up one post of Assistant Advisor (Information Technology) on deputation basis in NDMA.",
+   "Appointment to the Post of Member (Finance) of the Land Ports Authority",
+   "of India (LPAI) on Deputation Basis – Inviting Applications- reg",
+   "Appointment to the Post of Member (Planning & Development) of the Land",
+   "Ports Authority of India (LPAI) on Deputation Basis - Inviting Applications-reg.",
+   "Advertisement for filling up one post of Duty Officer (Operations Centre) on deputation basis in National Disaster Management Authority (NDMA).",
+   "Calling recommendations for the award of President’s Medal for Distinguished Service (PSM) and Medal for Meritorious Service (MSM) in respect of personnel of Police, Fire, Home Guard & Civil Defence and Correctional Services on the occasion of Republic Day- 2027- reg.",
+   "General Procedure/Guidelines for award of President's Medal for Distinguished Service (PSM) and Medal for Meritorious Service (MSM)- Revised Provisions-reg"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.mha.gov.in/index.php/our-team",
+    "text": "Our Team"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/organizational-structure",
+    "text": "Organizational Structure"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/departments-mha",
+    "text": "Departments of MHA"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/our-organisations",
+    "text": "Our Organisations"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/our-divisions",
+    "text": "Our Divisions"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/monthly-major-achievements-mha",
+    "text": "Our Achievements"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/ministry-directory",
+    "text": "Directory"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/schemes",
+    "text": "Schemes"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/services",
+    "text": "Services"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/awards",
+    "text": "Awards"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/cadre-management",
+    "text": "Cadre Management"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/public-notice",
+    "text": "Public Notice"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/reports",
+    "text": "Reports"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/acts-policies",
+    "text": "Acts, Rules and Notifications"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/orders-notices",
+    "text": "Orders and Circulars"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/gazette-notifications",
+    "text": "Recruitment Rules"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/guidelines",
+    "text": "Policies and Guidelines"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/downloads",
+    "text": "Downloads"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/press-release",
+    "text": "Press Release"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/media-photos",
+    "text": "Photos"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/media-videos",
+    "text": "Videos"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/connect-directory",
+    "text": "Directory"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/rti",
+    "text": "RTI"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/visitors-pass",
+    "text": "Visitor’s Pass"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/parliament-questions",
+    "text": "Parliament Questions"
+   },
+   {
+    "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyAsst_11122026.pdf",
+    "text": "Advertisement for filling up one post of Assistant Advisor (Information Technology) on deputation basis in NDMA."
+   },
+   {
+    "url": "https://www.mha.gov.in/files/vacancies_documents/LPAIFinanace_10122026.pdf",
+    "text": "Appointment to the Post of Member (Finance) of the Land Ports Authority of India (LPAI) on Deputation Basis – Inviting Applications- reg"
+   },
+   {
+    "url": "https://www.mha.gov.in/files/vacancies_documents/lpaiVacancyPD_10122026.pdf",
+    "text": "Appointment to the Post of Member (Planning & Development) of the Land Ports Authority of India (LPAI) on Deputation Basis - Inviting Applications-reg."
+   },
+   {
+    "url": "https://www.mha.gov.in/files/vacancies_documents/Vacancy_NDMA_09122026.pdf",
+    "text": "Advertisement for filling up one post of Duty Officer (Operations Centre) on deputation basis in National Disaster Management Authority (NDMA)."
+   },
+   {
+    "url": "https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026.pdf",
+    "text": "Calling recommendations for the award of President’s Medal for Distinguished Service (PSM) and Medal for Meritorious Service (MSM) in respect of personnel of Police, Fire, Home Guard & Civil Defence a"
+   },
+   {
+    "url": "https://www.mha.gov.in/files/whats_new_documents/ReviSOPServiceMedal_10122026.pdf",
+    "text": "General Procedure/Guidelines for award of President's Medal for Distinguished Service (PSM) and Medal for Meritorious Service (MSM)- Revised Provisions-reg"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/website-policies",
+    "text": "Website Policies"
+   },
+   {
+    "url": "https://www.mha.gov.in/index.php/related-links",
+    "text": "Related Links"
+   }
+  ],
+  "new_links_total": 33
+ },
+ {
+  "id": "a5227f137da1",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "14 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "e87e15e46fd8",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Winner Announcement for Census Pulse – Reel Challenge"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/blog/winner-announcement-census-pulse-%E2%80%93-reel-challenge",
+    "text": "Winner Announcement for Census Pulse – Reel Challenge"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "cb642b939758",
+  "site": "NCPCR",
+  "url": "https://ncpcr.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "MAITRI Portal",
+   "Mediation Cell Portal"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "1cb5dbdc88ef",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "3 new links, 2 new text blocks",
+  "added_lines": [
+   "14th Dec, 2026",
+   "Ep. 63 I How India Tracks Ships Thousands of Miles Away"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzc1ODczNGItY2QyYy00YWU5LWI3ZjctYWQ0MDA4OTNkY2ZlIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9",
+    "text": "View Dashboard"
+   },
+   {
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZmZiMzIxZTYtZjk2Yy00OTNmLWFmMTktYTM0ZTExZmRkOTVhIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9",
+    "text": "View Dashboard"
+   },
+   {
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYTBjYmVjMmItOTg0NC00ODFkLThhZjMtYWUzNmRhODhiMDYyIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9",
+    "text": "View Dashboard"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "acfcadb8a7a5",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "2 new links, 3 new text blocks",
+  "added_lines": [
+   "14 दिसम्बर 2026",
+   "Notice inviting Open e-Tender (NIT-30/2026-27) for Procurement of Integrated Receivers and Decoders for the expansion of DD Free Dish platform at Earth Station Todapur",
+   "Providing and fixing G.I. Profile sheet for i/e frame work of M.S. pipe at FM Transmitter Building at Akashvani, Mahrajganj (UP)"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT-30_2026-27-14-12-2026.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ1412.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "e300e0aa2428",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "21 new links, 16 new text blocks",
+  "added_lines": [
+   "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभार...",
+   "भारतीय रक्षा संपदा सेवा और भारतीय लागत लेखा सेवा के प्रशिक्षु अधिकारियों ने राष्ट्रपत...",
+   "प्रधानमंत्री ने धरती माता की पालन-पोषण और सहारा देने की शक्ति का आह्वान करते हुए संस्...",
+   "वैश्विक माइक्रोसॉफ्ट एज्योर सेवा बाधित होने के बाद इंडिगो की चेक-इन प्रणालियां बहाल",
+   "अल्पसंख्यक कार्य मंत्रालय ने अहमदाबाद में जियो पारसी योजना के अंतर्गत कार्यशाला-सह-पं...",
+   "भारत सरकार में विभिन्न पदों पर सीधी भर्ती",
+   "एकलव्य मॉडल आवासीय विद्यालय",
+   "ईपीएफओ के नवनियुक्त अधिकारियों के लिए एनईजीडी और पीडीयूएनएएसएस का पांच दिवसीय डिजिटल ...",
+   "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के दौरान जर्मनी के चांसलर से मुलाकात की",
+   "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के अवसर पर ब्रिटेन के प्रधानमंत्री से मुलाकात...",
+   "पश्चिम बंगाल की चिनाकुरी नंबर 3 कोयला खदान में हुए विस्फोट के संबंध में अद्यतन जानकार...",
+   "राष्ट्रीय प्राणी उद्यान ने जैव विविधता संरक्षण एवं पर्यावरण जागरुकता को बढ़ावा देने क...",
+   "ऊटी में राष्ट्रीय जनजातीय खाद्य महोत्सव के समापन के साथ जनजातीय खाद्य एवं पोषण सुरक्ष...",
+   "सीएसआईआर-एनबीआरआई में गुलदाउदी और कोलियस प्रदर्शनी-सह-फ्लोरिटेक सम्‍मेलन 2026 में फूल...",
+   "भारत-कनाडा सीईपीए: एक मजबूत आर्थिक साझेदारी की नींव",
+   "14 Dec 2026 4:20 PM"
+  ],
+  "added_lines_total": 16,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349148",
+    "text": "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभार..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349372",
+    "text": "भारतीय रक्षा संपदा सेवा और भारतीय लागत लेखा सेवा के प्रशिक्षु अधिकारियों ने राष्ट्रपत..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349315",
+    "text": "प्रधानमंत्री ने धरती माता की पालन-पोषण और सहारा देने की शक्ति का आह्वान करते हुए संस्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349316",
+    "text": "वैश्विक माइक्रोसॉफ्ट एज्योर सेवा बाधित होने के बाद इंडिगो की चेक-इन प्रणालियां बहाल"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349313",
+    "text": "अल्पसंख्यक कार्य मंत्रालय ने अहमदाबाद में जियो पारसी योजना के अंतर्गत कार्यशाला-सह-पं..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349308",
+    "text": "भारत सरकार में विभिन्न पदों पर सीधी भर्ती"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349214",
+    "text": "एकलव्य मॉडल आवासीय विद्यालय"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349310",
+    "text": "ईपीएफओ के नवनियुक्त अधिकारियों के लिए एनईजीडी और पीडीयूएनएएसएस का पांच दिवसीय डिजिटल ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349222",
+    "text": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के दौरान जर्मनी के चांसलर से मुलाकात की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349221",
+    "text": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के अवसर पर ब्रिटेन के प्रधानमंत्री से मुलाकात..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349231",
+    "text": "पश्चिम बंगाल की चिनाकुरी नंबर 3 कोयला खदान में हुए विस्फोट के संबंध में अद्यतन जानकार..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349204",
+    "text": "राष्ट्रीय प्राणी उद्यान ने जैव विविधता संरक्षण एवं पर्यावरण जागरुकता को बढ़ावा देने क..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349207",
+    "text": "ऊटी में राष्ट्रीय जनजातीय खाद्य महोत्सव के समापन के साथ जनजातीय खाद्य एवं पोषण सुरक्ष..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349205",
+    "text": "सीएसआईआर-एनबीआरआई में गुलदाउदी और कोलियस प्रदर्शनी-सह-फ्लोरिटेक सम्‍मेलन 2026 में फूल..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349379",
+    "text": "भारत-कनाडा सीईपीए: एक मजबूत आर्थिक साझेदारी की नींव"
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151298&NoteId=151298&ModuleId=16",
+    "text": "एकलव्य मॉडल आवासीय विद्यालय"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161066&NoteId=161066&ModuleId=3",
+    "text": "भारत-कनाडा सीईपीए: एक मजबूत आर्थिक साझेदारी की नींव"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261214223229.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261214223228.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261214223227.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261214223226.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 21
+ },
+ {
+  "id": "30eff54903ef",
+  "site": "Sanchar Saathi (DoT)",
+  "url": "https://sancharsaathi.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "36 new text blocks",
+  "added_lines": [
+   "65.84 lakh",
+   "40.57 lakh",
+   "469.16 lakh",
+   "437.31 lakh",
+   "14.67 lakh",
+   "62.55 lakh",
+   "61.66%",
+   "50.51%",
+   "46.19%",
+   "28.25%",
+   "49.14%",
+   "31.49%",
+   "44.16%",
+   "44.57%",
+   "38.32%",
+   "19.69%",
+   "49.27%",
+   "29.53%",
+   "38.96%",
+   "51.19%",
+   "45.83%",
+   "42.87%",
+   "53.61%",
+   "38.7%",
+   "26.54%"
+  ],
+  "added_lines_total": 36,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "d8442385ab8b",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "14 new text blocks",
+  "added_lines": [
+   "Ministry of Ports, Shipping and Waterways",
+   "Notification for Appointment of Adjudicating ...",
+   "14-Dec-2026",
+   "CG-UP-E-14122026-278735",
+   "0.74 MB",
+   "CG-DL-E-14122026-278730",
+   "CG-DL-E-14122026-278729",
+   "1.48 MB",
+   "CG-DL-E-14122026-278727",
+   "1.93 MB",
+   "CG-DL-W-14122026-278728",
+   "2.31 MB",
+   "CG-DL-W-14122026-278724",
+   "3.94 MB"
+  ],
+  "added_lines_total": 14,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "bacb3253246e",
+  "site": "Department of Personnel & Training",
+  "url": "https://dopt.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://dopt.gov.in/[object Object]",
+    "text": "Press Release Union Minister Dr Jitendra Singh joins an e-waste disposal activity at DoPT under Special Campaign 6.0"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "cba7aa721d26",
+  "site": "Department of Science & Technology",
+  "url": "https://dst.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://dst.gov.in/[object Object]",
+    "text": "Press Release Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "aa85b6ddca2f",
+  "site": "IRDAI",
+  "url": "https://irdai.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "प्रेस विज्ञप्ति - एचडीएफसीएर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश press release - order in the matter of hdfc ergo general insurance company limited"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10128348",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "c62e16bfaf8c",
+  "site": "Ministry of Labour & Employment",
+  "url": "https://labour.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://labour.gov.in/[object Object]",
+    "text": "Press Release NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recruited EPFO Officers"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "3b7cb55f3757",
+  "site": "Ministry of Power",
+  "url": "https://powermin.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://powermin.gov.in/[object Object]",
+    "text": "Press Release ASSESSMENT OF NATIONAL POWER GRID"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "713971570787",
+  "site": "Ministry of Statistics (MoSPI)",
+  "url": "https://www.mospi.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "851fc548edb8",
+  "site": "Ministry of Tourism",
+  "url": "https://tourism.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://tourism.gov.in/[object Object]",
+    "text": "Press Release Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "0a0abe86bbec",
+  "site": "Staff Selection Commission",
+  "url": "https://ssc.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-14T10:58:18Z",
+  "summary": "3 new text blocks",
+  "added_lines": [
+   "Advisory for Candidates regarding Aadhaar Data Updates and",
+   "Senior Secretariat Assistant / Upper Division Clerk Grade Limited Departmental Competitive Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel and Training (DoPT)]: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s).",
+   "Corrigendum for the post of Vocational Instructor (Except Women Training) {Post Code NE11526 to NE14426} under Phase-XIV/2026/Selection Posts Examination"
+  ],
+  "added_lines_total": 3,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "8685760968e0",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",

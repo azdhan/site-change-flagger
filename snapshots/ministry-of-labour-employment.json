@@ -134,10 +134,10 @@
   "Cabinet Approves Higher EPFO Wage Ceiling of Rs. 25,000, Expanding Mandatory Coverage",
   "Corrigendum dated 19 Dec 2025 of S.O. No.5319(E), dated the 21st November, 2025 published in the Gazette of India",
   "Recent Documents",
+  "NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recruited EPFO Officers",
   "EPFO Launches Non-Compliance Alert Response portal: Employers Can Now Respond Online to Non-Compliance alert/nudges",
   "Chief Labour Commissioner (Central) engaged with Food Corporation of India to strengthen implementation of Labour Codes and enhance labour compliance across its establishments",
   "Chief Labour Commissioner (Central) Field Officers Get First-Hand Exposure to Technology-Driven Airport Operations at GMR Aero Towers on International Civil Aviation Day",
-  "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty",
   "Explore User Personas",
   "For Researcher",
   "For IT Professional",
@@ -294,8 +294,24 @@
    "text": "View Event"
   },
   {
+   "url": "https://pmvbry.labour.gov.in/",
+   "text": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PMVBRY)"
+  },
+  {
    "url": "https://labour.gov.in/offerings/schemes-and-services/details/labour-codes-gzNzQzMtQWa",
    "text": "Labour Codes"
+  },
+  {
+   "url": "https://shramsuvidha.gov.in/",
+   "text": "Shram Suvidha Portal"
+  },
+  {
+   "url": "https://samadhan.labour.gov.in/",
+   "text": "SAMADHAN Portal"
+  },
+  {
+   "url": "https://eshram.gov.in/",
+   "text": "E-Shram"
   },
   {
    "url": "https://www.labour.gov.in/static/uploads/2026/12/b37dde4fde1537c228fca2153329247b.pdf",
@@ -318,6 +334,10 @@
    "text": "View more"
   },
   {
+   "url": "https://labour.gov.in/[object Object]",
+   "text": "Press Release NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recruited EPFO Officers"
+  },
+  {
    "url": "https://labour.gov.in/persona/For%20Researcher-cjN0cjMtQWa",
    "text": "For Researcher"
   },
@@ -330,24 +350,8 @@
    "text": "For Media"
   },
   {
-   "url": "https://shramsuvidha.gov.in/",
-   "text": "Unified Shram Suvidha Portal"
-  },
-  {
    "url": "https://ncs.gov.in/",
    "text": "National Career Service (NCS)"
-  },
-  {
-   "url": "https://samadhan.labour.gov.in/",
-   "text": "Samadhan Portal"
-  },
-  {
-   "url": "https://eshram.gov.in/",
-   "text": "e-Shram"
-  },
-  {
-   "url": "https://pmvbry.labour.gov.in/",
-   "text": "PMVBRY"
   },
   {
    "url": "https://navjivan.labour.gov.in/",
@@ -407,7 +411,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -586,7 +590,8 @@
    "Chief Labour Commissioner (Central) Field Officers Get First-Hand Exposure to Technology-Driven Airport Operations at GMR Aero Towers on International Civil Aviation Day": 0,
    "Ministry of Labour & Employment celebrates India’s historic achievement of uplifting nearly 50 crore citizens out of poverty": 0,
    "Shram Samvad: Nandurbar and Dhule Region Level Capacity-Building and Awareness Programme on Labour Codes in Maharashtra on December 7": 0,
-   "EPFO Launches Non-Compliance Alert Response portal: Employers Can Now Respond Online to Non-Compliance alert/nudges": 0
+   "EPFO Launches Non-Compliance Alert Response portal: Employers Can Now Respond Online to Non-Compliance alert/nudges": 0,
+   "NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recruited EPFO Officers": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -646,7 +651,8 @@
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
    "https://www.labour.gov.in/static/uploads/2026/12/b37dde4fde1537c228fca2153329247b.pdf": 0,
-   "https://www.labour.gov.in/static/uploads/2026/12/c775a1a7e35cdbb7d1b49f8d8e3c32c5.pdf": 0
+   "https://www.labour.gov.in/static/uploads/2026/12/c775a1a7e35cdbb7d1b49f8d8e3c32c5.pdf": 0,
+   "https://labour.gov.in/[object Object]": 0
   }
  }
 }

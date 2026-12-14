@@ -251,8 +251,6 @@
   "NUSRL-CyberPeace Cybersecurity IQ Quiz, 2026",
   "In Focus",
   "MyGov Prime",
-  "Participate Now",
-  "Agri Innovate – Agri-Students Driving Smart Solutions for Sustainable Farming",
   "Take new Pledge",
   "Take Pledge",
   "Read the Preamble",
@@ -291,6 +289,7 @@
   "Let's take part in this and be a changemaker",
   "Read More",
   "Activity : Blog",
+  "Winner Announcement for Census Pulse – Reel Challenge",
   "Winner Announcement for Online Quiz on Cyber Hygiene Practices",
   "Activity : Do/Tasks",
   "Trending In MyGov",
@@ -315,8 +314,6 @@
   "Aug 25, 2026",
   "Dec 15, 2026",
   "Play Now",
-  "The Ministry of Agriculture and Farmers Welfare, in collaboration with MyGov, invites participants to showcase innovative ideas, solutions, and practical knowle...",
-  "Nov 17, 2026",
   "Say Yes to Life, No to Drugs Pledge",
   "Encourages individuals to reject drug abuse, promoting a healthy, fulfilling life through positive choices and supporting drug-free communities.",
   "Jun 15, 2020",
@@ -326,10 +323,10 @@
   "Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026",
   "Last Date: Apr 14, 2027",
   "E-Certificate",
-  "Blue Economy and Fisheries Quiz 2026",
-  "Last Date: Dec 22, 2026",
   "KASHI TAMIL SANGAMAM 5.0",
   "Last Date: Jan 14, 2027",
+  "Blue Economy and Fisheries Quiz 2026",
+  "Last Date: Dec 22, 2026",
   "Last Date: Dec 31, 2026",
   "Khet Bachao Abhiyan Quiz 2026",
   "WDRA Awareness Quiz",
@@ -337,6 +334,7 @@
   "Quiz on Raksha Shakti Atmanirbhar Bharat",
   "Contribute to national development through technology and creative problem-solving solutions aimed for a progressive New India.",
   "Last Date:",
+  "Participate Now",
   "Poll & Survey",
   "Participate in polls/surveys and make your opinion count on national importance.",
   "Make your opinion count",
@@ -390,10 +388,10 @@
   "MG Groups",
   "Check out the Activities based on Groups",
   "Group Icon",
-  "Ministry of Electronics and Information Technology",
+  "Ministry of Home Affairs",
   "Blogs",
   "Talks",
-  "Ministry of Home Affairs",
+  "Ministry of Electronics and Information Technology",
   "watch Now",
   "Transfer of 24th installment to more than 9.34 Crore PM-KISAN beneficiaries",
   "30th October 2026 10:00 AM",
@@ -1042,10 +1040,6 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://innovateindia.mygov.in/agri-innovate-agri-students-driving-smart-solutions-for-sustainable-farming/",
-   "text": "Participate Now"
-  },
-  {
    "url": "https://pledge.mygov.in/constitution-day-2026",
    "text": "Take Pledge"
   },
@@ -1094,6 +1088,14 @@
    "text": "View All"
   },
   {
+   "url": "https://blog.mygov.in/winner-announcement-for-census-pulse-reel-challenge/",
+   "text": "Read More"
+  },
+  {
+   "url": "https://www.mygov.in/blog/winner-announcement-census-pulse-%E2%80%93-reel-challenge",
+   "text": "Winner Announcement for Census Pulse – Reel Challenge"
+  },
+  {
    "url": "https://blog.mygov.in/winner-announcement-for-online-quiz-on-cyber-hygiene-practices-2/",
    "text": "Read More"
   },
@@ -1122,11 +1124,11 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026",
+   "url": "https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0",
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0",
+   "url": "https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026",
    "text": "Take Quiz"
   },
   {
@@ -1359,7 +1361,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1844,7 +1846,8 @@
    "Hon'ble PM Narendra Modi looks forward to sharing his thoughts on themes and issues that matter to you. Prime Minister invites you to share your ideas on topics he should address on the 141th Episode of Mann Ki Baat.": 0,
    "Dec 07, 2026": 0,
    "Winner Announcement for Online Quiz on Cyber Hygiene Practices": 0,
-   "Ministry of Electronics and Information Technology": 0
+   "Ministry of Electronics and Information Technology": 0,
+   "Winner Announcement for Census Pulse – Reel Challenge": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -2093,7 +2096,9 @@
    "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/bharat-2047-letter-future-letter-writing-competition": 0,
    "https://static.mygov.in/static/resources/s3fs-public/2026-12/mygov_1797149119_90601b6a.pdf": 0,
    "https://blog.mygov.in/winner-announcement-for-online-quiz-on-cyber-hygiene-practices-2/": 0,
-   "https://www.mygov.in/blog/winner-announcement-online-quiz-cyber-hygiene-practices-1": 0
+   "https://www.mygov.in/blog/winner-announcement-online-quiz-cyber-hygiene-practices-1": 0,
+   "https://blog.mygov.in/winner-announcement-for-census-pulse-reel-challenge/": 0,
+   "https://www.mygov.in/blog/winner-announcement-census-pulse-%E2%80%93-reel-challenge": 0
   }
  }
 }

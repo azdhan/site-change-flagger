@@ -43,7 +43,6 @@
   "International Covenant on Economic, Social and Cultural Rights (ICESCR)",
   "Paris Principles",
   "Asia Pacific Forum (APF)",
-  "International Cooperation",
   "Complaints",
   "How to file an online complaint",
   "Format of complaint registration",
@@ -144,11 +143,7 @@
   "NHRC, India’s one-day Conference of State Human Rights Commissions along with Special Rapporteurs and Special Monitors in hybrid mode on 18.05.2026",
   "NHRC conducted an online hearing on complaints related to bonded labour in brick kilns across various districts of Uttar Pradesh on 16.04.2026",
   "Click to watch the NHRC award-winning short film ‘Malati’- A story of resilience and initiative by Ms Falguni Bhakta from West Bengal",
-  "Address by Smt. Droupadi Murmu, President of India on Human Rights Day celebration 2025",
-  "Human Rights Day on 10.12.2025",
-  "Address by Justice V. Ramasubramanian, Chairperson, NHRC on Human Rights Day celebration 2025",
   "Launch of NHRC India Mobile App by Smt. Droupadi Murmu, President of India on 10.12.2025",
-  "National Conference on ‘Ensuring Everyday Essentials: Public Services and Dignity for All’ on 10.12.2025",
   "Lodge & Track Complaints",
   "Suo-Motu Cases",
   "Spot Inquiries",
@@ -397,7 +392,8 @@
   "GPO Complex, INA, New Delhi - 110023, India",
   "011-24651330",
   "Toll Free- 14433",
-  "cr.nhrc@nic.in"
+  "cr.nhrc@nic.in",
+  "14-Dec-2026"
  ],
  "links": [
   {
@@ -479,10 +475,6 @@
   {
    "url": "https://nhrc.nic.in/asia-pacific-forum-of-national-human-rights-institutions-%28apf%29",
    "text": "Asia Pacific Forum (APF)"
-  },
-  {
-   "url": "https://nhrc.nic.in/international-cooperation",
-   "text": "International Cooperation"
   },
   {
    "url": "https://nhrc.nic.in/how-to-file-an-online-complaint",
@@ -775,18 +767,6 @@
   {
    "url": "https://www.youtube.com/watch?v=OqVUozait50",
    "text": "Click to watch the NHRC award-winning short film ‘Malati’- A story of resilience and initiative by Ms Falguni Bhakta from West Bengal"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Zq7t5znWvjk",
-   "text": "Address by Smt. Droupadi Murmu, President of India on Human Rights Day celebration 2025"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=zpEIhaD5mmM",
-   "text": "Human Rights Day on 10.12.2025"
-  },
-  {
-   "url": "https://youtu.be/n6c_3gctkQs",
-   "text": "Address by Justice V. Ramasubramanian, Chairperson, NHRC on Human Rights Day celebration 2025"
   },
   {
    "url": "https://www.youtube.com/watch?v=zeYEzVqmBko",
@@ -1430,7 +1410,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1860,7 +1840,8 @@
    "छत्तीसगढ़ की नाबालिग बलात्कार पीड़िता के नवजात शिशु की आंध्र प्रदेश में कथित बिक्री एवं दुर्व्यापार के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया": 0,
    "NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha": 0,
    "12-Dec-2026": 0,
-   "राष्ट्रीय मानव अधिकार आयोग, भारत ने ओडिशा के सुबरनापुर जिले के एक सरकारी विद्यालय के छात्रावास में संदिग्ध परिस्थितियों में दो विद्यार्थियों की मृत्यु होने संबंधी खबर का स्वतः संज्ञान लिया": 0
+   "राष्ट्रीय मानव अधिकार आयोग, भारत ने ओडिशा के सुबरनापुर जिले के एक सरकारी विद्यालय के छात्रावास में संदिग्ध परिस्थितियों में दो विद्यार्थियों की मृत्यु होने संबंधी खबर का स्वतः संज्ञान लिया": 0,
+   "14-Dec-2026": 0
   },
   "links": {
    "https://nhrc.nic.in/": 0,

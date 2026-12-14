@@ -165,11 +165,11 @@
   "AMC - UPSs",
   "View All Schemes Services",
   "What's New",
-  "Revised vacancy circular for filling various posts in the National Mineral Exploration and...",
-  "Circular for seeking comments of stakeholders on draft proposal for revision of Recruitment Rules...",
   "Capex Support Scheme to Promote Critical Mineral Processing",
   "M/s Aptabhumi Metals & Minerals Private Limited",
-  "Hiring of project management unit to establish National Core repository for National Mineral...",
+  "Odisha Mineral Exploration Corporation Limited (OMECL)",
+  "Rashtriya Ispat Nigam Limited (RINL)",
+  "Singareni Collieries Company Limited (SCCL)",
   "View all latest updates",
   "Recent Documents",
   "Mines and Minerals (Development and Regulation) Act, 1957",
@@ -224,7 +224,7 @@
   "Contact Number",
   "+91-11-26773640",
   "This Website belongs to the Ministry of Mines, Government of India.",
-  "10 Dec 2026",
+  "14 Dec 2026",
   "Rate this translation",
   "Do you like to give feedback",
   "Submit"
@@ -543,32 +543,28 @@
    "text": "AMC - UPSs"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b1b99f9b9b861796971001.pdf",
-   "text": "Revised vacancy circular for filling various posts in the National Mineral Exploration and..."
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0fc7dcb40fd1796196316.pdf",
-   "text": "Circular for seeking comments of stakeholders on draft proposal for revision of Recruitment Rules..."
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0e6ebe542f81796107966.pdf",
+   "url": "https://mines.gov.in/admin/imgview?filename=6b0e72986e8221796108952.pdf",
    "text": "Capex Support Scheme to Promote Critical Mineral Processing"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0d3c58af8fa1796029528.pdf",
+   "url": "https://mines.gov.in/admin/imgview?filename=6b0d5552a65c41796035922.pdf",
    "text": "M/s Aptabhumi Metals & Minerals Private Limited"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6afc29ac6f9741794910636.pdf",
-   "text": "Hiring of project management unit to establish National Core repository for National Mineral..."
+   "url": "https://mines.gov.in/admin/imgview?filename=6b094831a63e71795770417.pdf",
+   "text": "Odisha Mineral Exploration Corporation Limited (OMECL)"
+  },
+  {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b094862b73951795770466.pdf",
+   "text": "Rashtriya Ispat Nigam Limited (RINL)"
+  },
+  {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b094889987ef1795770505.pdf",
+   "text": "Singareni Collieries Company Limited (SCCL)"
   },
   {
    "url": "https://mines.gov.in/whatsnew",
    "text": "View all latest updates"
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0e72986e8221796108952.pdf",
-   "text": "Gazette Notifications Capex Support Scheme to Promote Critical Mineral Processing"
   },
   {
    "url": "https://mines.gov.in/admin/imgview?filename=6aaa585badbdc1789548635.pdf",
@@ -692,7 +688,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -933,7 +929,11 @@
    "09 Dec 2026": 0,
    "10 Dec 2026": 0,
    "Revised vacancy circular for filling various posts in the National Mineral Exploration and...": 0,
-   "DISHA Portal": 0
+   "DISHA Portal": 0,
+   "Odisha Mineral Exploration Corporation Limited (OMECL)": 0,
+   "Rashtriya Ispat Nigam Limited (RINL)": 0,
+   "Singareni Collieries Company Limited (SCCL)": 0,
+   "14 Dec 2026": 0
   },
   "links": {
    "https://mines.gov.in/": 0,
@@ -1054,7 +1054,11 @@
    "https://x.com/MinesMinIndia/status/2122309339855917397?ref_src=twsrc%5Etfw": 0,
    "https://mines.gov.in/content/nfmims": 0,
    "https://mines.gov.in/admin/imgview?filename=6b1b99f9b9b861796971001.pdf": 0,
-   "https://mines.gov.in/dishaportal": 0
+   "https://mines.gov.in/dishaportal": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b0d5552a65c41796035922.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b094831a63e71795770417.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b094862b73951795770466.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b094889987ef1795770505.pdf": 0
   }
  }
 }

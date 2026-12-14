@@ -1038,18 +1038,9 @@
   "शैक्षणिक",
   "गैर-शैक्षणिक",
   "परियोजना स्टाफ",
+  "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती",
   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती",
-  "Recruitment of 01 Junior Project Fellow (JPF) at DEGSN, NCERT",
-  "Recruitment of 01 Data Analyst at DEGSN, NCERT",
-  "एनसीईआरटी के डीईएल (DEL) में 03 डीटीपी ऑपरेटरों की भर्ती।",
-  "संशोधन सूचना",
-  "संशोधन सूचना - 2",
-  "पीएसी/पीएबी द्वारा अनुमोदित कार्यक्रमों में पूर्णतः संविदा (कॉन्ट्रैक्ट) के आधार पर डीटीपी ऑपरेटर की नियुक्ति हेतु कौशल परीक्षण (स्किल टेस्ट)।",
-  "basis",
   "Recruitment of 01 Semi Professional Assistant (SPA) at DEL, NCERT",
-  "Recruitment of 02 Consultant and 01 Junior Project Fellow (JPF) at DEPFE, NCERT",
-  "Recruitment of 01 Data Analyst at DGS, NCERT",
-  "Interview Postponed",
   "पुरालेख",
   "Result of the interview held for recruitment under Advt. No. 174/2024, NCERT",
   "Notice for Interviews",
@@ -4521,48 +4512,16 @@
    "text": "एनटीएस योजना के आकलन के लिए एक्स्प्रेशन ऑफ इंट्रेस्ट (ईओआई)"
   },
   {
+   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf",
+   "text": "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_sra-766.pdf",
    "text": "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती"
   },
   {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/DEGSN_JPF_01_750.pdf",
-   "text": "Recruitment of 01 Junior Project Fellow (JPF) at DEGSN, NCERT"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Data_Analyst_degsn_advertismennt.pdf",
-   "text": "Recruitment of 01 Data Analyst at DEGSN, NCERT"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/03_dtp_operator_277_hi.pdf",
-   "text": "एनसीईआरटी के डीईएल (DEL) में 03 डीटीपी ऑपरेटरों की भर्ती।"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_3_dtp_HI.pdf",
-   "text": "संशोधन सूचना"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf",
-   "text": "संशोधन सूचना - 2"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/19_post_dtp_operator_del_276_hi.pdf",
-   "text": "पीएसी/पीएबी द्वारा अनुमोदित कार्यक्रमों में पूर्णतः संविदा (कॉन्ट्रैक्ट) के आधार पर डीटीपी ऑपरेटर की नियुक्ति हेतु कौशल परीक्षण (स्किल टेस्ट)। basis"
-  },
-  {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/01_post_semi_professional_assistant_277.pdf",
    "text": "Recruitment of 01 Semi Professional Assistant (SPA) at DEL, NCERT"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/DEPFE-4545_cONSULTANT.pdf",
-   "text": "Recruitment of 02 Consultant and 01 Junior Project Fellow (JPF) at DEPFE, NCERT"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Advertisement_datanalyst_dgs_3273.pdf",
-   "text": "Recruitment of 01 Data Analyst at DGS, NCERT"
-  },
-  {
-   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Advertisement_datanalyst_dgs_cancellation_3294.pdf",
-   "text": "Interview Postponed"
   },
   {
    "url": "https://www.ncert.nic.in/archive-project-staff.php?ln=hi",
@@ -4754,7 +4713,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5851,7 +5810,8 @@
    "Rastriya Bal Vaigyanik Pradarshani (RBVP) - 2026": 0,
    "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT": 0,
    "Results of Selection Test of the DCGC 2027 Session": 0,
-   "संशोधन सूचना - 2": 0
+   "संशोधन सूचना - 2": 0,
+   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6767,7 +6727,8 @@
    "https://www.ncert.nic.in/desm/pdf/revised_date_of_RBVP_794.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/notices/DCGC(2027)_Final_Results.pdf": 0,
-   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf": 0
   }
  }
 }

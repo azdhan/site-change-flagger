@@ -204,14 +204,11 @@
   "On-going Consultation",
   "No Open Consultation",
   "Events",
-  "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)",
+  "Consumer Awareness Program at Serchhip (Mizoram) by Serchhip District Consumers Association",
   "Date :",
   "Time :",
-  "11:50 AM",
-  "Location :",
-  "Solan , Himachal Pradesh",
-  "Consumer Awareness Program at Serchhip (Mizoram) by Serchhip District Consumers Association",
   "06:00 PM",
+  "Location :",
   "Serchhip, Mizoram",
   "Consumer Awareness Program at Puri (Odisha) by Bhanja Institute for Rural Development (BIRD)",
   "11:00 AM",
@@ -233,6 +230,9 @@
   "Kheri, Uttar Pradesh",
   "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
   "Kasganj, Uttar Pradesh",
+  "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
+  "02:00 PM",
+  "Nizamabad, Telangana",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -982,10 +982,6 @@
    "text": "View All"
   },
   {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-solan-himachal-pradesh-himachal-upbhokta-sanrakchan",
-   "text": "Consumer Awareness Program at Solan (Himachal Pradesh) by Himachal Upbhokta Sanrakchan Parishad (Regd)"
-  },
-  {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-serchhip-mizoram-serchhip-district-consumers-association",
    "text": "Consumer Awareness Program at Serchhip (Mizoram) by Serchhip District Consumers Association"
   },
@@ -1020,6 +1016,10 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti",
    "text": "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-nizamabad-telangana-society-health-and-agriculture-1",
+   "text": "Consumer Awareness Program at Nizamabad (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1058,11 +1058,11 @@
    "text": ""
   },
   {
-   "url": "https://www.trai.gov.in/photo-gallery/trai-mycall-app",
+   "url": "https://www.trai.gov.in/photo-gallery/lecture-indian-patent-issues",
    "text": ""
   },
   {
-   "url": "https://www.trai.gov.in/photo-gallery/lecture-indian-patent-issues",
+   "url": "https://www.trai.gov.in/photo-gallery/trai-mycall-app",
    "text": ""
   },
   {
@@ -1227,7 +1227,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {

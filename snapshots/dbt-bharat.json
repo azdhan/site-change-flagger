@@ -64,7 +64,7 @@
   "Resources",
   "Connect",
   "Home page - Department of Biotechnology",
-  "Slide 9 of 14",
+  "Slide 9 of 15",
   "(opens in new tab)",
   "Announcements",
   "Public Notice: Regulatory protocol for Stem Cell Research in ASD",
@@ -148,6 +148,10 @@
   {
    "url": "https://bhashini.gov.in",
    "text": ""
+  },
+  {
+   "url": "https://dbt.gov.in/storage/media/o03xkc46wT50kES7o8EqX35yBXTV1TOIZkzCt0U4.pdf",
+   "text": "(opens in new tab)"
   },
   {
    "url": "https://dbt.gov.in/storage/media/k9I4oMDUdpPQIt1qhi2CkvxNSpZbLTOGlKLLv3bn.jpeg",
@@ -375,7 +379,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -514,7 +518,8 @@
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
    "Submit": 0,
-   "Slide 9 of 14": 0
+   "Slide 9 of 14": 0,
+   "Slide 9 of 15": 0
   },
   "links": {
    "https://www.dbt.gov.in/": 0,
@@ -575,7 +580,8 @@
    "https://www.facebook.com/DBTIndia": 0,
    "https://in.linkedin.com/company/dbtindia": 0,
    "https://www.dbt.gov.in/Letter of Acknowledgement_Department of Biotechnology.pdf": 0,
-   "https://www.dbt.gov.in/STQC_CERTIFICATE .pdf": 0
+   "https://www.dbt.gov.in/STQC_CERTIFICATE .pdf": 0,
+   "https://dbt.gov.in/storage/media/o03xkc46wT50kES7o8EqX35yBXTV1TOIZkzCt0U4.pdf": 0
   }
  }
 }

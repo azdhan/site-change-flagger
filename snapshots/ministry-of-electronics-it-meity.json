@@ -131,6 +131,7 @@
   "Guidelines for implementation of Scheme for reimbursement of Testing and Certification Charges",
   "View more",
   "What’s New",
+  "Call for project proposals in Cyber Security",
   "National Testing Agency inviting Online Applications for SHRESHTA (NETS) - 2027",
   "Recent Documents",
   "Act and policies",
@@ -331,6 +332,10 @@
    "text": "Guidelines for implementation of Scheme for reimbursement of Testing and Certification Charges"
   },
   {
+   "url": "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa",
+   "text": "Call for project proposals in Cyber Security"
+  },
+  {
    "url": "https://www.meity.gov.in/static/uploads/2026/11/54bd52b8b79c582828a5dce48f3bcbb3.pdf",
    "text": "National Testing Agency inviting Online Applications for SHRESHTA (NETS) - 2027"
   },
@@ -428,7 +433,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -665,7 +670,8 @@
    "Archives": 0,
    "Sitemap": 0,
    "Help": 0,
-   "Feedback": 0
+   "Feedback": 0,
+   "Call for project proposals in Cyber Security": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -741,7 +747,8 @@
    "https://meity.gov.in/persona/researcher-wNwIDOtQWa": 0,
    "https://meity.gov.in/persona/business-owner-AOwIDOtQWa": 0,
    "https://meity.gov.in/persona/media-QOwIDOtQWa": 0,
-   "https://innovateindia.mygov.in/cyber-security-grand-challenge/": 0
+   "https://innovateindia.mygov.in/cyber-security-grand-challenge/": 0,
+   "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa": 0
   },
   "grave_lines": {},
   "grave_links": {}

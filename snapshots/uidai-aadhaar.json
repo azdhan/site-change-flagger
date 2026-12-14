@@ -12,12 +12,6 @@
   "Media",
   "Documents",
   "Help",
-  "Your Words, Your Vision For India's Identity",
-  "Got a Creative Idea?",
-  "Give",
-  "Aadhaar",
-  "a tagline that connects with India!",
-  "Click to Participate",
   "Aadhaar App",
   "Show · Share · Verify",
   "Download Now",
@@ -292,7 +286,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {

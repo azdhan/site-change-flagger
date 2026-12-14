@@ -396,6 +396,10 @@
    "text": "View more"
   },
   {
+   "url": "https://dst.gov.in/[object Object]",
+   "text": "Press Release Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere"
+  },
+  {
    "url": "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa",
    "text": "For Students/ Research fellows"
   },
@@ -505,7 +509,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -777,7 +781,8 @@
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
    "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa": 0,
-   "https://dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa": 0
+   "https://dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa": 0,
+   "https://dst.gov.in/[object Object]": 0
   }
  }
 }

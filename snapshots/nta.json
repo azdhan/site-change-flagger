@@ -24,7 +24,7 @@
   "Common Management Admission Test (CMAT)",
   "Rashtriya Indian Military College Entrance Examination (RIMCEE)",
   "Rashtriya Military School Common Entrance Test (RMS CET)",
-  "Common Entrance Examination for Army Cadet College (ACC)",
+  "Common Entrance Examination for Army Cadet College (ACCCEE)",
   "All India AYUSH Post Graduate Entrance Test (AIAPGET)",
   "ICAR's All India Entrance Examination (ICAR-AIEEA/AICE-JRF/SRF-Ph.D.)",
   "Residential Education for Students in High Schools in Targeted Areas (SHRESHTA-NETS)",
@@ -55,15 +55,9 @@
   "NEW",
   "Joint CSIR UGC-NET December 2026 Admit Card released!",
   "Know More →",
-  "AISSEE Correction Window is Open!",
   "UGC NET Dec 2026 Admit Card Released!",
-  "RMSs CET 2026 Admit Card Released!",
-  "SHRESHTA (NETS) 2027 Portal Re-opens",
-  "SWAYAM Admit Card",
   "is live!",
-  "Joint CSIR-UGC NET December 2026 City Intimation",
   "CMAT-2027 application form",
-  "ACCCEE 2027 form",
   "National Testing Agency (NTA)",
   "to improve equity and quality in education by administering research based valid, reliable, efficient, transparent, fair and international level assessments.",
   "Read More",
@@ -1081,7 +1075,7 @@
   },
   {
    "url": "https://exams.nta.nic.in/acccee/",
-   "text": "Common Entrance Examination for Army Cadet College (ACC)"
+   "text": "Common Entrance Examination for Army Cadet College (ACCCEE)"
   },
   {
    "url": "https://exams.nta.nic.in/AIAPGET/",
@@ -1177,10 +1171,6 @@
   },
   {
    "url": "https://ugcnet.nta.nic.in/",
-   "text": "Know More"
-  },
-  {
-   "url": "http://exams.nta.nic.in/acccee/",
    "text": "Know More"
   },
   {
@@ -4757,7 +4747,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5734,7 +5724,8 @@
    "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations.": 0,
    "AISSEE Correction Window is Open!": 0,
    "Joint CSIR UGC-NET December 2026 Admit Card released!": 0,
-   "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination": 0
+   "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination": 0,
+   "Common Entrance Examination for Army Cadet College (ACCCEE)": 0
   },
   "links": {
    "https://facebook.com/nta.exams": 0,

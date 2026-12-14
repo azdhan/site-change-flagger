@@ -350,6 +350,10 @@
    "text": "View more"
   },
   {
+   "url": "https://dopt.gov.in/[object Object]",
+   "text": "Press Release Union Minister Dr Jitendra Singh joins an e-waste disposal activity at DoPT under Special Campaign 6.0"
+  },
+  {
    "url": "https://dopt.gov.in/persona/Citizen-ITM5ITMtQWa",
    "text": "Citizen"
   },
@@ -447,7 +451,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -696,7 +700,8 @@
    "https://www.instagram.com/DoPTGoI/": 0,
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
-   "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/f2cb9a9a82b96ba0e11bef5732c54af0.pdf": 0
+   "https://master-dopt.digifootprint.gov.in/static/uploads/2026/12/f2cb9a9a82b96ba0e11bef5732c54af0.pdf": 0,
+   "https://dopt.gov.in/[object Object]": 0
   }
  }
 }

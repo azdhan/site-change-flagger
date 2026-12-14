@@ -544,7 +544,7 @@
   ", Government of India. All Rights Reserved.",
   "This site is best viewed at a screen resolution of 1366×768 using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge.",
   "Disclaimer",
-  "13 December, 2026",
+  "14 December, 2026",
   "Follow us:"
  ],
  "links": [
@@ -2158,7 +2158,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2723,7 +2723,8 @@
    "10 December, 2026": 0,
    "11 December, 2026": 0,
    "12 December, 2026": 0,
-   "13 December, 2026": 0
+   "13 December, 2026": 0,
+   "14 December, 2026": 0
   },
   "links": {
    "https://www.mca.gov.in/content/mca/global/en/sitemap.html": 0,

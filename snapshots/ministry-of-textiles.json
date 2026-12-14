@@ -360,6 +360,10 @@
    "text": "View more"
   },
   {
+   "url": "https://texmin.gov.in/[object Object]",
+   "text": "Publications माननीय वस्त्र मंत्री जी"
+  },
+  {
    "url": "https://texmin.gov.in/persona/For%20Investor-QDO3MTMtQWa",
    "text": "For Investor"
   },
@@ -445,7 +449,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -693,7 +697,8 @@
    "https://www.facebook.com/TexMinIndia": 0,
    "https://www.instagram.com/texminindia": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://texmin.gov.in/[object Object]": 0
   }
  }
 }

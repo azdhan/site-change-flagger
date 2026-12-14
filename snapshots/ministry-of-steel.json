@@ -4,7 +4,7 @@
   "Skip to main content",
   "Government of India",
   "Ministry of Steel",
-  "Search",
+  "Search the Ministry website",
   "भारत सरकार",
   "GOVERNMENT OF INDIA",
   "इस्पात मंत्रालय",
@@ -87,6 +87,7 @@
   "Connect",
   "Directory",
   "Latest Studies conducted by JPC are now available on the Ministry of Steel website. Click to view.",
+  "Ministry of Steel, Government of India",
   "View Ministry of Steel video",
   "From infrastructure and defence to electric mobility and clean energy, steel is the backbone of a rising India.",
   "On India's steel sector",
@@ -196,6 +197,12 @@
   "Contact Us",
   "Web Information Manager",
   "Feedback",
+  "Sitemap",
+  "Direct Contact",
+  "Phone:",
+  "011-24155791",
+  "Email:",
+  "itgs-steel@gov.in",
   "Stay Connected",
   "Copyright © 2025 All Rights Reserved."
  ],
@@ -561,51 +568,47 @@
    "text": ""
   },
   {
-   "url": "https://twitter.com/SteelMinIndia",
+   "url": "https://x.com/SteelMinIndia",
    "text": "Posts by @SteelMinIndia"
   },
   {
-   "url": "https://x.com/SteelMinIndia",
-   "text": "View on X"
-  },
-  {
    "url": "https://www.youtube.com/@ministryofsteel4845",
-   "text": "View channel"
+   "text": "Posts by @SteelMinIndia"
   },
   {
    "url": "https://www.facebook.com/@SteelMinIndia",
-   "text": "View on Facebook"
+   "text": "Posts by @SteelMinIndia"
   },
   {
    "url": "https://www.instagram.com/steelminindia/",
-   "text": "View on Instagram"
+   "text": "Posts by @SteelMinIndia"
   },
   {
-   "url": "https://www.nmdc.co.in//",
+   "url": "https://www.nmdc.co.in/",
    "text": ""
   },
   {
-   "url": "https://www.sail.co.in//",
+   "url": "https://www.sail.co.in/",
    "text": ""
   },
   {
-   "url": "https://www.meconlimited.co.in//",
+   "url": "https://www.meconlimited.co.in/",
    "text": ""
   },
   {
-   "url": "https://moil.nic.in//",
+   "url": "https://moil.nic.in/",
    "text": ""
   },
   {
-   "url": "https://www.mstcindia.co.in//",
+   "url": "https://www.mstcindia.co.in/",
    "text": ""
   },
   {
-   "url": "https://www.kioclltd.in//",
+   "url": "https://www.kioclltd.in/",
    "text": ""
   },
   {
-   "url": "https://www.vizagsteel.com//",
+   "url": "https://www.vizagsteel.com/",
    "text": ""
   },
   {
@@ -666,7 +669,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -873,7 +876,15 @@
    "50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraordinary Achievement Under PM Narendra Modi’s Leadership": 0,
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd": 0,
    "Ministry of Steel Organises Workshop on Corporate Social Responsibility to Strengthen Community Development": 0,
-   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0,
+   "Search the Ministry website": 0,
+   "Ministry of Steel, Government of India": 0,
+   "Sitemap": 0,
+   "Direct Contact": 0,
+   "Phone:": 0,
+   "011-24155791": 0,
+   "Email:": 0,
+   "itgs-steel@gov.in": 0
   },
   "links": {
    "https://steel.gov.in/": 0,
@@ -994,7 +1005,14 @@
    "https://www.instagram.com/steelminindia/?hl=en": 0,
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345683&reg=48&lang=1": 0,
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378&reg=48&lang=1&v=sd": 0,
-   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344857&reg=48&lang=2": 0,
+   "https://www.nmdc.co.in/": 0,
+   "https://www.sail.co.in/": 0,
+   "https://www.meconlimited.co.in/": 0,
+   "https://moil.nic.in/": 0,
+   "https://www.mstcindia.co.in/": 0,
+   "https://www.kioclltd.in/": 0,
+   "https://www.vizagsteel.com/": 0
   }
  }
 }

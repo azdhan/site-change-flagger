@@ -218,7 +218,7 @@
   "Accessibility Statement",
   "Content Owned and Maintained by National Informatics Centre, Ministry of Electronics & IT (MeitY) | Government of India",
   "Website is Designed, Developed and Hosted by National Informatics Centre, Ministry of Electronics & IT (MeitY) | Government of India",
-  "December 07, 2026",
+  "December 14, 2026",
   "Follow Us"
  ],
  "links": [
@@ -892,7 +892,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-14T10:58:18Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1115,7 +1115,8 @@
    "Content Owned and Maintained by National Informatics Centre, Ministry of Electronics & IT (MeitY) | Government of India": 0,
    "Website is Designed, Developed and Hosted by National Informatics Centre, Ministry of Electronics & IT (MeitY) | Government of India": 0,
    "December 07, 2026": 0,
-   "Follow Us": 0
+   "Follow Us": 0,
+   "December 14, 2026": 0
   },
   "links": {
    "https://www.meity.gov.in/": 0,
