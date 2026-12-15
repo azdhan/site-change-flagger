@@ -110,6 +110,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 1 of 4",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -479,7 +480,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -658,7 +659,8 @@
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
    "Submit": 0,
-   "The Jan Vishwas (Amendment of Provisions) Act, 2026": 0
+   "The Jan Vishwas (Amendment of Provisions) Act, 2026": 0,
+   "Slide 1 of 4": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

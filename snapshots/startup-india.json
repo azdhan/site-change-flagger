@@ -256,8 +256,9 @@
   "Government Body",
   "E-mail Id",
   "Type your Query",
-  "Toll Free Number: 1800 115 565",
-  "Working Hrs: 10:00 am - 5:30 pm",
+  "Toll-Free Number: 1800 115 565",
+  "Working Days: Monday to Saturday",
+  "Working Hours: 9:00 AM - 5:30 PM",
   "Terms of Use",
   "Use Startup India Logo",
   "Request For Proposal",
@@ -267,7 +268,7 @@
   "Site map",
   "users have visited the Startup India portal since inception",
   "© 2026 Startup India. All Rights Reserved.",
-  "19-NOV-2026 | 09:54 PM",
+  "15-DEC-2026 | 05:30 PM",
   "1,09,81,843 users have visited the Startup India portal since inception.",
   "Thank you for subscribing to Startup India",
   "Click here to know more",
@@ -752,7 +753,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1083,7 +1084,11 @@
    "Congratulations!": 0,
    "Your Password has been changed successfully.": 0,
    "Login here": 0,
-   "UNDP Challenge": 0
+   "UNDP Challenge": 0,
+   "Toll-Free Number: 1800 115 565": 0,
+   "Working Days: Monday to Saturday": 0,
+   "Working Hours: 9:00 AM - 5:30 PM": 0,
+   "15-DEC-2026 | 05:30 PM": 0
   },
   "links": {
    "https://www.startupindia.gov.in/": 0,

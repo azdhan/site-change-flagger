@@ -99,11 +99,11 @@
   "Digital Sky",
   "Loading content ...",
   "What’s New",
+  "IndiGo check-in systems restored after global Microsoft Azure outage Posted On: 14 Dec 2026",
   "Union Civil Aviation Minister Shri Kinjarapu Rammohan Naidu Graces RGNAU’s 3rd Convocation; 69 Students Awarded Degrees and Diplomas Posted On: 07…",
   "Ministry of Civil Aviation launches Hub & Spoke International Flight Operations from Guwahati Posted On: 06 Dec 2026",
   "Cabinet Approves MoU with Republic of Singapore for Aviation MRO Posted On: 25 Nov 2026",
   "Cabinet approves development of Greenfield Airport at Doloo, Silchar, Assam at an estimated cost of 2,014 crore Posted On: 25 Nov 2026",
-  "Digi Yatra Begins International Passenger Trials at Seven Airports Posted On: 01 Nov 2026",
   "Recent Documents",
   "हाल के दस्तावेज़",
   "Request for Participation in Market Sounding Session – Delhi, 30 October 2026",
@@ -328,6 +328,10 @@
    "text": "Vacancies / रिक्तियाँ"
   },
   {
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349270&reg=48&lang=1",
+   "text": "IndiGo check-in systems restored after global Microsoft Azure outage Posted On: 14 Dec 2026"
+  },
+  {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346729&reg=48&lang=1",
    "text": "Union Civil Aviation Minister Shri Kinjarapu Rammohan Naidu Graces RGNAU’s 3rd Convocation; 69 Students Awarded Degrees and Diplomas Posted On: 07…"
   },
@@ -342,10 +346,6 @@
   {
    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2341193&reg=48&lang=1",
    "text": "Cabinet approves development of Greenfield Airport at Doloo, Silchar, Assam at an estimated cost of 2,014 crore Posted On: 25 Nov 2026"
-  },
-  {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2331200&reg=48&lang=1",
-   "text": "Digi Yatra Begins International Passenger Trials at Seven Airports Posted On: 01 Nov 2026"
   },
   {
    "url": "https://www.civilaviation.gov.in/sites/default/files/2026-10/aai_ad_english_16x20.pdf",
@@ -465,7 +465,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -613,7 +613,8 @@
    "CQW": 0,
    "CERTIFIED": 0,
    "Connect with us": 0,
-   "Copyright © 2026 - All Rights Reserved, Ministry of Civil Aviation": 0
+   "Copyright © 2026 - All Rights Reserved, Ministry of Civil Aviation": 0,
+   "IndiGo check-in systems restored after global Microsoft Azure outage Posted On: 14 Dec 2026": 0
   },
   "links": {
    "https://www.civilaviation.gov.in/": 0,
@@ -694,7 +695,8 @@
    "https://x.com/MoCA_GoI": 0,
    "https://www.facebook.com/MoCAIndia/": 0,
    "https://www.instagram.com/moca_goi/": 0,
-   "https://www.youtube.com/@Ministrycivilaviation": 0
+   "https://www.youtube.com/@Ministrycivilaviation": 0,
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349270&reg=48&lang=1": 0
   }
  }
 }

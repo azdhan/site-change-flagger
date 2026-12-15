@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "हिं",
+  "à¤¹à¤¿à¤‚",
   "About Us",
   "Products & Services",
   "R&D",
@@ -49,7 +49,7 @@
   "SKOCH Award 2026 – Gold",
   "Technology Sabha Awards 2026 for AI category",
   "Expression of Interestfor transfer of technology (ToT) implement C-V2X Communication ...",
-  "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ...",
+  "Supply of Laboratory Equipment and Consumable",
   "Achievements",
   "High Performance Computing, Grid & Cloud Computing",
   "Cyber Security & Cyber Forensics",
@@ -304,8 +304,8 @@
    "text": "Expression of Interestfor transfer of technology (ToT) implement C-V2X Communication ..."
   },
   {
-   "url": "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=",
-   "text": "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ..."
+   "url": "http://cdac.in/index.aspx?id=tenders_details&token=NTg2MTY4Njc=",
+   "text": "Supply of Laboratory Equipment and Consumable"
   },
   {
    "url": "https://www.cdac.in/index.aspx?id=download",
@@ -500,10 +500,6 @@
    "text": "Products Service Solution Interactive book"
   },
   {
-   "url": "https://amritmahotsav.nic.in/",
-   "text": ""
-  },
-  {
    "url": "https://www.bhimupi.org.in/",
    "text": ""
   },
@@ -577,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -719,7 +715,8 @@
    "rights reserved.": 0,
    "Top": 0,
    "à¤¹à¤¿à¤‚": 0,
-   "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ...": 0
+   "SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED DPMP SOLUTION, INCLUDING PRIVACY ...": 0,
+   "Supply of Laboratory Equipment and Consumable": 0
   },
   "links": {
    "https://airawat.cdac.in/": 0,
@@ -831,7 +828,8 @@
    "https://www.cdac.in/index.aspx?id=reach_us": 0,
    "https://www.cdac.in/index.aspx?id=sitemap": 0,
    "https://forms.gle/JYAc24393saL1jYA7": 0,
-   "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=": 0
+   "http://cdac.in/index.aspx?id=tenders_details&token=NDQyMTAyMTE=": 0,
+   "http://cdac.in/index.aspx?id=tenders_details&token=NTg2MTY4Njc=": 0
   }
  }
 }

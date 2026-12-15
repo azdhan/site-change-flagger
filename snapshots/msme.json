@@ -108,6 +108,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 5 of 13",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -477,7 +478,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -658,7 +659,8 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Slide 5 of 13": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

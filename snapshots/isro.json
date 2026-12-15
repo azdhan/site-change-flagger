@@ -27,6 +27,7 @@
   "related activities of all ISRO Centres spread across the country. It will be a frequently updated",
   "portal.",
   "Latest News",
+  "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission",
   "Call for Registration: ISRO START 2027 Programme for Academic Institutions",
   "Update on GSLV-F18/NVS-03 Mission",
   "Golden Jubilee Celebrations of RESPOND and ISRO Academia Day 2026",
@@ -534,6 +535,10 @@
   {
    "url": "https://www.isro.gov.in/Tenders.html",
    "text": "More Info."
+  },
+  {
+   "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
+   "text": "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission"
   },
   {
    "url": "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html",
@@ -1673,7 +1678,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2170,7 +2175,8 @@
    "Welcome": 0,
    "Call for Registration: ISRO START 2027 Programme for Academic Institutions": 0,
    "October, 2026 and Fifth Ministerial Conference on": 0,
-   "Space Applications for": 0
+   "Space Applications for": 0,
+   "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission": 0
   },
   "links": {
    "https://www.isro.gov.in/Mission_GSLVF18.html": 0,
@@ -2466,7 +2472,8 @@
    "https://www.isro.gov.in/MonthlySummary.html": 0,
    "https://www.isro.gov.in/IndiaSpacePolicy.html": 0,
    "https://www.isro.gov.in/Website_Policy.html": 0,
-   "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html": 0
+   "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html": 0,
+   "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html": 0
   }
  }
 }

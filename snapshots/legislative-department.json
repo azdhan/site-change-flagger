@@ -103,6 +103,7 @@
   "Contact Us",
   "RTI",
   "Grievance Redressal",
+  "Slide 5 of 6",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -129,8 +130,8 @@
   "Recent Documents",
   "RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department",
   "List of Repealed Laws From June, 2014 To June, 2026",
+  "Legal Glossary 2026",
   "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909",
-  "List of Repealed Acts from 1950 to May, 2014",
   "Explore User Personas",
   "For External Faculty Members",
   "Administrative Ministry/Department Representative",
@@ -415,7 +416,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -583,7 +584,9 @@
    "Do you like to give feedback": 0,
    "Submit": 0,
    "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909": 0,
-   "List of Repealed Acts from 1950 to May, 2014": 0
+   "List of Repealed Acts from 1950 to May, 2014": 0,
+   "Slide 5 of 6": 0,
+   "Legal Glossary 2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

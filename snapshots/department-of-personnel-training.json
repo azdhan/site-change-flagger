@@ -109,6 +109,7 @@
   "Citizen Corner",
   "Employees Corner",
   "Parliament Questions",
+  "Slide 5 of 14",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -137,10 +138,10 @@
   "Nomination of the recommended candidates to AIS and other Central Services Group ‘A’ for the 101st Common Foundation Course (CFC) to be held from 7th December, 2026 at LBSNAA, Mussoorie – reg.",
   "One-Week In-Service Training Programme during the year 2026-27 -Cancelled.",
   "Recent Documents",
+  "Successful Conclusion of Special Campaign 6.0 by Department of Personnel & Training",
   "Union Minister Dr Jitendra Singh joins an e-waste disposal activity at DoPT under Special Campaign 6.0",
   "Union Minister Jitendra Singh inaugurates workplace Creche and Blood Donation Camp",
   "Third Meeting of Hindi Advisory Committee of the Ministry of Personnel, Public Grievances and Pensions - October 2026",
-  "Dr. Jitendra Singh Launches 'Special Swachhata Campaign 6.0' Across Personnel, Science & Technology and Earth Sciences Ministries",
   "Explore User Personas",
   "Citizen",
   "Government Employee",
@@ -351,7 +352,7 @@
   },
   {
    "url": "https://dopt.gov.in/[object Object]",
-   "text": "Press Release Union Minister Dr Jitendra Singh joins an e-waste disposal activity at DoPT under Special Campaign 6.0"
+   "text": "Press Release Successful Conclusion of Special Campaign 6.0 by Department of Personnel & Training"
   },
   {
    "url": "https://dopt.gov.in/persona/Citizen-ITM5ITMtQWa",
@@ -451,7 +452,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -630,7 +631,9 @@
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
    "Submit": 0,
-   "02nd One Year Post Graduate Program for Executives in Public Policy Management [PGPEx(PPM)] by Indian Institute of Management, Mumbai – 2026-27 – extension of last date": 0
+   "02nd One Year Post Graduate Program for Executives in Public Policy Management [PGPEx(PPM)] by Indian Institute of Management, Mumbai – 2026-27 – extension of last date": 0,
+   "Slide 5 of 14": 0,
+   "Successful Conclusion of Special Campaign 6.0 by Department of Personnel & Training": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

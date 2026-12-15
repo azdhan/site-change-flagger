@@ -164,7 +164,7 @@
   "यह वेबसाइट सूचना एवं प्रसारण मंत्रालय, भारत सरकार की है",
   "अपडेट के लिए सदस्यता लें",
   "अंतिम अद्यतन:",
-  "14 दिसम्बर 2026"
+  "15 दिसम्बर 2026"
  ],
  "links": [
   {
@@ -300,7 +300,7 @@
    "text": "संपर्क करें"
   },
   {
-   "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-29th-november-2026?target=inapp&type=group_issue&nid=5978",
+   "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018",
    "text": ""
   },
   {
@@ -609,7 +609,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -818,7 +818,8 @@
    "सरकार चंडीगढ़ और अहमदाबाद में सीबीएफसी के दो नए कार्यालय खोलेगी; 30 वर्षों के बाद नेटवर्क का पहली बार विस्तार": 0,
    "10 दिसम्बर 2026": 0,
    "11 दिसम्बर 2026": 0,
-   "14 दिसम्बर 2026": 0
+   "14 दिसम्बर 2026": 0,
+   "15 दिसम्बर 2026": 0
   },
   "links": {
    "https://mib.gov.in/hi": 0,
@@ -1012,7 +1013,8 @@
    "https://www.mib.gov.in/hi/help": 0,
    "https://www.mib.gov.in/hi/feedback": 0,
    "https://www.mib.gov.in/hi/connect/notification/FAQs": 0,
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347595&reg=3&lang=2": 0
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347595&reg=3&lang=2": 0,
+   "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018": 0
   },
   "grave_lines": {},
   "grave_links": {}

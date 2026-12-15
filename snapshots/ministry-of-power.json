@@ -101,6 +101,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 2 of 3",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -416,7 +417,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -591,7 +592,8 @@
    "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector- Revision-regarding": 0,
    "ASSESSMENT OF NATIONAL POWER GRID": 0,
    "Grid Stability and Energy Storage": 0,
-   "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector-Revision dated 10.12.2026": 0
+   "Public Procurement (Preference to Make in India) to provide for Purchase Preference (linked with local content) in respect of Power Sector-Revision dated 10.12.2026": 0,
+   "Slide 2 of 3": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

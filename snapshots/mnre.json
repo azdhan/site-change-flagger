@@ -108,6 +108,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 6 of 12",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -482,7 +483,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -660,7 +661,8 @@
    "State-wise Renewable Energy Installed Capacity": 0,
    "State-wise Non-Fossil Power Installed Capacity": 0,
    "Share of Renewable Energy, Nuclear and Thermal Power": 0,
-   "Overall Pipeline Status of Non-Fossil Power Capacity": 0
+   "Overall Pipeline Status of Non-Fossil Power Capacity": 0,
+   "Slide 6 of 12": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

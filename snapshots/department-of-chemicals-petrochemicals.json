@@ -569,39 +569,39 @@
    "text": "India Chemical 2024"
   },
   {
-   "url": "https://chemicals.gov.in/disclaimer",
+   "url": "https://chemicals.gov.in/index.php/disclaimer",
    "text": "Disclaimer"
   },
   {
-   "url": "https://chemicals.gov.in/privacy-policy",
+   "url": "https://chemicals.gov.in/index.php/privacy-policy",
    "text": "Privacy policy"
   },
   {
-   "url": "https://chemicals.gov.in/website-policies",
+   "url": "https://chemicals.gov.in/index.php/website-policies",
    "text": "Website policy"
   },
   {
-   "url": "https://chemicals.gov.in/help",
+   "url": "https://chemicals.gov.in/index.php/help",
    "text": "Help"
   },
   {
-   "url": "https://chemicals.gov.in/faq",
+   "url": "https://chemicals.gov.in/index.php/faq",
    "text": "FAQ"
   },
   {
-   "url": "https://chemicals.gov.in/feedback-form",
+   "url": "https://chemicals.gov.in/index.php/feedback-form",
    "text": "Feedback"
   },
   {
-   "url": "https://chemicals.gov.in/sitemap",
+   "url": "https://chemicals.gov.in/index.php/sitemap",
    "text": "Sitemap"
   },
   {
-   "url": "https://chemicals.gov.in/terms-condition",
+   "url": "https://chemicals.gov.in/index.php/terms-condition",
    "text": "Terms & Conditions"
   },
   {
-   "url": "https://chemicals.gov.in/member/login",
+   "url": "https://chemicals.gov.in/index.php/member/login",
    "text": "Log in"
   },
   {
@@ -614,7 +614,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -875,7 +875,16 @@
    "https://chemicals.gov.in/terms-condition": 0,
    "https://chemicals.gov.in/member/login": 0,
    "https://chemicals.gov.in/sites/default/files/inline-files/Certificate_of_Department_of_Chemicals_%26_Petrochemicals.PDF": 0,
-   "https://chemicals.gov.in/sites/default/files/inline-files/CABE_CoC_216_chemicals.gov_.in_08Sep2025_Signed.pdf": 0
+   "https://chemicals.gov.in/sites/default/files/inline-files/CABE_CoC_216_chemicals.gov_.in_08Sep2025_Signed.pdf": 0,
+   "https://chemicals.gov.in/index.php/disclaimer": 0,
+   "https://chemicals.gov.in/index.php/privacy-policy": 0,
+   "https://chemicals.gov.in/index.php/website-policies": 0,
+   "https://chemicals.gov.in/index.php/help": 0,
+   "https://chemicals.gov.in/index.php/faq": 0,
+   "https://chemicals.gov.in/index.php/feedback-form": 0,
+   "https://chemicals.gov.in/index.php/sitemap": 0,
+   "https://chemicals.gov.in/index.php/terms-condition": 0,
+   "https://chemicals.gov.in/index.php/member/login": 0
   }
  }
 }

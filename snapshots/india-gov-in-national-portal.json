@@ -30,6 +30,9 @@
   "News on All India Radio",
   "Doordarshan News",
   "Web Directory",
+  "The page you’re looking for is not available.",
+  "India.gov.in is currently under maintenance.",
+  "Go to Homepage",
   "India.gov.in is currently under maintenance",
   "Some sections of the portal are temporarily unavailable while we carry out scheduled maintenance. We apologise for the inconvenience and appreciate your patience.",
   "National Informatics Centre (NIC) logo",
@@ -83,10 +86,14 @@
   {
    "url": "https://igod.gov.in/",
    "text": "Web Directory"
+  },
+  {
+   "url": "https://www.india.gov.in/",
+   "text": "Go to Homepage"
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -293,7 +300,10 @@
    "Big Cursor": 0,
    "News on All India Radio": 0,
    "India.gov.in is currently under maintenance": 0,
-   "Some sections of the portal are temporarily unavailable while we carry out scheduled maintenance. We apologise for the inconvenience and appreciate your patience.": 0
+   "Some sections of the portal are temporarily unavailable while we carry out scheduled maintenance. We apologise for the inconvenience and appreciate your patience.": 0,
+   "The page you’re looking for is not available.": 0,
+   "India.gov.in is currently under maintenance.": 0,
+   "Go to Homepage": 0
   },
   "links": {
    "https://www.india.gov.in/calendar": 0,
@@ -368,7 +378,8 @@
    "https://www.myscheme.gov.in/": 0,
    "https://www.pib.gov.in/index.aspx?reg=48&lang=2": 0,
    "https://newsonair.gov.in/": 0,
-   "https://igod.gov.in/": 0
+   "https://igod.gov.in/": 0,
+   "https://www.india.gov.in/": 0
   }
  }
 }

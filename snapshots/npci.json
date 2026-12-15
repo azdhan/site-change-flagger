@@ -183,7 +183,7 @@
    "text": "Register a complaint"
   },
   {
-   "url": "https://www.npci.org.in/netcfastag-status",
+   "url": "https://rajmargyatra.nhai.gov.in/",
    "text": "NETC FASTag Status"
   },
   {
@@ -344,7 +344,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -515,7 +515,8 @@
    "https://www.linkedin.com/company/npci/?originalSubdomain=in": 0,
    "https://x.com/NPCI_NPCI": 0,
    "https://www.youtube.com/channel/UCF3QKWw5HX5pHYlUM_OjiEw": 0,
-   "https://www.instagram.com/npcigroup?igsh=YXpzbmZhZWsyb25r": 0
+   "https://www.instagram.com/npcigroup?igsh=YXpzbmZhZWsyb25r": 0,
+   "https://rajmargyatra.nhai.gov.in/": 0
   }
  }
 }

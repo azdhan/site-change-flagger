@@ -108,6 +108,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 5 of 7",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -137,9 +138,9 @@
   "National Frequency Allocation Plan-2025",
   "Recent Documents",
   "SIM binding directions to messaging app providers effective from 1.1.2027",
-  "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty",
-  "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)",
+  "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing",
   "\"Nomination of ITS officers for MCTP Phase-II (Management Component) Batch-02\" scheduled during 4th January 2027 to 16th January 2027",
+  "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)",
   "Explore User Personas",
   "FOR MEDIA",
   "For Industry Professional",
@@ -457,7 +458,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -721,7 +722,9 @@
    "Union Home Minister and Minister of Cooperation Shri Amit Shah to grace Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026": 0,
    "Taken on Strength in respect of officer of ITS Gr A- Shri Rahul Sahu (21425)": 0,
    "Ministry of Communications Celebrates India’s Historic Milestone of Lifting Nearly 50 Crore Citizens out of Poverty": 0,
-   "SIM binding directions to messaging app providers effective from 1.1.2027": 0
+   "SIM binding directions to messaging app providers effective from 1.1.2027": 0,
+   "Slide 5 of 7": 0,
+   "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

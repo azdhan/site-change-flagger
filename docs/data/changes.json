@@ -1,5 +1,662 @@
 [
  {
+  "id": "02e9cc091f3c",
+  "site": "C-DOT (telecom R&D)",
+  "url": "https://cdot.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Corrigendum: Notice for Amendment to Adv. No. C-DOT/HR/REC/2026/05/01"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.cdot.in/cdotweb/assets/docs/curr_openings/adv/Corrigendum151226.pdf",
+    "text": "New Corrigendum: Notice for Amendment to Adv. No. C-DOT/HR/REC/2026/05/01 15-12-2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "50e5f8454ba2",
+  "site": "Competition Commission of India (CCI)",
+  "url": "https://www.cci.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new links, 2 new text blocks",
+  "added_lines": [
+   "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities.",
+   "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://www.cci.gov.in/antitrust/press-release/details/727",
+    "text": "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities."
+   },
+   {
+    "url": "https://www.cci.gov.in/antitrust/press-release/details/726",
+    "text": "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund a"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "f498b89afa6a",
+  "site": "DPIIT",
+  "url": "https://dpiit.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Slide 1 of 4"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "820143e836f0",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "Slide 5 of 7",
+   "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "a49f37979a7a",
+  "site": "IN-SPACe (space / satcom)",
+  "url": "https://www.inspace.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "34 new text blocks",
+  "added_lines": [
+   "slide 1 of 34",
+   "slide 2 of 34",
+   "slide 3 of 34",
+   "slide 4 of 34",
+   "slide 5 of 34",
+   "slide 6 of 34",
+   "slide 7 of 34",
+   "slide 8 of 34",
+   "slide 9 of 34",
+   "slide 10 of 34",
+   "slide 11 of 34",
+   "slide 12 of 34",
+   "slide 13 of 34",
+   "slide 14 of 34",
+   "slide 15 of 34",
+   "slide 16 of 34",
+   "slide 17 of 34",
+   "slide 18 of 34",
+   "slide 19 of 34",
+   "slide 20 of 34",
+   "slide 21 of 34",
+   "slide 22 of 34",
+   "slide 23 of 34",
+   "slide 24 of 34",
+   "slide 25 of 34"
+  ],
+  "added_lines_total": 34,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "6f0a90cbc32a",
+  "site": "Legislative Department",
+  "url": "https://legislative.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "Slide 5 of 6",
+   "Legal Glossary 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "e0517371dd8f",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "भारत सरकार के वाणिज्य और उद्योग मंत्रालय के तहत वाणिज्य विभाग देश के बाहरी व्यापार को बढ़ावा देने और विनियमित करने वाली नीतियों को तैयार करने और लागू करने के लिए जिम्मेदार है। यह विभाग निर्यात को सुविधाजनक बनाकर, बाजार तक पहुंच बढ़ाकर और अंतर्राष्ट्रीय बाजारों में भारतीय वस्तुओं और सेवाओं की प्रतिस्पर्धात्मकता का समर्थन करके वैश्विक व्यापार प्रणाली में भारत की स्थिति को मजबूत करने में महत्वपूर्ण भूमिका निभाता है।",
+   "विश्व व्यापार संगठन (डब्ल्यूटीओ), जिनेवा (स्विट्जरलैंड) में अनुसंधान अधिकारी, भारत के स्थायी मिशन (पीएमआई) के पद को प्रतिनियुक्ति के आधार पर भरना",
+   "18/दिसंबर/2025",
+   "अंतिम बार अद्यतन किया गयाः 15-12-2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "b85770941e20",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "15 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "fd047c3be00f",
+  "site": "Ministry of Women & Child Development",
+  "url": "https://wcd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link, 13 new text blocks",
+  "added_lines": [
+   "किसानों के लिए नए बाजार, नए अवसर!",
+   "भारत-अमेरिका व्यापार समझौते से समुद्री उत्पादों, बासमती चावल, मसालों, चाय और कॉफी के निर्यात के नए अवसर खुलेंगे। साथ ही, संवेदनशील कृषि और डेयरी क्षेत्रों के हितों की सुरक्षा सुनिश्चित की जाएगी।",
+   "#IndiaUSTradeDeal https://t.co/iDOZm4h6u5",
+   "December 15, 2026",
+   "भारत-अमेरिका व्यापार सहयोग को नई दिशा",
+   "द्विपक्षीय व्यापार समझौते पर वार्ताओं की प्रगति से भारतीय निर्यातकों, MSMEs, किसानों, मछुआरों और उद्योगों के लिए नए अवसर खुलेंगे",
+   "वर्ष 2030 तक द्विपक्षीय व्यापार को 500 अरब अमेरिकी डॉलर तक ले जाने का लक्ष्य।",
+   "#IndiaUSTradeDeal https://t.co/8KOSfvbe2E",
+   "New opportunities. Stronger partnerships. Greater market access.",
+   "The India–US Interim Bilateral Trade Agreement aims to expand trade opportunities for businesses, MSMEs, farmers and industries, with a target of USD 500 billion in bilateral trade by 2030.",
+   "#IndiaUSTradeDeal https://t.co/Bu5jWDGNO7",
+   "New markets, new opportunities for farmers!…",
+   "New direction to India-America trade cooperation…"
+  ],
+  "added_lines_total": 13,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "f1adc177af68",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new links, 8 new text blocks",
+  "added_lines": [
+   "Dec 15, 2026 - Jan 14, 2027",
+   "STPI Logo Design Contest 2026",
+   "Software Technology Parks of India (STPI), a premier S&T organization under the Ministry of Electronics & Information Technology, invites creative professionals, students, designers and the public at large in collaboration with MyGov to participate in a Logo design Contest to design a new bilingual (Hindi & English) logo that reflects STPI’s role, functions, mandate and excellence.",
+   "Dec 15, 2026 - Jan 15, 2027",
+   "SCIENCE NEXT Kal Ke Sapne Aaj Ki Khoj Poster Competition",
+   "Ministry of Science and Technology",
+   "To nurture a scientifically empowered and self-reliant India, it is essential to encourage scientific temperament and innovation-driven thinking from an early age.",
+   "Exciting Prizes"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/task/stpi-logo-design-contest-2026",
+    "text": "STPI Logo Design Contest 2026"
+   },
+   {
+    "url": "https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition",
+    "text": "SCIENCE NEXT Kal Ke Sapne Aaj Ki Khoj Poster Competition"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "d20bc8190397",
+  "site": "NPCI",
+  "url": "https://www.npci.org.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://rajmargyatra.nhai.gov.in/",
+    "text": "NETC FASTag Status"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "d9535882a042",
+  "site": "NPPA (film / OTT certification)",
+  "url": "https://nppa.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "11 new text blocks",
+  "added_lines": [
+   "(PDF, 632.48 KB)",
+   "• 0.62 MB",
+   "14-Dec-2026",
+   "Dark Mode",
+   "Invert Colors",
+   "Increase Color Saturation",
+   "Increase Text Size",
+   "Decrease Text Size",
+   "Highlight Links",
+   "Hide Images",
+   "Large Cursor"
+  ],
+  "added_lines_total": 11,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "225875229182",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link, 5 new text blocks",
+  "added_lines": [
+   "AOE on Long Range Identification and Tracking (LRIT) System",
+   "15th Dec, 2026",
+   "Jitesh Pandey of MedBlue Innovations, an #STPI-incubated startup | #digitalindia",
+   "Digital India WhatsApp CHANNEL | #digitalindia",
+   "Discover the challenges MedTech startups faced"
+  ],
+  "added_lines_total": 5,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/events/aoe-on-long-range-identification-and-tracking-lrit-system/",
+    "text": "AOE on Long Range Identification and Tracking (LRIT) System"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "b45064309aba",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new links, 3 new text blocks",
+  "added_lines": [
+   "15 दिसम्बर 2026",
+   "Water proofing treatment over roof of office building (PGF building, O.B. Garage & Property Store room) of DDK at Shankar Nagar, Raipur (CG) during the year 2026-27",
+   "Providing, fabrication & fixing of acoustic treated false ceiling, panelling, skirting, cornice along with painting & polishing in Transmitter hall, Emergency Studio, Engineer office room & Corridor at Akashvani Hardoi, Etah, Basti (Uttar Pradesh) & Anupgarh (Rajasthan)."
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NOTICE-INVITING-E-TENDER-NIT2326-27-304-DT-12.15.2026.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "c0913f072cd3",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "21 new links, 17 new text blocks",
+  "added_lines": [
+   "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation",
+   "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स क...",
+   "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 202...",
+   "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
+   "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा कर...",
+   "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने...",
+   "सीसीआई ने नोवो होल्डिंग्स ए/एस और अगस्त्य कैपिटल इंडिया ग्रोथ फंड द्वारा ट्रॉपिकल एग्...",
+   "सीसीआई ने एनबी होल्डिंग्स कॉर्पोरेशन द्वारा जियो क्रेडिट लिमिटेड में 49.90% तक शेयरधा...",
+   "भारतीय डाक एवं दूरसंचार लेखा और वित्त सेवा (आईपी एंड टीएएफएस) ने 52वां स्थापना दिवस ‘...",
+   "केंद्रीय मंत्री श्री नितिन गडकरी ने कहा: प्रौद्योगिकी आधारित मोबिलिटी से रोजगार और स्...",
+   "पूर्वोत्तर क्षेत्र विकास मंत्रालय (डोनर) गरीबी से लगभग 50 करोड़ लोगों को बाहर निकालने...",
+   "अमेरिका भारत की जेनेरिक दवाओं और फार्मास्यूटिकल सामग्रियों को टैरिफ-मुक्त पहुँच की सु...",
+   "केंद्रीय मंत्री डॉ. मनसुख मांडविया ने हर जिले और शिक्षण संस्थान तक 'माई भारत' और राष्...",
+   "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में राष्ट्रहित और किसान हित सर्वोपरि, डील म...",
+   "युवा भारत को डाक सेवाओं की दुनिया से जोड़ने के डाक विभाग ने 'एक दिन के लिए डाकिया' पह...",
+   "औषधियों के गुणवत्ता मानक बनाए रखना",
+   "15 Dec 2026 9:03 PM"
+  ],
+  "added_lines_total": 17,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349656",
+    "text": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350097",
+    "text": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स क..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350060",
+    "text": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 202..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350002",
+    "text": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349986",
+    "text": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा कर..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350049",
+    "text": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350005",
+    "text": "सीसीआई ने नोवो होल्डिंग्स ए/एस और अगस्त्य कैपिटल इंडिया ग्रोथ फंड द्वारा ट्रॉपिकल एग्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350017",
+    "text": "सीसीआई ने एनबी होल्डिंग्स कॉर्पोरेशन द्वारा जियो क्रेडिट लिमिटेड में 49.90% तक शेयरधा..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350016",
+    "text": "भारतीय डाक एवं दूरसंचार लेखा और वित्त सेवा (आईपी एंड टीएएफएस) ने 52वां स्थापना दिवस ‘..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350036",
+    "text": "केंद्रीय मंत्री श्री नितिन गडकरी ने कहा: प्रौद्योगिकी आधारित मोबिलिटी से रोजगार और स्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350003",
+    "text": "पूर्वोत्तर क्षेत्र विकास मंत्रालय (डोनर) गरीबी से लगभग 50 करोड़ लोगों को बाहर निकालने..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350020",
+    "text": "अमेरिका भारत की जेनेरिक दवाओं और फार्मास्यूटिकल सामग्रियों को टैरिफ-मुक्त पहुँच की सु..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350015",
+    "text": "केंद्रीय मंत्री डॉ. मनसुख मांडविया ने हर जिले और शिक्षण संस्थान तक 'माई भारत' और राष्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349939",
+    "text": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में राष्ट्रहित और किसान हित सर्वोपरि, डील म..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350006",
+    "text": "युवा भारत को डाक सेवाओं की दुनिया से जोड़ने के डाक विभाग ने 'एक दिन के लिए डाकिया' पह..."
+   },
+   {
+    "url": "https://pib.gov.in/FactsheetDetails.aspx?id=151301&NoteId=151301&ModuleId=16",
+    "text": "औषधियों के गुणवत्ता मानक बनाए रखना"
+   },
+   {
+    "url": "https://www.pib.gov.in/WebcastMore.aspx?webcast_tempID=1252",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261215223341.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261215223340.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261215223339.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261215223338.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 21
+ },
+ {
+  "id": "f853b6544539",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link, 9 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 15, 2026)",
+   "*(As at 3.00pm of December 15, 2026)",
+   "December 14, 2026",
+   ": 6.7194% #",
+   ": 7.0770% #",
+   ": 7.2102% #",
+   ": 7.3677% #",
+   ": 7.6472% #",
+   "RBI Issues Amendment Directions on ‘Branch Authorisation’"
+  ],
+  "added_lines_total": 9,
+  "new_links": [
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+    "text": "RBI Issues Amendment Directions on ‘Branch Authorisation’"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "2a1bd94123f3",
+  "site": "TDSAT",
+  "url": "https://www.tdsat.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "2 new links, 2 new text blocks",
+  "added_lines": [
+   "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027.",
+   "TDSAT CALENDAR 2027"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://www.tdsat.gov.in/admin/news/uploads/NOTICE 15122026.pdf",
+    "text": "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027."
+   },
+   {
+    "url": "https://www.tdsat.gov.in/admin/news/uploads/TDSAT CALENDAR 2027.pdf",
+    "text": "TDSAT CALENDAR 2027"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "d268f4b4a99b",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "3 new links, 7 new text blocks",
+  "added_lines": [
+   "15th December 2026",
+   "TRAI Assesses Mobile Network Quality Across Farrukhabad city and connecting routes, Kannauj city and connecting routes & Kanpur to Aligarh Highway via Kannauj",
+   "14th December 2026",
+   "Press Release on Country's first Digital Connectivity Rating certificates presented to two properties in India in a ceremony held at TRAI",
+   "Consumer Awareness Program at Haridwar (Uttarakhand) by PMRY Club",
+   "Haridwar , Uttarakhand",
+   "15 December, 2026"
+  ],
+  "added_lines_total": 7,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-farrukhabad-city-and",
+    "text": "TRAI Assesses Mobile Network Quality Across Farrukhabad city and connecting routes, Kannauj city and connecting routes & Kanpur to Aligarh Highway via Kannauj"
+   },
+   {
+    "url": "https://www.trai.gov.in/notifications/press-release/press-release-countrys-first-digital-connectivity-rating-certificates",
+    "text": "Press Release on Country's first Digital Connectivity Rating certificates presented to two properties in India in a ceremony held at TRAI"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-haridwar-uttarakhand-pmry-club",
+    "text": "Consumer Awareness Program at Haridwar (Uttarakhand) by PMRY Club"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "60dc6961d9d6",
+  "site": "UIDAI (Aadhaar)",
+  "url": "https://uidai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Developer Section"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "b10a98c57a5e",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "16 new text blocks",
+  "added_lines": [
+   "Seeks to impose ADD on copper data cables...",
+   "15-Dec-2026",
+   "CG-DL-E-15122026-278806",
+   "Government of The National Capital Territory of Delhi",
+   "Industrial Relations Delhi Rules 2026...",
+   "SG-DL-E-15122026-278804",
+   "1.64 MB",
+   "Delhi Waqf Tribunal...",
+   "SG-DL-E-15122026-278803",
+   "1.04 MB",
+   "Publication of E gazette Notification for Dec...",
+   "CG-MH-E-15122026-278802",
+   "1.68 MB",
+   "CG-DL-W-15122026-278789",
+   "CG-DL-W-15122026-278771",
+   "3.92 MB"
+  ],
+  "added_lines_total": 16,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "e67e17d42ade",
+  "site": "Department of Chemicals & Petrochemicals",
+  "url": "https://chemicals.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://chemicals.gov.in/index.php/privacy-policy",
+    "text": "Privacy policy"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "dfdd1270f661",
+  "site": "Department of Personnel & Training",
+  "url": "https://dopt.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Successful Conclusion of Special Campaign 6.0 by Department of Personnel & Training"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "9f6e40b41910",
+  "site": "Department of Science & Technology",
+  "url": "https://dst.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "New material combinations show promise for flexible electronics and self-powered sensors"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "3069909469a7",
+  "site": "Ministry of Civil Aviation",
+  "url": "https://www.civilaviation.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349270&reg=48&lang=1",
+    "text": "IndiGo check-in systems restored after global Microsoft Azure outage Posted On: 14 Dec 2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "d300f04f91c0",
+  "site": "Ministry of Statistics (MoSPI)",
+  "url": "https://www.mospi.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797329760684_8e31bfe4-b14d-46b8-bf87-fb9a904c4f93_Monthly_Press_note_Nov_2026.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "3cfa8b1bb9ff",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-15T16:59:05Z",
+  "summary": "3 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/assam-rifles-lifts-the-overall-trophy-as-best-team-in-the-31st-nhrc-annual-debate-competition-for-capfs",
+    "text": "15 Dec 2026 Assam Rifles lifts the overall trophy as best team in the 31st NHRC Annual Debate Competition for CAPFs"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-to-hold-open-hearing-and-camp-sitting-at-bengaluru,-karnataka-on-17th-and-18th-december-2026",
+    "text": "15 Dec 2026 NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-indias-month-long-in-person-winter-internship-programme---2026-for-postgraduate-level-students-begins-in-new-delhi",
+    "text": "14 Dec 2026 NHRC, India’s month-long in-person Winter Internship Programme - 2026 for postgraduate-level students begins in New Delhi"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
   "id": "dbf4d286fda0",
   "site": "DPIIT",
   "url": "https://dpiit.gov.in/",

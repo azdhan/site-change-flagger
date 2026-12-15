@@ -106,6 +106,8 @@
   "was that no separate dispute settlement mechanism was available to adjudicate upon disputes",
   "between the Licensor and Licensee for quite some time.",
   "LATEST UPDATES",
+  "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027.",
+  "TDSAT CALENDAR 2027",
   "VACANCY CIRCULAR DATED 30TH NOVEMBER, 2026 FOR THE POSTS OF REGISTRAR, DIRECTOR, DEPUTY REGISTRAR, ACCOUNTS OFFICER, ADMINISTRATIVE OFFICER, COURT MASTER/PS, ACCOUNTANT, LIBRARIAN, PA/STENOGRAPHER GR. ‘C’ AND STENOGRAPHER ‘II’ IN TDSAT",
   "NOTICE DATED 23.11.2026 REGARDING SITTING OF HON'BLE COURT NO.1",
   "NOTICE DATED 19.11.2026 REGARDING SITTING OF HON'BLE COURT NO.2",
@@ -251,6 +253,14 @@
    "text": "Disposed of Cases"
   },
   {
+   "url": "https://www.tdsat.gov.in/admin/news/uploads/NOTICE 15122026.pdf",
+   "text": "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027."
+  },
+  {
+   "url": "https://www.tdsat.gov.in/admin/news/uploads/TDSAT CALENDAR 2027.pdf",
+   "text": "TDSAT CALENDAR 2027"
+  },
+  {
    "url": "https://www.tdsat.gov.in/admin/news/uploads/vacancy circular30112026.pdf",
    "text": "VACANCY CIRCULAR DATED 30TH NOVEMBER, 2026 FOR THE POSTS OF REGISTRAR, DIRECTOR, DEPUTY REGISTRAR, ACCOUNTS OFFICER, ADMINISTRATIVE OFFICER, COURT MASTER/PS, ACCOUNTANT, LIBRARIAN, PA/STENOGRAPHER GR."
   },
@@ -368,7 +378,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -515,7 +525,9 @@
    "Ministry of Communications, Department of Telecommunications": 0,
    "© Telecom Disputes Settlement and Appellate Tribunal. Designed & Developed by National Informatics Centre (NIC)": 0,
    "This website stores a session cookie so that forms on the site can be submitted securely. It is not used to identify you for advertising.": 0,
-   "I understand": 0
+   "I understand": 0,
+   "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027.": 0,
+   "TDSAT CALENDAR 2027": 0
   },
   "links": {
    "https://tdsat.gov.in/": 0,
@@ -572,7 +584,9 @@
    "https://tdsat.gov.in/vacancy-circular": 0,
    "https://www.sci.gov.in/": 0,
    "https://lawmin.gov.in/": 0,
-   "https://www.dot.gov.in/": 0
+   "https://www.dot.gov.in/": 0,
+   "https://www.tdsat.gov.in/admin/news/uploads/NOTICE 15122026.pdf": 0,
+   "https://www.tdsat.gov.in/admin/news/uploads/TDSAT CALENDAR 2027.pdf": 0
   }
  }
 }

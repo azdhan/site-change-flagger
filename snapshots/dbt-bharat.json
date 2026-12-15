@@ -84,6 +84,7 @@
   "Manual for fellows (JRF) to onboard on the CFP Portal",
   "Result of DBT-RA Cal II 2024-25",
   "What's New",
+  "Indo-German Joint Call on Bioeconomy",
   "Advertisement No. 06/2026 of BRIC-CDFD",
   "Advertisement along with application format for appointment to the post of Director in four iBRIC institutions (NBRC,IBSD, NII & inStem)",
   "Advertisement for the Post of Accountant (Direct Recruitment) vide Advt. No. 40/2026, BRIC-ILS",
@@ -208,6 +209,10 @@
   {
    "url": "https://www.dbt.gov.in/offerings/call-for-proposals",
    "text": "View More"
+  },
+  {
+   "url": "https://www.dbt.gov.in/offerings/whats-new/indo-german-joint-call-on-bioeconomy",
+   "text": "Indo-German Joint Call on Bioeconomy"
   },
   {
    "url": "https://www.dbt.gov.in/offerings/whats-new/advertisement-no-062026-of-bric-cdfd",
@@ -379,7 +384,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -519,7 +524,8 @@
    "Do you like to give feedback": 0,
    "Submit": 0,
    "Slide 9 of 14": 0,
-   "Slide 9 of 15": 0
+   "Slide 9 of 15": 0,
+   "Indo-German Joint Call on Bioeconomy": 0
   },
   "links": {
    "https://www.dbt.gov.in/": 0,
@@ -581,7 +587,8 @@
    "https://in.linkedin.com/company/dbtindia": 0,
    "https://www.dbt.gov.in/Letter of Acknowledgement_Department of Biotechnology.pdf": 0,
    "https://www.dbt.gov.in/STQC_CERTIFICATE .pdf": 0,
-   "https://dbt.gov.in/storage/media/o03xkc46wT50kES7o8EqX35yBXTV1TOIZkzCt0U4.pdf": 0
+   "https://dbt.gov.in/storage/media/o03xkc46wT50kES7o8EqX35yBXTV1TOIZkzCt0U4.pdf": 0,
+   "https://www.dbt.gov.in/offerings/whats-new/indo-german-joint-call-on-bioeconomy": 0
   }
  }
 }

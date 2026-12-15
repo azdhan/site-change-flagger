@@ -228,8 +228,8 @@
   "Report No.20 of 2017 - Compliance audit Union Government (Defence Services) Navy and Coast Guard",
   "Direct Tax",
   "12-August, 2026",
-  "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
   "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
+  "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
   "Report of the Comptroller and Auditor General of India for the year ended March 2024 Performance Audit Report ...",
   "Andhra Pradesh",
   "SFAR for the year ended 31 March 2019 (Report No. 4 of 2020)",
@@ -249,8 +249,9 @@
   "Report No. 03 of 2026 Audit Report (Civil) on IT Audit of CFMS - Government of Bihar",
   "Report of the Report No. 2 of 2026: Comptroller and Auditor General of India on State Finances for the ...",
   "Chhattisgarh",
+  "Report of the Comptroller and Auditor General of India on State Public Sector Enterprises for the period ...",
+  "Report No. 6 of 2026 – Report on Performance and Compliance Audit (Civil & Revenue) for the period ended March 2024, Government ...",
   "Report No. 4 of 2026-Report of the Comptroller and Auditor General of India on State Finances for the ...",
-  "Reports No. 5 of 2026 : Report of the Comptroller and Auditor General of India on Implementation of Pradhan Mantri ...",
   "Delhi",
   "Performance Audit on Functioning of Universities of GNCTD (Report 4 of 2025)",
   "Performance Audit on Functioning of Delhi Jal Board (Report 3 of 2025)",
@@ -346,7 +347,6 @@
   "Report of the Comptroller and Auditor General of India on State Finances for the year 2023-24",
   "Report of the Comptroller and Auditor General of India on Social, Economic and Revenue Sectors for the ...",
   "Uttar Pradesh",
-  "Report of the Comptroller and Auditor General of India on State Public Sector Enterprises for the period ...",
   "Report of the Comptroller and Auditor General of India on Working of Uttar Pradesh State Industrial Development ...",
   "Performance Audit (Civil) Report No. 10 of 2025: AYUSH",
   "REPORT NO 16 OF 2018- Performance Audit of Working of ICDs and CFSs",
@@ -1113,12 +1113,12 @@
    "text": "View All Report"
   },
   {
-   "url": "https://cag.gov.in/en/audit-report/details/125842",
-   "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
-  },
-  {
    "url": "https://cag.gov.in/en/audit-report/details/125840",
    "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125842",
+   "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/125150",
@@ -1193,16 +1193,16 @@
    "text": "Viaw All Report"
   },
   {
+   "url": "https://cag.gov.in/en/audit-report/details/125883",
+   "text": "Report of the Comptroller and Auditor General of India on State Public Sector Enterprises for the period ..."
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125880",
+   "text": "Report No. 6 of 2026 – Report on Performance and Compliance Audit (Civil & Revenue) for the period ended March 2024, Government ..."
+  },
+  {
    "url": "https://cag.gov.in/en/audit-report/details/125579",
    "text": "Report No. 4 of 2026-Report of the Comptroller and Auditor General of India on State Finances for the ..."
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/125578",
-   "text": "Report No. 4 of 2026-Report of the Comptroller and Auditor General of India on State Finances for the ..."
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/125491",
-   "text": "Reports No. 5 of 2026 : Report of the Comptroller and Auditor General of India on Implementation of Pradhan Mantri ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report?gt=49&state%5B0%5D=68",
@@ -2094,7 +2094,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2641,7 +2641,8 @@
    "Copyright © 2026 Comptroller and Auditor General of India. All Rights Reserved.": 0,
    "Top": 0,
    "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...": 0,
-   "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ...": 0
+   "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ...": 0,
+   "Report No. 6 of 2026 – Report on Performance and Compliance Audit (Civil & Revenue) for the period ended March 2024, Government ...": 0
   },
   "links": {
    "https://cag.gov.in/en/page-cag-of-india": 0,
@@ -3032,7 +3033,9 @@
    "https://cag.gov.in/en/page-web-information-manager": 0,
    "https://www.india.gov.in/": 0,
    "https://cag.gov.in/en/audit-report/details/125866": 0,
-   "https://cag.gov.in/en/audit-report/details/125868": 0
+   "https://cag.gov.in/en/audit-report/details/125868": 0,
+   "https://cag.gov.in/en/audit-report/details/125883": 0,
+   "https://cag.gov.in/en/audit-report/details/125880": 0
   }
  }
 }

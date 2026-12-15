@@ -53,10 +53,12 @@
   "Contact Us",
   "Visit New Website",
   "NEW",
-  "Joint CSIR UGC-NET December 2026 Admit Card released!",
-  "Know More →",
-  "UGC NET Dec 2026 Admit Card Released!",
+  "NIFTEE-2027 Category Correction Window",
   "is live!",
+  "Know More →",
+  "Joint CSIR UGC-NET Correction Window!",
+  "Joint CSIR UGC-NET December 2026 Admit Card released!",
+  "UGC NET Dec 2026 Admit Card Released!",
   "CMAT-2027 application form",
   "National Testing Agency (NTA)",
   "to improve equity and quality in education by administering research based valid, reliable, efficient, transparent, fair and international level assessments.",
@@ -66,6 +68,9 @@
   "National Testing Agency (NTA) has been established as a premier, specialist, autonomous and self-sustained testing organization to conduct entrance examinations for admission/fellowship in higher educational institutions.",
   "To assess competence of candidates for admissions has always been a challenge in terms of matching with research based international standards, efficiency, transparency and error free delivery.",
   "Latest @ NTA",
+  "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.",
+  "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.",
+  "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.",
   "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination",
   "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027",
   "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations.",
@@ -1042,7 +1047,7 @@
    "text": "UGC National Eligibility Test (UGC-NET)"
   },
   {
-   "url": "https://exams.nta.nic.in/cuet-pg/",
+   "url": "https://nta.gov.in/exams/cuet-pg/",
    "text": "Common University Entrance Test-PG (CUET-PG)"
   },
   {
@@ -1184,6 +1189,18 @@
   {
    "url": "https://examprepkaro.nta.gov.in/login",
    "text": "Exam Prep Karo"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf",
+   "text": "Read More"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
+   "text": "Read More"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
+   "text": "Read More"
   },
   {
    "url": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
@@ -4747,7 +4764,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5725,7 +5742,12 @@
    "AISSEE Correction Window is Open!": 0,
    "Joint CSIR UGC-NET December 2026 Admit Card released!": 0,
    "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination": 0,
-   "Common Entrance Examination for Army Cadet College (ACCCEE)": 0
+   "Common Entrance Examination for Army Cadet College (ACCCEE)": 0,
+   "NIFTEE-2027 Category Correction Window": 0,
+   "Joint CSIR UGC-NET Correction Window!": 0,
+   "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.": 0,
+   "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.": 0,
+   "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.": 0
   },
   "links": {
    "https://facebook.com/nta.exams": 0,
@@ -6672,7 +6694,11 @@
    "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf": 0,
-   "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf": 0
+   "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf": 0,
+   "https://nta.gov.in/exams/cuet-pg/": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": 0
   }
  }
 }

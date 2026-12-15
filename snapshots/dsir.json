@@ -109,6 +109,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 1 of 2",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -136,8 +137,8 @@
   "FI Notice Lower Tax Regime",
   "Recent Documents",
   "DSIR Internal Committee (IC) - Women",
-  "Monthly Major Achievements- July 2026 Hindi",
   "Monthly Major Achievements- July 2026",
+  "Monthly Major Achievements- July 2026 Hindi",
   "Monthly Major Achievements- June 2026",
   "Explore User Personas",
   "Industrial R&D personals",
@@ -441,7 +442,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -613,7 +614,8 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Slide 1 of 2": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

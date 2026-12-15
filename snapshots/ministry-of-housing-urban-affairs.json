@@ -106,6 +106,7 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 5 of 18",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -143,10 +144,10 @@
   "Standard Specifications and guidelines for Urban",
   "Brochure for Ph.D. Sponsorship Programme 2026-27",
   "Recent Documents",
-  "Notification by the Department of Urban Development, Government of NCT of Delhi – CG-DL-E-09122026-278557",
-  "Proposed Modifications to the Master Plan for Delhi (MPD)/Zonal Development Plan – Notification No. CG-DL-E-09122026-278551",
   "Strengthening Urban Water Security through Ecological Approaches: India Shares Key Initiatives at UN Water Conference 2026",
-  "Proposed Modifications to the Master Plan for Delhi (MPD) and Zonal Development Plan – Notification No. CG-DL-E-08122026-278537",
+  "Proposed Modifications to the Master Plan for Delhi (MPD)/Zonal Development Plan – Notification No. CG-DL-E-09122026-278551",
+  "Notification by the Department of Urban Development, Government of NCT of Delhi – CG-DL-E-09122026-278557",
+  "Proposed Modifications to the Master Plan for Delhi (MPD) and Zonal Development Plan",
   "Explore User Personas",
   "Government Employee",
   "Policy Maker",
@@ -401,7 +402,7 @@
   },
   {
    "url": "https://mohua.gov.in/[object Object]",
-   "text": "Gazettes Notifications Notification by the Department of Urban Development, Government of NCT of Delhi – CG-DL-E-09122026-278557"
+   "text": "Press Release Strengthening Urban Water Security through Ecological Approaches: India Shares Key Initiatives at UN Water Conference 2026"
   },
   {
    "url": "https://mohua.gov.in/persona/Government%20Employee-gTMzkTMtQWa",
@@ -497,7 +498,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -687,7 +688,9 @@
    "Union Minister Shri Manohar Lal confers SVANidhi Samman Awards 2026": 0,
    "Notification by the Department of Urban Development, Government of NCT of Delhi – CG-DL-E-09122026-278557": 0,
    "Proposed Modifications to the Master Plan for Delhi (MPD)/Zonal Development Plan – Notification No. CG-DL-E-09122026-278551": 0,
-   "Proposed Modifications to the Master Plan for Delhi (MPD) and Zonal Development Plan – Notification No. CG-DL-E-08122026-278537": 0
+   "Proposed Modifications to the Master Plan for Delhi (MPD) and Zonal Development Plan – Notification No. CG-DL-E-08122026-278537": 0,
+   "Slide 5 of 18": 0,
+   "Proposed Modifications to the Master Plan for Delhi (MPD) and Zonal Development Plan": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

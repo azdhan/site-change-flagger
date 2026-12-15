@@ -127,8 +127,8 @@
   "INR / 1 AED",
   "INR / 10000 IDR",
   "INR / 1 RUB*",
-  "(As at 1.00pm of December 11, 2026)",
-  "*(As at 3.00pm of December 11, 2026)",
+  "(As at 1.00pm of December 15, 2026)",
+  "*(As at 3.00pm of December 15, 2026)",
   "(Source : FBIL)",
   "Archives",
   "Lending / Deposit Rates",
@@ -143,20 +143,20 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.80% - 5.95%",
+  "4.80% - 6.00%",
   "as on",
-  "December 10, 2026",
+  "December 14, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
-  ": 6.9468% #",
+  ": 6.7194% #",
   "6.53% GS 2031",
-  ": 7.0999% #",
+  ": 7.0770% #",
   "6.94% GS 2036",
-  ": 7.2519% #",
+  ": 7.2102% #",
   "7.06% GS 2041",
-  ": 7.4036% #",
+  ": 7.3677% #",
   "7.63% GS 2056",
-  ": 7.6757% #",
+  ": 7.6472% #",
   "91 day T-bills",
   "6.1449%*",
   "182 day T-bills",
@@ -178,6 +178,7 @@
   "Updated Today",
   "Citizen's Corner",
   "ReKYC",
+  "RBI Issues Amendment Directions on ‘Branch Authorisation’",
   "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
   "Final Directions on Concentration Norms of RCBs",
   "Developments in India’s Balance of Payments for the Month of October 2026",
@@ -240,6 +241,8 @@
   "View",
   "More",
   "what’s new items",
+  "Tenders Awarded",
+  "Tenders",
   "RBI Kehta Hai",
   "Indian Currency",
   "Citizen's Charter",
@@ -320,7 +323,7 @@
   "Research Portal",
   "Top",
   "Back to previous page",
-  "Links",
+  "Links :",
   "COVID-19 Measures",
   "E-LMS",
   "Events",
@@ -331,7 +334,6 @@
   "RBI Clarifications",
   "RBI’s Vision and Values",
   "(652 KB)",
-  "Tenders",
   "Follow",
   "RSS",
   "Twitter",
@@ -663,6 +665,10 @@
    "text": "ReKYC"
   },
   {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+   "text": "RBI Issues Amendment Directions on ‘Branch Authorisation’"
+  },
+  {
    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
    "text": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’"
   },
@@ -901,6 +907,18 @@
   {
    "url": "https://www.rbi.org.in/scripts/NewLinkDetails.aspx",
    "text": "View More what’s new items"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+   "text": "Press Releases"
+  },
+  {
+   "url": "https://www.rbi.org.in/Scripts/Bs_ViewTendersAwarded_New.aspx",
+   "text": "Tenders Awarded"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx",
+   "text": "Tenders"
   },
   {
    "url": "https://rbikehtahai.rbi.org.in/",
@@ -1604,7 +1622,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-13T10:13:31Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1989,7 +2007,16 @@
    "Publications Weekly": 0,
    "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’": 0,
    "Links :": 0,
-   "(652 KB)": 0
+   "(652 KB)": 0,
+   "(As at 1.00pm of December 15, 2026)": 0,
+   "*(As at 3.00pm of December 15, 2026)": 0,
+   "December 14, 2026": 0,
+   ": 6.7194% #": 0,
+   ": 7.0770% #": 0,
+   ": 7.2102% #": 0,
+   ": 7.3677% #": 0,
+   ": 7.6472% #": 0,
+   "RBI Issues Amendment Directions on ‘Branch Authorisation’": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,
@@ -2309,7 +2336,8 @@
    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172": 0,
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171": 0,
    "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187": 0,
-   "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx": 0
+   "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx": 0,
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201": 0
   }
  }
 }

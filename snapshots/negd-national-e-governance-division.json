@@ -144,6 +144,8 @@
   "Daman & Diu",
   "17 DEC, 2026",
   "View more",
+  "AOE on Long Range Identification and Tracking (LRIT) System",
+  "Delhi",
   "DPDP Act Readiness Workshop in Chennai",
   "Chennai",
   "18 DEC, 2026",
@@ -153,10 +155,7 @@
   "DPDP Act Readiness Workshop in Coimbatore",
   "Coimbatore",
   "7 JAN, 2027",
-  "DPDP Act Readiness Workshop in Pune",
-  "Pune",
-  "18 JAN, 2027",
-  "14th Dec, 2026",
+  "15th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -323,9 +322,9 @@
   "First G-20 Infrastructure Working Group (IWG) Meeting in Pune",
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
-  "Ep. 63 I How India Tracks Ships Thousands of Miles Away",
-  "Ep. 62 I Future-Ready Governance for Viksit Bharat 2047 | Digital India – Ask Our Experts",
-  "Don’t trust the face. Verify the facts",
+  "Jitesh Pandey of MedBlue Innovations, an #STPI-incubated startup | #digitalindia",
+  "Digital India WhatsApp CHANNEL | #digitalindia",
+  "Discover the challenges MedTech startups faced",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -565,6 +564,10 @@
    "text": "Internal Complaints Committee"
   },
   {
+   "url": "https://www.youtube.com/live/7n7BjNmWp3Q?si=b9zZRARXPZKzzauC",
+   "text": ""
+  },
+  {
    "url": "https://www.indiahandmade.com/",
    "text": ""
   },
@@ -729,6 +732,10 @@
    "text": "DPDP Act Readiness Workshop in Daman & Diu"
   },
   {
+   "url": "https://negd.gov.in/events/aoe-on-long-range-identification-and-tracking-lrit-system/",
+   "text": "AOE on Long Range Identification and Tracking (LRIT) System"
+  },
+  {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
    "text": "DPDP Act Readiness Workshop in Chennai"
   },
@@ -739,10 +746,6 @@
   {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-coimbatore/",
    "text": "DPDP Act Readiness Workshop in Coimbatore"
-  },
-  {
-   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-pune/",
-   "text": "DPDP Act Readiness Workshop in Pune"
   },
   {
    "url": "https://negd.gov.in/photos",
@@ -1413,15 +1416,15 @@
    "text": ""
   },
   {
-   "url": "https://www.youtube.com/watch?v=7n7BjNmWp3Q",
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/r5swHLnCH1g",
    "text": ""
   },
   {
-   "url": "https://www.youtube.com/watch?v=HmiNOwWPZDM",
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/rte2NcL4bP0",
    "text": ""
   },
   {
-   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/fSMCCJBBaZs",
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/IwBrYilKjXs",
    "text": ""
   },
   {
@@ -1474,7 +1477,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1851,7 +1854,12 @@
    "12th Dec, 2026": 0,
    "13th Dec, 2026": 0,
    "14th Dec, 2026": 0,
-   "Ep. 63 I How India Tracks Ships Thousands of Miles Away": 0
+   "Ep. 63 I How India Tracks Ships Thousands of Miles Away": 0,
+   "AOE on Long Range Identification and Tracking (LRIT) System": 0,
+   "15th Dec, 2026": 0,
+   "Jitesh Pandey of MedBlue Innovations, an #STPI-incubated startup | #digitalindia": 0,
+   "Digital India WhatsApp CHANNEL | #digitalindia": 0,
+   "Discover the challenges MedTech startups faced": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2145,7 +2153,12 @@
    "https://app.powerbi.com/view?r=eyJrIjoiNzc1ODczNGItY2QyYy00YWU5LWI3ZjctYWQ0MDA4OTNkY2ZlIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9": 0,
    "https://app.powerbi.com/view?r=eyJrIjoiZmZiMzIxZTYtZjk2Yy00OTNmLWFmMTktYTM0ZTExZmRkOTVhIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9": 0,
    "https://app.powerbi.com/view?r=eyJrIjoiYTBjYmVjMmItOTg0NC00ODFkLThhZjMtYWUzNmRhODhiMDYyIiwidCI6IjliZDllNTJjLWU1MGItNDUzYS04MzA0LTczMjY4NWM4Y2NlOSJ9": 0,
-   "https://www.youtube.com/watch?v=7n7BjNmWp3Q": 0
+   "https://www.youtube.com/watch?v=7n7BjNmWp3Q": 0,
+   "https://www.youtube.com/live/7n7BjNmWp3Q?si=b9zZRARXPZKzzauC": 0,
+   "https://negd.gov.in/events/aoe-on-long-range-identification-and-tracking-lrit-system/": 0,
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/r5swHLnCH1g": 0,
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/rte2NcL4bP0": 0,
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/IwBrYilKjXs": 0
   }
  }
 }

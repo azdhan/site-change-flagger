@@ -1042,6 +1042,7 @@
   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 वरिष्ठ अनुसंधान एसोसिएट की भर्ती",
   "Recruitment of 01 Semi Professional Assistant (SPA) at DEL, NCERT",
   "पुरालेख",
+  "Notice regarding for recruitment under Advt. No. 174/2024, NCERT",
   "Result of the interview held for recruitment under Advt. No. 174/2024, NCERT",
   "Notice for Interviews",
   "Notice regarding screening of Applications for filling under Advt. No. 177/2026, NCERT",
@@ -4528,6 +4529,10 @@
    "text": "पुरालेख"
   },
   {
+   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/PUBLIC_NOTICE 2-12152026043730.pdf",
+   "text": "Notice regarding for recruitment under Advt. No. 174/2024, NCERT"
+  },
+  {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/Home_Science-result.pdf",
    "text": "Result of the interview held for recruitment under Advt. No. 174/2024, NCERT"
   },
@@ -4713,7 +4718,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5811,7 +5816,8 @@
    "Request for Empanelment (RFE) For Empanelment of Agency for Content Development, CIET-NCERT": 0,
    "Results of Selection Test of the DCGC 2027 Session": 0,
    "संशोधन सूचना - 2": 0,
-   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती": 0
+   "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती": 0,
+   "Notice regarding for recruitment under Advt. No. 174/2024, NCERT": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6728,7 +6734,8 @@
    "https://www.ncert.nic.in/pdf/announcement/tender/Request_for_Empanelment_JD Office.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/notices/DCGC(2027)_Final_Results.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0,
-   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/PUBLIC_NOTICE 2-12152026043730.pdf": 0
   }
  }
 }

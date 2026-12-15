@@ -180,9 +180,9 @@
   "National Pension System (NPS)",
   "Total Subscribers (in Cr)",
   "Total AUM (in Cr)",
-  "₹18,32,191",
-  "₹61,199",
-  "* Data as on 30-11-2026",
+  "₹18,30,091",
+  "₹61,057",
+  "* Data as on 06-12-2026",
   "# Figure pertains to active APY accounts only",
   "Pension Ecosystem",
   "CRAs",
@@ -785,11 +785,11 @@
    "text": "Online APY Awareness Program - December 2026 (Telugu)"
   },
   {
-   "url": "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-",
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-",
    "text": "Online APY Awareness Program - December 2026 (Hindi)"
   },
   {
-   "url": "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-",
+   "url": "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-",
    "text": "Online APY Awareness Program - December 2026 (Gujarati)"
   },
   {
@@ -1010,7 +1010,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1271,7 +1271,10 @@
    "Online APY Awareness Program - December 2026 (Kannada)": 0,
    "₹18,32,191": 0,
    "₹61,199": 0,
-   "* Data as on 30-11-2026": 0
+   "* Data as on 30-11-2026": 0,
+   "₹18,30,091": 0,
+   "₹61,057": 0,
+   "* Data as on 06-12-2026": 0
   },
   "links": {
    "https://www.pfrda.org.in/home": 0,
@@ -1475,7 +1478,9 @@
    "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-telugu-": 0,
    "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-": 0,
    "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0,
-   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-kannada-": 0
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-kannada-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-": 0,
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0
   }
  }
 }

@@ -110,11 +110,12 @@
   "Grievance Redressal",
   "Citizen Engagement",
   "Parliament Questions",
+  "Slide 1 of 2",
   "pause",
   "chevron_left",
   "chevron_right",
   "Announcements",
-  "Upcoming Call for Proposals on Establishment of Centres Policy Research",
+  "Call for Proposals on Establishment of Centres for Policy Research",
   "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”",
   "Advertisement for the position of Post-doctoral Fellow under the DST-RAL Project",
   "List of shortlisted candidates for the online examination for the 2nd Batch of WISE-IPR",
@@ -122,7 +123,6 @@
   "Call for R&D proposals under ASEAN-India Science & Technology Cooperation program",
   "Announcement for inviting applications for Research & Training Fellowships for Developing Country Scientist (RTF-DCS)",
   "Announcement for inviting Technologies / Innovation / Idea for support under ASEAN-India S&T Development Fund",
-  "Filling up the various post of Institute of Pesticides Formulation Technology",
   "When science gets scale, when innovation becomes inclusive, and when technology brings transformation, then the foundation for big achievements becomes strong and ready",
   "Emerging Science, Technology & Innovation Conclave 2025",
   "open_in_new",
@@ -141,10 +141,10 @@
   "What’s New",
   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
   "Recent Documents",
+  "International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India",
+  "New material combinations show promise for flexible electronics and self-powered sensors",
   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere",
   "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants",
-  "Smart molecular films controlled by pH and ions can help targeted drug delivery",
-  "New computational method maps drug escape routes to help understand resistance",
   "Explore User Personas",
   "For Students/ Research fellows",
   "For Researchers",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://www.dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
-   "text": "Upcoming Call for Proposals on Establishment of Centres Policy Research"
+   "text": "Call for Proposals on Establishment of Centres for Policy Research"
   },
   {
    "url": "https://www.dst.gov.in/offerings/initiative/details/development-of-indigenous-advanced-implantable-cardiac-assist-devices-and-artificial-heart-technologies-medical-devices-and-technology-cell-dst-under-medtech-programme-QjNzMDNtQWa",
@@ -346,10 +346,6 @@
   {
    "url": "https://aistic.gov.in/ASEAN/aistdfInnovatPltm",
    "text": "Announcement for inviting Technologies / Innovation / Idea for support under ASEAN-India S&T Development Fund"
-  },
-  {
-   "url": "https://ipft.gov.in/announcements/recruitment",
-   "text": "Filling up the various post of Institute of Pesticides Formulation Technology"
   },
   {
    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2185739",
@@ -385,7 +381,7 @@
   },
   {
    "url": "https://dst.gov.in/offerings/initiative/details/webinar-on-the-upcoming-call-for-proposals-advancing-sti-policy-research-in-india-YTOyIDNtQWa",
-   "text": "Upcoming Call for Proposals on Establishment of Centres Policy Research"
+   "text": "Call for Proposals on Establishment of Centres for Policy Research"
   },
   {
    "url": "https://dst.gov.in/offerings/vacancies/details/filling-up-the-02-posts-of-scientist-c-and-01-post-of-scientist-d-in-the-department-of-science-and-technology-on-direct-recruitment-basis-IDNzgTMtQWa",
@@ -397,7 +393,7 @@
   },
   {
    "url": "https://dst.gov.in/[object Object]",
-   "text": "Press Release Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere"
+   "text": "Press Release International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India"
   },
   {
    "url": "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa",
@@ -509,7 +505,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -698,7 +694,11 @@
    "Smart molecular films controlled by pH and ions can help targeted drug delivery": 0,
    "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere": 0,
    "Upcoming Call for Proposals on Establishment of Centres Policy Research": 0,
-   "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”": 0
+   "Development of Indigenous Advanced Implantable Cardiac Assist Devices and Artificial Heart Technologies, under “MedTech Programme”": 0,
+   "Slide 1 of 2": 0,
+   "Call for Proposals on Establishment of Centres for Policy Research": 0,
+   "International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India": 0,
+   "New material combinations show promise for flexible electronics and self-powered sensors": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

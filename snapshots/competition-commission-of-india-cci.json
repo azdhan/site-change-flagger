@@ -80,6 +80,8 @@
   "Shri Vipul Puri, Joint Director (FA), Competition Commission of India, delivered a lecture on “Role & Functions of CCI” at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala 23.10.2026.",
   "Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala, on 23.10.2026.",
   "State Resource Person of Telangana",
+  "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities.",
+  "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions",
   "CCI approves acquisition of certain shareholding in Clearmedi Healthcare Private Limited by Hyderabad Institute of Oncology Private Limited and related transactions",
   "CCI approves the merger between Olin Corporation and Huntsman Corporation",
   "CCI approves the acquisition of 50% of the shares of Jorf Fertilizers Company I, S.A. by KAES Phosphate Holdings, LLC",
@@ -88,8 +90,6 @@
   "Commission approves proposed combination involving Samara Alternate Investment Fund – Scheme I LVF, Samara Alternate Investment Fund III India, Calyx Container Terminals Private Limited, and Associated Road Carriers Limited",
   "Commission approves acquisition of certain shareholding of Yatharth Hospital & Trauma Care Services Limited by Rasmalai Limited",
   "Commission approves subscription of certain securities of Gentari Renewables India Pte. Ltd. by Sapphire US HoldCo (USA), LLC",
-  "Commission approves acquisition of certain business of Deutsche Bank Aktiengesellschaft by Kotak Mahindra Bank Limited, and other related transactions",
-  "Commission approves merger of Sapphire Foods India Limited with and into Devyani International Limited and related transactions",
   "Recent Events",
   "More Links",
   "RTI",
@@ -387,6 +387,14 @@
    "text": "State Resource Person of Telangana"
   },
   {
+   "url": "https://www.cci.gov.in/antitrust/press-release/details/727",
+   "text": "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities."
+  },
+  {
+   "url": "https://www.cci.gov.in/antitrust/press-release/details/726",
+   "text": "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund a"
+  },
+  {
    "url": "https://www.cci.gov.in/antitrust/press-release/details/725",
    "text": "CCI approves acquisition of certain shareholding in Clearmedi Healthcare Private Limited by Hyderabad Institute of Oncology Private Limited and related transactions"
   },
@@ -417,14 +425,6 @@
   {
    "url": "https://www.cci.gov.in/antitrust/press-release/details/718",
    "text": "Commission approves subscription of certain securities of Gentari Renewables India Pte. Ltd. by Sapphire US HoldCo (USA), LLC"
-  },
-  {
-   "url": "https://www.cci.gov.in/antitrust/press-release/details/717",
-   "text": "Commission approves acquisition of certain business of Deutsche Bank Aktiengesellschaft by Kotak Mahindra Bank Limited, and other related transactions"
-  },
-  {
-   "url": "https://www.cci.gov.in/antitrust/press-release/details/716",
-   "text": "Commission approves merger of Sapphire Foods India Limited with and into Devyani International Limited and related transactions"
   },
   {
    "url": "https://www.cci.gov.in/right-information",
@@ -512,7 +512,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -631,7 +631,9 @@
    "Terms and Conditions": 0,
    "Privacy Policy": 0,
    "Help": 0,
-   "Copyright © 2026 Competition Commission of India, Government of India.": 0
+   "Copyright © 2026 Competition Commission of India, Government of India.": 0,
+   "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities.": 0,
+   "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -731,7 +733,9 @@
    "https://www.cci.gov.in/contents/hyperlinks": 0,
    "https://www.cci.gov.in/contents/termncond": 0,
    "https://www.cci.gov.in/contents/privacypolicy": 0,
-   "https://www.cci.gov.in/contents/help": 0
+   "https://www.cci.gov.in/contents/help": 0,
+   "https://www.cci.gov.in/antitrust/press-release/details/727": 0,
+   "https://www.cci.gov.in/antitrust/press-release/details/726": 0
   }
  }
 }

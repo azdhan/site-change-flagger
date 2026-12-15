@@ -108,6 +108,7 @@
   "Grievance Redressal",
   "Vigilance",
   "Parliament Questions",
+  "Slide 5 of 22",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -133,17 +134,17 @@
   "National Technical Textiles Mission (NTTM)",
   "View more",
   "What’s New",
-  "Open House Meeting being organised for prospective applicants interested in applying under Round IV of the PLI Scheme for Textiles (Click for Meeting Link)",
+  "Constitution of the Coordination Committee for Export Promotion Councils (CCEPC) in the Textiles Sector",
   "Re-Advertisement for Deputation posts",
-  "Draft Questionnaire under Integrated Textile Census For Comments / Inputs",
   "Regarding Extension of Rebate of State and Central Taxes and Levies Scheme on Export of Apparel/Garment and Made-ups ( RoSCTL) in Hindi",
   "Regarding Extension of Rebate of State and Central Taxes and Levies Scheme on Export of Apparel/Garment and Made-ups ( RoSCTL) in English",
+  "Draft Concept Note On NATIONAL FIBRE MISSION for comments",
   "Recent Documents",
   "Publications",
-  "माननीय वस्त्र मंत्री जी",
-  "माननीय वस्त्र राज्य मंत्री जी",
-  "सचिव महोदया का संदेश",
   "सूत्रधार पत्रिका",
+  "सचिव महोदया का संदेश",
+  "माननीय वस्त्र राज्य मंत्री जी",
+  "माननीय वस्त्र मंत्री जी",
   "Explore User Personas",
   "For Investor",
   "For Textile Manufacture",
@@ -336,16 +337,12 @@
    "text": "National Technical Textiles Mission (NTTM)"
   },
   {
-   "url": "https://www.texmin.gov.in/static/uploads/2026/11/2d80b3ca5bc86c5ca686cbd12c36ad8d.pdf",
-   "text": "Open House Meeting being organised for prospective applicants interested in applying under Round IV of the PLI Scheme for Textiles (Click for Meeting Link)"
+   "url": "https://www.texmin.gov.in/static/uploads/2026/12/bf1a358a3c3292bbe96f5752e90171e5.pdf",
+   "text": "Constitution of the Coordination Committee for Export Promotion Councils (CCEPC) in the Textiles Sector"
   },
   {
    "url": "https://www.texmin.gov.in/static/uploads/2026/10/b9278540eaa86bb11ac3416871d45983.pdf",
    "text": "Re-Advertisement for Deputation posts"
-  },
-  {
-   "url": "https://www.texmin.gov.in/static/uploads/2026/10/85dd28405f445b7b1bf53d3a75736d6d.pdf",
-   "text": "Draft Questionnaire under Integrated Textile Census For Comments / Inputs"
   },
   {
    "url": "https://www.texmin.gov.in/static/uploads/2026/10/510d21dde89c1a000518aff0f40f18b8.pdf",
@@ -356,12 +353,16 @@
    "text": "Regarding Extension of Rebate of State and Central Taxes and Levies Scheme on Export of Apparel/Garment and Made-ups ( RoSCTL) in English"
   },
   {
+   "url": "https://www.texmin.gov.in/static/uploads/2026/02/bfa245ea34563381b10c5fde7a1fb81d.pdf",
+   "text": "Draft Concept Note On NATIONAL FIBRE MISSION for comments"
+  },
+  {
    "url": "https://texmin.gov.in/whats-new",
    "text": "View more"
   },
   {
    "url": "https://texmin.gov.in/[object Object]",
-   "text": "Publications माननीय वस्त्र मंत्री जी"
+   "text": "Publications सूत्रधार पत्रिका"
   },
   {
    "url": "https://texmin.gov.in/persona/For%20Investor-QDO3MTMtQWa",
@@ -449,7 +450,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -629,7 +630,10 @@
    "arrow_upward": 0,
    "Rate this translation": 0,
    "Do you like to give feedback": 0,
-   "Submit": 0
+   "Submit": 0,
+   "Slide 5 of 22": 0,
+   "Constitution of the Coordination Committee for Export Promotion Councils (CCEPC) in the Textiles Sector": 0,
+   "Draft Concept Note On NATIONAL FIBRE MISSION for comments": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -698,7 +702,9 @@
    "https://www.instagram.com/texminindia": 0,
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
-   "https://texmin.gov.in/[object Object]": 0
+   "https://texmin.gov.in/[object Object]": 0,
+   "https://www.texmin.gov.in/static/uploads/2026/12/bf1a358a3c3292bbe96f5752e90171e5.pdf": 0,
+   "https://www.texmin.gov.in/static/uploads/2026/02/bfa245ea34563381b10c5fde7a1fb81d.pdf": 0
   }
  }
 }

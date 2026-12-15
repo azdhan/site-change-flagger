@@ -883,31 +883,35 @@
    "text": ""
   },
   {
-   "url": "https://coal.gov.in/website-policy",
+   "url": "https://coal.gov.in/index.php/website-policy",
    "text": "Website Policy"
   },
   {
-   "url": "https://coal.gov.in/help",
+   "url": "https://coal.gov.in/index.php/help",
    "text": "Help"
   },
   {
-   "url": "https://coal.gov.in/terms-and-conditions",
+   "url": "https://coal.gov.in/index.php/contact-us",
+   "text": "Contact Us"
+  },
+  {
+   "url": "https://coal.gov.in/index.php/terms-and-conditions",
    "text": "Terms and Conditions"
   },
   {
-   "url": "https://coal.gov.in/feedback",
+   "url": "https://coal.gov.in/index.php/feedback",
    "text": "Feedback"
   },
   {
-   "url": "https://coal.gov.in/web-information-manager",
+   "url": "https://coal.gov.in/index.php/web-information-manager",
    "text": "Web Information Manager"
   },
   {
-   "url": "https://coal.gov.in/disclaimer",
+   "url": "https://coal.gov.in/index.php/disclaimer",
    "text": "Disclaimer"
   },
   {
-   "url": "https://coal.gov.in/sitemap",
+   "url": "https://coal.gov.in/index.php/sitemap",
    "text": "Sitemap"
   },
   {
@@ -928,7 +932,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1372,7 +1376,15 @@
    "https://www.india.gov.in/": 0,
    "https://coal.gov.in/cookie-policy": 0,
    "https://coal.gov.in/sites/default/files/2026-10/28-10-2026a-wn.pdf": 0,
-   "https://coal.gov.in/sites/default/files/2026-12/11-12-2026a-wn.pdf": 0
+   "https://coal.gov.in/sites/default/files/2026-12/11-12-2026a-wn.pdf": 0,
+   "https://coal.gov.in/index.php/website-policy": 0,
+   "https://coal.gov.in/index.php/help": 0,
+   "https://coal.gov.in/index.php/contact-us": 0,
+   "https://coal.gov.in/index.php/terms-and-conditions": 0,
+   "https://coal.gov.in/index.php/feedback": 0,
+   "https://coal.gov.in/index.php/web-information-manager": 0,
+   "https://coal.gov.in/index.php/disclaimer": 0,
+   "https://coal.gov.in/index.php/sitemap": 0
   }
  }
 }

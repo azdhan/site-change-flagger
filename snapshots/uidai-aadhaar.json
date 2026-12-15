@@ -65,7 +65,7 @@
   "Quick Links",
   "My Aadhaar Portal",
   "Seva Kendra Locator",
-  "Developer Sandbox",
+  "Developer Section",
   "Career Portal",
   "Become an OVSE",
   "Other Links",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://uidai.gov.in/hi/developer-section",
-   "text": "Developer Sandbox"
+   "text": "Developer Section"
   },
   {
    "url": "https://career.uidai.gov.in/",
@@ -286,7 +286,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -437,7 +437,8 @@
    "Which services are available on this app?": 0,
    "Presently, the Aadhaar app offers various services like - Mobile Number Update, Address Update, Biometric lock/unlock, Selective Sharing of Aadhaar Verifiable Credential, check Authentication History, download e-Aadhaar, share Contact Card, Track my request, etc.": 0,
    "What details are required for onboarding on the Aadhaar app?": 0,
-   "The ANH should have a smartphone (Android version 9.0 and above and iOS version 16.0 and above) with internet connectivity.": 0
+   "The ANH should have a smartphone (Android version 9.0 and above and iOS version 16.0 and above) with internet connectivity.": 0,
+   "Developer Section": 0
   },
   "links": {
    "https://uidai.gov.in/hi": 0,

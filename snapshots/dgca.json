@@ -63,6 +63,7 @@
   "The Bharatiya Vayuyan Adhiniyam, 2024",
   "The Protection of Interest in Aircraft Object Act, 2025",
   "Rules",
+  "Bharatiya Vayuyan Niyam, 2026",
   "The Aircraft Rules, 1937",
   "The Aircraft (Demolition of Obstruction caused by Buildings and Trees etc.) Rules, 2026",
   "The Aircraft (Carriage of Dangerous Goods) Rules, 2026",
@@ -312,6 +313,7 @@
   "⏸ Pause",
   "Announcements",
   "The website has been revamped and updated in accordance with the DBIM 3.0 Guidelines.",
+  "Registration of Non-Type Certified (non-TC) UAS has been temporarily suspended until further notice. For more information click here.",
   "The aviation sector is growing",
   "rapidly, bringing new opportunities for our youth through the",
   "development of modern airports, expansion of air connectivity,",
@@ -409,7 +411,7 @@
   "STQC Web Application Security Certificate",
   "Subscribe for Updates",
   "This Website belongs to Directorate General of Civil Aviation, Ministry of Civil Aviation, Government of India",
-  "14 Dec 2026",
+  "15 Dec 2026",
   "Unless otherwise specifically stated,",
   "the information contained herein is made available to the public by",
   "Directorate General of Civil Aviation (DGCA), an agency of Ministry",
@@ -467,7 +469,7 @@
   },
   {
    "url": "https://www.dgca.gov.in/digigov-portal/?baseLocale=en_US?page=jsp/dgca/topHeader/drone/Registration%20of%20Non-Type%20Certified%20UAS.pdf&mainundefined",
-   "text": "The website has been revamped and updated in accordance with the DBIM 3.0 Guidelines."
+   "text": "Registration of Non-Type Certified (non-TC) UAS has been temporarily suspended until further notice. For more information click here."
   },
   {
    "url": "https://www.dgca.gov.in/jsp/dgca/MinistersProfile.jsp?type=centralminister",
@@ -535,7 +537,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -971,7 +973,10 @@
    "11 Dec 2026": 0,
    "12 Dec 2026": 0,
    "13 Dec 2026": 0,
-   "14 Dec 2026": 0
+   "14 Dec 2026": 0,
+   "Bharatiya Vayuyan Niyam, 2026": 0,
+   "Registration of Non-Type Certified (non-TC) UAS has been temporarily suspended until further notice. For more information click here.": 0,
+   "15 Dec 2026": 0
   },
   "links": {
    "https://www.digitalindia.gov.in/": 0,

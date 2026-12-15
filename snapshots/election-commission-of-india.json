@@ -106,12 +106,12 @@
   "PRESS NOTE",
   "Tuesday 06 Oct 2026, 9:15 PM | PDF | 123 KB",
   "Wednesday 30 Sep 2026, 7:35 PM | PDF | 123 KB",
+  "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – clarification-regarding.",
+  "Tuesday 15 Dec 2026, 6:14 PM | PDF | 842 KB",
   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.",
   "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB",
   "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Telangana regarding.",
   "Wednesday 02 Dec 2026, 5:06 PM | PDF | 347 KB",
-  "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Jharkhand regarding.",
-  "Wednesday 02 Dec 2026, 5:04 PM | PDF | 333 KB",
   "Inviting applications for engagement of content writers and communication executives in SVEEP Division of the Election Commission of India",
   "Tuesday 03 Nov 2026, 4:29 PM | PDF | 353 KB",
   "Notice regarding Bid floated on GeM portal for procurement of Wi-Fi Access Points and its Centralized Management Appliances in IIIDEM.",
@@ -539,16 +539,16 @@
    "text": "View More"
   },
   {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17577",
+   "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – clarification-regarding. Tuesday 15 Dec 2026, 6:14 PM | PDF | 842 KB"
+  },
+  {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17573",
    "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding. Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17568",
    "text": "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Telangana regarding. Wednesday 02 Dec 2026, 5:06 PM | PDF | 347 KB"
-  },
-  {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17567",
-   "text": "SIR of Electoral Roll w.r.t. 01.07.2026 as the qualifying date- Revised schedule Jharkhand regarding. Wednesday 02 Dec 2026, 5:04 PM | PDF | 333 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17553",
@@ -744,7 +744,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -966,7 +966,9 @@
    "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.": 0,
    "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB": 0,
    "General Elections to Legislative Assemblies 2027: ECI begins Poll-Preparedness Review with Manipur": 0,
-   "Thursday 10 Dec 2026, 6:36 PM | PDF | 124 KB": 0
+   "Thursday 10 Dec 2026, 6:36 PM | PDF | 124 KB": 0,
+   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – clarification-regarding.": 0,
+   "Tuesday 15 Dec 2026, 6:14 PM | PDF | 842 KB": 0
   },
   "links": {
    "https://eci.gov.in/": 0,
@@ -1101,7 +1103,8 @@
    "https://ngsp.eci.gov.in/": 0,
    "https://www.ux4g.gov.in": 0,
    "https://www.eci.gov.in/eci/public/api/document?id=17573": 0,
-   "https://www.eci.gov.in/eci/public/api/document?id=17575": 0
+   "https://www.eci.gov.in/eci/public/api/document?id=17575": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17577": 0
   }
  }
 }

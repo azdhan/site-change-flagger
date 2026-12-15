@@ -145,6 +145,8 @@
   "Star Performer",
   "of the Month",
   "Notices",
+  "UGC letter regarding: Implementation of the Solid Waste Management Rules, 2026 and registration of eligible Higher Educational Institutions as Bulk Waste Generators.",
+  "Published on : 15/12/2026",
   "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS).",
   "Published on : 09/12/2026",
   "UGC Public Notice regarding: Draft Nasha Mukt Campus Framework.",
@@ -177,8 +179,6 @@
   "UGC letter regarding Intervention on Non-Compliance with UGC Fee Refund Policy",
   "Published on : 16/10/2026",
   "UGC letter regarding Participation in \"Jago Grahak Jago Quiz 2026\"",
-  "UGC letter regarding Promotion of \"Innovation for Bharat\" 2027 - Design for Bharat. Hack for Social Cause and Youth Entrepreneurs Challenge under Viksit Bharat Young leader's Dialogue (VBYLD) 2027.",
-  "Published on : 08/10/2026",
   "Circulars",
   "UGC Circular regarding: Grant of Dearness Relief to Central Government pensioners/family pensioners revised rate effective from 01-07-2024 shall be enhanced from 50% to 53%.",
   "Published on : 19/11/2024",
@@ -816,6 +816,10 @@
    "text": "View All"
   },
   {
+   "url": "https://www.ugc.gov.in/pdfnews/5804659_Solid_Waste_Management_Rules_2026.pdf",
+   "text": "UGC letter regarding: Implementation of the Solid Waste Management Rules, 2026 and registration of eligible Higher Educational Institutions as Bulk Waste Generators."
+  },
+  {
    "url": "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf",
    "text": "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS)."
   },
@@ -890,10 +894,6 @@
   {
    "url": "https://www.ugc.gov.in/pdfnews/6923757_Jago-Grahak-Jago-Quiz-2026.pdf",
    "text": "UGC letter regarding Participation in \"Jago Grahak Jago Quiz 2026\""
-  },
-  {
-   "url": "https://www.ugc.gov.in/pdfnews/0f8572b9adac47a5b7977b8043921ab8.pdf",
-   "text": "UGC letter regarding Promotion of \"Innovation for Bharat\" 2027 - Design for Bharat. Hack for Social Cause and Youth Entrepreneurs Challenge under Viksit Bharat Young leader's Dialogue (VBYLD) 2027."
   },
   {
    "url": "https://www.ugc.gov.in/Notices",
@@ -1201,7 +1201,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-14T10:58:18Z",
+ "fetched_at": "2026-12-15T16:59:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1522,7 +1522,9 @@
    "UGC letter regarding: Tele Mental Health Assurance and Networking Across States (Tele MANAS).": 0,
    "Published on : 09/12/2026": 0,
    "UGC Public Notice Inviting suggestions regarding the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0,
-   "UGC Office Memorandum regarding Review of the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0
+   "UGC Office Memorandum regarding Review of the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026": 0,
+   "UGC letter regarding: Implementation of the Solid Waste Management Rules, 2026 and registration of eligible Higher Educational Institutions as Bulk Waste Generators.": 0,
+   "Published on : 15/12/2026": 0
   },
   "links": {
    "https://twitter.com/ugc_india?ref_src=twsrc%5Etfw": 0,
@@ -1747,7 +1749,8 @@
    "https://www.ugc.gov.in/Home/PrivacyPolicy": 0,
    "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": 0,
    "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": 0,
-   "https://www.ugc.gov.in/pdfnews/6877347_Office-Memorandum--committee-constitution.pdf": 0
+   "https://www.ugc.gov.in/pdfnews/6877347_Office-Memorandum--committee-constitution.pdf": 0,
+   "https://www.ugc.gov.in/pdfnews/5804659_Solid_Waste_Management_Rules_2026.pdf": 0
   }
  }
 }
