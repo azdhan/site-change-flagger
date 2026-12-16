@@ -127,8 +127,8 @@
   "INR / 1 AED",
   "INR / 10000 IDR",
   "INR / 1 RUB*",
-  "(As at 1.00pm of December 15, 2026)",
-  "*(As at 3.00pm of December 15, 2026)",
+  "(As at 1.00pm of December 16, 2026)",
+  "*(As at 3.00pm of December 16, 2026)",
   "(Source : FBIL)",
   "Archives",
   "Lending / Deposit Rates",
@@ -143,26 +143,26 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.80% - 6.00%",
+  "4.80% - 6.35%",
   "as on",
-  "December 14, 2026",
+  "December 15, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
-  ": 6.7194% #",
+  ": 6.8459% #",
   "6.53% GS 2031",
-  ": 7.0770% #",
+  ": 7.0631% #",
   "6.94% GS 2036",
-  ": 7.2102% #",
+  ": 7.1882% #",
   "7.06% GS 2041",
-  ": 7.3677% #",
+  ": 7.3536% #",
   "7.63% GS 2056",
-  ": 7.6472% #",
+  ": 7.6219% #",
   "91 day T-bills",
-  "6.1449%*",
+  "6.1342%*",
   "182 day T-bills",
-  "6.6486%*",
+  "6.6400%*",
   "364 day T-bills",
-  "6.7478%*",
+  "6.7300%*",
   "cut-off at the last auction",
   "Capital Market",
   "S&P BSE Sensex",
@@ -909,16 +909,16 @@
    "text": "View More what’s new items"
   },
   {
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-   "text": "Press Releases"
-  },
-  {
    "url": "https://www.rbi.org.in/Scripts/Bs_ViewTendersAwarded_New.aspx",
    "text": "Tenders Awarded"
   },
   {
    "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx",
    "text": "Tenders"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+   "text": "Press Releases"
   },
   {
    "url": "https://rbikehtahai.rbi.org.in/",
@@ -1622,7 +1622,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2016,7 +2016,19 @@
    ": 7.2102% #": 0,
    ": 7.3677% #": 0,
    ": 7.6472% #": 0,
-   "RBI Issues Amendment Directions on ‘Branch Authorisation’": 0
+   "RBI Issues Amendment Directions on ‘Branch Authorisation’": 0,
+   "(As at 1.00pm of December 16, 2026)": 0,
+   "*(As at 3.00pm of December 16, 2026)": 0,
+   "4.80% - 6.35%": 0,
+   "December 15, 2026": 0,
+   ": 6.8459% #": 0,
+   ": 7.0631% #": 0,
+   ": 7.1882% #": 0,
+   ": 7.3536% #": 0,
+   ": 7.6219% #": 0,
+   "6.1342%*": 0,
+   "6.6400%*": 0,
+   "6.7300%*": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,

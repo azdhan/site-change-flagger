@@ -1191,7 +1191,7 @@
    "text": "Exam Prep Karo"
   },
   {
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
    "text": "Read More"
   },
   {
@@ -4764,7 +4764,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -6698,7 +6698,8 @@
    "https://nta.gov.in/exams/cuet-pg/": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": 0,
-   "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": 0
+   "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf": 0
   }
  }
 }

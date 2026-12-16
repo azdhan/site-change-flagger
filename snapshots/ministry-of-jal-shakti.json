@@ -106,12 +106,6 @@
   "chevron_left",
   "chevron_right",
   "Announcements",
-  "9th India International Water Week (IIWW-2026)",
-  "Participate in Fabrication of Republic Day Tableau Design for 2027. Click here for Bid Document",
-  "Cleanliness campaign is a journey which will go on continuously. After getting rid of open defecation the responsibility has increased now.",
-  "Inauguration of Rashtriya Swachhata Kendra",
-  "open_in_new",
-  "View Event",
   "To ensure all rural households have access to and use safe and sustainable drinking water and improved sanitation facilities by providing support to States in their endeavor to provide these basic facilities and services.",
   "Shri C R Patil",
   "Hon'ble Minister",
@@ -149,9 +143,6 @@
   "Archives",
   "Website Policies",
   "Related Links",
-  "Sitemap",
-  "Help",
-  "Feedback",
   "This Website belongs to Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
   "Subscribe for Updates",
   "arrow_upward"
@@ -282,18 +273,6 @@
    "text": ""
   },
   {
-   "url": "https://master-jalshakti-ddws.digifootprint.gov.in/static/uploads/2026/05/fb19972fc7083704c243a6506384157b.pdf",
-   "text": "9th India International Water Week (IIWW-2026)"
-  },
-  {
-   "url": "https://master-jalshakti-ddws.digifootprint.gov.in/static/uploads/2026/11/98aa91cf35a2ae523c0fc4cd25666c88.pdf",
-   "text": "Participate in Fabrication of Republic Day Tableau Design for 2027. Click here for Bid Document"
-  },
-  {
-   "url": "https://www.narendramodi.in/text-of-prime-minister-narendra-modi-s-address-post-budget-webinar-on-technology-enabled-development-560413",
-   "text": "View Event"
-  },
-  {
    "url": "https://master-jalshakti-ddws.digifootprint.gov.in/static/uploads/2026/11/a2440eb3afc9576277145de5f8f8af53.pdf",
    "text": "Vacancy circular regarding 03 PHE posts (extension)"
   },
@@ -342,28 +321,16 @@
    "text": "Explore Research and Development Proposals"
   },
   {
-   "url": "https://jalshakti-ddws.gov.in/archives?page=tenders_post",
+   "url": "https://jalshakti-ddws.gov.in/archives",
    "text": "Archives"
   },
   {
-   "url": "https://jalshakti-ddws.gov.in/policies",
+   "url": "https://jalshakti-ddws.gov.in/WebPolicy",
    "text": "Website Policies"
   },
   {
    "url": "https://jalshakti-ddws.gov.in/RelatedLinks",
    "text": "Related Links"
-  },
-  {
-   "url": "https://jalshakti-ddws.gov.in/sitemap",
-   "text": "Sitemap"
-  },
-  {
-   "url": "https://jalshakti-ddws.gov.in/help",
-   "text": "Help"
-  },
-  {
-   "url": "https://jalshakti-ddws.gov.in/feedback",
-   "text": "Feedback"
   },
   {
    "url": "https://twitter.com/jaljeevan_",
@@ -391,7 +358,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -609,7 +576,9 @@
    "https://www.facebook.com/JalJeevanMissionIndia/": 0,
    "https://www.instagram.com/jaljeevanmission/?igsh=YnIzbHJpaWVvdnR1": 0,
    "https://www.mygov.in/": 0,
-   "https://www.india.gov.in/": 0
+   "https://www.india.gov.in/": 0,
+   "https://jalshakti-ddws.gov.in/archives": 0,
+   "https://jalshakti-ddws.gov.in/WebPolicy": 0
   }
  }
 }

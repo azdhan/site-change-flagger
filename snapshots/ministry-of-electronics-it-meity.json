@@ -380,6 +380,10 @@
    "text": "Section 69A of IT Act"
   },
   {
+   "url": "https://innovateindia.mygov.in/cyber-security-grand-challenge/",
+   "text": ""
+  },
+  {
    "url": "https://meity.gov.in/archives?page=tenders_post",
    "text": "Archives"
   },
@@ -429,7 +433,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {

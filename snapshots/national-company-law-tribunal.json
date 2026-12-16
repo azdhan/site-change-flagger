@@ -57,6 +57,7 @@
   "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)",
   "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)",
   "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)",
+  "Vacancy Circular for filling up the posts of Judicial Technical Members in NCLT",
   "Components",
   "e-Filing",
   "Cause List",
@@ -80,19 +81,19 @@
   "Celebration of Nasha Mukt Bharat Abhiyaan (NMBA) - Organising of \"National Pledge Against Drug Abuse\" on 18.08.2026",
   "Scheduled Maintenance of website and e-Services cloud (Dt.10.08.2026, 08:00 PM to 11:00 PM)",
   "Disruption of internet services in Block-12, CGO Complex, New Delhi on 06.08.2026",
-  "Shifting of NCLT Registry from Block No. 12 to Block No. 03, First Floor, CGO Complex, Lodhi Road, New Delhi",
   "View More",
   "Registry Notifications",
+  "Recused by Honble Member (JT) NCLT Kolkata Bench Court no. I and transfer the matter from Court no. II- order dated 16.12.2026",
+  "NEW",
+  "Transfer of case from NCLT New Delhi Court no. 2 to Court no. 5 of NCLT New Delhi Bench",
+  "Transfer of case from NCLT Mumbai Court no. 3 to Court no. 1 of NCLT Mumbai Bench",
   "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench",
   "TCP(IB)327-AMR-2019 11 IAs and hear matter in the Present Coram of NCLT Amaravati Bench",
   "Transfer the matter in C.P. No. IB-720-MB-2024- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 1",
+  "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench (1)",
   "Transfer the matters NCLT Mumbai Bench court no. 6 to NCLT Mumbai Bench court no. 4 5",
   "Transfer the matter in C.P. No. 300-MB-2026- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4",
   "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench",
-  "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench",
-  "Transfer the matter in C.P. No. IB-979-MB-2022- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4",
-  "Notice Under Rule 28(3) of the NCLT Rules, 2016 of NCLT Mumbai bench (for filings upto 30.11.2026)",
-  "Scrutiny Pendency Report as on 1st December 2026",
   "NCLT Benches",
   "Ahmedabad",
   "Allahabad",
@@ -277,6 +278,10 @@
    "text": "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)"
   },
   {
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Vacancy%20Circular%20for%20filling%20up%20the%20posts%20of%20Judicial%20%20Technical%20Members%20in%20NCLT.pdf",
+   "text": "Vacancy Circular for filling up the posts of Judicial Technical Members in NCLT"
+  },
+  {
    "url": "https://efiling.nclt.gov.in/mainPage.drt",
    "text": "e-Filing"
   },
@@ -361,8 +366,16 @@
    "text": "Disruption of internet services in Block-12, CGO Complex, New Delhi on 06.08.2026"
   },
   {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Circular%20dated%2010.07.2026-%20Shifting%20of%20NCLT%20Registry%20from%20Block%20No.%2012%20to%20Block%20No.%2003%2C%20First%20Floor%2C%20CGO%20Complex%2C%20Lodhi%20Road%2C%20New%20Delhi%20.pdf",
-   "text": "Shifting of NCLT Registry from Block No. 12 to Block No. 03, First Floor, CGO Complex, Lodhi Road, New Delhi"
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Recused%20by%20Honble%20Member%20%28JT%29%20NCLT%20Kolkata%20Bench%20Court%20no.%20I%20and%20transfer%20%20the%20matter%20from%20Court%20no.%20II-%20order%20dated%2016.12.2026.pdf",
+   "text": "Recused by Honble Member (JT) NCLT Kolkata Bench Court no. I and transfer the matter from Court no. II- order dated 16.12.2026 NEW"
+  },
+  {
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%202%20%20to%20Court%20no.%205%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf",
+   "text": "Transfer of case from NCLT New Delhi Court no. 2 to Court no. 5 of NCLT New Delhi Bench NEW"
+  },
+  {
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20Mumbai%20%20Court%20no.%203%20%20to%20Court%20no.%201%20of%20NCLT%20%20Mumbai%20Bench%20%20.pdf",
+   "text": "Transfer of case from NCLT Mumbai Court no. 3 to Court no. 1 of NCLT Mumbai Bench NEW"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%201%20%20to%20Court%20no.%203%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf",
@@ -377,6 +390,10 @@
    "text": "Transfer the matter in C.P. No. IB-720-MB-2024- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 1"
   },
   {
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%201%20%20to%20Court%20no.%203%20of%20NCLT%20%20New%20Delhi%20Bench%20%20%20%281%29.pdf",
+   "text": "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench (1)"
+  },
+  {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matters%20NCLT%20Mumbai%20%20Bench%20court%20no.%206%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%205%20%20%20.pdf",
    "text": "Transfer the matters NCLT Mumbai Bench court no. 6 to NCLT Mumbai Bench court no. 4 5"
   },
@@ -387,22 +404,6 @@
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%203%20%20to%20Court%20no.%204%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf",
    "text": "Transfer of case from NCLT New Delhi Court no. 3 to Court no. 4 of NCLT New Delhi Bench"
-  },
-  {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Third%20Member%20Bench%20in%20CP%20No.%20%28IB%29-19-9-JPR-2026-%20Nirmanvridhi%20Constructions%20India%20LLP%20Vs.%20%20AAC%20Mining%20Executors%20India%20Limited%20at%20NCLT%20Jaipur%20Bench%20%20.pdf",
-   "text": "Third Member Bench in CP No. (IB)-19-9-JPR-2026- Nirmanvridhi Constructions India LLP Vs. AAC Mining Executors India Limited at NCLT Jaipur Bench"
-  },
-  {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20IB-979-MB-2022-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%204%20%20%20.pdf",
-   "text": "Transfer the matter in C.P. No. IB-979-MB-2022- NCLT Mumbai Bench court no. 5 to NCLT Mumbai Bench court no. 4"
-  },
-  {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Notic%20Under%20Rule%2028%283%29%20of%20NCLT%20Rules%2C2016.pdf",
-   "text": "Notice Under Rule 28(3) of the NCLT Rules, 2016 of NCLT Mumbai bench (for filings upto 30.11.2026)"
-  },
-  {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Scrutiny%20Pendency%20Report%20as%20on%201st%20%20December%202026.pdf",
-   "text": "Scrutiny Pendency Report as on 1st December 2026"
   },
   {
    "url": "https://nclt.gov.in/ahmedabad-bench",
@@ -606,7 +607,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -764,7 +765,12 @@
    "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench": 0,
    "Farewell Reference of Hon’ble Shri Bachu Balram Das, Member (Judicial), NCLT": 0,
    "Capacity Building Programme of National Company Law Tribunal": 0,
-   "Demitting Ceremony of Honble Chief Justice (Retd.) R. Sudhakar, Former President, National Company Law Tribunal": 0
+   "Demitting Ceremony of Honble Chief Justice (Retd.) R. Sudhakar, Former President, National Company Law Tribunal": 0,
+   "Vacancy Circular for filling up the posts of Judicial Technical Members in NCLT": 0,
+   "Recused by Honble Member (JT) NCLT Kolkata Bench Court no. I and transfer the matter from Court no. II- order dated 16.12.2026": 0,
+   "Transfer of case from NCLT New Delhi Court no. 2 to Court no. 5 of NCLT New Delhi Bench": 0,
+   "Transfer of case from NCLT Mumbai Court no. 3 to Court no. 1 of NCLT Mumbai Bench": 0,
+   "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench (1)": 0
   },
   "links": {
    "https://nclt.gov.in/screen-reader": 0,
@@ -893,7 +899,12 @@
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20the%20matter%20in%20C.P.%20No.%20IB-720-MB-2024-%20NCLT%20Mumbai%20%20Bench%20court%20no.%205%20%20to%20NCLT%20Mumbai%20Bench%20court%20no.%201%20%20%20.pdf": 0,
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/TCP%28IB%29327-AMR-2019%20%2011%20IAs%20and%20hear%20matter%20in%20the%20Present%20Coram%20of%20NCLT%20Amaravati%20Bench%20.pdf": 0,
    "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%201%20%20to%20Court%20no.%203%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf": 0,
-   "https://nclt.gov.in/taxonomy/term/190": 0
+   "https://nclt.gov.in/taxonomy/term/190": 0,
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Vacancy%20Circular%20for%20filling%20up%20the%20posts%20of%20Judicial%20%20Technical%20Members%20in%20NCLT.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Recused%20by%20Honble%20Member%20%28JT%29%20NCLT%20Kolkata%20Bench%20Court%20no.%20I%20and%20transfer%20%20the%20matter%20from%20Court%20no.%20II-%20order%20dated%2016.12.2026.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%202%20%20to%20Court%20no.%205%20of%20NCLT%20%20New%20Delhi%20Bench%20%20.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20Mumbai%20%20Court%20no.%203%20%20to%20Court%20no.%201%20of%20NCLT%20%20Mumbai%20Bench%20%20.pdf": 0,
+   "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Transfer%20of%20case%20from%20NCLT%20New%20Delhi%20Court%20no.%201%20%20to%20Court%20no.%203%20of%20NCLT%20%20New%20Delhi%20Bench%20%20%20%281%29.pdf": 0
   }
  }
 }

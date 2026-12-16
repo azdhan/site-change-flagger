@@ -112,11 +112,13 @@
   "अधिकारी",
   "दूरभाष निर्देशिका",
   "अद्यतन जानकारी",
+  "Notice regarding Screening Committee Remarks & Objection Window for the post of Cameraman Grade II and Assistant Engineer Grade-A (Advt. No. 01/2025/Non-Academic)",
   "Notice regarding Screening Committee Remarks & Objection Window for APRO and Junior Hindi Translator (Advt. No. 01/2025/Non-Academic)",
   "NCERT Press Release regarding An Introductory Module on AI & CT (Secondary Stage Grades 9 to 12)",
   "An Introductory Module on AI & CT (Secondary Stage Grades 9 to 12)",
   "PDF",
   "Flipbook",
+  ") ||",
   "Skill Test Notice for the posts of Film Joiner, Film Assistant, Set Designer, Toucher Grade-II, Graphic Assistant Grade-II, Floor Assistant, Lightman, Graphic Assistant Grade-I, Painter & Carpenter",
   "Skill Test Call Letter Notice",
   "Call Letter/Admit Card Link",
@@ -360,7 +362,6 @@
   "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027",
   "Results of Selection Test of the DCGC 2027 Session",
   "एन.सी.ई.आर.टी. डॉक्टरल फेलोशिप 2026 (",
-  ") ||",
   "Advertisement",
   "ADVISORY: Strict adherence to Prescribed Quality Standards in Printing and Supply of NCERT Textbooks",
   "Order Regarding Prof. Y Sreekanth, NCERT",
@@ -1407,6 +1408,10 @@
   {
    "url": "https://www.youtube.com/@NCERTOFFICIAL/",
    "text": ""
+  },
+  {
+   "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/Notice-regarding_Screening_Committee_Cameraman_g2.pdf",
+   "text": "Notice regarding Screening Committee Remarks & Objection Window for the post of Cameraman Grade II and Assistant Engineer Grade-A (Advt. No. 01/2025/Non-Academic)"
   },
   {
    "url": "https://www.ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/Notice-regarding_Screening_Committee_Remarks.pdf",
@@ -4718,7 +4723,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5817,7 +5822,8 @@
    "Results of Selection Test of the DCGC 2027 Session": 0,
    "संशोधन सूचना - 2": 0,
    "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती": 0,
-   "Notice regarding for recruitment under Advt. No. 174/2024, NCERT": 0
+   "Notice regarding for recruitment under Advt. No. 174/2024, NCERT": 0,
+   "Notice regarding Screening Committee Remarks & Objection Window for the post of Cameraman Grade II and Assistant Engineer Grade-A (Advt. No. 01/2025/Non-Academic)": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6735,7 +6741,8 @@
    "https://www.ncert.nic.in/pdf/announcement/notices/DCGC(2027)_Final_Results.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf": 0,
-   "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/PUBLIC_NOTICE 2-12152026043730.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/PUBLIC_NOTICE 2-12152026043730.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/Notice-regarding_Screening_Committee_Cameraman_g2.pdf": 0
   }
  }
 }

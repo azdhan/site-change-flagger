@@ -252,8 +252,6 @@
   "NUSRL-CyberPeace Cybersecurity IQ Quiz, 2026",
   "In Focus",
   "MyGov Prime",
-  "Participate Now",
-  "Agri Innovate – Agri-Students Driving Smart Solutions for Sustainable Farming",
   "Take new Pledge",
   "Take Pledge",
   "Read the Preamble",
@@ -313,19 +311,15 @@
   "Oct 13, 2026",
   "Oct 26, 2026",
   "Survey",
-  "Jago Grahak Jago Quiz 2026",
-  "Aug 25, 2026",
-  "Dec 15, 2026",
+  "Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026",
+  "Apr 14, 2026",
+  "Apr 14, 2027",
   "Play Now",
-  "The Ministry of Agriculture and Farmers Welfare, in collaboration with MyGov, invites participants to showcase innovative ideas, solutions, and practical knowle...",
-  "Nov 17, 2026",
   "Say Yes to Life, No to Drugs Pledge",
   "Encourages individuals to reject drug abuse, promoting a healthy, fulfilling life through positive choices and supporting drug-free communities.",
   "Jun 15, 2020",
   "Most Popular Quizzes for you!",
   "You may participate in a quiz",
-  "Last Date: Dec 15, 2026",
-  "Dr. B. R. Ambedkar’s Life and Contributions Quiz Competition 2026",
   "Last Date: Apr 14, 2027",
   "E-Certificate",
   "KASHI TAMIL SANGAMAM 5.0",
@@ -333,12 +327,16 @@
   "Blue Economy and Fisheries Quiz 2026",
   "Last Date: Dec 22, 2026",
   "Last Date: Dec 31, 2026",
-  "Khet Bachao Abhiyan Quiz 2026",
   "WDRA Awareness Quiz",
   "Quiz on Raksha Shakti Atmanirbhar Bharat",
   "QUIZ on Industrial R&D for Viksit Bharat 2047",
+  "Quiz on Building a Clean Sport Nation",
+  "Last Date: Dec 20, 2026",
+  "Mausam Quest – Discover the Science of Weather",
+  "Last Date: Dec 27, 2026",
   "Contribute to national development through technology and creative problem-solving solutions aimed for a progressive New India.",
   "Last Date:",
+  "Participate Now",
   "Poll & Survey",
   "Participate in polls/surveys and make your opinion count on national importance.",
   "Make your opinion count",
@@ -1044,10 +1042,6 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://innovateindia.mygov.in/agri-innovate-agri-students-driving-smart-solutions-for-sustainable-farming/",
-   "text": "Participate Now"
-  },
-  {
    "url": "https://pledge.mygov.in/constitution-day-2026",
    "text": "Take Pledge"
   },
@@ -1120,7 +1114,7 @@
    "text": "Survey"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/jago-grahak-jago-quiz-2026",
+   "url": "https://quiz.mygov.in/quiz/dr-b-r-ambedkars-life-and-contributions-quiz-competition-2026",
    "text": "Play Now"
   },
   {
@@ -1128,19 +1122,11 @@
    "text": "Take Pledge"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/dr-b-r-ambedkars-life-and-contributions-quiz-competition-2026",
-   "text": "Take Quiz"
-  },
-  {
    "url": "https://quiz.mygov.in/quiz/kashi-tamil-sangamam-5-0",
    "text": "Take Quiz"
   },
   {
    "url": "https://quiz.mygov.in/quiz/blue-economy-and-fishries-quiz-2026",
-   "text": "Take Quiz"
-  },
-  {
-   "url": "https://quiz.mygov.in/quiz/khet-bachao-abhiyan-quiz-2026",
    "text": "Take Quiz"
   },
   {
@@ -1153,6 +1139,14 @@
   },
   {
    "url": "https://quiz.mygov.in/quiz/quiz-on-industrial-rd-for-viksit-bharat-2047",
+   "text": "Take Quiz"
+  },
+  {
+   "url": "https://quiz.mygov.in/quiz/quiz-on-building-a-clean-sport-nation",
+   "text": "Take Quiz"
+  },
+  {
+   "url": "https://quiz.mygov.in/quiz/mausam-quest-discover-the-science-of-weather",
    "text": "Take Quiz"
   },
   {
@@ -1369,7 +1363,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1863,7 +1857,13 @@
    "SCIENCE NEXT Kal Ke Sapne Aaj Ki Khoj Poster Competition": 0,
    "Ministry of Science and Technology": 0,
    "To nurture a scientifically empowered and self-reliant India, it is essential to encourage scientific temperament and innovation-driven thinking from an early age.": 0,
-   "Exciting Prizes": 0
+   "Exciting Prizes": 0,
+   "Apr 14, 2026": 0,
+   "Apr 14, 2027": 0,
+   "Quiz on Building a Clean Sport Nation": 0,
+   "Last Date: Dec 20, 2026": 0,
+   "Mausam Quest – Discover the Science of Weather": 0,
+   "Last Date: Dec 27, 2026": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -2120,7 +2120,9 @@
    "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/stpi-logo-design-contest-2026": 0,
    "https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0,
    "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0,
-   "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0
+   "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0,
+   "https://quiz.mygov.in/quiz/quiz-on-building-a-clean-sport-nation": 0,
+   "https://quiz.mygov.in/quiz/mausam-quest-discover-the-science-of-weather": 0
   }
  }
 }

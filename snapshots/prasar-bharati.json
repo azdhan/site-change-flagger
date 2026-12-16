@@ -114,9 +114,9 @@
   "प्रसार भारती के अंतर्गत कार्य करते हुए, दूरदर्शन और आकाशवाणी देश-विदेश की खबरों का व्यापक कवरेज प्रदान करते हैं। हमारे कार्यक्रमों में शिक्षा, साक्षरता, कृषि, ग्रामीण विकास, पर्यावरण, स्वास्थ्य एवं परिवार कल्याण और विज्ञान एवं प्रौद्योगिकी जैसे महत्वपूर्...",
   "और ज्यादा खोजें",
   "निविदाए",
-  "15 दिसम्बर 2026",
-  "Water proofing treatment over roof of office building (PGF building, O.B. Garage & Property Store room) of DDK at Shankar Nagar, Raipur (CG) during the year 2026-27",
-  "Providing, fabrication & fixing of acoustic treated false ceiling, panelling, skirting, cornice along with painting & polishing in Transmitter hall, Emergency Studio, Engineer office room & Corridor at Akashvani Hardoi, Etah, Basti (Uttar Pradesh) & Anupgarh (Rajasthan).",
+  "16 दिसम्बर 2026",
+  "Enquiry for service, maintenance & repairs of Split ACs and AC Plant",
+  "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru",
   "सम्पूर्ण जानकारी",
   "20 नवम्बर 2026",
   "Medical Policy for Prasar Bharati Employees-regarding",
@@ -566,11 +566,11 @@
    "text": "और ज्यादा खोजें"
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NOTICE-INVITING-E-TENDER-NIT2326-27-304-DT-12.15.2026.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf",
    "text": ""
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf",
    "text": ""
   },
   {
@@ -679,7 +679,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -858,7 +858,10 @@
    "Providing and fixing G.I. Profile sheet for i/e frame work of M.S. pipe at FM Transmitter Building at Akashvani, Mahrajganj (UP)": 0,
    "15 दिसम्बर 2026": 0,
    "Water proofing treatment over roof of office building (PGF building, O.B. Garage & Property Store room) of DDK at Shankar Nagar, Raipur (CG) during the year 2026-27": 0,
-   "Providing, fabrication & fixing of acoustic treated false ceiling, panelling, skirting, cornice along with painting & polishing in Transmitter hall, Emergency Studio, Engineer office room & Corridor at Akashvani Hardoi, Etah, Basti (Uttar Pradesh) & Anupgarh (Rajasthan).": 0
+   "Providing, fabrication & fixing of acoustic treated false ceiling, panelling, skirting, cornice along with painting & polishing in Transmitter hall, Emergency Studio, Engineer office room & Corridor at Akashvani Hardoi, Etah, Basti (Uttar Pradesh) & Anupgarh (Rajasthan).": 0,
+   "16 दिसम्बर 2026": 0,
+   "Enquiry for service, maintenance & repairs of Split ACs and AC Plant": 0,
+   "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru": 0
   },
   "links": {
    "https://prasarbharati.gov.in": 0,
@@ -998,7 +1001,9 @@
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT-30_2026-27-14-12-2026.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ1412.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NOTICE-INVITING-E-TENDER-NIT2326-27-304-DT-12.15.2026.pdf": 0,
-   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf": 0
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf": 0
   }
  }
 }

@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "à¤¹à¤¿à¤‚",
+  "हिं",
   "About Us",
   "Products & Services",
   "R&D",
@@ -229,10 +229,6 @@
   },
   {
    "url": "https://www.cdac.in/index.aspx?id=edu_acts_PGDiplomaAdmission",
-   "text": ""
-  },
-  {
-   "url": "https://fellowship.indiaai.gov.in/login",
    "text": ""
   },
   {
@@ -500,6 +496,10 @@
    "text": "Products Service Solution Interactive book"
   },
   {
+   "url": "https://amritmahotsav.nic.in/",
+   "text": ""
+  },
+  {
    "url": "https://www.bhimupi.org.in/",
    "text": ""
   },
@@ -573,7 +573,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {

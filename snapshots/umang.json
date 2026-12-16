@@ -18,9 +18,9 @@
   "State",
   "Registrations",
   "Total",
-  "12.99 Crores",
+  "13.00 Crores",
   "Transactions",
-  "818.24 Crores",
+  "818.54 Crores",
   "What's New ?",
   "Citizens may explore the newly added services on UMANG!",
   "Odisha One",
@@ -54,9 +54,9 @@
   "Jan Aushadhi Sugam",
   "Indian Railways",
   "Mera Ration",
-  "ESIC",
   "Pradhan Mantri Awas Yojana - Gramin",
   "PFMS",
+  "ESIC",
   "Bhashini",
   "Delhi",
   "Gujarat",
@@ -211,8 +211,12 @@
   "Open the accessibility option",
   "Turn on the mic.",
   "Need Help",
-  "ask",
-  "UMANG"
+  "Hi there",
+  "askUMANG",
+  "is now",
+  "Namaste Bharat",
+  ". Your one-stop guide to government services and schemes.",
+  "Log in to ask a question."
  ],
  "links": [
   {
@@ -322,10 +326,14 @@
   {
    "url": "https://www.ux4g.gov.in/contact",
    "text": "Contact UX4G"
+  },
+  {
+   "url": "https://web.umang.gov.in/web_new/login?redirect_to=namesteBharat",
+   "text": "Hi there 👋🏻 askUMANG is now Namaste Bharat . Your one-stop guide to government services and schemes. Log in to ask a question. Namaste Bharat"
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -560,7 +568,15 @@
    "818.05 Crores": 0,
    "12.99 Crores": 0,
    "818.24 Crores": 0,
-   "Odisha One": 0
+   "Odisha One": 0,
+   "13.00 Crores": 0,
+   "818.54 Crores": 0,
+   "Hi there": 0,
+   "askUMANG": 0,
+   "is now": 0,
+   "Namaste Bharat": 0,
+   ". Your one-stop guide to government services and schemes.": 0,
+   "Log in to ask a question.": 0
   },
   "links": {
    "https://web.umang.gov.in/landing/": 0,
@@ -589,7 +605,8 @@
    "https://web.umang.gov.in/landing/video_presentation": 0,
    "https://web.umang.gov.in/help/user-manual/list?index=1": 0,
    "https://web.umang.gov.in/landing/accessibility": 0,
-   "https://www.ux4g.gov.in/contact": 0
+   "https://www.ux4g.gov.in/contact": 0,
+   "https://web.umang.gov.in/web_new/login?redirect_to=namesteBharat": 0
   }
  }
 }

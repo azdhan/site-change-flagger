@@ -180,9 +180,9 @@
   "National Pension System (NPS)",
   "Total Subscribers (in Cr)",
   "Total AUM (in Cr)",
-  "₹18,30,091",
-  "₹61,057",
-  "* Data as on 06-12-2026",
+  "₹18,46,973",
+  "₹61,911",
+  "* Data as on 13-12-2026",
   "# Figure pertains to active APY accounts only",
   "Pension Ecosystem",
   "CRAs",
@@ -1010,7 +1010,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1274,7 +1274,10 @@
    "* Data as on 30-11-2026": 0,
    "₹18,30,091": 0,
    "₹61,057": 0,
-   "* Data as on 06-12-2026": 0
+   "* Data as on 06-12-2026": 0,
+   "₹18,46,973": 0,
+   "₹61,911": 0,
+   "* Data as on 13-12-2026": 0
   },
   "links": {
    "https://www.pfrda.org.in/home": 0,

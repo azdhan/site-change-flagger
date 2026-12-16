@@ -164,7 +164,7 @@
   "यह वेबसाइट सूचना एवं प्रसारण मंत्रालय, भारत सरकार की है",
   "अपडेट के लिए सदस्यता लें",
   "अंतिम अद्यतन:",
-  "15 दिसम्बर 2026"
+  "16 दिसम्बर 2026"
  ],
  "links": [
   {
@@ -298,10 +298,6 @@
   {
    "url": "https://www.mib.gov.in/hi/connect/WIM-Info",
    "text": "संपर्क करें"
-  },
-  {
-   "url": "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018",
-   "text": ""
   },
   {
    "url": "https://nfaindia.org/",
@@ -609,7 +605,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -819,7 +815,8 @@
    "10 दिसम्बर 2026": 0,
    "11 दिसम्बर 2026": 0,
    "14 दिसम्बर 2026": 0,
-   "15 दिसम्बर 2026": 0
+   "15 दिसम्बर 2026": 0,
+   "16 दिसम्बर 2026": 0
   },
   "links": {
    "https://mib.gov.in/hi": 0,

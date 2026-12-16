@@ -228,8 +228,8 @@
   "Report No.20 of 2017 - Compliance audit Union Government (Defence Services) Navy and Coast Guard",
   "Direct Tax",
   "12-August, 2026",
-  "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
   "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
+  "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
   "Report of the Comptroller and Auditor General of India for the year ended March 2024 Performance Audit Report ...",
   "Andhra Pradesh",
   "SFAR for the year ended 31 March 2019 (Report No. 4 of 2020)",
@@ -933,7 +933,7 @@
    "text": "State Finances"
   },
   {
-   "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/TelephoneDirectory25112026-06b06cc90d1c825-27422549.pdf",
+   "url": "https://cagiaas.php-staging.com/TelephoneDirectory",
    "text": "Telephone Directory New"
   },
   {
@@ -1113,12 +1113,12 @@
    "text": "View All Report"
   },
   {
-   "url": "https://cag.gov.in/en/audit-report/details/125840",
-   "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
-  },
-  {
    "url": "https://cag.gov.in/en/audit-report/details/125842",
    "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125840",
+   "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/125150",
@@ -2094,7 +2094,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -3035,7 +3035,8 @@
    "https://cag.gov.in/en/audit-report/details/125866": 0,
    "https://cag.gov.in/en/audit-report/details/125868": 0,
    "https://cag.gov.in/en/audit-report/details/125883": 0,
-   "https://cag.gov.in/en/audit-report/details/125880": 0
+   "https://cag.gov.in/en/audit-report/details/125880": 0,
+   "https://cagiaas.php-staging.com/TelephoneDirectory": 0
   }
  }
 }

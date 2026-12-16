@@ -86,23 +86,26 @@
   "Search",
   "Advanced Search",
   "Upcoming Due Dates",
-  "15 December 2026",
-  "Due date for furnishing",
-  "Form No. 137",
-  "(Income-tax Rules, 2026) by an office of the Government where TDS/TCS for the month of November 2026 has been paid without the production of a challan.",
-  "Third instalment of advance tax for the Tax Year 2026-27",
-  "Statement in",
-  "Form 1",
-  "(Income-tax Rules, 2026) by the stock exchange for the month of November 2026, in respect of transactions in which client codes have been modified after registering in the system.",
-  "Issue of certificate in",
-  "Form No. 132",
-  "(Income-tax Rules, 2026) under",
-  "section 395(4)",
-  "of the Income-tax Act 2025 for tax deducted at source under",
-  "section 393(1)",
-  "[Table Sl. No. 2(i), 3(i), 6(ii) & 8(vi)] of the Income-tax Act 2025 in the month of October, 2026",
   "25 December 2026",
   "Christmas Day",
+  "30 December 2026",
+  "Furnishing of challan-cum-statement in",
+  "Form No. 141",
+  "(Income-tax Rules, 2026) in respect of deduction of tax under",
+  "section 393(1)",
+  "[Table Sl. No. 2(i), 3(i), 6(ii) & 8(vi)] of the Income-tax Act, 2025 for the month of November 2026.",
+  "31 December 2026",
+  "Filing of belated return of income for the assessment year 2026-27 for all assessee (provided assessment has not been completed on or before December 31, 2026)",
+  "Furnishing of report in",
+  "Form No. 3CEAD",
+  "(Income-tax Rules, 1962) by a parent entity or an alternate reporting entity or any other constituent entity, resident in India, for the purposes of",
+  "section 286(2)",
+  "286(4)",
+  "(Income-tax Act, 1961) (assuming reporting accounting year is January 1, 2025 to December 31, 2025)",
+  "07 January 2027",
+  "Upload the declarations received from recipients in",
+  "Form No.121",
+  "(Income-tax Rules, 2026) during the quarter ending December, 2026",
   "Go to Tax Calendar",
   "Menu",
   "Home, (2 of 2)",
@@ -167,11 +170,11 @@
   "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Ram Niwas Jaiswal, H.No. 909, Viddhi, Mahagunpuram, Mehrauli, Ghaziabad (UP)-201002",
   "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Daaman Deepak Sahni, SB-135, Block-B, Shastri Nagar,Ghaziabad (UP)-201002",
   "Tax Calendar",
-  "15th December, 2026",
   "25th December, 2026",
   "30th December, 2026",
   "31st December, 2026",
   "7th January, 2027",
+  "14th January, 2027",
   "International Taxation",
   "International Taxation flip card",
   "Tax Treaties | Treaty Comparison | Transfer Pricing",
@@ -286,15 +289,11 @@
    "text": "Take Online Oath"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/home",
-   "text": "Home"
-  },
-  {
-   "url": "https://www.incometaxindia.gov.in/web/guest/history-of-direct-taxation",
+   "url": "https://www.incometaxindia.gov.in/history-of-direct-taxation",
    "text": "History of Direct Taxation"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/who-we-are",
+   "url": "https://www.incometaxindia.gov.in/who-we-are",
    "text": "Who We Are"
   },
   {
@@ -306,11 +305,11 @@
    "text": "Designations and Payscales"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/right-to-information",
+   "url": "https://www.incometaxindia.gov.in/right-to-information",
    "text": "Right to Information"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/cbdt",
+   "url": "https://www.incometaxindia.gov.in/cbdt",
    "text": "CBDT"
   },
   {
@@ -318,7 +317,7 @@
    "text": "Organization Chart"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/cca/dg-sub-sites",
+   "url": "https://www.incometaxindia.gov.in/cca/dg-sub-sites",
    "text": "Regional Offices (CCA/DG Sub-Sites)"
   },
   {
@@ -326,7 +325,7 @@
    "text": "Taxpayers’ Charter"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/taxpayers-charter-reports",
+   "url": "https://www.incometaxindia.gov.in/taxpayers-charter-reports",
    "text": "Taxpayers’ Charter Reports"
   },
   {
@@ -334,47 +333,47 @@
    "text": "Constitution of India"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-act-202511",
+   "url": "https://www.incometaxindia.gov.in/income-tax-act-202511",
    "text": "Income-tax Act 2025"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-act",
+   "url": "https://www.incometaxindia.gov.in/income-tax-act",
    "text": "Income-tax Act, 1961"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/black-money-undisclosed-foreign-income-and-assets-and-imposition-of-tax-act-2015",
+   "url": "https://www.incometaxindia.gov.in/black-money-undisclosed-foreign-income-and-assets-and-imposition-of-tax-act-2015",
    "text": "Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/prohibition-of-benami-property-transactions-act-1988",
+   "url": "https://www.incometaxindia.gov.in/prohibition-of-benami-property-transactions-act-1988",
    "text": "Prohibition of Benami Property Transactions Act, 1988"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/all-acts",
+   "url": "https://www.incometaxindia.gov.in/all-acts",
    "text": "All Acts"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-rule-2026",
+   "url": "https://www.incometaxindia.gov.in/income-tax-rule-2026",
    "text": "Income-tax Rules, 2026"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-rules",
+   "url": "https://www.incometaxindia.gov.in/income-tax-rules",
    "text": "Income-tax Rules, 1962"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/black-money-undisclosed-foreign-income-and-assets-and-imposition-of-tax-rules-2015",
+   "url": "https://www.incometaxindia.gov.in/black-money-undisclosed-foreign-income-and-assets-and-imposition-of-tax-rules-2015",
    "text": "Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Rules, 2015"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/all-rules",
+   "url": "https://www.incometaxindia.gov.in/all-rules",
    "text": "All Rules"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/circulars",
+   "url": "https://www.incometaxindia.gov.in/circulars",
    "text": "Circulars"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/notifications",
+   "url": "https://www.incometaxindia.gov.in/notifications",
    "text": "Notifications"
   },
   {
@@ -382,15 +381,15 @@
    "text": "CBDT Orders"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-returns",
+   "url": "https://www.incometaxindia.gov.in/income-tax-returns",
    "text": "Income Tax Returns"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-forms-2026",
+   "url": "https://www.incometaxindia.gov.in/income-tax-forms-2026",
    "text": "Income Tax Forms (2026)"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/income-tax-forms",
+   "url": "https://www.incometaxindia.gov.in/income-tax-forms",
    "text": "Income Tax Forms"
   },
   {
@@ -398,63 +397,63 @@
    "text": "View All"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/finance-acts",
+   "url": "https://www.incometaxindia.gov.in/finance-acts",
    "text": "Finance Acts"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/finance-bills",
+   "url": "https://www.incometaxindia.gov.in/finance-bills",
    "text": "Finance Bills"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/budget-bills",
+   "url": "https://www.incometaxindia.gov.in/budget-bills",
    "text": "View All"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-information-services",
+   "url": "https://www.incometaxindia.gov.in/tax-information-services",
    "text": "Tax Information & Services"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-services",
+   "url": "https://www.incometaxindia.gov.in/tax-services",
    "text": "Tax e-Services"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/advertisement-gallery",
+   "url": "https://www.incometaxindia.gov.in/advertisement-gallery",
    "text": "Media Gallery"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/video-gallery",
+   "url": "https://www.incometaxindia.gov.in/video-gallery",
    "text": "Video"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/audio-gallery",
+   "url": "https://www.incometaxindia.gov.in/audio-gallery",
    "text": "Audio"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/event-gallery",
+   "url": "https://www.incometaxindia.gov.in/event-gallery",
    "text": "Event"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/e-books",
+   "url": "https://www.incometaxindia.gov.in/e-books",
    "text": "e-Books"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/comic-books",
+   "url": "https://www.incometaxindia.gov.in/comic-books",
    "text": "Comic books"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/booklets",
+   "url": "https://www.incometaxindia.gov.in/booklets",
    "text": "Booklets"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/pamphlets",
+   "url": "https://www.incometaxindia.gov.in/pamphlets",
    "text": "Brochures/ Pamphlets"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/infographical-video",
+   "url": "https://www.incometaxindia.gov.in/infographical-video",
    "text": "Infographical Video"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/live-video-streaming",
+   "url": "https://www.incometaxindia.gov.in/live-video-streaming",
    "text": "Live Video Streaming"
   },
   {
@@ -462,28 +461,16 @@
    "text": "Advanced Search"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-137-1",
-   "text": "Form No. 137"
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-141-1",
+   "text": "Form No. 141"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-1",
-   "text": "Form 1"
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/103520000000055975-pdf-1",
+   "text": "Form No. 3CEAD"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-132-1",
-   "text": "Form No. 132"
-  },
-  {
-   "url": "https://wm.incometaxindia.gov.in/employees-corner",
-   "text": "Employees Corner"
-  },
-  {
-   "url": "https://wm.incometaxindia.gov.in/web/guest/take-online-oath",
-   "text": "Take Online Oath"
-  },
-  {
-   "url": "https://www.incometaxindia.gov.in/pamphlets",
-   "text": "Informational brochures are available in English and Hindi on national website i.e.www.incometaxindia.gov.in"
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-121-1",
+   "text": "Form No.121"
   },
   {
    "url": "https://ito2026.cbtexam.in/",
@@ -650,15 +637,15 @@
    "text": "Important Links"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/what-s-new",
+   "url": "https://www.incometaxindia.gov.in/what-s-new",
    "text": "What's New"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-calendar",
+   "url": "https://www.incometaxindia.gov.in/tax-calendar",
    "text": "Tax Calendar"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/international-taxation",
+   "url": "https://www.incometaxindia.gov.in/international-taxation",
    "text": "International Taxation"
   },
   {
@@ -670,7 +657,7 @@
    "text": "FAQs - The Taxation and Other Laws (Amendment) Bill, 2026"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
+   "url": "https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026",
    "text": "FAQs and Guidance Notes on Forms as per Income-tax Rules, 2026"
   },
   {
@@ -678,11 +665,11 @@
    "text": "FAQs on Interplay and Transition from the Income Tax Act, 1961 to the Income Tax Act, 2025"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/frequently-asked-questions",
+   "url": "https://www.incometaxindia.gov.in/frequently-asked-questions",
    "text": "FAQs as per Income-tax Act, 1961"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/frequently-asked-questions-faqs",
+   "url": "https://www.incometaxindia.gov.in/frequently-asked-questions-faqs",
    "text": "FAQs"
   },
   {
@@ -710,55 +697,55 @@
    "text": "NUDGE"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/report-phishing",
+   "url": "https://www.incometaxindia.gov.in/report-phishing",
    "text": "Report Phishing"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/childrens-corner",
+   "url": "https://www.incometaxindia.gov.in/childrens-corner",
    "text": "Children's Corner"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-gyaan-quiz",
+   "url": "https://www.incometaxindia.gov.in/tax-gyaan-quiz",
    "text": "Tax Gyaan Quiz"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/feedback",
+   "url": "https://www.incometaxindia.gov.in/feedback",
    "text": "Feedback"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/sitemap",
+   "url": "https://www.incometaxindia.gov.in/sitemap",
    "text": "Sitemap"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-helpline",
+   "url": "https://www.incometaxindia.gov.in/tax-helpline",
    "text": "Contact Us"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/grievance-support",
+   "url": "https://www.incometaxindia.gov.in/grievance-support",
    "text": "Grievance & Support"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/website-analytics",
+   "url": "https://www.incometaxindia.gov.in/website-analytics",
    "text": "Analytics"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/locators",
+   "url": "https://www.incometaxindia.gov.in/locators",
    "text": "Locate Income-tax Offices"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/useful-links",
+   "url": "https://www.incometaxindia.gov.in/useful-links",
    "text": "Useful Links"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/subscribe",
+   "url": "https://www.incometaxindia.gov.in/subscribe",
    "text": "Subscribe - Newsletter"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/tax-feeds",
+   "url": "https://www.incometaxindia.gov.in/tax-feeds",
    "text": "Subscribe - Tax Feeds"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/e-governance",
+   "url": "https://www.incometaxindia.gov.in/e-governance",
    "text": "e-Governance"
   },
   {
@@ -770,28 +757,28 @@
    "text": ""
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/website-policies",
+   "url": "https://www.incometaxindia.gov.in/website-policies",
    "text": "Website Policies"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/disclaimer",
+   "url": "https://www.incometaxindia.gov.in/disclaimer",
    "text": "Disclaimer"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/accessibility",
+   "url": "https://www.incometaxindia.gov.in/accessibility",
    "text": "Accessibility"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/terms-conditions",
+   "url": "https://www.incometaxindia.gov.in/terms-conditions",
    "text": "Terms & Conditions"
   },
   {
-   "url": "https://www.incometaxindia.gov.in/web/guest/website-certifications",
+   "url": "https://www.incometaxindia.gov.in/website-certifications",
    "text": "Website Certifications"
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1053,7 +1040,25 @@
    "Notification No. 167/2026 [F. No.370142/38/2026-TPL] / G.S.R. 1064(E) : Income tax (Twelfth Amendment) Rules, 2026": 0,
    "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Ram Niwas Jaiswal, H.No. 909, Viddhi, Mahagunpuram, Mehrauli, Ghaziabad (UP)-201002": 0,
    "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Daaman Deepak Sahni, SB-135, Block-B, Shastri Nagar,Ghaziabad (UP)-201002": 0,
-   "14-Dec-2026": 0
+   "14-Dec-2026": 0,
+   "30 December 2026": 0,
+   "Furnishing of challan-cum-statement in": 0,
+   "Form No. 141": 0,
+   "(Income-tax Rules, 2026) in respect of deduction of tax under": 0,
+   "[Table Sl. No. 2(i), 3(i), 6(ii) & 8(vi)] of the Income-tax Act, 2025 for the month of November 2026.": 0,
+   "31 December 2026": 0,
+   "Filing of belated return of income for the assessment year 2026-27 for all assessee (provided assessment has not been completed on or before December 31, 2026)": 0,
+   "Furnishing of report in": 0,
+   "Form No. 3CEAD": 0,
+   "(Income-tax Rules, 1962) by a parent entity or an alternate reporting entity or any other constituent entity, resident in India, for the purposes of": 0,
+   "section 286(2)": 0,
+   "286(4)": 0,
+   "(Income-tax Act, 1961) (assuming reporting accounting year is January 1, 2025 to December 31, 2025)": 0,
+   "07 January 2027": 0,
+   "Upload the declarations received from recipients in": 0,
+   "Form No.121": 0,
+   "(Income-tax Rules, 2026) during the quarter ending December, 2026": 0,
+   "14th January, 2027": 0
   },
   "links": {
    "https://www.incometaxindia.gov.in/": 0,
@@ -1251,7 +1256,11 @@
    "https://www.incometaxindia.gov.in/web/guest/international-taxation": 0,
    "https://www.incometaxindia.gov.in/web/guest/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026": 0,
    "https://www.incometaxindia.gov.in/web/guest/frequently-asked-questions": 0,
-   "https://www.incometaxindia.gov.in/web/guest/frequently-asked-questions-faqs": 0
+   "https://www.incometaxindia.gov.in/web/guest/frequently-asked-questions-faqs": 0,
+   "https://www.incometaxindia.gov.in/documents/d/guest/form-no-141-1": 0,
+   "https://www.incometaxindia.gov.in/documents/d/guest/103520000000055975-pdf-1": 0,
+   "https://www.incometaxindia.gov.in/documents/d/guest/form-no-121-1": 0,
+   "https://www.incometaxindia.gov.in/frequently-asked-questions-faqs": 0
   }
  }
 }

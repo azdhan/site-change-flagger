@@ -1,5 +1,413 @@
 [
  {
+  "id": "4e83ca3041d0",
+  "site": "DPIIT",
+  "url": "https://dpiit.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Slide 5 of 5"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "56a9295458b6",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "1 new link, 3 new text blocks",
+  "added_lines": [
+   "Slide 5 of 8",
+   "Webinar on “Telecommunications Right of Way Rules 2024 - Enabling Infrastructure, Empowering Connectivity” on 22-12-2026, Tuesday",
+   "Taken on strength and temporary attachment of Shri Chaitanya Shukla"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://dot.gov.in/documents/orders-and-notices/taken-on-strength-and-temporary-attachment-of-shri-chaitanya-shukla-IjNxMTOtQWa?pageTitle=Taken-on-strength-and-temporary-attachment-of-Shri-Chaitanya-Shukla",
+    "text": "Orders and Notices Taken on strength and temporary attachment of Shri Chaitanya Shukla"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "db23ade6991c",
+  "site": "Legislative Department",
+  "url": "https://legislative.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Slide 5 of 7"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "487865af309a",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "16 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "ecfc7a092f98",
+  "site": "Ministry of Women & Child Development",
+  "url": "https://wcd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "15 new text blocks",
+  "added_lines": [
+   "खुद भी जानें, सबको बताएं, मदद के ये नंबर हर घर पहुंचाएं",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/rZEutDP8Zf",
+   "December 16, 2026",
+   "Talent that shines, dreams that soar,Young achievers making the nation proud",
+   "Pradhan Mantri Rashtriya Bal Puraskar | 26 December 2026",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/mMBFl7NDcp",
+   "Celebrating collective efforts towards an inclusive India",
+   "The Ministry of Women &amp; Child Development acknowledges its staff and stakeholders contributing to the national mission of poverty reduction",
+   "#WCD #InclusiveIndia #PovertyFreeIndia",
+   "@PIBWCD",
+   "@Annapurna4BJP @savitrii4bjp https://t.co/3nU0QX0RlL",
+   "Know yourself, tell everyone, reach these numbers for help to every home…",
+   "Talent that shines, dreams that soar,",
+   "Young achievers making the nation proud…",
+   "Celebrating collective efforts towards a more inclusive and empowered India.…"
+  ],
+  "added_lines_total": 15,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "011360aff75c",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "2 new links, 6 new text blocks",
+  "added_lines": [
+   "Apr 14, 2026",
+   "Apr 14, 2027",
+   "Quiz on Building a Clean Sport Nation",
+   "Last Date: Dec 20, 2026",
+   "Mausam Quest – Discover the Science of Weather",
+   "Last Date: Dec 27, 2026"
+  ],
+  "added_lines_total": 6,
+  "new_links": [
+   {
+    "url": "https://quiz.mygov.in/quiz/quiz-on-building-a-clean-sport-nation",
+    "text": "Take Quiz"
+   },
+   {
+    "url": "https://quiz.mygov.in/quiz/mausam-quest-discover-the-science-of-weather",
+    "text": "Take Quiz"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "91229adef55b",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "3 new text blocks",
+  "added_lines": [
+   "16th Dec, 2026",
+   "Discover how India's LRIT system, implemented by C-DAC | #digitalindia",
+   "eSanjeevani at Ask Our Experts | #digitalindia"
+  ],
+  "added_lines_total": 3,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "95dc077e3dc5",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "2 new links, 3 new text blocks",
+  "added_lines": [
+   "16 दिसम्बर 2026",
+   "Enquiry for service, maintenance & repairs of Split ACs and AC Plant",
+   "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "f66f35e5c197",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "18 new links, 16 new text blocks",
+  "added_lines": [
+   "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance",
+   "विधि एवं न्याय मंत्रालय का न्याय विभाग राजस्थान के जोधपुर स्थित राष्ट्रीय विधि विश्वव...",
+   "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का...",
+   "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरि...",
+   "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज ...",
+   "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजल...",
+   "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय–एसटीपीआई के देहरादून स्थित इग्‍नाइट केंद...",
+   "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे द...",
+   "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+   "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पल...",
+   "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
+   "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
+   "गृहिणी से राष्ट्रीय प्रेरणा तक: एक महान मानवीय उद्देश्य के लिए साइकिल यात्रा",
+   "नक्शा 2026 पर राष्ट्रीय संगोष्ठी, इसके कार्यान्वयन की प्रगति और 1,000 शहरी स्थानीय नि...",
+   "16 Dec 2026 3:33 PM"
+  ],
+  "added_lines_total": 16,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350135",
+    "text": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350285",
+    "text": "विधि एवं न्याय मंत्रालय का न्याय विभाग राजस्थान के जोधपुर स्थित राष्ट्रीय विधि विश्वव..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350265",
+    "text": "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350221",
+    "text": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरि..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350252",
+    "text": "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350250",
+    "text": "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजल..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350294",
+    "text": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय–एसटीपीआई के देहरादून स्थित इग्‍नाइट केंद..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350262",
+    "text": "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350148",
+    "text": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे द..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350142",
+    "text": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पल..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350140",
+    "text": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350141",
+    "text": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350143",
+    "text": "गृहिणी से राष्ट्रीय प्रेरणा तक: एक महान मानवीय उद्देश्य के लिए साइकिल यात्रा"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350137",
+    "text": "नक्शा 2026 पर राष्ट्रीय संगोष्ठी, इसके कार्यान्वयन की प्रगति और 1,000 शहरी स्थानीय नि..."
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261216223382.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261216223381.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261216223380.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261216223379.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 18
+ },
+ {
+  "id": "a09bc129dd87",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "12 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 16, 2026)",
+   "*(As at 3.00pm of December 16, 2026)",
+   "4.80% - 6.35%",
+   "December 15, 2026",
+   ": 6.8459% #",
+   ": 7.0631% #",
+   ": 7.1882% #",
+   ": 7.3536% #",
+   ": 7.6219% #",
+   "6.1342%*",
+   "6.6400%*",
+   "6.7300%*"
+  ],
+  "added_lines_total": 12,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "792b21adf581",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "3 new links, 8 new text blocks",
+  "added_lines": [
+   "Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream",
+   "Uttar Dinajpur, West Bengal",
+   "Consumer Awareness Program at Bhadohi (Uttar Pradesh) by Consumer Guild",
+   "Bhadohi, Uttar Pradesh",
+   "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society",
+   "12:00 PM",
+   "Ramgarh, Jharkhand",
+   "16 December, 2026"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-uttar-dinajpur-west-bengal-hemnagar-sundarban-dream",
+    "text": "Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-bhadohi-uttar-pradesh-consumer-guild",
+    "text": "Consumer Awareness Program at Bhadohi (Uttar Pradesh) by Consumer Guild"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-ramgarh-jharkhand-prerna-rural-development-society",
+    "text": "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "92ca32a96b1a",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "13 new text blocks",
+  "added_lines": [
+   "Ministry of Environment, Forest and Climate Change",
+   "Notification regarding Development of Wildlif...",
+   "16-Dec-2026",
+   "CG-DL-E-16122026-278841",
+   "1.26 MB",
+   "CG-MH-E-16122026-278840",
+   "Publication of Gazette Notification for acqui...",
+   "CG-KA-E-16122026-278839",
+   "1.46 MB",
+   "CG-MH-E-16122026-278838",
+   "2.28 MB",
+   "CG-DL-W-16122026-278797",
+   "5.99 MB"
+  ],
+  "added_lines_total": 13,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "7849d1efbd74",
+  "site": "IRDAI",
+  "url": "https://irdai.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "3 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10138840",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   },
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10139400",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   },
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10135593",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "058bafd25487",
+  "site": "Income Tax Department",
+  "url": "https://www.incometaxindia.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "Furnishing of challan-cum-statement in",
+   "Furnishing of report in"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "e1fff99b39f2",
+  "site": "Ministry of Coal",
+  "url": "https://coal.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-16T10:16:41Z",
+  "summary": "2 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://coal.gov.in/index.php/press-release",
+    "text": "Press Releases"
+   },
+   {
+    "url": "https://coal.gov.in/index.php/public-information/sop",
+    "text": "Standard Operating Procedure"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
   "id": "02e9cc091f3c",
   "site": "C-DOT (telecom R&D)",
   "url": "https://cdot.in/",

@@ -87,7 +87,6 @@
   "Indo-German Joint Call on Bioeconomy",
   "Advertisement No. 06/2026 of BRIC-CDFD",
   "Advertisement along with application format for appointment to the post of Director in four iBRIC institutions (NBRC,IBSD, NII & inStem)",
-  "Advertisement for the Post of Accountant (Direct Recruitment) vide Advt. No. 40/2026, BRIC-ILS",
   "Recruitment for Permanent / Regular Scientific position",
   "Advt. No. 04/2026 for recruitment of Faculty positions at BRIC-CDFD",
   "Rolling Advertisement: Letter of Intent (LoI) invited for Translational Biotechnology Research Networks",
@@ -221,10 +220,6 @@
   {
    "url": "https://www.dbt.gov.in/offerings/whats-new/advertisement-along-with-application-format-for-appointment-to-the-post-of-director-in-four-ibric-institutions-nbrcibsd-nii-instem",
    "text": "Advertisement along with application format for appointment to the post of Director in four iBRIC institutions (NBRC,IBSD, NII & inStem)"
-  },
-  {
-   "url": "https://www.dbt.gov.in/offerings/whats-new/advertisement-for-the-post-of-accountant-direct-recruitment-vide-advt-no-402026-bric-ils",
-   "text": "Advertisement for the Post of Accountant (Direct Recruitment) vide Advt. No. 40/2026, BRIC-ILS"
   },
   {
    "url": "https://www.dbt.gov.in/offerings/whats-new/recruitment-for-permanent-regular-scientific-position",
@@ -384,7 +379,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {

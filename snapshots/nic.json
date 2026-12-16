@@ -78,6 +78,10 @@
   "Shri Jitin Prasada",
   "Hon'ble Minister of State in the Ministry of Commerce and Industry, and Electronics and Information Technology",
   "What’s New",
+  "7 December 2026",
+  "Hon’ble Minister of Labour & Employment, Assam, Shri Rameswar Teli, launched the Central Inspection System (CIS) in the State.",
+  "4 December 2026",
+  "Ministry of Panchayati Raj, launched the Panchayat Advancement Index (PAI) 3.0 Portal, developed by NIC.",
   "27 November 2026",
   "The Government of Bihar held its first-ever Cabinet meeting through the e-Cabinet System, developed by NIC.",
   "6 November 2026",
@@ -112,10 +116,6 @@
   "Hon’ble Chief Minister of Delhi, Smt. Rekha Gupta launched the online registration portal of Delhi Lakshmi Yojana.",
   "31 July 2026",
   "Hon’ble Chief Minister of Goa, Dr. Pramod Sawant, launched the “Anywhere Registration within the District” facility under the NGDRS.",
-  "27 July 2026",
-  "माननीय केंद्रीय मंत्री श्री राजीव रंजन सिंह ने पंचायती राज मंत्रालय के समर्थ पंचायत पोर्टल का शुभारंभ किया।",
-  "15 July 2026",
-  "माननीय विधि और न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने विधायी विभाग के विधि साहित्य प्रकाशन की वेबसाइट eVSP का शुभारंभ किया।",
   "Calendar",
   "Next-Gen Innovations",
   "Emerging Technologies",
@@ -387,12 +387,24 @@
    "text": ""
   },
   {
+   "url": "https://bkjquiz.com/",
+   "text": ""
+  },
+  {
    "url": "https://e-jagriti.gov.in/",
    "text": ""
   },
   {
    "url": "https://napix.gov.in/",
    "text": ""
+  },
+  {
+   "url": "https://www.nic.gov.in/nic-whats-new/honble-minister-of-labour-employment-assam-shri-rameswar-teli-launched-the-central-inspection-system-cis-in-the-state/",
+   "text": "Hon’ble Minister of Labour & Employment, Assam, Shri Rameswar Teli, launched the Central Inspection System (CIS) in the State."
+  },
+  {
+   "url": "https://www.nic.gov.in/nic-whats-new/ministry-of-panchayati-raj-launched-the-panchayat-advancement-index-pai-3-0-portal-developed-by-nic/",
+   "text": "Ministry of Panchayati Raj, launched the Panchayat Advancement Index (PAI) 3.0 Portal, developed by NIC."
   },
   {
    "url": "https://www.nic.gov.in/nic-whats-new/the-government-of-bihar-held-its-first-ever-cabinet-meeting-through-the-e-cabinet-system-developed-by-nic/",
@@ -465,14 +477,6 @@
   {
    "url": "https://www.nic.gov.in/nic-whats-new/honble-chief-minister-of-goa-dr-pramod-sawant-launched-the-anywhere-registration-within-the-district-facility-under-the-ngdrs/",
    "text": "Hon’ble Chief Minister of Goa, Dr. Pramod Sawant, launched the “Anywhere Registration within the District” facility under the NGDRS."
-  },
-  {
-   "url": "https://www.nic.gov.in/nic-whats-new/%e0%a4%ae%e0%a4%be%e0%a4%a8%e0%a4%a8%e0%a5%80%e0%a4%af-%e0%a4%95%e0%a5%87%e0%a4%82%e0%a4%a6%e0%a5%8d%e0%a4%b0%e0%a5%80%e0%a4%af-%e0%a4%ae%e0%a4%82%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%b6/",
-   "text": "माननीय केंद्रीय मंत्री श्री राजीव रंजन सिंह ने पंचायती राज मंत्रालय के समर्थ पंचायत पोर्टल का शुभारंभ किया।"
-  },
-  {
-   "url": "https://www.nic.gov.in/nic-whats-new/%e0%a4%ae%e0%a4%be%e0%a4%a8%e0%a4%a8%e0%a5%80%e0%a4%af-%e0%a4%b5%e0%a4%bf%e0%a4%a7%e0%a4%bf-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%af-%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a5%8d/",
-   "text": "माननीय विधि और न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने विधायी विभाग के विधि साहित्य प्रकाशन की वेबसाइट eVSP का शुभारंभ किया।"
   },
   {
    "url": "https://www.nic.in/centre-of-excellence-for-data-analytics/",
@@ -892,7 +896,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-15T16:59:05Z",
+ "fetched_at": "2026-12-16T10:16:41Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1117,7 +1121,11 @@
    "December 07, 2026": 0,
    "Follow Us": 0,
    "December 14, 2026": 0,
-   "December 15, 2026": 0
+   "December 15, 2026": 0,
+   "7 December 2026": 0,
+   "Hon’ble Minister of Labour & Employment, Assam, Shri Rameswar Teli, launched the Central Inspection System (CIS) in the State.": 0,
+   "4 December 2026": 0,
+   "Ministry of Panchayati Raj, launched the Panchayat Advancement Index (PAI) 3.0 Portal, developed by NIC.": 0
   },
   "links": {
    "https://www.meity.gov.in/": 0,
@@ -1286,7 +1294,10 @@
    "https://www.instagram.com/nicmeity/": 0,
    "https://www.linkedin.com/company/nicmeity/": 0,
    "https://www.threads.net/@nicmeity": 0,
-   "https://e-jagriti.gov.in/": 0
+   "https://e-jagriti.gov.in/": 0,
+   "https://bkjquiz.com/": 0,
+   "https://www.nic.gov.in/nic-whats-new/honble-minister-of-labour-employment-assam-shri-rameswar-teli-launched-the-central-inspection-system-cis-in-the-state/": 0,
+   "https://www.nic.gov.in/nic-whats-new/ministry-of-panchayati-raj-launched-the-panchayat-advancement-index-pai-3-0-portal-developed-by-nic/": 0
   }
  }
 }
