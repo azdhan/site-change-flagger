@@ -108,9 +108,9 @@
   "chevron_left",
   "chevron_right",
   "Announcements",
+  "India’s indigenous RISC-V processors",
   "MeitY announces Model RFPs for implementing the Digital India Programme",
   "Consent Manager Registration under DPDP Act is now Live!",
-  "IICG Innovation Grant for Graphene/2D Materials for Advanced Electronics and Photonics",
   "Report on Estimation and Measurement of India's Digital Economy",
   "India has started the second phase of Semiconductor Mission. On one side, India’s economy is growing and on the other side, world’s trust in India is also increasing.",
   "Wherever semiconductor ecosystems have been built in world, they have been prepared after decades of effort. India is taking every step needed to make itself a preferred destination for semiconductor industry.",
@@ -276,6 +276,10 @@
    "text": "Parliament Questions"
   },
   {
+   "url": "https://meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf",
+   "text": ""
+  },
+  {
    "url": "https://meity.gov.in/static/uploads/2026/04/5f8bd2d1ed4fafa1564f8768ba47e546.pdf",
    "text": ""
   },
@@ -290,10 +294,6 @@
   {
    "url": "https://dpbi.gov.in/",
    "text": "Consent Manager Registration under DPDP Act is now Live!"
-  },
-  {
-   "url": "https://meity.gov.in/documents/publications/iicg-innovation-grant-for-graphene-2d-materials-for-advanced-electronics-and-photonics-kDMwAzMtQWa?pageTitle=IICG-Innovation-Grant-for-Graphene%2F2D-Materials-for-Advanced-Electronics-and-Photonics",
-   "text": "IICG Innovation Grant for Graphene/2D Materials for Advanced Electronics and Photonics"
   },
   {
    "url": "https://meity.gov.in/static/uploads/2025/01/5ff397f9e8152d5562ed4cef1a6b767b.pdf",
@@ -330,6 +330,10 @@
   {
    "url": "https://meity.gov.in/offerings/schemes-and-services/details/guidelines-for-implementation-of-scheme-for-reimbursement-of-testing-and-certification-charges-for-start-ups-and-telecom-mses-cjNwMjMtQWa",
    "text": "Guidelines for implementation of Scheme for reimbursement of Testing and Certification Charges"
+  },
+  {
+   "url": "https://www.meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf",
+   "text": "India’s indigenous RISC-V processors"
   },
   {
    "url": "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa",
@@ -433,7 +437,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -671,7 +675,8 @@
    "Sitemap": 0,
    "Help": 0,
    "Feedback": 0,
-   "Call for project proposals in Cyber Security": 0
+   "Call for project proposals in Cyber Security": 0,
+   "India’s indigenous RISC-V processors": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -748,7 +753,9 @@
    "https://meity.gov.in/persona/business-owner-AOwIDOtQWa": 0,
    "https://meity.gov.in/persona/media-QOwIDOtQWa": 0,
    "https://innovateindia.mygov.in/cyber-security-grand-challenge/": 0,
-   "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa": 0
+   "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa": 0,
+   "https://meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf": 0,
+   "https://www.meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf": 0
   },
   "grave_lines": {},
   "grave_links": {}

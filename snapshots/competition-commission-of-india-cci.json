@@ -79,7 +79,7 @@
   "Shri Rakesh Bhanot, Adviser (FA), Competition Commission of India (CCI), chaired Plenary Session I on \"Cartels and Leniency\" during the CII Seminar on Competition Law & Practice in Thiruvananthapuram, Kerala 26.10.2026.",
   "Shri Vipul Puri, Joint Director (FA), Competition Commission of India, delivered a lecture on “Role & Functions of CCI” at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala 23.10.2026.",
   "Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala, on 23.10.2026.",
-  "State Resource Person of Telangana",
+  "State Resource Person(s) of Kerala",
   "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities.",
   "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions",
   "CCI approves acquisition of certain shareholding in Clearmedi Healthcare Private Limited by Hyderabad Institute of Oncology Private Limited and related transactions",
@@ -383,8 +383,8 @@
    "text": "Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science"
   },
   {
-   "url": "https://www.cci.gov.in/events/Advocacy/details/1364",
-   "text": "State Resource Person of Telangana"
+   "url": "https://www.cci.gov.in/events/Advocacy/details/1378",
+   "text": "State Resource Person(s) of Kerala"
   },
   {
    "url": "https://www.cci.gov.in/antitrust/press-release/details/727",
@@ -512,7 +512,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -633,7 +633,8 @@
    "Help": 0,
    "Copyright © 2026 Competition Commission of India, Government of India.": 0,
    "Commission approves acquisition by NB Holdings Corporation of up to 49.90% shareholding in Jio Credit Limited (on a fully diluted basis) by way of subscription to securities.": 0,
-   "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions": 0
+   "The Commission approves the acquisition of certain shareholding of Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund and other related transactions": 0,
+   "State Resource Person(s) of Kerala": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -735,7 +736,8 @@
    "https://www.cci.gov.in/contents/privacypolicy": 0,
    "https://www.cci.gov.in/contents/help": 0,
    "https://www.cci.gov.in/antitrust/press-release/details/727": 0,
-   "https://www.cci.gov.in/antitrust/press-release/details/726": 0
+   "https://www.cci.gov.in/antitrust/press-release/details/726": 0,
+   "https://www.cci.gov.in/events/Advocacy/details/1378": 0
   }
  }
 }

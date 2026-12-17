@@ -108,7 +108,7 @@
   "Grievance Redressal",
   "Vigilance",
   "Parliament Questions",
-  "Slide 5 of 22",
+  "Slide 5 of 23",
   "pause",
   "chevron_left",
   "chevron_right",
@@ -450,7 +450,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -633,7 +633,8 @@
    "Submit": 0,
    "Slide 5 of 22": 0,
    "Constitution of the Coordination Committee for Export Promotion Councils (CCEPC) in the Textiles Sector": 0,
-   "Draft Concept Note On NATIONAL FIBRE MISSION for comments": 0
+   "Draft Concept Note On NATIONAL FIBRE MISSION for comments": 0,
+   "Slide 5 of 23": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

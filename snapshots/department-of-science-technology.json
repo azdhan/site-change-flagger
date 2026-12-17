@@ -141,10 +141,10 @@
   "What’s New",
   "Filling up the 02 posts of Scientist C and 01 post of Scientist D in the Department of Science and Technology on Direct recruitment basis",
   "Recent Documents",
+  "Breakthrough “Smart Glass” Keeps Buildings Cool, Saves Energy, and Cleans Itself",
   "International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India",
   "New material combinations show promise for flexible electronics and self-powered sensors",
   "Hidden giant solar cyclones help explain spinning jets in the Sun’s atmosphere",
-  "Ancient flower fossil from Gujarat reveals new clues to evolution of flowering plants",
   "Explore User Personas",
   "For Students/ Research fellows",
   "For Researchers",
@@ -393,7 +393,7 @@
   },
   {
    "url": "https://dst.gov.in/[object Object]",
-   "text": "Press Release International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India"
+   "text": "Press Release Breakthrough “Smart Glass” Keeps Buildings Cool, Saves Energy, and Cleans Itself"
   },
   {
    "url": "https://dst.gov.in/persona/For%20Student%7C%20Research%20Fellows-UzN0UTMtQWa",
@@ -505,7 +505,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -698,7 +698,8 @@
    "Slide 1 of 2": 0,
    "Call for Proposals on Establishment of Centres for Policy Research": 0,
    "International Roundtable on Geological Carbon Sequestration explores pathways for safe and scalable carbon storage in India": 0,
-   "New material combinations show promise for flexible electronics and self-powered sensors": 0
+   "New material combinations show promise for flexible electronics and self-powered sensors": 0,
+   "Breakthrough “Smart Glass” Keeps Buildings Cool, Saves Energy, and Cleans Itself": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,

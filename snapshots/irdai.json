@@ -249,8 +249,9 @@
   "New",
   "प्रेस विज्ञप्ति / Press Release",
   "1.1 MB",
+  "दूसरा दिन - एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (afir) की 21वीं वार्षिक बैठक और सम्मेलन / second day - 21st annual meeting and conference of the asian forum of insurance regulators (afir)",
   "आईआरडीएआई ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक और सम्मेलन का आयोजन किया / irdai hosts the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad",
-  "बीमा सुगम ने नई निजी कारों और दोपहिया वाहनों के लिए 'बीमा वाहन' के बीटा लॉन्च के साथ बीमा लेनदेन की शुरुआत की / bima sugam commences insurance transactions with the beta launch of bima vahan for new private cars and two-wheelers",
+  "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / bima sugam commences insurance transactions with the beta launch of bima vahan for new private cars and two-wheelers",
   "आईआरडीएआई में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी / irdai to host the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad",
   "मैसर्स एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश order in the matter of ms. hdfc ergo general insurance company limited",
   "प्रेस विज्ञप्ति - एचडीएफसीएर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश press release - order in the matter of hdfc ergo general insurance company limited",
@@ -273,8 +274,6 @@
   "आईआरडीएआई अपने वितरण सुधारों के अभिकल्पन और कार्यान्वयन को मजबूत करने के लिए विशेषज्ञ समिति का गठन करता है / irdai constitutes expert committee to strengthen the design and implementation of its distribution reforms",
   "final order in the matter of star health and allied insurance co ltd 20.11.2026",
   "मेसर्स स्टार हेल्थ एण्ड अलायड इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / order in the matter of star health and allied insurance company limited",
-  "मासिक व्यावसायिक आंकड़े / Monthly Business Figures",
-  "gross direct premium- flash figures of non-life insurers-for and up to the month of october 2026",
   "VIEW ALL",
   "सभी बीमाकर्ताओं, पुनर्बीमाकर्ताओं, जीवन बीमा परिषद और साधारण बीमा परिषद के लिए परामर्शक / Advisory to All Insurers, Reinsurers, Life Insurance Council and General Insurance Council",
   "0.24 MB",
@@ -1421,6 +1420,10 @@
    "text": "LEARN MORE"
   },
   {
+   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10145477",
+   "text": "प्रेस विज्ञप्ति / Press Release"
+  },
+  {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10138840",
    "text": "प्रेस विज्ञप्ति / Press Release"
   },
@@ -1495,10 +1498,6 @@
   {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10054059",
    "text": "प्रेस विज्ञप्ति / Press Release"
-  },
-  {
-   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10039543",
-   "text": "मासिक व्यावसायिक आंकड़े / Monthly Business Figures"
   },
   {
    "url": "https://irdai.gov.in/web/guest/whats-new",
@@ -1762,7 +1761,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2210,7 +2209,9 @@
    "आईआरडीएआई ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक और सम्मेलन का आयोजन किया / irdai hosts the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad": 0,
    "बीमा सुगम ने नई निजी कारों और दोपहिया वाहनों के लिए 'बीमा वाहन' के बीटा लॉन्च के साथ बीमा लेनदेन की शुरुआत की / bima sugam commences insurance transactions with the beta launch of bima vahan for new private cars and two-wheelers": 0,
    "आईआरडीएआई में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी / irdai to host the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad": 0,
-   "December 15, 2026": 0
+   "December 15, 2026": 0,
+   "दूसरा दिन - एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (afir) की 21वीं वार्षिक बैठक और सम्मेलन / second day - 21st annual meeting and conference of the asian forum of insurance regulators (afir)": 0,
+   "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / bima sugam commences insurance transactions with the beta launch of bima vahan for new private cars and two-wheelers": 0
   },
   "links": {
    "https://irdai.gov.in": 0,
@@ -2570,7 +2571,8 @@
    "https://policyholder.gov.in/en/web/guest/register-for-email-alerts": 0,
    "https://policyholder.gov.in/en/web/guest/rti": 0,
    "https://policyholder.gov.in/en/web/guest/website-policies": 0,
-   "https://policyholder.gov.in/en/web/guest/terms-conditions": 0
+   "https://policyholder.gov.in/en/web/guest/terms-conditions": 0,
+   "https://irdai.gov.in/web/guest/document-detail?documentId=10145477": 0
   }
  }
 }

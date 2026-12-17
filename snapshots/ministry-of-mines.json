@@ -165,11 +165,11 @@
   "AMC - UPSs",
   "View All Schemes Services",
   "What's New",
+  "Draft RRs of Superintending Officer (Ore Dressing) and Junior Mechanical Engineer for seeking...",
+  "Cancellation notice of RFB for hiring of PMU for NMEDT",
   "OGPEX GEOSCIENCE(OPC) PRIVATE LIMITED",
   "Remote Sensing Instruments LLP",
   "M/s Bansal Geo Solutions Private Limited",
-  "Capex Support Scheme to Promote Critical Mineral Processing",
-  "M/s Aptabhumi Metals & Minerals Private Limited",
   "View all latest updates",
   "Recent Documents",
   "Mines and Minerals (Development and Regulation) Act, 1957",
@@ -537,28 +537,32 @@
    "text": "AMC - UPSs"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b20d4dae42161797313754.pdf",
+   "url": "https://mines.gov.in/admin/imgview?filename=6b224770a770d1797408624.pdf",
+   "text": "Draft RRs of Superintending Officer (Ore Dressing) and Junior Mechanical Engineer for seeking..."
+  },
+  {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b2248ba7b53c1797408954.pdf",
+   "text": "Cancellation notice of RFB for hiring of PMU for NMEDT"
+  },
+  {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b20d4208f3021797313568.pdf",
    "text": "OGPEX GEOSCIENCE(OPC) PRIVATE LIMITED"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b20d56f810511797313903.pdf",
+   "url": "https://mines.gov.in/admin/imgview?filename=6b20d54166f9b1797313857.pdf",
    "text": "Remote Sensing Instruments LLP"
   },
   {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b20d5f2d98771797314034.pdf",
+   "url": "https://mines.gov.in/admin/imgview?filename=6b20d5c7d63dc1797313991.pdf",
    "text": "M/s Bansal Geo Solutions Private Limited"
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0e72986e8221796108952.pdf",
-   "text": "Capex Support Scheme to Promote Critical Mineral Processing"
-  },
-  {
-   "url": "https://mines.gov.in/admin/imgview?filename=6b0d5552a65c41796035922.pdf",
-   "text": "M/s Aptabhumi Metals & Minerals Private Limited"
   },
   {
    "url": "https://mines.gov.in/whatsnew",
    "text": "View all latest updates"
+  },
+  {
+   "url": "https://mines.gov.in/admin/imgview?filename=6b20d5f2d98771797314034.pdf",
+   "text": "Gazette Notifications M/s Bansal Geo Solutions Private Limited"
   },
   {
    "url": "https://mines.gov.in/admin/imgview?filename=6aaa585badbdc1789548635.pdf",
@@ -674,7 +678,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -926,7 +930,9 @@
    "Instagram · @minesminindia": 0,
    "Loading Instagram content…": 0,
    "15 Dec 2026": 0,
-   "16 Dec 2026": 0
+   "16 Dec 2026": 0,
+   "Draft RRs of Superintending Officer (Ore Dressing) and Junior Mechanical Engineer for seeking...": 0,
+   "Cancellation notice of RFB for hiring of PMU for NMEDT": 0
   },
   "links": {
    "https://mines.gov.in/": 0,
@@ -1055,7 +1061,12 @@
    "https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026?target=inapp&type=group_issue&nid=6018": 0,
    "https://mines.gov.in/admin/imgview?filename=6b20d4dae42161797313754.pdf": 0,
    "https://mines.gov.in/admin/imgview?filename=6b20d56f810511797313903.pdf": 0,
-   "https://mines.gov.in/admin/imgview?filename=6b20d5f2d98771797314034.pdf": 0
+   "https://mines.gov.in/admin/imgview?filename=6b20d5f2d98771797314034.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b224770a770d1797408624.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b2248ba7b53c1797408954.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b20d4208f3021797313568.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b20d54166f9b1797313857.pdf": 0,
+   "https://mines.gov.in/admin/imgview?filename=6b20d5c7d63dc1797313991.pdf": 0
   }
  }
 }

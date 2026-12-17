@@ -1,5 +1,487 @@
 [
  {
+  "id": "ae1861d69097",
+  "site": "Competition Commission of India (CCI)",
+  "url": "https://www.cci.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "State Resource Person(s) of Kerala"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1378",
+    "text": "State Resource Person(s) of Kerala"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "311235fda7a3",
+  "site": "IFSCA (GIFT City)",
+  "url": "https://ifsca.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "2 new links, 3 new text blocks",
+  "added_lines": [
+   "Dec 16, 2026",
+   "IFSCA signs MoU with European Securities and Markets Authority on cooperation and exchange of information relating to Central Counterparties",
+   "Marketing of IFSC based funds to investors in Luxembourg"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://ifsca.gov.in/PressRelease/Index?MId=gNoVXaYJc3g=",
+    "text": "IFSCA signs MoU with European Securities and Markets Authority on cooperation and exchange of information relating to Central Counterparties"
+   },
+   {
+    "url": "https://ifsca.gov.in/PressRelease/Index?MId=YudcGeZKXZA=",
+    "text": "Marketing of IFSC based funds to investors in Luxembourg"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "d2cd4d49a9df",
+  "site": "IN-SPACe (space / satcom)",
+  "url": "https://www.inspace.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link, 35 new text blocks",
+  "added_lines": [
+   "slide 1 of 35",
+   "slide 2 of 35",
+   "slide 3 of 35",
+   "slide 4 of 35",
+   "slide 5 of 35",
+   "slide 6 of 35",
+   "slide 7 of 35",
+   "slide 8 of 35",
+   "slide 9 of 35",
+   "slide 10 of 35",
+   "slide 11 of 35",
+   "slide 12 of 35",
+   "slide 13 of 35",
+   "slide 14 of 35",
+   "slide 15 of 35",
+   "slide 16 of 35",
+   "slide 17 of 35",
+   "slide 18 of 35",
+   "slide 19 of 35",
+   "slide 20 of 35",
+   "slide 21 of 35",
+   "slide 22 of 35",
+   "slide 23 of 35",
+   "slide 24 of 35",
+   "slide 25 of 35"
+  ],
+  "added_lines_total": 35,
+  "new_links": [
+   {
+    "url": "https://www.inspace.gov.in/?id=bisag_n_workshop_2026",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "c85fbc3ed8d5",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "भारत की जी-20 अध्यक्षता के दौरान वाणिज्य विभाग की साजो-सामान संबंधी गतिविधियों के लिए कार्यान्वयन भागीदार एजेंसी (आई. पी. ए.) की संक्षिप्त सूची के लिए रुचि की अभिव्यक्ति (ई. ओ. आई.) में शुद्धिपत्र"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "937238f67afa",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "2 new links, 1 new text block",
+  "added_lines": [
+   "India’s indigenous RISC-V processors"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://www.meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf",
+    "text": "India’s indigenous RISC-V processors"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "d05b81775234",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "8 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/archives",
+    "text": "पुरालेखागार"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/website-policy",
+    "text": "वेबसाइट नीति"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/related-link",
+    "text": "संबंधित लिंक (मीडिया इकाइयाँ)"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/sitemap",
+    "text": "साइट मैप"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/help",
+    "text": "सहायता"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/connect/WIM-Info",
+    "text": "हमसे संपर्क करें"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/feedback",
+    "text": "प्रतिक्रिया"
+   },
+   {
+    "url": "https://www.mib.gov.in/index.php/hi/connect/notification/FAQs",
+    "text": "एफएक्यू"
+   }
+  ],
+  "new_links_total": 8
+ },
+ {
+  "id": "ef1a3ef1fd8b",
+  "site": "NPPA (film / OTT certification)",
+  "url": "https://nppa.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "DISPLAY OF DRAFT VERSION OF PROPOSED PRICE CALCULATION SHEET FOR 04 PROPOSED RETAIL PRICE",
+   "(PDF, 581.78 KB)",
+   "• 0.57 MB",
+   "16-Dec-2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "9cfbb02e7ac9",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "17th Dec, 2026",
+   "India Economic Conclave 2026 | #digitalindia"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "cbe7f63d67bc",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Maintenance, Renovation and Improvement of the newly acquired infrastructure at AIR Hamren, Assam",
+   "16th दिसम्बर 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "1970cd45e002",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "21 new links, 17 new text blocks",
+  "added_lines": [
+   "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज नई दिल्ली में भारतीय बीज सहकारी समिति लिमिटेड (BBSSL) के कार्यकलापो...",
+   "प्रधानमंत्री ने यूरोपीय संसद की अध्यक्ष से मुलाकात की",
+   "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्...",
+   "प्रधानमंत्री श्री नरेन्द्र मोदी और यूरोपीय आयोग की अध्यक्ष महामहिम उर्सुला वॉन डेर ले...",
+   "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने ...",
+   "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार ...",
+   "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुद...",
+   "यूरोपीय परिषद के प्रेसीडेंट और यूरोपीय आयोग के प्रेसीडेंट के साथ संयुक्त प्रेस वक्तव्...",
+   "प्रधानमंत्री की बेल्जियम साम्राज्य के प्रधानमंत्री के साथ बैठक",
+   "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने इंस्टीट्यूट ऑफ मेंटल हेल्थ, किलपॉक...",
+   "केंद्रीय पर्यावरण मंत्री ने भारत द्वारा 50 करोड़ लोगों को गरीबी से बाहर निकालने की उप...",
+   "वरिष्ठ नागरिकों के समग्र कल्याण को बढ़ावा देने के लिए सामाजिक न्याय और अधिकारिता मंत्...",
+   "औषध विभाग ने चिकित्सा उपकरण क्षेत्र के लिए पीएलआई 2.0 के संबंध में उद्योग जागरूकता सत...",
+   "प्रधानमंत्री ने श्री ए.एम. नाइक जी के निधन पर शोक व्यक्त किया",
+   "केंद्रीय जल शक्ति मंत्री श्री सी.आर. पाटिल ने नई दिल्ली में NWDA सोसाइटी की 40वीं वार...",
+   "भारत-अमेरिका अंतरिम द्विपक्षीय व्यापार समझौता",
+   "17 Dec 2026 8:00 AM"
+  ],
+  "added_lines_total": 17,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350535",
+    "text": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज नई दिल्ली में भारतीय बीज सहकारी समिति लिमिटेड (BBSSL) के कार्यकलापो..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350730",
+    "text": "प्रधानमंत्री ने यूरोपीय संसद की अध्यक्ष से मुलाकात की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350743",
+    "text": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350742",
+    "text": "प्रधानमंत्री श्री नरेन्द्र मोदी और यूरोपीय आयोग की अध्यक्ष महामहिम उर्सुला वॉन डेर ले..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350744",
+    "text": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350741",
+    "text": "सीएसआईआर-सीआरआरआई को ईकोफिक्स (ECOFIX) के लिए राष्ट्रीय परियोजना उत्कृष्टता पुरस्कार ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350704",
+    "text": "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुद..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350659",
+    "text": "यूरोपीय परिषद के प्रेसीडेंट और यूरोपीय आयोग के प्रेसीडेंट के साथ संयुक्त प्रेस वक्तव्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350737",
+    "text": "प्रधानमंत्री की बेल्जियम साम्राज्य के प्रधानमंत्री के साथ बैठक"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350735",
+    "text": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने इंस्टीट्यूट ऑफ मेंटल हेल्थ, किलपॉक..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350740",
+    "text": "केंद्रीय पर्यावरण मंत्री ने भारत द्वारा 50 करोड़ लोगों को गरीबी से बाहर निकालने की उप..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350616",
+    "text": "वरिष्ठ नागरिकों के समग्र कल्याण को बढ़ावा देने के लिए सामाजिक न्याय और अधिकारिता मंत्..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350630",
+    "text": "औषध विभाग ने चिकित्सा उपकरण क्षेत्र के लिए पीएलआई 2.0 के संबंध में उद्योग जागरूकता सत..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350639",
+    "text": "प्रधानमंत्री ने श्री ए.एम. नाइक जी के निधन पर शोक व्यक्त किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350733",
+    "text": "केंद्रीय जल शक्ति मंत्री श्री सी.आर. पाटिल ने नई दिल्ली में NWDA सोसाइटी की 40वीं वार..."
+   },
+   {
+    "url": "https://pib.gov.in/FaqDetails.aspx?id=161101&NoteId=161101&ModuleId=4",
+    "text": "परिसीमन और महिला आरक्षण"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161091&NoteId=161091&ModuleId=3",
+    "text": "भारत-अमेरिका अंतरिम द्विपक्षीय व्यापार समझौता"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223451.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223450.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223449.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223448.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 21
+ },
+ {
+  "id": "35f6a215fe77",
+  "site": "Registrar of Newspapers for India (RNI)",
+  "url": "https://rni.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "it-helpdesk[dot]prgi[at]gov[dot]in"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "4b0a8d456908",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "4.80% - 6.15%",
+   "December 16, 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "80d57551bc51",
+  "site": "TDSAT",
+  "url": "https://www.tdsat.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "NOTICE DATED 16.12.2026 REGARDING SITTING OF HON'BLE COURT NO.1"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.tdsat.gov.in/admin/news/uploads/NOTICE16122026.pdf",
+    "text": "NOTICE DATED 16.12.2026 REGARDING SITTING OF HON'BLE COURT NO.1"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "1a2c62e9a88d",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "14 new text blocks",
+  "added_lines": [
+   "Standards of Training, Certification and Watc...",
+   "CG-DL-E-16122026-278863",
+   "3.59 MB",
+   "Ministry of Agriculture and Farmers Welfare",
+   "Fertiliser Order 1985...",
+   "CG-DL-E-16122026-278862",
+   "1.51 MB",
+   "Ministry of Communications",
+   "Notification of revised TEC standard...",
+   "CG-DL-E-16122026-278861",
+   "0.86 MB",
+   "20E Gazette Notification for land to be acqui...",
+   "CG-WB-E-16122026-278860",
+   "1.67 MB"
+  ],
+  "added_lines_total": 14,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "2374ae3b049e",
+  "site": "Election Commission of India",
+  "url": "https://eci.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Deletion from the electoral roll in case of Demographic Similar Entries - regarding."
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.eci.gov.in/eci/public/api/document?id=17582",
+    "text": "Deletion from the electoral roll in case of Demographic Similar Entries - regarding. Wednesday 16 Dec 2026, 6:07 PM | PDF | 478 KB"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "9baa5d627208",
+  "site": "IRDAI",
+  "url": "https://irdai.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10145477",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "5c885a5011df",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "2 new links",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-gang-rape-of-a-dalit-woman-patient-in-the-emergency-ward-of-a-government-hospital-in-kullu-district,-himachal-pradesh",
+    "text": "16 Dec 2026 NHRC, India takes suo motu cognizance of the reported gang rape of a Dalit woman patient in the Emergency Ward of a government hospital in Kullu district, Himachal Pradesh"
+   },
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-43-people-after-consuming-spurious-liquor-in-odisha",
+    "text": "16 Dec 2026 NHRC, India takes suo motu cognizance of the reported deaths of 43 people after consuming spurious liquor in Odisha"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "1ea3693859f4",
+  "site": "Staff Selection Commission",
+  "url": "https://ssc.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-17T03:28:05Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Senior Secretariat Assistant/ Upper Division Clerk Grade Limited Departmental Examination, 2025 [Central Secretariat Clerical Service (CSCS) Cadre of Department of Personnel &amp; Training]: Declaration of result of Paper-I of Part I (CBE) for evaluation of Paper-II (Written Examination)"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "4e83ca3041d0",
   "site": "DPIIT",
   "url": "https://dpiit.gov.in/",

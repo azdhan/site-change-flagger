@@ -1,0 +1,368 @@
+{
+ "lines": [
+  "Home | Open Government Data (OGD) Platform India",
+  "Ministry of Electronics and Information Technology",
+  "Choose your theme",
+  "Select default-theme",
+  "Select blue-theme",
+  "Select yellow-theme",
+  "Select green-theme",
+  "Facebook",
+  "Twitter",
+  "RSS",
+  "Accessibility Dropdown",
+  "Open Government Data Portal India",
+  "Search Datasets Here",
+  "Search",
+  "Notifications",
+  "New",
+  "Notification",
+  "All(0)",
+  "Unread(0)",
+  "No Notification",
+  "No records found",
+  "View All",
+  "Login | Register",
+  "Dashboard",
+  "User",
+  "Logout",
+  "HOME",
+  "CATALOG",
+  "APIs",
+  "SECTOR",
+  "CHIEF DATA OFFICER",
+  "METRICS",
+  "The portal is undergoing maintenance. Some user functionalities may be affected.",
+  "Discover Datasets By",
+  "Sector",
+  "View More",
+  "Groups",
+  "Central",
+  "Useful Links/Support",
+  "About Portal",
+  "Terms of Use",
+  "Policies",
+  "Accessibility Statement",
+  "GODL",
+  "FAQ",
+  "Chief Data Officers(CDOs)",
+  "Link To Us",
+  "Newsletters",
+  "Sitemap",
+  "Help",
+  "Connect with us",
+  "Suggest Dataset",
+  "Suggestions",
+  "Tell A Friend",
+  "Feedback",
+  "Public",
+  "Grievance",
+  "FAQs",
+  "National Data Platform",
+  "Public Grievance",
+  "Subscribe for Updates",
+  "MyGov",
+  "IndiaGov",
+  "This is a sandbox environment created for testing and demonstration purposes only.",
+  "The content, data, and functionality may be incomplete or inaccurate.",
+  "Please avoid entering any real or sensitive information.",
+  "Designed, developed & hosted by",
+  "National Informatics Centre (NIC), MeitY",
+  "Content is owned by the respective Ministries/Departments/Organizations and licensed under the",
+  "Government Open Data License-India.",
+  "© 2012-2015",
+  "GOVERNMENT OF INDIA",
+  "All rights reserved except published datasets/resources and metadata.",
+  "To Top"
+ ],
+ "links": [
+  {
+   "url": "https://www.facebook.com/dataportalofindia",
+   "text": "Facebook"
+  },
+  {
+   "url": "https://twitter.com/DataPortalIndia",
+   "text": "Twitter"
+  },
+  {
+   "url": "https://data.gov.in/backend/dms/v1/rss.xml",
+   "text": "RSS"
+  },
+  {
+   "url": "https://data.gov.in/",
+   "text": "Open Government Data Portal India"
+  },
+  {
+   "url": "https://www.data.gov.in/backend/authmid/v1/login?r=&provider=Janparichay",
+   "text": "Login | Register"
+  },
+  {
+   "url": "https://data.gov.in/dashboard",
+   "text": "Dashboard"
+  },
+  {
+   "url": "https://data.gov.in/oauth/logout",
+   "text": "Logout"
+  },
+  {
+   "url": "https://data.gov.in/catalogs",
+   "text": "CATALOG"
+  },
+  {
+   "url": "https://data.gov.in/apis",
+   "text": "APIs"
+  },
+  {
+   "url": "https://data.gov.in/sector",
+   "text": "SECTOR"
+  },
+  {
+   "url": "https://data.gov.in/cdo",
+   "text": "CHIEF DATA OFFICER"
+  },
+  {
+   "url": "https://data.gov.in/metrics",
+   "text": "METRICS"
+  },
+  {
+   "url": "https://data.gov.in/sector/",
+   "text": "View More"
+  },
+  {
+   "url": "https://data.gov.in/catalogs/",
+   "text": "View More"
+  },
+  {
+   "url": "https://data.gov.in/apis/",
+   "text": "View More"
+  },
+  {
+   "url": "https://data.gov.in/help-dms",
+   "text": ""
+  },
+  {
+   "url": "https://aikosh.indiaai.gov.in/web/models/all?openAddModel=true",
+   "text": ""
+  },
+  {
+   "url": "https://data.gov.in/about",
+   "text": "About Portal"
+  },
+  {
+   "url": "https://data.gov.in/terms-of-use",
+   "text": "Terms of Use"
+  },
+  {
+   "url": "https://data.gov.in/policies",
+   "text": "Policies"
+  },
+  {
+   "url": "https://data.gov.in/Accessibility",
+   "text": "Accessibility Statement"
+  },
+  {
+   "url": "https://data.gov.in/Godl",
+   "text": "GODL"
+  },
+  {
+   "url": "https://data.gov.in/faqs",
+   "text": "FAQ"
+  },
+  {
+   "url": "https://data.gov.in/link-to-us",
+   "text": "Link To Us"
+  },
+  {
+   "url": "https://data.gov.in/newsletters",
+   "text": "Newsletters"
+  },
+  {
+   "url": "https://data.gov.in/sitemap",
+   "text": "Sitemap"
+  },
+  {
+   "url": "https://data.gov.in/help",
+   "text": "Help"
+  },
+  {
+   "url": "https://data.gov.in/connect-with-us",
+   "text": "Connect with us"
+  },
+  {
+   "url": "https://data.gov.in/Suggest_Dataset",
+   "text": "Suggest Dataset"
+  },
+  {
+   "url": "https://data.gov.in/suggested-datasets-list",
+   "text": "Suggestions"
+  },
+  {
+   "url": "https://data.gov.in/tell-a-friend",
+   "text": "Tell A Friend"
+  },
+  {
+   "url": "https://data.gov.in/connect-with-us/",
+   "text": "Feedback"
+  },
+  {
+   "url": "https://pgportal.gov.in/",
+   "text": "Public Grievance"
+  },
+  {
+   "url": "https://data.gov.in/national-data-platform",
+   "text": "National Data Platform"
+  },
+  {
+   "url": "https://www.nic.in/",
+   "text": ""
+  },
+  {
+   "url": "https://digitalindia.gov.in/",
+   "text": ""
+  },
+  {
+   "url": "https://www.mygov.in/",
+   "text": "MyGov"
+  },
+  {
+   "url": "https://www.india.gov.in/",
+   "text": "IndiaGov"
+  },
+  {
+   "url": "https://data.gov.in/sites/default/files/STQC.pdf",
+   "text": ""
+  },
+  {
+   "url": "https://www.nic.in",
+   "text": "National Informatics Centre (NIC), MeitY"
+  },
+  {
+   "url": "https://www.meity.gov.in",
+   "text": "Government Open Data License-India."
+  }
+ ],
+ "renderer": "static",
+ "fetched_at": "2026-12-17T03:28:05Z",
+ "script": "latin",
+ "memory": {
+  "lines": {
+   "Home | Open Government Data (OGD) Platform India": 0,
+   "Ministry of Electronics and Information Technology": 0,
+   "Choose your theme": 0,
+   "Select default-theme": 0,
+   "Select blue-theme": 0,
+   "Select yellow-theme": 0,
+   "Select green-theme": 0,
+   "Facebook": 0,
+   "Twitter": 0,
+   "RSS": 0,
+   "Accessibility Dropdown": 0,
+   "Open Government Data Portal India": 0,
+   "Search Datasets Here": 0,
+   "Search": 0,
+   "Notifications": 0,
+   "New": 0,
+   "Notification": 0,
+   "All(0)": 0,
+   "Unread(0)": 0,
+   "No Notification": 0,
+   "No records found": 0,
+   "View All": 0,
+   "Login | Register": 0,
+   "Dashboard": 0,
+   "User": 0,
+   "Logout": 0,
+   "HOME": 0,
+   "CATALOG": 0,
+   "APIs": 0,
+   "SECTOR": 0,
+   "CHIEF DATA OFFICER": 0,
+   "METRICS": 0,
+   "The portal is undergoing maintenance. Some user functionalities may be affected.": 0,
+   "Discover Datasets By": 0,
+   "Sector": 0,
+   "View More": 0,
+   "Groups": 0,
+   "Central": 0,
+   "Useful Links/Support": 0,
+   "About Portal": 0,
+   "Terms of Use": 0,
+   "Policies": 0,
+   "Accessibility Statement": 0,
+   "GODL": 0,
+   "FAQ": 0,
+   "Chief Data Officers(CDOs)": 0,
+   "Link To Us": 0,
+   "Newsletters": 0,
+   "Sitemap": 0,
+   "Help": 0,
+   "Connect with us": 0,
+   "Suggest Dataset": 0,
+   "Suggestions": 0,
+   "Tell A Friend": 0,
+   "Feedback": 0,
+   "Public": 0,
+   "Grievance": 0,
+   "FAQs": 0,
+   "National Data Platform": 0,
+   "Public Grievance": 0,
+   "Subscribe for Updates": 0,
+   "MyGov": 0,
+   "IndiaGov": 0,
+   "This is a sandbox environment created for testing and demonstration purposes only.": 0,
+   "The content, data, and functionality may be incomplete or inaccurate.": 0,
+   "Please avoid entering any real or sensitive information.": 0,
+   "Designed, developed & hosted by": 0,
+   "National Informatics Centre (NIC), MeitY": 0,
+   "Content is owned by the respective Ministries/Departments/Organizations and licensed under the": 0,
+   "Government Open Data License-India.": 0,
+   "© 2012-2015": 0,
+   "GOVERNMENT OF INDIA": 0,
+   "All rights reserved except published datasets/resources and metadata.": 0,
+   "To Top": 0
+  },
+  "links": {
+   "https://www.facebook.com/dataportalofindia": 0,
+   "https://twitter.com/DataPortalIndia": 0,
+   "https://data.gov.in/backend/dms/v1/rss.xml": 0,
+   "https://data.gov.in/": 0,
+   "https://www.data.gov.in/backend/authmid/v1/login?r=&provider=Janparichay": 0,
+   "https://data.gov.in/dashboard": 0,
+   "https://data.gov.in/oauth/logout": 0,
+   "https://data.gov.in/catalogs": 0,
+   "https://data.gov.in/apis": 0,
+   "https://data.gov.in/sector": 0,
+   "https://data.gov.in/cdo": 0,
+   "https://data.gov.in/metrics": 0,
+   "https://data.gov.in/sector/": 0,
+   "https://data.gov.in/catalogs/": 0,
+   "https://data.gov.in/apis/": 0,
+   "https://data.gov.in/help-dms": 0,
+   "https://aikosh.indiaai.gov.in/web/models/all?openAddModel=true": 0,
+   "https://data.gov.in/about": 0,
+   "https://data.gov.in/terms-of-use": 0,
+   "https://data.gov.in/policies": 0,
+   "https://data.gov.in/Accessibility": 0,
+   "https://data.gov.in/Godl": 0,
+   "https://data.gov.in/faqs": 0,
+   "https://data.gov.in/link-to-us": 0,
+   "https://data.gov.in/newsletters": 0,
+   "https://data.gov.in/sitemap": 0,
+   "https://data.gov.in/help": 0,
+   "https://data.gov.in/connect-with-us": 0,
+   "https://data.gov.in/Suggest_Dataset": 0,
+   "https://data.gov.in/suggested-datasets-list": 0,
+   "https://data.gov.in/tell-a-friend": 0,
+   "https://data.gov.in/connect-with-us/": 0,
+   "https://pgportal.gov.in/": 0,
+   "https://data.gov.in/national-data-platform": 0,
+   "https://www.nic.in/": 0,
+   "https://digitalindia.gov.in/": 0,
+   "https://www.mygov.in/": 0,
+   "https://www.india.gov.in/": 0,
+   "https://data.gov.in/sites/default/files/STQC.pdf": 0,
+   "https://www.nic.in": 0,
+   "https://www.meity.gov.in": 0
+  }
+ }
+}

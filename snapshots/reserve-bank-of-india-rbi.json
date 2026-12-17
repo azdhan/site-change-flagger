@@ -143,9 +143,9 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.80% - 6.35%",
+  "4.80% - 6.15%",
   "as on",
-  "December 15, 2026",
+  "December 16, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
   ": 6.8459% #",
@@ -164,6 +164,7 @@
   "364 day T-bills",
   "6.7300%*",
   "cut-off at the last auction",
+  "December 15, 2026",
   "Capital Market",
   "S&P BSE Sensex",
   "Nifty 50",
@@ -241,8 +242,6 @@
   "View",
   "More",
   "what’s new items",
-  "Tenders Awarded",
-  "Tenders",
   "RBI Kehta Hai",
   "Indian Currency",
   "Citizen's Charter",
@@ -334,6 +333,7 @@
   "RBI Clarifications",
   "RBI’s Vision and Values",
   "(652 KB)",
+  "Tenders",
   "Follow",
   "RSS",
   "Twitter",
@@ -907,14 +907,6 @@
   {
    "url": "https://www.rbi.org.in/scripts/NewLinkDetails.aspx",
    "text": "View More what’s new items"
-  },
-  {
-   "url": "https://www.rbi.org.in/Scripts/Bs_ViewTendersAwarded_New.aspx",
-   "text": "Tenders Awarded"
-  },
-  {
-   "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx",
-   "text": "Tenders"
   },
   {
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
@@ -1622,7 +1614,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2028,7 +2020,9 @@
    ": 7.6219% #": 0,
    "6.1342%*": 0,
    "6.6400%*": 0,
-   "6.7300%*": 0
+   "6.7300%*": 0,
+   "4.80% - 6.15%": 0,
+   "December 16, 2026": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,

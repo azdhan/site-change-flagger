@@ -38,7 +38,7 @@
   "समर्पित हेल्पलाइन (नई):",
   "011-24320025 (15.11.2024 से प्रभावी)",
   "ईमेल:",
-  "it-helpdesk[dot]rni[at]gov[dot]in, it-helpdesk[dot]prgi[at]gov[dot]in",
+  "it-helpdesk[dot]prgi[at]gov[dot]in",
   "ऑनलाइन हेल्पडेस्क:",
   "प्रेस सेवा पोर्टल से संबंधित किसी भी कठिनाई की स्थिति में, आप नीचे दिए गए लिंक पर टोकन जनरेट करके ऑनलाइन हेल्पडेस्क टीम से मिल सकते हैं।",
   "https://prgi.gov.in/online-meeting",
@@ -87,7 +87,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -157,7 +157,8 @@
    "Online Helpdesk:": 0,
    "In case of any difficulty regarding Press Sewa Portal, you may meet the Online Helpdesk team by generating the token here.": 0,
    "For quicker resolution of queries please log your issues through our grievance portal.": 0,
-   "Close": 0
+   "Close": 0,
+   "it-helpdesk[dot]prgi[at]gov[dot]in": 0
   },
   "links": {
    "https://prgi.gov.in/": 0,

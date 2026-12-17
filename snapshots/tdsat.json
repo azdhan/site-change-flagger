@@ -106,6 +106,7 @@
   "was that no separate dispute settlement mechanism was available to adjudicate upon disputes",
   "between the Licensor and Licensee for quite some time.",
   "LATEST UPDATES",
+  "NOTICE DATED 16.12.2026 REGARDING SITTING OF HON'BLE COURT NO.1",
   "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027.",
   "TDSAT CALENDAR 2027",
   "VACANCY CIRCULAR DATED 30TH NOVEMBER, 2026 FOR THE POSTS OF REGISTRAR, DIRECTOR, DEPUTY REGISTRAR, ACCOUNTS OFFICER, ADMINISTRATIVE OFFICER, COURT MASTER/PS, ACCOUNTANT, LIBRARIAN, PA/STENOGRAPHER GR. ‘C’ AND STENOGRAPHER ‘II’ IN TDSAT",
@@ -253,6 +254,10 @@
    "text": "Disposed of Cases"
   },
   {
+   "url": "https://www.tdsat.gov.in/admin/news/uploads/NOTICE16122026.pdf",
+   "text": "NOTICE DATED 16.12.2026 REGARDING SITTING OF HON'BLE COURT NO.1"
+  },
+  {
    "url": "https://www.tdsat.gov.in/admin/news/uploads/NOTICE 15122026.pdf",
    "text": "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027."
   },
@@ -378,7 +383,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -527,7 +532,8 @@
    "This website stores a session cookie so that forms on the site can be submitted securely. It is not used to identify you for advertising.": 0,
    "I understand": 0,
    "THE LAST DATE FOR SUBMISSION OF APPLICATIONS FOR VARIOUS POSTS ON DEPUTATION/CONTRACT BASIS IN THE ESTABLISHMENT OF TDSAT IS 11.01.2027.": 0,
-   "TDSAT CALENDAR 2027": 0
+   "TDSAT CALENDAR 2027": 0,
+   "NOTICE DATED 16.12.2026 REGARDING SITTING OF HON'BLE COURT NO.1": 0
   },
   "links": {
    "https://tdsat.gov.in/": 0,
@@ -586,7 +592,8 @@
    "https://lawmin.gov.in/": 0,
    "https://www.dot.gov.in/": 0,
    "https://www.tdsat.gov.in/admin/news/uploads/NOTICE 15122026.pdf": 0,
-   "https://www.tdsat.gov.in/admin/news/uploads/TDSAT CALENDAR 2027.pdf": 0
+   "https://www.tdsat.gov.in/admin/news/uploads/TDSAT CALENDAR 2027.pdf": 0,
+   "https://www.tdsat.gov.in/admin/news/uploads/NOTICE16122026.pdf": 0
   }
  }
 }

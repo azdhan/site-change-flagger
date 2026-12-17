@@ -53,11 +53,10 @@
   "Case Data Overview",
   "NCLT Calender",
   "Press Release",
-  "Public Notice regading launch of NCLT Connect VC application",
   "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)",
-  "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)",
+  "Details of Filings Declined for Non Removal Defect — NCLT, Kochi Bench (upto 30.10.2026)",
   "Details of Filings Declined for Non Removal Defect — NCLT, Mumbai Bench (up to 30.11.2026)",
-  "Vacancy Circular for filling up the posts of Judicial Technical Members in NCLT",
+  "Vacancy Circular for Filling Up the Posts of Judicial Members & Technical Members",
   "Components",
   "e-Filing",
   "Cause List",
@@ -81,6 +80,7 @@
   "Celebration of Nasha Mukt Bharat Abhiyaan (NMBA) - Organising of \"National Pledge Against Drug Abuse\" on 18.08.2026",
   "Scheduled Maintenance of website and e-Services cloud (Dt.10.08.2026, 08:00 PM to 11:00 PM)",
   "Disruption of internet services in Block-12, CGO Complex, New Delhi on 06.08.2026",
+  "Shifting of NCLT Registry from Block No. 12 to Block No. 03, First Floor, CGO Complex, Lodhi Road, New Delhi",
   "View More",
   "Registry Notifications",
   "Recused by Honble Member (JT) NCLT Kolkata Bench Court no. I and transfer the matter from Court no. II- order dated 16.12.2026",
@@ -262,16 +262,12 @@
    "text": "Press Release"
   },
   {
-   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Public%20Notice%20regading%20launch%20of%20NCLT%20Connect%20VC%20application.pdf",
-   "text": "Public Notice regading of NCLT Connect VC application"
-  },
-  {
    "url": "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20of%20Defect%20%E2%80%94%20NCLT%2C%20New%20Delhi%20Bench%20%28up%20to%2030.09.2026%29.pdf",
    "text": "Details of Filings Declined for Non Removal of Defect — NCLT, New Delhi Bench (up to 30.09.2026)"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/objection_list/Details%20of%20Filings%20Declined%20for%20Non%20Removal%20Defect%20%E2%80%94%20NCLT%2C%20New%20Kochi%20Bench%20for%20the%20period%20ending%2030.10.2026.%20.pdf",
-   "text": "Details of Filings Declined for Non Removal Defect — NCLT, New Kochi Bench (upto 30.10.2026)"
+   "text": "Details of Filings Declined for Non Removal Defect — NCLT, Kochi Bench (upto 30.10.2026)"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/objection_list/Notic%20Under%20Rule%2028%283%29%20of%20NCLT%20Rules%2C2016.pdf",
@@ -279,7 +275,7 @@
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Vacancy%20Circular%20for%20filling%20up%20the%20posts%20of%20Judicial%20%20Technical%20Members%20in%20NCLT.pdf",
-   "text": "Vacancy Circular for filling up the posts of Judicial Technical Members in NCLT"
+   "text": "Vacancy Circular for Filling Up the Posts of Judicial Members & Technical Members"
   },
   {
    "url": "https://efiling.nclt.gov.in/mainPage.drt",
@@ -364,6 +360,10 @@
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Disruption%20of%20internet%20services%20in%20Block-12%2C%20CGO%20Complex%2C%20New%20Delhi%20on%2006.08.2026.pdf",
    "text": "Disruption of internet services in Block-12, CGO Complex, New Delhi on 06.08.2026"
+  },
+  {
+   "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Circular%20dated%2010.07.2026-%20Shifting%20of%20NCLT%20Registry%20from%20Block%20No.%2012%20to%20Block%20No.%2003%2C%20First%20Floor%2C%20CGO%20Complex%2C%20Lodhi%20Road%2C%20New%20Delhi%20.pdf",
+   "text": "Shifting of NCLT Registry from Block No. 12 to Block No. 03, First Floor, CGO Complex, Lodhi Road, New Delhi"
   },
   {
    "url": "https://nclt.gov.in/sites/default/files/tender/circulars/publicnotices/Recused%20by%20Honble%20Member%20%28JT%29%20NCLT%20Kolkata%20Bench%20Court%20no.%20I%20and%20transfer%20%20the%20matter%20from%20Court%20no.%20II-%20order%20dated%2016.12.2026.pdf",
@@ -607,7 +607,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -770,7 +770,9 @@
    "Recused by Honble Member (JT) NCLT Kolkata Bench Court no. I and transfer the matter from Court no. II- order dated 16.12.2026": 0,
    "Transfer of case from NCLT New Delhi Court no. 2 to Court no. 5 of NCLT New Delhi Bench": 0,
    "Transfer of case from NCLT Mumbai Court no. 3 to Court no. 1 of NCLT Mumbai Bench": 0,
-   "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench (1)": 0
+   "Transfer of case from NCLT New Delhi Court no. 1 to Court no. 3 of NCLT New Delhi Bench (1)": 0,
+   "Details of Filings Declined for Non Removal Defect — NCLT, Kochi Bench (upto 30.10.2026)": 0,
+   "Vacancy Circular for Filling Up the Posts of Judicial Members & Technical Members": 0
   },
   "links": {
    "https://nclt.gov.in/screen-reader": 0,

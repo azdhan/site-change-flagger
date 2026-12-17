@@ -115,8 +115,7 @@
   "और ज्यादा खोजें",
   "निविदाए",
   "16 दिसम्बर 2026",
-  "Enquiry for service, maintenance & repairs of Split ACs and AC Plant",
-  "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru",
+  "Maintenance, Renovation and Improvement of the newly acquired infrastructure at AIR Hamren, Assam",
   "सम्पूर्ण जानकारी",
   "20 नवम्बर 2026",
   "Medical Policy for Prasar Bharati Employees-regarding",
@@ -158,7 +157,7 @@
   "कॉपीराइट © 2026 प्रसारभारती, भारत सरकार। सर्वाधिकार सुरक्षित।",
   "आगंतुकों:",
   "आखरी अपडेट:",
-  "11th दिसम्बर 2026"
+  "16th दिसम्बर 2026"
  ],
  "links": [
   {
@@ -566,11 +565,7 @@
    "text": "और ज्यादा खोजें"
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf",
-   "text": ""
-  },
-  {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf",
    "text": ""
   },
   {
@@ -679,7 +674,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -861,7 +856,9 @@
    "Providing, fabrication & fixing of acoustic treated false ceiling, panelling, skirting, cornice along with painting & polishing in Transmitter hall, Emergency Studio, Engineer office room & Corridor at Akashvani Hardoi, Etah, Basti (Uttar Pradesh) & Anupgarh (Rajasthan).": 0,
    "16 दिसम्बर 2026": 0,
    "Enquiry for service, maintenance & repairs of Split ACs and AC Plant": 0,
-   "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru": 0
+   "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru": 0,
+   "Maintenance, Renovation and Improvement of the newly acquired infrastructure at AIR Hamren, Assam": 0,
+   "16th दिसम्बर 2026": 0
   },
   "links": {
    "https://prasarbharati.gov.in": 0,
@@ -1003,7 +1000,8 @@
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NOTICE-INVITING-E-TENDER-NIT2326-27-304-DT-12.15.2026.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf": 0,
-   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf": 0
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf": 0
   }
  }
 }

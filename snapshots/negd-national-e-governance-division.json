@@ -155,7 +155,7 @@
   "DPDP Act Readiness Workshop in Coimbatore",
   "Coimbatore",
   "7 JAN, 2027",
-  "16th Dec, 2026",
+  "17th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -322,9 +322,9 @@
   "First G-20 Infrastructure Working Group (IWG) Meeting in Pune",
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
+  "India Economic Conclave 2026 | #digitalindia",
   "Discover how India's LRIT system, implemented by C-DAC | #digitalindia",
   "eSanjeevani at Ask Our Experts | #digitalindia",
-  "Jitesh Pandey of MedBlue Innovations, an #STPI-incubated startup | #digitalindia",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -1416,15 +1416,15 @@
    "text": ""
   },
   {
+   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0",
+   "text": ""
+  },
+  {
    "url": "https://www.youtube.com/watch?v=h19Nh4TSRt8",
    "text": ""
   },
   {
    "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE",
-   "text": ""
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/r5swHLnCH1g",
    "text": ""
   },
   {
@@ -1477,7 +1477,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-17T03:28:05Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1862,7 +1862,9 @@
    "Discover the challenges MedTech startups faced": 0,
    "16th Dec, 2026": 0,
    "Discover how India's LRIT system, implemented by C-DAC | #digitalindia": 0,
-   "eSanjeevani at Ask Our Experts | #digitalindia": 0
+   "eSanjeevani at Ask Our Experts | #digitalindia": 0,
+   "17th Dec, 2026": 0,
+   "India Economic Conclave 2026 | #digitalindia": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2163,7 +2165,8 @@
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/rte2NcL4bP0": 0,
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/IwBrYilKjXs": 0,
    "https://www.youtube.com/watch?v=h19Nh4TSRt8": 0,
-   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE": 0
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE": 0,
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0": 0
   }
  }
 }
