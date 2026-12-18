@@ -114,8 +114,9 @@
   "प्रसार भारती के अंतर्गत कार्य करते हुए, दूरदर्शन और आकाशवाणी देश-विदेश की खबरों का व्यापक कवरेज प्रदान करते हैं। हमारे कार्यक्रमों में शिक्षा, साक्षरता, कृषि, ग्रामीण विकास, पर्यावरण, स्वास्थ्य एवं परिवार कल्याण और विज्ञान एवं प्रौद्योगिकी जैसे महत्वपूर्...",
   "और ज्यादा खोजें",
   "निविदाए",
-  "16 दिसम्बर 2026",
-  "Maintenance, Renovation and Improvement of the newly acquired infrastructure at AIR Hamren, Assam",
+  "17 दिसम्बर 2026",
+  "Renovation of office of the 8th floor of phase II building at NFDC-FD Complex, Mumbai SH: Construction of Guest House/Residence part on 8th floor phase II Building",
+  "Maintenance of E&M services at Soochna Bhawan New Delhi. (SH:- Repairing and rewinding of 1250 KVA, 11/0.415 KV dry type transformer)",
   "सम्पूर्ण जानकारी",
   "20 नवम्बर 2026",
   "Medical Policy for Prasar Bharati Employees-regarding",
@@ -157,7 +158,7 @@
   "कॉपीराइट © 2026 प्रसारभारती, भारत सरकार। सर्वाधिकार सुरक्षित।",
   "आगंतुकों:",
   "आखरी अपडेट:",
-  "16th दिसम्बर 2026"
+  "17th दिसम्बर 2026"
  ],
  "links": [
   {
@@ -565,7 +566,11 @@
    "text": "और ज्यादा खोजें"
   },
   {
-   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf",
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/PWD2627-26.pdf",
+   "text": ""
+  },
+  {
+   "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Scan1712.pdf",
    "text": ""
   },
   {
@@ -674,7 +679,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -858,7 +863,11 @@
    "Enquiry for service, maintenance & repairs of Split ACs and AC Plant": 0,
    "NIQ for Request for submission of budgetary quote for Audio Codec for Akashvani Mysuru": 0,
    "Maintenance, Renovation and Improvement of the newly acquired infrastructure at AIR Hamren, Assam": 0,
-   "16th दिसम्बर 2026": 0
+   "16th दिसम्बर 2026": 0,
+   "17 दिसम्बर 2026": 0,
+   "Renovation of office of the 8th floor of phase II building at NFDC-FD Complex, Mumbai SH: Construction of Guest House/Residence part on 8th floor phase II Building": 0,
+   "Maintenance of E&M services at Soochna Bhawan New Delhi. (SH:- Repairing and rewinding of 1250 KVA, 11/0.415 KV dry type transformer)": 0,
+   "17th दिसम्बर 2026": 0
   },
   "links": {
    "https://prasarbharati.gov.in": 0,
@@ -1001,7 +1010,9 @@
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Notice-Inviting-Open-Bid-2.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/AC.pdf": 0,
    "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Budgetary-Quote_-Audio-Codec.pdf": 0,
-   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf": 0
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIQ-for-AIR-Hamren-Maintenance.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/PWD2627-26.pdf": 0,
+   "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Scan1712.pdf": 0
   }
  }
 }

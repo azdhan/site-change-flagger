@@ -136,11 +136,11 @@
   "New Solar Power Scheme (for PVTG Habitations/Villages) under PM JANMAN",
   "View more",
   "What’s New",
-  "Invitation for proposals/applications under Human Resource Development Scheme of MNRE",
-  "BRESE final round quiz result for Young Professionals",
-  "BRESE final round quiz result for School Students",
-  "Revision 52 dated 27.11.2026 to ALMM List-I for Solar PV Modules",
-  "Feedback on Mission Director NGHM Recruitment Rules 2026",
+  "Advisory on Solar DC Cable",
+  "Revision of minimum module efficiency thresholds for enlistment of solar PV modules in ALMM List-I for Solar PV Modules",
+  "Request for comments on Draft Approved List of Models & Manufacturers (ALMM) for Solar Inverters Order, 2026",
+  "Filling up the post of Deputy Director General (Technical) in National Institute of Solar Energy, Gurugram on Deputation (Including Short Term Contract) basis",
+  "Call for proposal (CfP) for Innovative Distributed Energy Resource Management System (DERMS) Projects through DISCOMs under the Innovative Projects Component of PM Surya Ghar: Muft Bijli Yojana",
   "Recent Documents",
   "State-wise Renewable Energy Installed Capacity",
   "State-wise Non-Fossil Power Installed Capacity",
@@ -153,7 +153,6 @@
   "Skilling",
   "Investor",
   "Important Links",
-  "Call for Proposal for Innovative Projects Component under PMSG",
   "In Social Media",
   "Youtube",
   "Facebook",
@@ -338,24 +337,24 @@
    "text": "New Solar Power Scheme (for PVTG Habitations/Villages) under PM JANMAN"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/12/3535ae05f8cc29cce15fe834b738a531.pdf",
-   "text": "Invitation for proposals/applications under Human Resource Development Scheme of MNRE"
+   "url": "https://mnre.gov.in/static/uploads/2026/12/fee4ac71badafa3118d453de051446d6.pdf",
+   "text": "Advisory on Solar DC Cable"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/12/f0975672ff7ee22c6fbe226b8eb4f843.pdf",
-   "text": "BRESE final round quiz result for Young Professionals"
+   "url": "https://mnre.gov.in/static/uploads/2026/12/113a6e10aa26974200d5273747aab24d.pdf",
+   "text": "Revision of minimum module efficiency thresholds for enlistment of solar PV modules in ALMM List-I for Solar PV Modules"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/12/974e8513a412bb0fcbd5b242b1adf562.pdf",
-   "text": "BRESE final round quiz result for School Students"
+   "url": "https://mnre.gov.in/static/uploads/2026/12/2d61c4672151ccec2d109470c2765d31.pdf",
+   "text": "Request for comments on Draft Approved List of Models & Manufacturers (ALMM) for Solar Inverters Order, 2026"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/12/36da09ef88e3a2af4b13a1675504f5dd.pdf",
-   "text": "Revision 52 dated 27.11.2026 to ALMM List-I for Solar PV Modules"
+   "url": "https://mnre.gov.in/static/uploads/2026/12/f92545eedd716193df91bf17dd7d2d78.pdf",
+   "text": "Filling up the post of Deputy Director General (Technical) in National Institute of Solar Energy, Gurugram on Deputation (Including Short Term Contract) basis"
   },
   {
-   "url": "https://mnre.gov.in/static/uploads/2026/11/e3cc8ff15bee56acb1bd8419002bc803.pdf",
-   "text": "Feedback on Mission Director NGHM Recruitment Rules 2026"
+   "url": "https://nise.res.in/page/pmsg-derms-projects",
+   "text": "Call for proposal (CfP) for Innovative Distributed Energy Resource Management System (DERMS) Projects through DISCOMs under the Innovative Projects Component of PM Surya Ghar: Muft Bijli Yojana"
   },
   {
    "url": "https://mnre.gov.in/whats-new",
@@ -400,10 +399,6 @@
   {
    "url": "https://mnre.gov.in/persona/Investor-kTMxAjMtQWa",
    "text": "Investor"
-  },
-  {
-   "url": "https://nise.res.in/innovatiove-PMSG/",
-   "text": "Call for Proposal for Innovative Projects Component under PMSG"
   },
   {
    "url": "https://mnre.gov.in/important-links",
@@ -483,7 +478,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -662,7 +657,12 @@
    "State-wise Non-Fossil Power Installed Capacity": 0,
    "Share of Renewable Energy, Nuclear and Thermal Power": 0,
    "Overall Pipeline Status of Non-Fossil Power Capacity": 0,
-   "Slide 6 of 12": 0
+   "Slide 6 of 12": 0,
+   "Advisory on Solar DC Cable": 0,
+   "Revision of minimum module efficiency thresholds for enlistment of solar PV modules in ALMM List-I for Solar PV Modules": 0,
+   "Request for comments on Draft Approved List of Models & Manufacturers (ALMM) for Solar Inverters Order, 2026": 0,
+   "Filling up the post of Deputy Director General (Technical) in National Institute of Solar Energy, Gurugram on Deputation (Including Short Term Contract) basis": 0,
+   "Call for proposal (CfP) for Innovative Distributed Energy Resource Management System (DERMS) Projects through DISCOMs under the Innovative Projects Component of PM Surya Ghar: Muft Bijli Yojana": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -747,7 +747,12 @@
    "https://mnre.gov.in/documents/reports/state-wise-renewable-energy-installed-capacity-MTOyQjMtQWa?pageTitle=State-wise-Renewable-Energy-Installed-Capacity": 0,
    "https://mnre.gov.in/documents/reports/state-wise-non-fossil-power-installed-capacity-YjNyQjMtQWa?pageTitle=State-wise-Non-Fossil-Power-Installed-Capacity": 0,
    "https://mnre.gov.in/documents/reports/share-of-renewable-energy-nuclear-and-thermal-power-kzMyQjMtQWa?pageTitle=Share-of-Renewable-Energy,-Nuclear-and-Thermal-Power": 0,
-   "https://mnre.gov.in/documents/reports/overall-pipeline-status-of-non-fossil-power-capacity-EjMyQjMtQWa?pageTitle=Overall-Pipeline-Status-of-Non-Fossil-Power-Capacity": 0
+   "https://mnre.gov.in/documents/reports/overall-pipeline-status-of-non-fossil-power-capacity-EjMyQjMtQWa?pageTitle=Overall-Pipeline-Status-of-Non-Fossil-Power-Capacity": 0,
+   "https://mnre.gov.in/static/uploads/2026/12/fee4ac71badafa3118d453de051446d6.pdf": 0,
+   "https://mnre.gov.in/static/uploads/2026/12/113a6e10aa26974200d5273747aab24d.pdf": 0,
+   "https://mnre.gov.in/static/uploads/2026/12/2d61c4672151ccec2d109470c2765d31.pdf": 0,
+   "https://mnre.gov.in/static/uploads/2026/12/f92545eedd716193df91bf17dd7d2d78.pdf": 0,
+   "https://nise.res.in/page/pmsg-derms-projects": 0
   }
  }
 }

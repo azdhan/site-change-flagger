@@ -128,10 +128,10 @@
   "Recruitment to the post of Proof Reader by deputation in the Official Languages Wing, Legislative Department, Ministry of Law and Justice.",
   "Filling up of one post of Cash Officer in the Legislative Department on Deputation Basis",
   "Recent Documents",
+  "List of Central Acts Alphabetical / Chronological",
+  "List of Repealed Laws From June, 2014 To December, 2026",
   "RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department",
-  "List of Repealed Laws From June, 2014 To June, 2026",
   "Legal Glossary 2026",
-  "Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909",
   "Explore User Personas",
   "For External Faculty Members",
   "Administrative Ministry/Department Representative",
@@ -144,11 +144,6 @@
   "Capacity Building Commission",
   "In Social Media",
   "Youtube",
-  "Identifying and Supporting Survivors: The LIVES Model!",
-  "Healthcare Standards for Survivors of Violence!",
-  "Integrated Response: Mental Health, Documentation, and Referrals! | Ms. Anuja Gulati |",
-  "Strategic Role of the Health Sector for GBV Survivors!",
-  "Statutory Mandates for Medical Treatment of Survivors!",
   "Facebook",
   "Instagram",
   "Useful Links",
@@ -319,12 +314,12 @@
    "text": "View more"
   },
   {
-   "url": "https://legislative.gov.in/[object Object]",
-   "text": "Orders and Notices RRs for the post of Assistant (Legal) and Superintendent (Legal) in Legislative Department"
+   "url": "https://legislative.gov.in/documents/acts-and-policies/list-of-central-acts-alphabetical-chronological-gzN0EjMtQWa?pageTitle=List-of-Central-Acts-Alphabetical-/-Chronological",
+   "text": "Acts and Policies List of Central Acts Alphabetical / Chronological"
   },
   {
-   "url": "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909",
-   "text": "Acts and Policies Rules Published by States/Union Territories under section 6 of the Anand Marriage Act,1909"
+   "url": "https://legislative.gov.in/[object Object]",
+   "text": "Acts and Policies List of Repealed Laws From June, 2014 To December, 2026"
   },
   {
    "url": "https://legislative.gov.in/persona/External%20Faculty%20Members-ITNwAjMtQWa",
@@ -416,7 +411,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -587,7 +582,9 @@
    "List of Repealed Acts from 1950 to May, 2014": 0,
    "Slide 5 of 6": 0,
    "Legal Glossary 2026": 0,
-   "Slide 5 of 7": 0
+   "Slide 5 of 7": 0,
+   "List of Central Acts Alphabetical / Chronological": 0,
+   "List of Repealed Laws From June, 2014 To December, 2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -653,7 +650,8 @@
    "https://www.mygov.in/": 0,
    "https://www.india.gov.in/": 0,
    "https://legislative.gov.in/documents/acts-and-policies/rules-published-by-states-union-territories-under-section-6-of-the-anand-marriage-act1909-QDNxMjMtQWa?pageTitle=Rules-Published-by-States/Union-Territories-under-section-6-of-the-Anand-Marriage-Act,1909": 0,
-   "https://legislative.gov.in/[object Object]": 0
+   "https://legislative.gov.in/[object Object]": 0,
+   "https://legislative.gov.in/documents/acts-and-policies/list-of-central-acts-alphabetical-chronological-gzN0EjMtQWa?pageTitle=List-of-Central-Acts-Alphabetical-/-Chronological": 0
   }
  }
 }

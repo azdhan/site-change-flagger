@@ -140,22 +140,23 @@
   "November 4, 2024",
   "Office Renovation, Fire, HVAC, Electrical, Furniture works and other related works at office of NeGD on 1st floor of Scope Complex, CGO Complex – Tender ID 2024_DIT_830806_1 dated 15.10.2024 on CPP Portal.",
   "Events of NeGD",
-  "DPDP Act Readiness Workshop in Daman & Diu",
-  "Daman & Diu",
-  "17 DEC, 2026",
-  "View more",
-  "AOE on Long Range Identification and Tracking (LRIT) System",
-  "Delhi",
   "DPDP Act Readiness Workshop in Chennai",
   "Chennai",
   "18 DEC, 2026",
+  "View more",
   "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry",
   "Puducherry",
   "21 DEC, 2026",
   "DPDP Act Readiness Workshop in Coimbatore",
   "Coimbatore",
   "7 JAN, 2027",
-  "17th Dec, 2026",
+  "DPDP Act Readiness Workshop in Pune",
+  "Pune",
+  "18 JAN, 2027",
+  "MeitY Pavilion at India Energy Week 2027, Kolkata",
+  "Kolkata, WB",
+  "28 JAN - 31 JAN, 2027",
+  "18th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -322,9 +323,9 @@
   "First G-20 Infrastructure Working Group (IWG) Meeting in Pune",
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
+  "Ep. 63 I How India Tracks Ships Thousands of Miles Away",
   "India Economic Conclave 2026 | #digitalindia",
   "Discover how India's LRIT system, implemented by C-DAC | #digitalindia",
-  "eSanjeevani at Ask Our Experts | #digitalindia",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -728,14 +729,6 @@
    "text": "View All"
   },
   {
-   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-daman-diu/",
-   "text": "DPDP Act Readiness Workshop in Daman & Diu"
-  },
-  {
-   "url": "https://negd.gov.in/events/aoe-on-long-range-identification-and-tracking-lrit-system/",
-   "text": "AOE on Long Range Identification and Tracking (LRIT) System"
-  },
-  {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
    "text": "DPDP Act Readiness Workshop in Chennai"
   },
@@ -746,6 +739,14 @@
   {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-coimbatore/",
    "text": "DPDP Act Readiness Workshop in Coimbatore"
+  },
+  {
+   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-pune/",
+   "text": "DPDP Act Readiness Workshop in Pune"
+  },
+  {
+   "url": "https://negd.gov.in/events/meity-pavilion-at-india-energy-week-2027-kolkata/",
+   "text": "MeitY Pavilion at India Energy Week 2027, Kolkata"
   },
   {
    "url": "https://negd.gov.in/photos",
@@ -1416,15 +1417,15 @@
    "text": ""
   },
   {
+   "url": "https://www.youtube.com/watch?v=7n7BjNmWp3Q",
+   "text": ""
+  },
+  {
    "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0",
    "text": ""
   },
   {
    "url": "https://www.youtube.com/watch?v=h19Nh4TSRt8",
-   "text": ""
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE",
    "text": ""
   },
   {
@@ -1477,7 +1478,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1864,7 +1865,11 @@
    "Discover how India's LRIT system, implemented by C-DAC | #digitalindia": 0,
    "eSanjeevani at Ask Our Experts | #digitalindia": 0,
    "17th Dec, 2026": 0,
-   "India Economic Conclave 2026 | #digitalindia": 0
+   "India Economic Conclave 2026 | #digitalindia": 0,
+   "MeitY Pavilion at India Energy Week 2027, Kolkata": 0,
+   "Kolkata, WB": 0,
+   "28 JAN - 31 JAN, 2027": 0,
+   "18th Dec, 2026": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2166,7 +2171,8 @@
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/IwBrYilKjXs": 0,
    "https://www.youtube.com/watch?v=h19Nh4TSRt8": 0,
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE": 0,
-   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0": 0
+   "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0": 0,
+   "https://negd.gov.in/events/meity-pavilion-at-india-energy-week-2027-kolkata/": 0
   }
  }
 }

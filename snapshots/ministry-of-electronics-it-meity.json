@@ -131,6 +131,7 @@
   "Guidelines for implementation of Scheme for reimbursement of Testing and Certification Charges",
   "View more",
   "What’s New",
+  "Major achievement of MeitY for the month of November 2026",
   "Call for project proposals in Cyber Security",
   "National Testing Agency inviting Online Applications for SHRESHTA (NETS) - 2027",
   "Recent Documents",
@@ -336,16 +337,16 @@
    "text": "India’s indigenous RISC-V processors"
   },
   {
+   "url": "https://meity.gov.in/undefined",
+   "text": "Major achievement of MeitY for the month of November 2026"
+  },
+  {
    "url": "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa",
    "text": "Call for project proposals in Cyber Security"
   },
   {
    "url": "https://www.meity.gov.in/static/uploads/2026/11/54bd52b8b79c582828a5dce48f3bcbb3.pdf",
    "text": "National Testing Agency inviting Online Applications for SHRESHTA (NETS) - 2027"
-  },
-  {
-   "url": "https://intern.meity.gov.in",
-   "text": "Digital India Internship Scheme 2026"
   },
   {
    "url": "https://meity.gov.in/whats-new",
@@ -437,7 +438,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -676,7 +677,8 @@
    "Help": 0,
    "Feedback": 0,
    "Call for project proposals in Cyber Security": 0,
-   "India’s indigenous RISC-V processors": 0
+   "India’s indigenous RISC-V processors": 0,
+   "Major achievement of MeitY for the month of November 2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -755,7 +757,8 @@
    "https://innovateindia.mygov.in/cyber-security-grand-challenge/": 0,
    "https://meity.gov.in/ministry/our-groups/details/cyber-security-division-gNxIDOtQWa": 0,
    "https://meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf": 0,
-   "https://www.meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf": 0
+   "https://www.meity.gov.in/static/uploads/2026/12/5e3ee31ca22e79ace9436d40c3eac7b1.pdf": 0,
+   "https://meity.gov.in/undefined": 0
   },
   "grave_lines": {},
   "grave_links": {}

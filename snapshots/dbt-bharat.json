@@ -64,7 +64,7 @@
   "Resources",
   "Connect",
   "Home page - Department of Biotechnology",
-  "Slide 9 of 15",
+  "Slide 9 of 17",
   "(opens in new tab)",
   "Announcements",
   "Public Notice: Regulatory protocol for Stem Cell Research in ASD",
@@ -379,7 +379,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -520,7 +520,8 @@
    "Submit": 0,
    "Slide 9 of 14": 0,
    "Slide 9 of 15": 0,
-   "Indo-German Joint Call on Bioeconomy": 0
+   "Indo-German Joint Call on Bioeconomy": 0,
+   "Slide 9 of 17": 0
   },
   "links": {
    "https://www.dbt.gov.in/": 0,

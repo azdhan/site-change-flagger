@@ -160,6 +160,8 @@
   "What's New",
   "View All",
   "Sprint 08 - GFIN Greenwashing TechSprint",
+  "Dec 17, 2026",
+  "Consultation Paper on Ease of Doing Business for opening Demat Accounts and Introduction of Basic Services Demat Account",
   "Press Release",
   "Dec 16, 2026",
   "IFSCA signs MoU with European Securities and Markets Authority on cooperation and exchange of information relating to Central Counterparties",
@@ -176,13 +178,11 @@
   "Inviting Bids: Shared In-Building Mobile Network Solution (IBS) (GEM/2026/B/8331693)",
   "Consultation paper on proposed change in the definition of ‘Re-invoicing’ in the Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres",
   "Nov 30, 2026",
-  "IFSCA Bulletin Jul-Sep 2026",
   "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679",
   "International Financial Services Centres Authority, India and Danish Financial Supervisory Authority, Denmark exchange Memorandum of Understanding (MoU)",
   "Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services",
   "IFSCA Releases Q2 FY 2026-27 Bulletin",
-  "Nov 27, 2026",
-  "Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building",
+  "IFSCA Bulletin Jul-Sep 2026",
   "GIFT IFSC - KEY HIGHLIGHTS",
   "IFSCA Registrations/ Authorisations (Final)",
   "(As on Sep 2026)",
@@ -199,7 +199,8 @@
   "Cumulative Commitments Raised by Funds in IFSC",
   "Mn+",
   "Premium Written/Transacted by",
-  "Insurance Entities (IIOs & IIIOs)",
+  "Insurance Entities",
+  "(IIOs & IIIOs)",
   "No. of TechFin and Ancillary Service Providers",
   "Credit Outstanding by",
   "Treasury Centres",
@@ -211,7 +212,6 @@
   "Read More",
   "Public comments received on the Consultation Paper on the Regulatory Framework for Direct Listing of specified securities without Public Offer",
   "Report of working Group on developing a framework for issuance of Insurance-Linked Securities (ILS)",
-  "Consultation Paper on Offering ‘Model Portfolio’ by Research Entities in the IFSC",
   "The India Aircraft Leasing and Financing Summit 2.0 (IALFS 2.0), held on Friday, 8 May 2026, at GIFT City, Gandhinagar, Gujarat, was graced by Shri Bhupendrabhai Patel, Hon’ble Chief Minister of Gujarat; Shri Kinjarapu Rammohan Naidu, Hon’ble Union Minister of Civil Aviation, Government of India; senior officials from the Government of India and IFSCA; distinguished guests; and industry leaders.",
   "CKYC Identifier for Paperless Onboarding and Re-KYC",
   "The International Financial Services Centres Authority hosted the 2nd edition of its flagship event IFSCA Talent Summit – 2026 on Thursday, March 19, 2026, at GIFT City Club, Gandhinagar. The earlier edition of IFSCA Talent Summit was organised in November 2024.",
@@ -668,7 +668,11 @@
   },
   {
    "url": "https://ifsca.gov.in/javascript",
-   "text": "Press Release Dec 16, 2026"
+   "text": "Public Consultation Dec 17, 2026"
+  },
+  {
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=PSOZCyR5kZU=",
+   "text": "Consultation Paper on Ease of Doing Business for opening Demat Accounts and Introduction of Basic Services Demat Account"
   },
   {
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=gNoVXaYJc3g=",
@@ -707,10 +711,6 @@
    "text": "Consultation paper on proposed change in the definition of ‘Re-invoicing’ in the Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres"
   },
   {
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=tf8-Si -1R4=",
-   "text": "IFSCA Bulletin Jul-Sep 2026"
-  },
-  {
    "url": "https://ifsca.gov.in/Tender/Index?MId=uLkruHtX7Iw=",
    "text": "Corrigendum -1 Extension of last date of submission of bids for GEM/2026/B/8284679"
   },
@@ -727,8 +727,8 @@
    "text": "IFSCA Releases Q2 FY 2026-27 Bulletin"
   },
   {
-   "url": "https://ifsca.gov.in/Tender/Index?MId=VVtP8RKkDCY=",
-   "text": "Licensing of Vegetarian Canteen and Continental Cuisine Cafeteria Premises at IFSCA HQ Building"
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=tf8-Si -1R4=",
+   "text": "IFSCA Bulletin Jul-Sep 2026"
   },
   {
    "url": "https://ifsca.gov.in/Pages/Contents/About_Us",
@@ -772,7 +772,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1042,7 +1042,11 @@
    "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025": 0,
    "Dec 16, 2026": 0,
    "IFSCA signs MoU with European Securities and Markets Authority on cooperation and exchange of information relating to Central Counterparties": 0,
-   "Marketing of IFSC based funds to investors in Luxembourg": 0
+   "Marketing of IFSC based funds to investors in Luxembourg": 0,
+   "Dec 17, 2026": 0,
+   "Consultation Paper on Ease of Doing Business for opening Demat Accounts and Introduction of Basic Services Demat Account": 0,
+   "Insurance Entities": 0,
+   "(IIOs & IIIOs)": 0
   },
   "links": {
    "https://ifsca.gov.in/": 0,
@@ -1179,7 +1183,8 @@
    "https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=": 0,
    "https://ifsca.gov.in/Legal/Index?MId= w72ZIpGQb0=": 0,
    "https://ifsca.gov.in/PressRelease/Index?MId=gNoVXaYJc3g=": 0,
-   "https://ifsca.gov.in/PressRelease/Index?MId=YudcGeZKXZA=": 0
+   "https://ifsca.gov.in/PressRelease/Index?MId=YudcGeZKXZA=": 0,
+   "https://ifsca.gov.in/ReportPublication/Index?MId=PSOZCyR5kZU=": 0
   }
  }
 }

@@ -106,6 +106,9 @@
   "Due date for deposit of Tax deducted/collected for the month of December, 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of an Income-tax Challan",
   "Go to Tax Calendar",
   "Menu",
+  "Upload the declarations received from recipients in",
+  "Form No.121",
+  "(Income-tax Rules, 2026) during the quarter ending December, 2026",
   "Home, (2 of 2)",
   "Latest Updates:",
   "Informational brochures are available in English and Hindi on national website i.e.www.incometaxindia.gov.in",
@@ -164,8 +167,8 @@
   "Circulars / Notifications flip card",
   "What's New",
   "flip",
+  "Empanelment of Senior & Junior Standing Counsels for Income Tax Department, Odisha Region",
   "Notification No. 167/2026 [F. No.370142/38/2026-TPL] / G.S.R. 1064(E) : Income-tax (Twelfth Amendment) Rules, 2026",
-  "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Daaman Deepak Sahni, SB-135, Block-B, Shastri Nagar,Ghaziabad (UP)-201002",
   "Registration as a Valuer for Immovable Property (other than agricultural lands, plantations, forests, mines and quarries) u/s 514 of Income Tax Act - 2025, Shri Ram Niwas Jaiswal, H.No. 909, Viddhi, Mahagunpuram, Mehrauli, Ghaziabad (UP)-201002",
   "Tax Calendar",
   "25th December, 2026",
@@ -465,6 +468,10 @@
   {
    "url": "https://www.incometaxindia.gov.in/documents/d/guest/103520000000055975-pdf-1",
    "text": "Form No. 3CEAD"
+  },
+  {
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-no-121-1",
+   "text": "Form No.121"
   },
   {
    "url": "https://ito2026.cbtexam.in/",
@@ -772,7 +779,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1054,7 +1061,8 @@
    "(Income-tax Rules, 2026) during the quarter ending December, 2026": 0,
    "14th January, 2027": 0,
    "Due date for deposit of Tax deducted/collected for the month of December, 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of an Income-tax Challan": 0,
-   "Notification No. 167/2026 [F. No.370142/38/2026-TPL] / G.S.R. 1064(E) : Income-tax (Twelfth Amendment) Rules, 2026": 0
+   "Notification No. 167/2026 [F. No.370142/38/2026-TPL] / G.S.R. 1064(E) : Income-tax (Twelfth Amendment) Rules, 2026": 0,
+   "Empanelment of Senior & Junior Standing Counsels for Income Tax Department, Odisha Region": 0
   },
   "links": {
    "https://www.incometaxindia.gov.in/": 0,

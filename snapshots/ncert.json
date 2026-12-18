@@ -359,6 +359,7 @@
   "सीजीएचएस",
   "पेंशन / वेतन",
   "विविध",
+  "Order Regarding Confirmation of Faculty Members on Successful Completion of Probation Period",
   "Admission to the Diploma Course in Guidance and Counselling (DCGC) - 2027",
   "Results of Selection Test of the DCGC 2027 Session",
   "एन.सी.ई.आर.टी. डॉक्टरल फेलोशिप 2026 (",
@@ -2244,6 +2245,10 @@
   {
    "url": "https://www.ncert.nic.in/alternative-academic-calendar.php",
    "text": "वैकल्पिक अकादमिक कैलंडर"
+  },
+  {
+   "url": "https://www.ncert.nic.in/pdf/announcement/notices/order_compltion_probation_period_1459.pdf",
+   "text": "Order Regarding Confirmation of Faculty Members on Successful Completion of Probation Period"
   },
   {
    "url": "https://ncert.nic.in/dcgc.php?ln=en",
@@ -4723,7 +4728,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5823,7 +5828,8 @@
    "संशोधन सूचना - 2": 0,
    "एनसीईआरटी के सामाजिक विज्ञान शिक्षा विभाग (डीईएसएस) में 01 जेपीएफ (कनिष्ठ परियोजना अध्येता) की भर्ती": 0,
    "Notice regarding for recruitment under Advt. No. 174/2024, NCERT": 0,
-   "Notice regarding Screening Committee Remarks & Objection Window for the post of Cameraman Grade II and Assistant Engineer Grade-A (Advt. No. 01/2025/Non-Academic)": 0
+   "Notice regarding Screening Committee Remarks & Objection Window for the post of Cameraman Grade II and Assistant Engineer Grade-A (Advt. No. 01/2025/Non-Academic)": 0,
+   "Order Regarding Confirmation of Faculty Members on Successful Completion of Probation Period": 0
   },
   "links": {
    "https://www.ncert.nic.in/help.php?ln=hi": 0,
@@ -6742,7 +6748,8 @@
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_8_dtp_280.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf": 0,
    "https://www.ncert.nic.in/pdf/announcement/vacancies/academicvacancy/PUBLIC_NOTICE 2-12152026043730.pdf": 0,
-   "https://www.ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/Notice-regarding_Screening_Committee_Cameraman_g2.pdf": 0
+   "https://www.ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/Notice-regarding_Screening_Committee_Cameraman_g2.pdf": 0,
+   "https://www.ncert.nic.in/pdf/announcement/notices/order_compltion_probation_period_1459.pdf": 0
   }
  }
 }

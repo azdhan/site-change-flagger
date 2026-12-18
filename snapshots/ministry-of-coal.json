@@ -183,6 +183,8 @@
   "View More",
   "Advertisement block",
   "What’s New",
+  "Meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC/LT No. 06/2026",
+  "874.54 KB (17/12/2026)",
   "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
   "325.77 KB (16/12/2026)",
   "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC",
@@ -221,8 +223,6 @@
   "1.33 MB (12/11/2026)",
   "Opening of Round 2 for Submission of Applications under the ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg.",
   "105.32 KB (09/11/2026)",
-  "National Lignite Index with Base Year 2021-22 for the month of September 2026",
-  "1.79 MB (05/11/2026)",
   "Recent Documents",
   "Press Release",
   "CCO's SUVIKALP Initiative Advances Sustainable Mine Repurposing, Receives SKOCH Gold Award 2026",
@@ -283,271 +283,275 @@
    "text": "Powered by"
   },
   {
-   "url": "https://coal.gov.in/about-us/about-ministry",
+   "url": "https://coal.gov.in/index.php/",
+   "text": "Home"
+  },
+  {
+   "url": "https://coal.gov.in/index.php/about-us/about-ministry",
    "text": "About Us"
   },
   {
-   "url": "https://coal.gov.in/about-us/vision",
+   "url": "https://coal.gov.in/index.php/about-us/vision",
    "text": "Vision"
   },
   {
-   "url": "https://coal.gov.in/about-us/mission",
+   "url": "https://coal.gov.in/index.php/about-us/mission",
    "text": "Mission"
   },
   {
-   "url": "https://coal.gov.in/about-us/history-background",
+   "url": "https://coal.gov.in/index.php/about-us/history-background",
    "text": "History/Background"
   },
   {
-   "url": "https://coal.gov.in/about-us/functions-and-responsibilities",
+   "url": "https://coal.gov.in/index.php/about-us/functions-and-responsibilities",
    "text": "Functions and Responsibilities"
   },
   {
-   "url": "https://coal.gov.in/about-us/standard-notes",
+   "url": "https://coal.gov.in/index.php/about-us/standard-notes",
    "text": "Standard Notes"
   },
   {
-   "url": "https://coal.gov.in/ministry/directory",
+   "url": "https://coal.gov.in/index.php/ministry/directory",
    "text": "Directory"
   },
   {
-   "url": "https://coal.gov.in/ministry/our-division",
+   "url": "https://coal.gov.in/index.php/ministry/our-division",
    "text": "Our Divisions"
   },
   {
-   "url": "https://coal.gov.in/ministry/our-organisations",
+   "url": "https://coal.gov.in/index.php/ministry/our-organisations",
    "text": "Our Organisations"
   },
   {
-   "url": "https://coal.gov.in/ministry/our-team",
+   "url": "https://coal.gov.in/index.php/ministry/our-team",
    "text": "Our Team"
   },
   {
-   "url": "https://coal.gov.in/major-statistics-page",
+   "url": "https://coal.gov.in/index.php/major-statistics-page",
    "text": "Major Statistics"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-indian-energy-choice",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-indian-energy-choice",
    "text": "Coal – Indian Energy Choice"
   },
   {
-   "url": "https://coal.gov.in/public-information/monthly-statistics-at-glance",
+   "url": "https://coal.gov.in/index.php/public-information/monthly-statistics-at-glance",
    "text": "Monthly Statistics at a glance"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/production-and-supplies",
+   "url": "https://coal.gov.in/index.php/major-statistics/production-and-supplies",
    "text": "Production and Supplies"
   },
   {
-   "url": "https://coal.gov.in/public-information/statistical-report",
+   "url": "https://coal.gov.in/index.php/public-information/statistical-report",
    "text": "Statistical Report"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/quarterly-booklet",
+   "url": "https://coal.gov.in/index.php/major-statistics/quarterly-booklet",
    "text": "Quarterly Report"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/obr",
+   "url": "https://coal.gov.in/index.php/major-statistics/obr",
    "text": "Over burden Removal (OBR)"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-grades",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-grades",
    "text": "Coal Grades"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/generation-of-thermal-power-from-raw-coal",
+   "url": "https://coal.gov.in/index.php/major-statistics/generation-of-thermal-power-from-raw-coal",
    "text": "Generation of Thermal Power from Raw Coal"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/grading-coal",
+   "url": "https://coal.gov.in/index.php/major-statistics/grading-coal",
    "text": "Grading of Coal"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/mission-coking-coal",
+   "url": "https://coal.gov.in/index.php/major-statistics/mission-coking-coal",
    "text": "Mission Coking Coal"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-evacuation-plan",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-evacuation-plan",
    "text": "Coal Evacuation Plan"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-lignite-resource",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-lignite-resource",
    "text": "Coal & Lignite Resource"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/output-per-man-shift",
+   "url": "https://coal.gov.in/index.php/major-statistics/output-per-man-shift",
    "text": "Output per Man Shift (OMS)"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-demand-projections",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-demand-projections",
    "text": "Estimated Coal Projection"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/import-and-export",
+   "url": "https://coal.gov.in/index.php/major-statistics/import-and-export",
    "text": "Import and Export"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/coal-statistics",
+   "url": "https://coal.gov.in/index.php/major-statistics/coal-statistics",
    "text": "Coal Statistics"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/rsr-report",
+   "url": "https://coal.gov.in/index.php/major-statistics/rsr-report",
    "text": "RSR Report"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/Clearances",
+   "url": "https://coal.gov.in/index.php/major-statistics/Clearances",
    "text": "Clearances (EC/FC/WLC/GWC)"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell",
    "text": "Sustainability"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/about-sdc",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/about-sdc",
    "text": "About SDC"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/mine-water-utilization",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/mine-water-utilization",
    "text": "Mine Water Utilization"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/greening-initiatives",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/greening-initiatives",
    "text": "Greening Initiatives"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/eco-tourism-in-mining-area",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/eco-tourism-in-mining-area",
    "text": "Eco - Tourism in mining area"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/air-quality-management",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/air-quality-management",
    "text": "Air Quality Management"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/promoting-renewable",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/promoting-renewable",
    "text": "Promoting Renewable - Moving towards net zero carbon"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/gainful-utilization",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/gainful-utilization",
    "text": "Gainful Utilization of Overburden"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/energy-efficiency",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/energy-efficiency",
    "text": "Energy Efficiency Measures"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/report",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/report",
    "text": "Guidelines & Report"
   },
   {
-   "url": "https://coal.gov.in/sustainable-development-cell/sdc-videoes",
+   "url": "https://coal.gov.in/index.php/sustainable-development-cell/sdc-videoes",
    "text": "Videos"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority",
+   "url": "https://coal.gov.in/index.php/nominated-authority",
    "text": "Nominated Authority"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/about-na",
+   "url": "https://coal.gov.in/index.php/nominated-authority/about-na",
    "text": "About NA"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/auction-allotment",
+   "url": "https://coal.gov.in/index.php/nominated-authority/auction-allotment",
    "text": "Auction/Allotment"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/allocation-tranche-wise",
+   "url": "https://coal.gov.in/index.php/nominated-authority/allocation-tranche-wise",
    "text": "Allocation Tranche-Wise"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/sanction-order-notice",
+   "url": "https://coal.gov.in/index.php/nominated-authority/sanction-order-notice",
    "text": "Compensation Orders"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/termination-order",
+   "url": "https://coal.gov.in/index.php/nominated-authority/termination-order",
    "text": "Termination Order"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/single-window-system",
+   "url": "https://coal.gov.in/index.php/nominated-authority/single-window-system",
    "text": "Single Window System"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/operationalisation-reviews",
+   "url": "https://coal.gov.in/index.php/nominated-authority/operationalisation-reviews",
    "text": "Operationalisation Reviews"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/review-meeting-scrutiny-committee",
+   "url": "https://coal.gov.in/index.php/nominated-authority/review-meeting-scrutiny-committee",
    "text": "Scrutiny Committee"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/production-reviews",
+   "url": "https://coal.gov.in/index.php/nominated-authority/production-reviews",
    "text": "Production Reviews"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/national-coal-index",
+   "url": "https://coal.gov.in/index.php/nominated-authority/national-coal-index",
    "text": "National Coal Index"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/national-lignite",
+   "url": "https://coal.gov.in/index.php/nominated-authority/national-lignite",
    "text": "National Lignite Index"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/coal-block-information",
+   "url": "https://coal.gov.in/index.php/nominated-authority/coal-block-information",
    "text": "Coal Block Information"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/vacancy",
+   "url": "https://coal.gov.in/index.php/nominated-authority/vacancy",
    "text": "Vacancy"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/tender-na",
+   "url": "https://coal.gov.in/index.php/nominated-authority/tender-na",
    "text": "Tender"
   },
   {
-   "url": "https://coal.gov.in/technical-help-desk",
+   "url": "https://coal.gov.in/index.php/technical-help-desk",
    "text": "Technical Help Desk"
   },
   {
-   "url": "https://coal.gov.in/nominated-authority/energy-cell",
+   "url": "https://coal.gov.in/index.php/nominated-authority/energy-cell",
    "text": "Energy Cell"
   },
   {
-   "url": "https://coal.gov.in/tenders",
+   "url": "https://coal.gov.in/index.php/tenders",
    "text": "Tenders"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/national-coal-gasification-mission",
+   "url": "https://coal.gov.in/index.php/major-statistics/national-coal-gasification-mission",
    "text": "Coal Gasification"
   },
   {
-   "url": "https://coal.gov.in/about-safety-coal-mines",
+   "url": "https://coal.gov.in/index.php/about-safety-coal-mines",
    "text": "Safety in Coal Mines"
   },
   {
-   "url": "https://coal.gov.in/safety-coal-mines/accident-portal",
+   "url": "https://coal.gov.in/index.php/safety-coal-mines/accident-portal",
    "text": "Accident Portal"
   },
   {
-   "url": "https://coal.gov.in/major-statistics/safety-coal-mines",
+   "url": "https://coal.gov.in/index.php/major-statistics/safety-coal-mines",
    "text": "About Safety"
   },
   {
-   "url": "https://coal.gov.in/safety-coal-mines/safety-staistics",
+   "url": "https://coal.gov.in/index.php/safety-coal-mines/safety-staistics",
    "text": "Safety Staistics"
   },
   {
-   "url": "https://coal.gov.in/safety-coal-mines/safety-initiatives",
+   "url": "https://coal.gov.in/index.php/safety-coal-mines/safety-initiatives",
    "text": "Safety Initiatives"
   },
   {
-   "url": "https://coal.gov.in/CSR",
+   "url": "https://coal.gov.in/index.php/CSR",
    "text": "CSR"
   },
   {
-   "url": "https://coal.gov.in/CSR/about-csr",
+   "url": "https://coal.gov.in/index.php/CSR/about-csr",
    "text": "About CSR"
   },
   {
-   "url": "https://coal.gov.in/CSR/guidelines",
+   "url": "https://coal.gov.in/index.php/CSR/guidelines",
    "text": "Guidelines"
   },
   {
@@ -555,83 +559,83 @@
    "text": "Photo Gallery"
   },
   {
-   "url": "https://coal.gov.in/central-sector-schemes",
+   "url": "https://coal.gov.in/index.php/central-sector-schemes",
    "text": "Central Sector Schemes"
   },
   {
-   "url": "https://coal.gov.in/acts-rules-policies",
+   "url": "https://coal.gov.in/index.php/acts-rules-policies",
    "text": "Acts & Policies"
   },
   {
-   "url": "https://coal.gov.in/reports",
+   "url": "https://coal.gov.in/index.php/reports",
    "text": "Reports"
   },
   {
-   "url": "https://coal.gov.in/press-release",
+   "url": "https://coal.gov.in/index.php/press-release",
    "text": "Press Releases"
   },
   {
-   "url": "https://coal.gov.in/public-information",
+   "url": "https://coal.gov.in/index.php/public-information",
    "text": "Public Information"
   },
   {
-   "url": "https://coal.gov.in/public-information/monthly-summary-cabinets",
+   "url": "https://coal.gov.in/index.php/public-information/monthly-summary-cabinets",
    "text": "Monthly Summary for Cabinet"
   },
   {
-   "url": "https://coal.gov.in/public-information/success-storie",
+   "url": "https://coal.gov.in/index.php/public-information/success-storie",
    "text": "Success Stories"
   },
   {
-   "url": "https://coal.gov.in/public-information/advertisements",
+   "url": "https://coal.gov.in/index.php/public-information/advertisements",
    "text": "Advertisements"
   },
   {
-   "url": "https://coal.gov.in/public-information/minutes-metings",
+   "url": "https://coal.gov.in/index.php/public-information/minutes-metings",
    "text": "Minutes of Meetings"
   },
   {
-   "url": "https://coal.gov.in/public-information/citizen-charters",
+   "url": "https://coal.gov.in/index.php/public-information/citizen-charters",
    "text": "Citizen Charter"
   },
   {
-   "url": "https://coal.gov.in/public-information/monthly-report-cabinet",
+   "url": "https://coal.gov.in/index.php/public-information/monthly-report-cabinet",
    "text": "Monthly Reports for Cabinet"
   },
   {
-   "url": "https://coal.gov.in/public-information/public-grievance-cell",
+   "url": "https://coal.gov.in/index.php/public-information/public-grievance-cell",
    "text": "Public Grievance Cell"
   },
   {
-   "url": "https://coal.gov.in/public-information/mine-summary",
+   "url": "https://coal.gov.in/index.php/public-information/mine-summary",
    "text": "Mines summary"
   },
   {
-   "url": "https://coal.gov.in/public-information/action-plan",
+   "url": "https://coal.gov.in/index.php/public-information/action-plan",
    "text": "Action Plan"
   },
   {
-   "url": "https://coal.gov.in/public-information/grant-in-aid",
+   "url": "https://coal.gov.in/index.php/public-information/grant-in-aid",
    "text": "Grant-in-Aid"
   },
   {
-   "url": "https://coal.gov.in/public-information/paper-laid-table",
+   "url": "https://coal.gov.in/index.php/public-information/paper-laid-table",
    "text": "Paper Laid on the Table"
   },
   {
-   "url": "https://coal.gov.in/public-information/sop",
+   "url": "https://coal.gov.in/index.php/public-information/sop",
    "text": "Standard Operating Procedure"
   },
   {
-   "url": "https://coal.gov.in/achievements-flipbook",
+   "url": "https://coal.gov.in/index.php/achievements-flipbook",
    "text": "Achievements Flipbook"
   },
   {
-   "url": "https://coal.gov.in/media/photo-gallery",
+   "url": "https://coal.gov.in/index.php/media/photo-gallery",
    "text": "Photo Gallery"
   },
   {
-   "url": "https://coal.gov.in/rti",
+   "url": "https://coal.gov.in/index.php/rti",
    "text": "RTI"
   },
   {
@@ -639,27 +643,31 @@
    "text": "Right To Information Portal"
   },
   {
-   "url": "https://coal.gov.in/rti/pio-details-of-ministry-coal",
+   "url": "https://coal.gov.in/index.php/rti/pio-details-of-ministry-coal",
    "text": "PIO Details of Ministry of Coal"
   },
   {
-   "url": "https://coal.gov.in/rti/proactive-disclosures-rti-act-ministry-of-coal",
+   "url": "https://coal.gov.in/index.php/rti/proactive-disclosures-rti-act-ministry-of-coal",
    "text": "Proactive disclosures on RTI Act from Ministry of Coal"
   },
   {
-   "url": "https://coal.gov.in/connect/parliament-questions",
+   "url": "https://coal.gov.in/index.php/connect/parliament-questions",
    "text": "Parliament Questions"
   },
   {
-   "url": "https://coal.gov.in/contact-us",
+   "url": "https://coal.gov.in/index.php/contact-us",
    "text": "Contact Us"
   },
   {
-   "url": "https://coal.gov.in/chintan-shivir",
+   "url": "https://coal.gov.in/index.php/chintan-shivir",
    "text": "Chintan Shivir"
   },
   {
    "url": "https://cbpssubscriber.mygov.in/aff/nq6o67MNjzOALSL7",
+   "text": ""
+  },
+  {
+   "url": "https://www.indiaminingweek.org/",
    "text": ""
   },
   {
@@ -683,8 +691,28 @@
    "text": "View Event"
   },
   {
+   "url": "https://coal.gov.in/ministry/our-team",
+   "text": "Our Team"
+  },
+  {
+   "url": "https://coal.gov.in/ministry/our-division",
+   "text": "Our Divisions"
+  },
+  {
+   "url": "https://coal.gov.in/ministry/our-organisations",
+   "text": "Our Organisations"
+  },
+  {
+   "url": "https://coal.gov.in/tenders",
+   "text": "View More"
+  },
+  {
    "url": "https://coal.gov.in/public-information/advertisement",
    "text": "View More"
+  },
+  {
+   "url": "https://coal.gov.in/sites/default/files/2026-12/17-12-2026a-wn.pdf",
+   "text": "Meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC/LT No. 06/2026"
   },
   {
    "url": "https://coal.gov.in/sites/default/files/2026-12/16-12-2026a-wn.pdf",
@@ -763,12 +791,24 @@
    "text": "Opening of Round 2 for Submission of Applications under the ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg."
   },
   {
-   "url": "https://coal.gov.in/sites/default/files/2026-11/05-11-2026a-wn.pdf",
-   "text": "National Lignite Index with Base Year 2021-22 for the month of September 2026"
-  },
-  {
    "url": "https://coal.gov.in/whats-new",
    "text": "View More"
+  },
+  {
+   "url": "https://coal.gov.in/press-release",
+   "text": "Press Release CCO's SUVIKALP Initiative Advances Sustainable Mine Repurposing, Receives SKOCH Gold Award 2026"
+  },
+  {
+   "url": "https://coal.gov.in/reports",
+   "text": "Reports Annual Report 2025-26"
+  },
+  {
+   "url": "https://coal.gov.in/acts-rules-policies",
+   "text": "Acts Rules and Policies Methodology for Auction of Coal Mines/Blocks"
+  },
+  {
+   "url": "https://coal.gov.in/connect/parliament-questions",
+   "text": "Reports Parliament Questions - Rajya Sabha"
   },
   {
    "url": "https://coal.gov.in/citizen",
@@ -883,31 +923,31 @@
    "text": ""
   },
   {
-   "url": "https://coal.gov.in/website-policy",
+   "url": "https://coal.gov.in/index.php/website-policy",
    "text": "Website Policy"
   },
   {
-   "url": "https://coal.gov.in/help",
+   "url": "https://coal.gov.in/index.php/help",
    "text": "Help"
   },
   {
-   "url": "https://coal.gov.in/terms-and-conditions",
+   "url": "https://coal.gov.in/index.php/terms-and-conditions",
    "text": "Terms and Conditions"
   },
   {
-   "url": "https://coal.gov.in/feedback",
+   "url": "https://coal.gov.in/index.php/feedback",
    "text": "Feedback"
   },
   {
-   "url": "https://coal.gov.in/web-information-manager",
+   "url": "https://coal.gov.in/index.php/web-information-manager",
    "text": "Web Information Manager"
   },
   {
-   "url": "https://coal.gov.in/disclaimer",
+   "url": "https://coal.gov.in/index.php/disclaimer",
    "text": "Disclaimer"
   },
   {
-   "url": "https://coal.gov.in/sitemap",
+   "url": "https://coal.gov.in/index.php/sitemap",
    "text": "Sitemap"
   },
   {
@@ -928,7 +968,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1206,7 +1246,9 @@
    "Minutes of the meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC": 0,
    "67.89 KB (11/12/2026)": 0,
    "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP": 0,
-   "325.77 KB (16/12/2026)": 0
+   "325.77 KB (16/12/2026)": 0,
+   "Meeting of the Standing Linkage Committee (Long-Term) for Power Sector- SLC/LT No. 06/2026": 0,
+   "874.54 KB (17/12/2026)": 0
   },
   "links": {
    "https://coal.gov.in/": 0,
@@ -1475,7 +1517,9 @@
    "https://coal.gov.in/index.php/rti/proactive-disclosures-rti-act-ministry-of-coal": 0,
    "https://coal.gov.in/index.php/connect/parliament-questions": 0,
    "https://coal.gov.in/index.php/chintan-shivir": 0,
-   "https://coal.gov.in/sites/default/files/2026-12/16-12-2026a-wn.pdf": 0
+   "https://coal.gov.in/sites/default/files/2026-12/16-12-2026a-wn.pdf": 0,
+   "https://www.indiaminingweek.org/": 0,
+   "https://coal.gov.in/sites/default/files/2026-12/17-12-2026a-wn.pdf": 0
   }
  }
 }

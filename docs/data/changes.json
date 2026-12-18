@@ -1,5 +1,502 @@
 [
  {
+  "id": "317a518ff377",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Selection to the post of Member in Telecom Dispute Settlement and Appellate Tribunal(TDSAT)",
+   "Allotment of shortcodes - 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://dot.gov.in/documents/orders-and-notices/allotment-of-shortcodes-cDOxATNtQWa?pageTitle=Allotment-of-shortcodes-2026",
+    "text": "Orders and Notices Allotment of shortcodes - 2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "0ca4794b6519",
+  "site": "IFSCA (GIFT City)",
+  "url": "https://ifsca.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 4 new text blocks",
+  "added_lines": [
+   "Dec 17, 2026",
+   "Consultation Paper on Ease of Doing Business for opening Demat Accounts and Introduction of Basic Services Demat Account",
+   "Insurance Entities",
+   "(IIOs & IIIOs)"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://ifsca.gov.in/ReportPublication/Index?MId=PSOZCyR5kZU=",
+    "text": "Consultation Paper on Ease of Doing Business for opening Demat Accounts and Introduction of Basic Services Demat Account"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "51ccec701f04",
+  "site": "IN-SPACe (space / satcom)",
+  "url": "https://www.inspace.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 3 new text blocks",
+  "added_lines": [
+   "Empanelment of Space Sector/Sub-sector Technical",
+   "Expert/Consultant in the Indian National Space Promotion and",
+   "Authorisation Centre (IN-SPACe)"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://www.inspace.gov.in/inspace?id=advertisement_of_technical_consultant",
+    "text": "Empanelment of Space Sector/Sub-sector Technical Expert/Consultant in the Indian National Space Promotion and Authorisation Centre (IN-SPACe)"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "130aa11ec9f9",
+  "site": "Legislative Department",
+  "url": "https://legislative.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "List of Central Acts Alphabetical / Chronological",
+   "List of Repealed Laws From June, 2014 To December, 2026"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://legislative.gov.in/documents/acts-and-policies/list-of-central-acts-alphabetical-chronological-gzN0EjMtQWa?pageTitle=List-of-Central-Acts-Alphabetical-/-Chronological",
+    "text": "Acts and Policies List of Central Acts Alphabetical / Chronological"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "2d7bab3c922a",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "अंतिम बार अद्यतन किया गयाः 17-12-2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "e23d5413edd9",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Major achievement of MeitY for the month of November 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://meity.gov.in/undefined",
+    "text": "Major achievement of MeitY for the month of November 2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "5eb5b4962f0f",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "17 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "19bfa34911ee",
+  "site": "Ministry of Women & Child Development",
+  "url": "https://wcd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "15 new text blocks",
+  "added_lines": [
+   "Spread awareness, stand against violence and save 181, 112 because everyone deserves safety, support and dignity",
+   "#NumberSaveKiya #WomenAndChildDevelopment #WomenSafety #genderequality",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/hKkyapmAy3",
+   "December 17, 2026",
+   "गरीबी उन्मूलन की दिशा में महिला एवं बाल विकास मंत्रालय की योजनाओं का महत्वपूर्ण योगदान",
+   "50 करोड़ नागरिकों को गरीबी से ऊपर उठाने की उपलब्धि के उपलक्ष्य में मंत्रालय के प्रयासों को रेखांकित किया गया",
+   "#PovertyReduction #InclusiveGrowth #MWCD",
+   "@PIBWCD @Annapurna4BJP @savitrii4bjp https://t.co/KnDJwNdIgN",
+   "Time for a Quick Quiz!",
+   "When is Veer Bal Diwas observed? Share your answer in the comments.",
+   "#PMRBP2026 #BalPuraskar #PMRBP #VeerBalDiwas",
+   "@Annapurna4BJP | @savitrii4bjp https://t.co/SSITEJx3Gg",
+   "Spread awareness, stand against violence and save 181, 112 because everyone deserves safety, support and dignity…",
+   "The Ministry of Women and Child Development has made significant contributions to India's development journey towards eradicating poverty through various schemes.…",
+   "Time for a Quick Quiz!…"
+  ],
+  "added_lines_total": 15,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "f1c370f88f43",
+  "site": "NPPA (film / OTT certification)",
+  "url": "https://nppa.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "4 new text blocks",
+  "added_lines": [
+   "Hiring of Consultants and Young Professionals in NPPA - List of shortlisted Eligible Applicants- reg.",
+   "(PDF, 1.18 MB)",
+   "• 1.18 MB",
+   "17-Dec-2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "30a37e73f3fe",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 4 new text blocks",
+  "added_lines": [
+   "MeitY Pavilion at India Energy Week 2027, Kolkata",
+   "Kolkata, WB",
+   "28 JAN - 31 JAN, 2027",
+   "18th Dec, 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://negd.gov.in/events/meity-pavilion-at-india-energy-week-2027-kolkata/",
+    "text": "MeitY Pavilion at India Energy Week 2027, Kolkata"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "e1883c4f7f47",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "17 दिसम्बर 2026",
+   "Renovation of office of the 8th floor of phase II building at NFDC-FD Complex, Mumbai SH: Construction of Guest House/Residence part on 8th floor phase II Building",
+   "Maintenance of E&M services at Soochna Bhawan New Delhi. (SH:- Repairing and rewinding of 1250 KVA, 11/0.415 KV dry type transformer)",
+   "17th दिसम्बर 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/PWD2627-26.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/Scan1712.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "6179d9d8c8ec",
+  "site": "Press Council of India",
+  "url": "https://presscouncil.nic.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "National Press Day, 2026."
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "a5d669a60a22",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "21 new links, 17 new text blocks",
+  "added_lines": [
+   "प्रधानमंत्री ने उदारता, पराक्रम, करुणा और क्षमा के गुणों को दर्शाने वाला संस्कृत सुभाषितम् साझा किया",
+   "इंजीननयररंग सेवा परीक्षा, 2026",
+   "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्य...",
+   "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने जल संबंधी विभागीय शिखर सम्मेलन की प्रग...",
+   "केंद्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने नई दिल्ली में निर्यात संवर्धन परिषदों की...",
+   "डकार में ऐतिहासिक प्रदर्शन के बाद भारत के यूथ ओलंपिक पदक विजेताओं को डॉ. मनसुख मांडवि...",
+   "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाल...",
+   "विज्ञान एवं प्रौद्योगिकी की पहलों ने 50 करोड़ भारतीयों को गरीबी से बाहर निकालने में ब...",
+   "कौशल विकास और उद्यमिता मंत्रालय ने गरीबी उन्मूलन में भारत की उपलब्धि का उत्सव मनाया; ...",
+   "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख...",
+   "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक...",
+   "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवा...",
+   "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल औ...",
+   "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सह...",
+   "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू त...",
+   "भारत-ईयू मुक्त व्यापार समझौता",
+   "17 Dec 2026 10:05 PM"
+  ],
+  "added_lines_total": 17,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350785",
+    "text": "प्रधानमंत्री ने उदारता, पराक्रम, करुणा और क्षमा के गुणों को दर्शाने वाला संस्कृत सुभाषितम् साझा किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351144",
+    "text": "इंजीननयररंग सेवा परीक्षा, 2026"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351175",
+    "text": "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्य..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351157",
+    "text": "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने जल संबंधी विभागीय शिखर सम्मेलन की प्रग..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351153",
+    "text": "केंद्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने नई दिल्ली में निर्यात संवर्धन परिषदों की..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351171",
+    "text": "डकार में ऐतिहासिक प्रदर्शन के बाद भारत के यूथ ओलंपिक पदक विजेताओं को डॉ. मनसुख मांडवि..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351123",
+    "text": "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाल..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351174",
+    "text": "विज्ञान एवं प्रौद्योगिकी की पहलों ने 50 करोड़ भारतीयों को गरीबी से बाहर निकालने में ब..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351146",
+    "text": "कौशल विकास और उद्यमिता मंत्रालय ने गरीबी उन्मूलन में भारत की उपलब्धि का उत्सव मनाया; ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351095",
+    "text": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351140",
+    "text": "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351125",
+    "text": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवा..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351104",
+    "text": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल औ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351145",
+    "text": "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सह..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351127",
+    "text": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू त..."
+   },
+   {
+    "url": "https://pib.gov.in/FaqDetails.aspx?id=161134&NoteId=161134&ModuleId=4",
+    "text": "भारत-ईयू मुक्त व्यापार समझौता"
+   },
+   {
+    "url": "https://pib.gov.in/FaqDetails.aspx?id=161117&NoteId=161117&ModuleId=4",
+    "text": "भारत-अमेरिका अंतरिम द्विपक्षीय व्यापार समझौता"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223522.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223521.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223520.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261217223519.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 21
+ },
+ {
+  "id": "a82c65042675",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 8 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 17, 2026)",
+   "*(As at 3.00pm of December 17, 2026)",
+   ": 6.8479% #",
+   ": 7.0633% #",
+   ": 7.2049% #",
+   ": 7.3698% #",
+   ": 7.6353% #",
+   "Governor’s Interaction with MSMEs and Banks"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+    "text": "Governor’s Interaction with MSMEs and Banks"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "4d4e3224b5c4",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "4 new links, 8 new text blocks",
+  "added_lines": [
+   "📣 TRAI releases Performance Monitoring Report (PMR) on Quality of Service (QoS) of Access Services (Wireless) for November 2026 - For more details, Click Here",
+   "Consumer Awareness Program at Mumbai City (Maharashtra) by Patil Foundation, Pune, Maharashtra",
+   "Mumbai , Maharashtra",
+   "Consumer Outreach Program at Coimbatore (Tamil Nadu) by RO BENGALURU",
+   "Coimbatore, Tamil Nadu",
+   "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)",
+   "Perambalur, Tamil Nadu",
+   "17 December, 2026"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/PMR_17122026.pdf",
+    "text": "📣 TRAI releases Performance Monitoring Report (PMR) on Quality of Service (QoS) of Access Services (Wireless) for November 2026 - For more details, Click Here"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune-0",
+    "text": "Consumer Awareness Program at Mumbai City (Maharashtra) by Patil Foundation, Pune, Maharashtra"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-coimbatore-tamil-nadu-ro-bengaluru",
+    "text": "Consumer Outreach Program at Coimbatore (Tamil Nadu) by RO BENGALURU"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social",
+    "text": "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)"
+   }
+  ],
+  "new_links_total": 4
+ },
+ {
+  "id": "837619a57e39",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "15 new text blocks",
+  "added_lines": [
+   "Ministry of Commerce and Industry",
+   "Streamlining of Halal Certification Process f...",
+   "17-Dec-2026",
+   "CG-DL-E-17122026-278907",
+   "1.18 MB",
+   "Publication of notification in the Extra ordi...",
+   "CG-MP-E-17122026-278906",
+   "1.37 MB",
+   "Publication of Gazette Notification for Narka...",
+   "CG-BR-E-17122026-278905",
+   "0.73 MB",
+   "Publication of notification of extraordinary ...",
+   "CG-TL-E-17122026-278904",
+   "SG-DL-W-17122026-278870",
+   "1.19 MB"
+  ],
+  "added_lines_total": 15,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "98aa6497861f",
+  "site": "IRDAI",
+  "url": "https://irdai.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10152640",
+    "text": "प्रेस विज्ञप्ति / Press Release"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "d488054163d2",
+  "site": "Ministry of Statistics (MoSPI)",
+  "url": "https://www.mospi.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797432150153_b0c4c124-f0ca-47f1-91c7-862d3ad45a47_Press_Note_DUC_16122026.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "b6445a841aee",
+  "site": "NITI Aayog",
+  "url": "https://www.niti.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-18T02:39:13Z",
+  "summary": "1 new link, 1 new text block",
+  "added_lines": [
+   "Quantum Risk Assessment Framework"
+  ],
+  "added_lines_total": 1,
+  "new_links": [
+   {
+    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Quantum-Risk-Assessment-Framework.pdf",
+    "text": "Quantum Risk Assessment Framework"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
   "id": "ae1861d69097",
   "site": "Competition Commission of India (CCI)",
   "url": "https://www.cci.gov.in/",

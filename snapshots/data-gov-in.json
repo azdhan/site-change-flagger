@@ -141,10 +141,6 @@
    "text": ""
   },
   {
-   "url": "https://aikosh.indiaai.gov.in/web/models/all?openAddModel=true",
-   "text": ""
-  },
-  {
    "url": "https://data.gov.in/about",
    "text": "About Portal"
   },
@@ -242,7 +238,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {

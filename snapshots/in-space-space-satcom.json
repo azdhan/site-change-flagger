@@ -114,6 +114,9 @@
   "September 15, 2025 :",
   "International Conference on Spacecraft Mission Operations (SMOPS-2026), 8-10 April 2026",
   "Announcements",
+  "Empanelment of Space Sector/Sub-sector Technical",
+  "Expert/Consultant in the Indian National Space Promotion and",
+  "Authorisation Centre (IN-SPACe)",
   "Engagement of Resident Expert in the Indian National Space",
   "Promotion and Authorisation Centre (IN-SPACe), on a fixed",
   "tenure basis",
@@ -130,13 +133,13 @@
   "Extension of last date of submission of application : Filling up of posts of Deputy Director IT / Assistant Directors IT on Deputation basis",
   "Engagement of Young Professionals at IN-SPACe. Apply",
   "Register : Veneto Space Meetings-2026",
-  "Course on Essentials of Space Data Products and Services rescheduled",
   "April 13, 2026 : 9:30 Hrs IST : Live Stream of Workhop on SSA & ITU Filings",
+  "Course on Essentials of Space Data Products and Services rescheduled",
   "Register : India – Republic of Korea Space Day",
   "Results : Seed Fund - Use Case Demonstration",
   "Filling up of posts of Deputy Director IT / Assistant Directors IT on Deputation basis",
-  "Transfer of Technologies : IEN published in Apr 2026. Read More",
   "AI INSPIRED : Last Date to Apply Extended",
+  "Transfer of Technologies : IEN published in Apr 2026. Read More",
   "Results : Engagement of Young Professionals",
   "Establishment of AssamSAT by Assam Government",
   "Engagement of Resident Experts in IN-SPACe",
@@ -264,7 +267,7 @@
   "Sitemap",
   "Feedback",
   "© 2022 IN-SPACe All Rights Reserved",
-  "Visits : 959841"
+  "Visits : 961437"
  ],
  "links": [
   {
@@ -568,6 +571,10 @@
    "text": "Archives"
   },
   {
+   "url": "https://www.inspace.gov.in/inspace?id=advertisement_of_technical_consultant",
+   "text": "Empanelment of Space Sector/Sub-sector Technical Expert/Consultant in the Indian National Space Promotion and Authorisation Centre (IN-SPACe)"
+  },
+  {
    "url": "https://www.inspace.gov.in/inspace/sys_attachment.do?sys_id=1f61b3171034d7109e7cc3e5e32416e9",
    "text": "Engagement of Resident Expert in the Indian National Space Promotion and Authorisation Centre (IN-SPACe), on a fixed tenure basis"
   },
@@ -624,12 +631,12 @@
    "text": "Register : Veneto Space Meetings-2026"
   },
   {
-   "url": "https://www.inspace.gov.in/?id=space_data_product_and_services_2026",
-   "text": "Course on Essentials of Space Data Products and Services rescheduled"
-  },
-  {
    "url": "https://www.inspace.gov.in/inspace?id=workshop_ssa_itu",
    "text": "April 13, 2026 : 9:30 Hrs IST : Live Stream of Workhop on SSA & ITU Filings"
+  },
+  {
+   "url": "https://www.inspace.gov.in/?id=space_data_product_and_services_2026",
+   "text": "Course on Essentials of Space Data Products and Services rescheduled"
   },
   {
    "url": "https://www.inspace.gov.in/?id=india_republic_of_korea_space_day",
@@ -644,12 +651,12 @@
    "text": "Filling up of posts of Deputy Director IT / Assistant Directors IT on Deputation basis"
   },
   {
-   "url": "https://www.inspace.gov.in/inspace?id=inspace_technology_transfer_v3",
-   "text": "Transfer of Technologies : IEN published in Apr 2026. Read More"
-  },
-  {
    "url": "https://www.inspace.gov.in/?id=ao_ai",
    "text": "AI INSPIRED : Last Date to Apply Extended"
+  },
+  {
+   "url": "https://www.inspace.gov.in/inspace?id=inspace_technology_transfer_v3",
+   "text": "Transfer of Technologies : IEN published in Apr 2026. Read More"
   },
   {
    "url": "https://www.inspace.gov.in/?id=results_engagement_professionals",
@@ -805,7 +812,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1149,7 +1156,11 @@
    "slide 33 of 35": 0,
    "slide 34 of 35": 0,
    "slide 35 of 35": 0,
-   "Visits : 959841": 0
+   "Visits : 959841": 0,
+   "Empanelment of Space Sector/Sub-sector Technical": 0,
+   "Expert/Consultant in the Indian National Space Promotion and": 0,
+   "Authorisation Centre (IN-SPACe)": 0,
+   "Visits : 961437": 0
   },
   "links": {
    "https://www.inspace.gov.in/inspace_hin": 0,
@@ -1285,7 +1296,8 @@
    "https://twitter.com/inspaceind": 0,
    "https://www.linkedin.com/company/in-space-gov/": 0,
    "https://www.youtube.com/channel/UC6ztif0O8b_8R5zlyOhf5vg": 0,
-   "https://www.inspace.gov.in/?id=bisag_n_workshop_2026": 0
+   "https://www.inspace.gov.in/?id=bisag_n_workshop_2026": 0,
+   "https://www.inspace.gov.in/inspace?id=advertisement_of_technical_consultant": 0
   }
  }
 }

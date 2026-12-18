@@ -1,6 +1,6 @@
 {
  "lines": [
-  "Ministry of Statistics and Program Implementation | Government Of India",
+  "MoSPI – Official Statistics of India",
   "भारत सरकार",
   "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय",
   "अभिगम्यता नियंत्रण",
@@ -117,6 +117,9 @@
   "नया क्या है",
   "प्रेस विज्ञप्ति",
   "New",
+  "राष्ट्रीय घरेलू यात्रा सर्वेक्षण और घरेलू पर्यटन व्यय सर्वेक्षण पर डेटा उपयोगकर्ताओं का सम्मेलन",
+  "16 December 2026",
+  "PDF Size: 1.08 MB",
   "आवधिक श्रम बल सर्वेक्षण (PLFS) के मासिक बुलेटिन, नवंबर 2026 पर प्रेस नोट",
   "15 December 2026",
   "PDF Size: 378.14 KB",
@@ -126,8 +129,6 @@
   "वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए सकल घरेलू उत्पाद के त्रैमासिक अनुमानों पर प्रेस नोट",
   "30 November 2026",
   "PDF Size: 881.22 KB",
-  "अक्टूबर 2026 के लिए अखिल भारतीय औद्योगिक उत्पादन सूचकांक (IIP) - आधार वर्ष 2022-23 - के त्वरित अनुमानों पर प्रेस विज्ञप्ति",
-  "PDF Size: 1.01 MB",
   "घोषणाएं",
   "NIM, उत्तरकाशी में 21 से 25 दिसंबर 2026 को आयोजित 'टीम बिल्डिंग और लीडरशिप' पर रिफ्रेशर ट्रेनिंग प्रोग्राम के लिए नामांकित अधिकारियों की सूची-रजिस्टर्ड।",
   "PDF Size: 254.44 KB",
@@ -195,7 +196,7 @@
   "webunit[dot]diid[at]mospi[dot]gov[dot]in",
   "हमसे जुड़ें",
   "Links to install GoIStats app",
-  "कुल आगंतुक: 3348632",
+  "कुल आगंतुक: 3365316",
   "Sourced from Google Analytics",
   "अंतिम बार अपडेट किया गया दिनांक: 16/12/2026 03:00AM",
   "गोपनीयता नीति",
@@ -377,6 +378,10 @@
    "text": "पर्यावरण सांख्यिकी 2025"
   },
   {
+   "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797432150153_b0c4c124-f0ca-47f1-91c7-862d3ad45a47_Press_Note_DUC_16122026.pdf",
+   "text": ""
+  },
+  {
    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797329760684_8e31bfe4-b14d-46b8-bf87-fb9a904c4f93_Monthly_Press_note_Nov_2026.pdf",
    "text": ""
   },
@@ -386,10 +391,6 @@
   },
   {
    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
-   "text": ""
-  },
-  {
-   "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034034695_65895831-21ce-48a0-91b9-d870b045084a_IIP_Press_Release_October_2026.pdf",
    "text": ""
   },
   {
@@ -447,6 +448,10 @@
   {
    "url": "https://www.mospi.gov.in/persona/11",
    "text": "शोधकर्ता"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaxNbSEodlt/?utm_source=ig_embed&utm_campaign=loading",
+   "text": "View this post on Instagram"
   },
   {
    "url": "https://www.mospi.gov.in/national-sample-survey-office",
@@ -594,7 +599,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-16T10:16:41Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -834,7 +839,12 @@
    "कुल आगंतुक: 3340013": 0,
    "अंतिम बार अपडेट किया गया दिनांक: undefined": 0,
    "कुल आगंतुक: 3348632": 0,
-   "अंतिम बार अपडेट किया गया दिनांक: 16/12/2026 03:00AM": 0
+   "अंतिम बार अपडेट किया गया दिनांक: 16/12/2026 03:00AM": 0,
+   "MoSPI – Official Statistics of India": 0,
+   "राष्ट्रीय घरेलू यात्रा सर्वेक्षण और घरेलू पर्यटन व्यय सर्वेक्षण पर डेटा उपयोगकर्ताओं का सम्मेलन": 0,
+   "16 December 2026": 0,
+   "PDF Size: 1.08 MB": 0,
+   "कुल आगंतुक: 3365316": 0
   },
   "links": {
    "https://www.mospi.gov.in/": 0,
@@ -939,7 +949,8 @@
    "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797329760684_8e31bfe4-b14d-46b8-bf87-fb9a904c4f93_Monthly_Press_note_Nov_2026.pdf": 0,
    "https://www.mospi.gov.in/uploads/announcements/announcements_1797317349936_8d24aa1a-dfb3-429b-8a24-cb0d42090601_Approved_Confirm_Nomination_(1).pdf": 0,
    "https://www.mospi.gov.in/uploads/announcements/announcements_1797250777726_6e46da16-f086-41f7-b39a-97e01e1cb4a9_DIID_O.M_financial_approval_GSDD_07.12.2026_(1).pdf": 0,
-   "https://www.mospi.gov.in/uploads/announcements/announcements_1797248133302_0d5f07ac-a6d8-423e-9cda-3452b6eeebb0_DSTP_IIMK_18th-22nd_Jan_2027.pdf": 0
+   "https://www.mospi.gov.in/uploads/announcements/announcements_1797248133302_0d5f07ac-a6d8-423e-9cda-3452b6eeebb0_DSTP_IIMK_18th-22nd_Jan_2027.pdf": 0,
+   "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797432150153_b0c4c124-f0ca-47f1-91c7-862d3ad45a47_Press_Note_DUC_16122026.pdf": 0
   }
  }
 }

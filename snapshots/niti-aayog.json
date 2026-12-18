@@ -130,12 +130,12 @@
   "अधिक पढ़ें",
   "What’s New at NITI",
   "नई पहल @ नीति",
+  "Public Notice - Corrigendum 1-Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India",
+  "Quantum Risk Assessment Framework",
+  "The Role and Future of Dredging in Maritime Infrastructure Development",
   "Trade Watch- Quarterly (July-September[Q2] FY27)",
   "India Science and Technology (S&T) Scoreboard",
   "Compendium of Essays-Fighting Hunger and Malnutrition: The India Story",
-  "Impact Assessment of PLI Schemes",
-  "Public Notice - Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India",
-  "Newsletter - NITISandhan October 2026",
   "View All",
   "नीति में नया क्या है",
   "NITI Divisions",
@@ -152,10 +152,10 @@
   "Shri Rajiv Gauba delivers Keynote Address at FICCI–NITI Aayog Conclave on Trust-Based Governance",
   "10 December, 2026",
   "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
-  "2 December, 2026",
-  "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”",
   "4 December, 2026",
   "NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in partnership with the Government of Gujarat",
+  "2 December, 2026",
+  "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”",
   "17 November, 2026",
   "Cabinet Secretary launches Karmayogi Sankalpa at NITI Aayog’s National Workshop on “Leadership as a Mission”",
   "सभी प्रेस विज्ञप्तियां देखें",
@@ -342,7 +342,7 @@
   "rights reserved with NITI Aayog, Government of India",
   "स्वामित्व सूचना: वेबसाइट नीति आयोग से संबंधित। © 2026 इससे संबंधित सभी",
   "अधिकार, नीति आयोग, भारत सरकार के पास सुरक्षित है।",
-  "आगंतुक संख्या: 2232573",
+  "आगंतुक संख्या: 2277647",
   "Sitemap",
   "साइटमैप",
   "English",
@@ -707,6 +707,18 @@
    "text": "अधिक पढ़ें"
   },
   {
+   "url": "https://www.niti.gov.in/sites/default/files/2026-12/Public-Notice-Corrigendum-1-Request-for-Proposal-for-Research-Study-on-Critical-Analysis-of-Continuity-of-Missions-under-Government-of-India-english.pdf",
+   "text": "Public Notice - Corrigendum 1-Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India"
+  },
+  {
+   "url": "https://www.niti.gov.in/sites/default/files/2026-12/Quantum-Risk-Assessment-Framework.pdf",
+   "text": "Quantum Risk Assessment Framework"
+  },
+  {
+   "url": "https://www.niti.gov.in/sites/default/files/2026-12/The-Role-and-Future-of-Dredging-in-Maritime-Infrastructure-Development.pdf",
+   "text": "The Role and Future of Dredging in Maritime Infrastructure Development"
+  },
+  {
    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Trade-Watch-TW-Q2-FY27.pdf",
    "text": "Trade Watch- Quarterly (July-September[Q2] FY27)"
   },
@@ -717,18 +729,6 @@
   {
    "url": "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf",
    "text": "Compendium of Essays-Fighting Hunger and Malnutrition: The India Story"
-  },
-  {
-   "url": "https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf",
-   "text": "Impact Assessment of PLI Schemes"
-  },
-  {
-   "url": "https://www.niti.gov.in/sites/default/files/2026-11/RFP-Critical-Analysis-of-Continuity-of-Mission-under-Govt-of-India-dated-26th-Nov-2026-english.pdf",
-   "text": "Public Notice - Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India"
-  },
-  {
-   "url": "https://www.niti.gov.in/sites/default/files/2026-10/NITIsandhan-October-2026.pdf",
-   "text": "Newsletter - NITISandhan October 2026"
   },
   {
    "url": "https://www.niti.gov.in/all-whats-new",
@@ -775,11 +775,11 @@
    "text": "Read More"
   },
   {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&reg=48&lang=1",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&reg=48&lang=1",
    "text": "Read More"
   },
   {
-   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&reg=48&lang=1",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&reg=48&lang=1",
    "text": "Read More"
   },
   {
@@ -948,7 +948,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1314,7 +1314,11 @@
    "Shri Rajiv Gauba delivers Keynote Address at FICCI–NITI Aayog Conclave on Trust-Based Governance": 0,
    "4 December, 2026": 0,
    "NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in partnership with the Government of Gujarat": 0,
-   "आगंतुक संख्या: 2232573": 0
+   "आगंतुक संख्या: 2232573": 0,
+   "Public Notice - Corrigendum 1-Request for Proposal (RFP) for Research Study on \"Critical Analysis of Continuity of Missions under Government of India": 0,
+   "Quantum Risk Assessment Framework": 0,
+   "The Role and Future of Dredging in Maritime Infrastructure Development": 0,
+   "आगंतुक संख्या: 2277647": 0
   },
   "links": {
    "https://www.niti.gov.in/": 0,
@@ -1472,7 +1476,10 @@
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347893&reg=48&lang=1": 0,
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&reg=48&lang=1": 0,
    "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349373&reg=48&lang=1": 0,
-   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&reg=48&lang=1": 0
+   "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&reg=48&lang=1": 0,
+   "https://www.niti.gov.in/sites/default/files/2026-12/Public-Notice-Corrigendum-1-Request-for-Proposal-for-Research-Study-on-Critical-Analysis-of-Continuity-of-Missions-under-Government-of-India-english.pdf": 0,
+   "https://www.niti.gov.in/sites/default/files/2026-12/Quantum-Risk-Assessment-Framework.pdf": 0,
+   "https://www.niti.gov.in/sites/default/files/2026-12/The-Role-and-Future-of-Dredging-in-Maritime-Infrastructure-Development.pdf": 0
   }
  }
 }

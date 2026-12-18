@@ -103,14 +103,16 @@
   "View More",
   "Bye Election to the Council of States from Madhya Pradesh- reg.",
   "Thursday 22 Oct 2026, 10:22 AM | PDF | 517 KB",
+  "Revised schedule of SSR of Electoral Roll w.r.t. 01.01.2027 as the qualifying date- reg",
+  "Thursday 17 Dec 2026, 12:19 PM | PDF | 1 MB",
+  "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date- Revised schedule - regarding.",
+  "Thursday 17 Dec 2026, 12:16 PM | PDF | 545 KB",
+  "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date-Timelines of Enumeration of ASDD Electors- Revised schedule- regarding.",
+  "Thursday 17 Dec 2026, 12:12 PM | PDF | 278 KB",
   "Deletion from the electoral roll in case of Demographic Similar Entries - regarding.",
   "Wednesday 16 Dec 2026, 6:07 PM | PDF | 478 KB",
   "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – clarification-regarding.",
   "Tuesday 15 Dec 2026, 6:14 PM | PDF | 842 KB",
-  "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding.",
-  "Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB",
-  "ECI MEDIA AWARD FOR BEST CAMPAIGN ON VOTERS' EDUCATION AWARENESS-2026",
-  "Thursday 03 Dec 2026, 10:23 AM | PDF | 3 MB",
   "Inviting applications for engagement of content writers and communication executives in SVEEP Division of the Election Commission of India",
   "Tuesday 03 Nov 2026, 4:29 PM | PDF | 353 KB",
   "Notice regarding Bid floated on GeM portal for procurement of Wi-Fi Access Points and its Centralized Management Appliances in IIIDEM.",
@@ -530,20 +532,24 @@
    "text": "View More"
   },
   {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17585",
+   "text": "Revised schedule of SSR of Electoral Roll w.r.t. 01.01.2027 as the qualifying date- reg Thursday 17 Dec 2026, 12:19 PM | PDF | 1 MB"
+  },
+  {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17584",
+   "text": "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date- Revised schedule - regarding. Thursday 17 Dec 2026, 12:16 PM | PDF | 545 KB"
+  },
+  {
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17583",
+   "text": "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date-Timelines of Enumeration of ASDD Electors- Revised schedule- regarding. Thursday 17 Dec 2026, 12:12 PM | PDF | 278 KB"
+  },
+  {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17582",
    "text": "Deletion from the electoral roll in case of Demographic Similar Entries - regarding. Wednesday 16 Dec 2026, 6:07 PM | PDF | 478 KB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17577",
    "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse – clarification-regarding. Tuesday 15 Dec 2026, 6:14 PM | PDF | 842 KB"
-  },
-  {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17573",
-   "text": "Processing of Form-6 and Form-8 (shifting) applications before elections to prevent any misuse - clarification - regarding. Wednesday 09 Dec 2026, 11:40 AM | PDF | 683 KB"
-  },
-  {
-   "url": "https://www.eci.gov.in/eci/public/api/document?id=17569",
-   "text": "ECI MEDIA AWARD FOR BEST CAMPAIGN ON VOTERS' EDUCATION AWARENESS-2026 Thursday 03 Dec 2026, 10:23 AM | PDF | 3 MB"
   },
   {
    "url": "https://www.eci.gov.in/eci/public/api/document?id=17553",
@@ -739,7 +745,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -969,7 +975,13 @@
    "Biennial Election to the Uttar Pradesh Legislative Council by the members of Legislative Assembly (MLAs)- reg.": 0,
    "Wednesday 16 Dec 2026, 10:02 AM | PDF | 446 KB": 0,
    "Deletion from the electoral roll in case of Demographic Similar Entries - regarding.": 0,
-   "Wednesday 16 Dec 2026, 6:07 PM | PDF | 478 KB": 0
+   "Wednesday 16 Dec 2026, 6:07 PM | PDF | 478 KB": 0,
+   "Revised schedule of SSR of Electoral Roll w.r.t. 01.01.2027 as the qualifying date- reg": 0,
+   "Thursday 17 Dec 2026, 12:19 PM | PDF | 1 MB": 0,
+   "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date- Revised schedule - regarding.": 0,
+   "Thursday 17 Dec 2026, 12:16 PM | PDF | 545 KB": 0,
+   "SIR of Electoral Roll w.r.t. 01.10.2026 as the qualifying date-Timelines of Enumeration of ASDD Electors- Revised schedule- regarding.": 0,
+   "Thursday 17 Dec 2026, 12:12 PM | PDF | 278 KB": 0
   },
   "links": {
    "https://eci.gov.in/": 0,
@@ -1108,7 +1120,10 @@
    "https://www.eci.gov.in/eci/public/api/document?id=17577": 0,
    "https://www.eci.gov.in/eci/public/api/document?id=17581": 0,
    "https://www.eci.gov.in/eci/public/api/document?id=17578": 0,
-   "https://www.eci.gov.in/eci/public/api/document?id=17582": 0
+   "https://www.eci.gov.in/eci/public/api/document?id=17582": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17585": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17584": 0,
+   "https://www.eci.gov.in/eci/public/api/document?id=17583": 0
   }
  }
 }

@@ -75,12 +75,11 @@
   "Certifying Agency",
   "GeM-CPPP-portal-ver- 2.0",
   "Site best viewed in latest browsers - Chrome, Firefox, Edge",
-  "Central : 326",
-  "State : 13",
-  "Central : 32",
+  "Central : 318",
+  "State : 12",
+  "Central : 36",
   "State : 0",
-  "Central : 34",
-  "State : 1"
+  "Central : 27"
  ],
  "links": [
   {
@@ -149,7 +148,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -233,7 +232,11 @@
    "Central : 32": 0,
    "State : 0": 0,
    "Central : 34": 0,
-   "State : 1": 0
+   "State : 1": 0,
+   "Central : 318": 0,
+   "State : 12": 0,
+   "Central : 36": 0,
+   "Central : 27": 0
   },
   "links": {
    "https://www.facebook.com/NICIndia/": 0,

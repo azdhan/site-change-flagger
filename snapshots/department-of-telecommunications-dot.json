@@ -137,10 +137,10 @@
   "Adoption of TSDSI transposed 3GPP specifications from Release 13 to 18 as national standards, as an outcome of TSG107 - total 347 documents",
   "National Frequency Allocation Plan-2025",
   "Recent Documents",
+  "Selection to the post of Member in Telecom Dispute Settlement and Appellate Tribunal(TDSAT)",
   "Webinar on “Telecommunications Right of Way Rules 2024 - Enabling Infrastructure, Empowering Connectivity” on 22-12-2026, Tuesday",
+  "Allotment of shortcodes - 2026",
   "Taken on strength and temporary attachment of Shri Chaitanya Shukla",
-  "SIM binding directions to messaging app providers effective from 1.1.2027",
-  "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing",
   "Explore User Personas",
   "FOR MEDIA",
   "For Industry Professional",
@@ -362,7 +362,11 @@
   },
   {
    "url": "https://dot.gov.in/[object Object]",
-   "text": "Orders and Notices Webinar on “Telecommunications Right of Way Rules 2024 - Enabling Infrastructure, Empowering Connectivity” on 22-12-2026, Tuesday"
+   "text": "Orders and Notices Selection to the post of Member in Telecom Dispute Settlement and Appellate Tribunal(TDSAT)"
+  },
+  {
+   "url": "https://dot.gov.in/documents/orders-and-notices/allotment-of-shortcodes-cDOxATNtQWa?pageTitle=Allotment-of-shortcodes-2026",
+   "text": "Orders and Notices Allotment of shortcodes - 2026"
   },
   {
    "url": "https://dot.gov.in/persona/FOR%20MEDIA-EDOzUzMtQWa",
@@ -458,7 +462,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -727,7 +731,9 @@
    "Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing": 0,
    "Slide 5 of 8": 0,
    "Webinar on “Telecommunications Right of Way Rules 2024 - Enabling Infrastructure, Empowering Connectivity” on 22-12-2026, Tuesday": 0,
-   "Taken on strength and temporary attachment of Shri Chaitanya Shukla": 0
+   "Taken on strength and temporary attachment of Shri Chaitanya Shukla": 0,
+   "Selection to the post of Member in Telecom Dispute Settlement and Appellate Tribunal(TDSAT)": 0,
+   "Allotment of shortcodes - 2026": 0
   },
   "links": {
    "https://bhashini.gov.in": 0,
@@ -819,7 +825,8 @@
    "https://eservices.dot.gov.in/mandatory-testing-certification-telecommunication-equipment-mtcte": 0,
    "https://eservices.dot.gov.in/pm-wani-service-authorisation": 0,
    "https://dot.gov.in/[object Object]": 0,
-   "https://dot.gov.in/documents/orders-and-notices/taken-on-strength-and-temporary-attachment-of-shri-chaitanya-shukla-IjNxMTOtQWa?pageTitle=Taken-on-strength-and-temporary-attachment-of-Shri-Chaitanya-Shukla": 0
+   "https://dot.gov.in/documents/orders-and-notices/taken-on-strength-and-temporary-attachment-of-shri-chaitanya-shukla-IjNxMTOtQWa?pageTitle=Taken-on-strength-and-temporary-attachment-of-Shri-Chaitanya-Shukla": 0,
+   "https://dot.gov.in/documents/orders-and-notices/allotment-of-shortcodes-cDOxATNtQWa?pageTitle=Allotment-of-shortcodes-2026": 0
   },
   "grave_lines": {
    "Public Procurement-Preference to Make in India": "2026-07-07T19:59:58Z",

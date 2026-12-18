@@ -35,8 +35,8 @@
   "SAMPADA 2.0",
   "Popular Services",
   "Explore the popularly used government services!",
-  "UAN Allotment and Activation",
   "Claim Status",
+  "UAN Allotment and Activation",
   "Create ABHA Number",
   "Current Holding",
   "Verify Email/Mobile",
@@ -333,7 +333,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {

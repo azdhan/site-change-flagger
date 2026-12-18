@@ -327,8 +327,8 @@
   "Blue Economy and Fisheries Quiz 2026",
   "Last Date: Dec 22, 2026",
   "Last Date: Dec 31, 2026",
-  "WDRA Awareness Quiz",
   "Quiz on Raksha Shakti Atmanirbhar Bharat",
+  "WDRA Awareness Quiz",
   "QUIZ on Industrial R&D for Viksit Bharat 2047",
   "Quiz on Building a Clean Sport Nation",
   "Last Date: Dec 20, 2026",
@@ -1130,11 +1130,11 @@
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/wdra-awareness-quiz-2",
+   "url": "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat",
    "text": "Take Quiz"
   },
   {
-   "url": "https://quiz.mygov.in/quiz/quiz-on-raksha-shakti-atmanirbhar-bharat",
+   "url": "https://quiz.mygov.in/quiz/wdra-awareness-quiz-2",
    "text": "Take Quiz"
   },
   {
@@ -1363,7 +1363,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {

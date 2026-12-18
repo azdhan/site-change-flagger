@@ -11,7 +11,7 @@
   "English",
   "Hindi",
   "Search Button",
-  "à¤¹à¤¿à¤‚",
+  "हिं",
   "About Us",
   "Products & Services",
   "R&D",
@@ -232,10 +232,6 @@
    "text": ""
   },
   {
-   "url": "https://www.cdac.in/index.aspx?id=ev_RISCV-HPC-HIPC",
-   "text": ""
-  },
-  {
    "url": "https://www.cdac.in/index.aspx?id=edu_et_10th_Online_Course_extension",
    "text": ""
   },
@@ -274,6 +270,10 @@
   {
    "url": "https://www.cdac.in/index.aspx?id=ev_symposium_2026",
    "text": "Accelerating Biology 2026: Reimagining Biology in AI Era"
+  },
+  {
+   "url": "https://www.cdac.in/index.aspx?id=ev_RISCV-HPC-HIPC",
+   "text": "International Workshop on RISC-V for HPC (RISCV-HPC) at HiPC 2026"
   },
   {
    "url": "https://www.cdac.in/index.aspx?id=ev_cdac_advertisement",
@@ -569,7 +569,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {

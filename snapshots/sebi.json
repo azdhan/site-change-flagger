@@ -14,8 +14,6 @@
   "View All",
   "SEBI-NISM Research Conference- Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future- February 10-12,2027.",
   "SEBI and NISM are organising the Annual International Research Conference on Securities Market 2027 on Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future.. The conference is to be held during February 10-12, 2027.",
-  "Applications invited for the post of Part-Time Counsellor (on contract basis)",
-  "Applications invited for the post of Part-Time Counsellor (on contract basis) (November 16– December 15, 2026)",
   "Samajh Se Investing Simple",
   "Understand before you invest. Choose regulated investment products.",
   "Start early, stay invested. Beware of investment frauds.",
@@ -203,10 +201,6 @@
   {
    "url": "https://www.nism.ac.in/?post_type=conference&p=51996",
    "text": "SEBI-NISM Research Conference- Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future- February 10-12,2027."
-  },
-  {
-   "url": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doCounsellorForm=yes",
-   "text": "Applications invited for the post of Part-Time Counsellor (on contract basis)"
   },
   {
    "url": "https://investor.sebi.gov.in/ssis/",
@@ -562,7 +556,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {

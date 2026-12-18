@@ -158,6 +158,7 @@
   "Linkedin",
   "Youtube",
   "Instagram",
+  "📣 TRAI releases Performance Monitoring Report (PMR) on Quality of Service (QoS) of Access Services (Wireless) for November 2026 - For more details, Click Here",
   "🚀 TRAI Launches Network Anubhav Platform | Click Here for More Information",
   "Leadership",
   "View All",
@@ -205,19 +206,11 @@
   "On-going Consultation",
   "No Open Consultation",
   "Events",
-  "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh",
+  "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
   "Date :",
   "Time :",
   "10:00 AM",
   "Location :",
-  "Chandigarh , Chandigarh",
-  "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association",
-  "11:00 AM",
-  "Prakasam, Andhra Pradesh",
-  "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
-  "01:00 PM",
-  "Paschim Medinipur, West Bengal",
-  "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
   "Kheri, Uttar Pradesh",
   "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
   "11:30 AM",
@@ -226,6 +219,7 @@
   "02:00 PM",
   "Kamareddy , Telangana",
   "Consumer Awareness Program at Haridwar (Uttarakhand) by PMRY Club",
+  "11:00 AM",
   "Haridwar , Uttarakhand",
   "Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream",
   "Uttar Dinajpur, West Bengal",
@@ -234,6 +228,14 @@
   "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society",
   "12:00 PM",
   "Ramgarh, Jharkhand",
+  "Consumer Awareness Program at Mumbai City (Maharashtra) by Patil Foundation, Pune, Maharashtra",
+  "Mumbai , Maharashtra",
+  "Consumer Outreach Program at Coimbatore (Tamil Nadu) by RO BENGALURU",
+  "06:00 PM",
+  "Coimbatore, Tamil Nadu",
+  "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)",
+  "10:30 AM",
+  "Perambalur, Tamil Nadu",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -319,7 +321,7 @@
   "S. Ganesh - Dy. Advisor (IT)",
   "Website Content Owned and Managed by Telecom Regulatory Authority of India, GOI Designed & Developed by TRAI",
   "Copyright © 2024 TRAI. All rights reserved",
-  "16 December, 2026"
+  "17 December, 2026"
  ],
  "links": [
   {
@@ -887,6 +889,10 @@
    "text": ""
   },
   {
+   "url": "https://www.trai.gov.in/sites/default/files/2026-12/PMR_17122026.pdf",
+   "text": "📣 TRAI releases Performance Monitoring Report (PMR) on Quality of Service (QoS) of Access Services (Wireless) for November 2026 - For more details, Click Here"
+  },
+  {
    "url": "https://anubhav.trai.gov.in/",
    "text": "🚀 TRAI Launches Network Anubhav Platform | Click Here for More Information"
   },
@@ -983,18 +989,6 @@
    "text": "View All"
   },
   {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-chandigarh-chandigarh-citizens-awarness-group-2",
-   "text": "Consumer Awareness Program at Chandigarh (Chandigarh) by Citizens Awarness Group Chandigarh"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-prakasam-andhra-pradesh-spandana-social-service",
-   "text": "Consumer Awareness Program at Prakasam (Andhra Pradesh) by Spandana Social Service Association"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally",
-   "text": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society"
-  },
-  {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute",
    "text": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute"
   },
@@ -1021,6 +1015,18 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-ramgarh-jharkhand-prerna-rural-development-society",
    "text": "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune-0",
+   "text": "Consumer Awareness Program at Mumbai City (Maharashtra) by Patil Foundation, Pune, Maharashtra"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-outreach-program-coimbatore-tamil-nadu-ro-bengaluru",
+   "text": "Consumer Outreach Program at Coimbatore (Tamil Nadu) by RO BENGALURU"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social",
+   "text": "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1228,7 +1234,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1629,7 +1635,15 @@
    "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society": 0,
    "12:00 PM": 0,
    "Ramgarh, Jharkhand": 0,
-   "16 December, 2026": 0
+   "16 December, 2026": 0,
+   "📣 TRAI releases Performance Monitoring Report (PMR) on Quality of Service (QoS) of Access Services (Wireless) for November 2026 - For more details, Click Here": 0,
+   "Consumer Awareness Program at Mumbai City (Maharashtra) by Patil Foundation, Pune, Maharashtra": 0,
+   "Mumbai , Maharashtra": 0,
+   "Consumer Outreach Program at Coimbatore (Tamil Nadu) by RO BENGALURU": 0,
+   "Coimbatore, Tamil Nadu": 0,
+   "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)": 0,
+   "Perambalur, Tamil Nadu": 0,
+   "17 December, 2026": 0
   },
   "links": {
    "https://www.trai.gov.in/user/login": 0,
@@ -1917,7 +1931,11 @@
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-haridwar-uttarakhand-pmry-club": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-uttar-dinajpur-west-bengal-hemnagar-sundarban-dream": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-bhadohi-uttar-pradesh-consumer-guild": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-ramgarh-jharkhand-prerna-rural-development-society": 0
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-ramgarh-jharkhand-prerna-rural-development-society": 0,
+   "https://www.trai.gov.in/sites/default/files/2026-12/PMR_17122026.pdf": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune-0": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-outreach-program-coimbatore-tamil-nadu-ro-bengaluru": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social": 0
   },
   "grave_lines": {},
   "grave_links": {}

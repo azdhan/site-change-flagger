@@ -5,6 +5,7 @@
   "Visit old website",
   "Skip to main content",
   "Notifications",
+  "Corrigendum- Request for Proposal...",
   "Pension Bulletin August 2026",
   "Tender Document: GeM Bid For...",
   "Tender Document: RFP for Appointment...",
@@ -137,12 +138,12 @@
   "Tab 1",
   "Recent Updates",
   "Tenders",
-  "Tender Document: GeM Bid For Purchase of 34 Laptops",
+  "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028",
   "Tender Document",
+  "Tender Document: GeM Bid For Purchase of 34 Laptops",
   "Tender Document: RFP for Appointment of Concurrent Auditor of PFRDA from January 2027 to September 2028",
   "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS",
   "Active Circulars",
-  "Recruitment of Grade A (Assistant Manager) 2026 - Information Handout for Phase II",
   "Press Release - PFRDA to Observe Children’s Financial Security Week from 12–20 November 2026, Campaign to Promote Early Financial Planning and Awareness of NPS Vatsalya",
   "PRESS Release - StAR NPS: Taking NPS Distribution Across Every Socioeconomic Stratum",
   "PRESS Release - PFRDA Sets Up ASCEND Panel to bridge Global Pension Funds with Indian Pension Funds of NPS",
@@ -154,7 +155,6 @@
   "Clarification regarding applicability of incentive to PoPs for NPS enrolment facilitated through FPOs vide Circular No. PFRDA202523NPS-AGRI01 dated 15th December, 2025 - extension to NPS",
   "Consolidated Pre Bid queries and responses on Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPSNPS Sanchay",
   "GeM Bid for Supply, provisioning, configuration and activation of enterprise generative AI tool licenses to PFRDA",
-  "Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPS/NPS Sanchay",
   "Online APY Awareness Program - December 2026 (Marathi)",
   "Published on:",
   "Online APY Awareness Program - December 2026 (Telugu)",
@@ -261,6 +261,10 @@
    "text": "Visit old website"
   },
   {
+   "url": "https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
+   "text": "Corrigendum- Request for Proposal..."
+  },
+  {
    "url": "https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026",
    "text": "Pension Bulletin August 2026"
   },
@@ -335,10 +339,6 @@
   {
    "url": "https://www.pfrda.org.in/en/web/pfrda/w/tender-document-hindi-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026",
    "text": "Tender Document (Hindi): REQUEST FOR..."
-  },
-  {
-   "url": "http://ibpsreg.ibps.in/pfrdajul26/oecla_sep26/login.php?appid=38b655649e6919687f00f0527c98864b",
-   "text": "Recruitment of Grade A (Assistant..."
   },
   {
    "url": "https://www.pfrda.org.in/web/pfrda/recent-updates",
@@ -753,6 +753,10 @@
    "text": "View All"
   },
   {
+   "url": "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
+   "text": "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028 17-12-2026"
+  },
+  {
    "url": "https://www.pfrda.org.in/w/tender-document-gem-bid-for-34-laptops",
    "text": "Tender Document: GeM Bid For Purchase of 34 Laptops 27-11-2026"
   },
@@ -767,10 +771,6 @@
   {
    "url": "https://www.pfrda.org.in/w/gem-bid-for-supply-provisioning-configuration-and-activation-of-enterprise-generative-ai-tool-licenses-to-pfrda",
    "text": "GeM Bid for Supply, provisioning, configuration and activation of enterprise generative AI tool licenses to PFRDA 10-11-2026"
-  },
-  {
-   "url": "https://www.pfrda.org.in/w/limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-nps/nps-sanchay",
-   "text": "Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPS/NPS Sanchay 06-11-2026"
   },
   {
    "url": "https://www.pfrda.org.in/web/pfrda/tenders",
@@ -1010,7 +1010,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-17T03:28:05Z",
+ "fetched_at": "2026-12-18T02:39:13Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1277,7 +1277,9 @@
    "* Data as on 06-12-2026": 0,
    "₹18,46,973": 0,
    "₹61,911": 0,
-   "* Data as on 13-12-2026": 0
+   "* Data as on 13-12-2026": 0,
+   "Corrigendum- Request for Proposal...": 0,
+   "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028": 0
   },
   "links": {
    "https://www.pfrda.org.in/home": 0,
@@ -1483,7 +1485,9 @@
    "https://pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0,
    "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-kannada-": 0,
    "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-": 0,
-   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0
+   "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0,
+   "https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0,
+   "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0
   }
  }
 }
