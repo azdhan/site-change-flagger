@@ -49,12 +49,14 @@
   "More",
   "Other Commission",
   "RTI",
-  "⏸ Pause",
+  "Previous",
+  "Next",
+  "Pause",
   "e-BaalNidaan",
   "POCSO e-Box",
   "Citizen Portal",
   "Baalswaraj Portal",
-  "MAITRI Portal",
+  "MAITRI",
   "Mediation Cell Portal",
   "Children represent the future of the country. We will do everything to support and protect the Children.",
   "About NCPCR (NCPCR, Govt. of India)",
@@ -67,11 +69,12 @@
   "Smt. Savitri Thakur",
   "Hon'ble Minister of State, Women and Child Development",
   "Whats New",
-  "Policy for Engagement of Interns in the National Commission for Protection of Child Rights (NCPCR)",
-  "PDF",
   "Extension- Filling up of the vacant post in NCPCR, New Delhi by deputation on Foreign Service Terms dated 3.12.2026",
+  "PDF",
+  "Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children",
   "View all",
   "What's New",
+  "⏸ Pause",
   "Facebook",
   "(External Website)",
   "Instagram",
@@ -263,7 +266,7 @@
   },
   {
    "url": "https://ncpcr.gov.in/index_maitri.php",
-   "text": "MAITRI Portal Mediation Cell Portal"
+   "text": "MAITRI Mediation Cell Portal"
   },
   {
    "url": "https://ncpcr.gov.in/public/smt-annpurna-devi",
@@ -274,12 +277,12 @@
    "text": "Read More about Smt. Savitri Thakur"
   },
   {
-   "url": "https://ncpcr.gov.in/public/viewPdf/17921315936ad1c2097ddb1_intership-policy.pdf",
-   "text": "Policy for Engagement of Interns in the National Commission for Protection of Child Rights (NCPCR) 16-10-2026 PDF"
-  },
-  {
    "url": "https://ncpcr.gov.in/public/viewPdf/17966503736b16b5853da54_extension-order.pdf",
    "text": "Extension- Filling up of the vacant post in NCPCR, New Delhi by deputation on Foreign Service Terms dated 3.12.2026 16-11-2026 PDF"
+  },
+  {
+   "url": "https://ncpcr.gov.in/suggestion",
+   "text": "Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children 18-12-2026"
   },
   {
    "url": "https://ncpcr.gov.in/public/whats-new",
@@ -391,7 +394,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -522,7 +525,12 @@
    "Back to top": 0,
    "Maitri Portal": 0,
    "MAITRI Portal": 0,
-   "Mediation Cell Portal": 0
+   "Mediation Cell Portal": 0,
+   "Previous": 0,
+   "Next": 0,
+   "Pause": 0,
+   "MAITRI": 0,
+   "Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children": 0
   },
   "links": {
    "https://ncpcr.gov.in/public": 0,
@@ -589,7 +597,8 @@
    "https://ncpcr.gov.in/public/web-information-manager": 0,
    "https://ncpcr.gov.in/public/help": 0,
    "https://ncpcr.gov.in/public/viewPdf/STQC.pdf": 0,
-   "https://ncpcr.gov.in/index_maitri.php": 0
+   "https://ncpcr.gov.in/index_maitri.php": 0,
+   "https://ncpcr.gov.in/suggestion": 0
   }
  }
 }

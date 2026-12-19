@@ -247,14 +247,16 @@
   "PRESS RELEASES",
   "CIRCULARS",
   "New",
-  "नियामक कार्रवाई / Regulatory actions",
+  "आदेश / Order",
   "1.1 MB",
+  "मैसर्स बजाज जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / order in the matter of m/s bajaj general insurance co. ltd.",
+  "नियामक कार्रवाई / Regulatory actions",
   "मेसर्स एचडीएफसी सेल्स प्राइवेट लिमिटेड के मामले में आदेश order in the matter of m/s hdfc sales private limited",
   "नियामक कार्रवाई / Regulatory Actions",
   "मेसर्स इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश order in the matter of ms india first life insurance co. ltd",
   "प्रेस विज्ञप्ति / Press Release",
-  "मेसर्स इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड और मेसर्स एचडीएफसी सेल्स प्राइवेट लिमिटेड के मामले में आदेश / orders in the matter of ms india first life insurance company ltd. and ms hdfc sales private limited",
-  "दूसरा दिन - एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (afir) की 21वीं वार्षिक बैठक और सम्मेलन / second day - 21st annual meeting and conference of the asian forum of insurance regulators (afir)",
+  "मेसर्स इंडिया फस्ट लाइफ इंश्योरेंस कंपनी लिमिटेड और मेसर्स एचडीएफसी सेल्स प्राइवेट लिमिटेड के मामलों में आदेश / orders in the matter of ms india first life insurance company ltd. and ms hdfc sales private limited",
+  "दूसरा दिन - बीमा विनियमनकर्ताओं के एशियाई फोरम (एएफआईआर) की 21वीं वार्षिक बैठक और सम्मेलन / second day - 21st annual meeting and conference of the asian forum of insurance regulators (afir)",
   "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / bima sugam commences insurance transactions with the beta launch of bima vahan for new private cars and two-wheelers",
   "आईआरडीएआई हैदराबाद में बीमा विनियमनकर्ताओं के एशियाई फोरम (एएफआईआर) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी करता है / irdai hosts the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad",
   "मासिक व्यावसायिक आंकड़े / Monthly Business Figures",
@@ -275,7 +277,6 @@
   "शिकायत निवारण माह के दौरान बीमा उद्योग द्वारा 1 लाख से अधिक शिकायतों का समाधान किया गया / over 1 lakh grievances resolved by the insurance industry during grievance resolution month",
   "आदेश / ORDER",
   "आईआरडीएआई (पालिसीधारकों की शिक्षा और संरक्षण निधि) विनियम 2026 के अधीन निधि प्रबंधन समिति का गठन / constitution of fund management committee under irdai (policyholders’ education and protection fund) regulations 2026",
-  "आईआरडीएआई द्वारा गठित स्वास्थ्य बीमा संबंधी आईएसी उप-समिति ने स्वास्थ्य बीमा दावों में पारदर्शिता को बढ़ाने और उत्तरदायित्व को मजबूत करने के लिए दो अध्ययन दल बनाये हैं। / irdai forms two study groups to enhance transparency and strengthen accountability in health insurance claims",
   "VIEW ALL",
   "सभी बीमाकर्ताओं, पुनर्बीमाकर्ताओं, जीवन बीमा परिषद और साधारण बीमा परिषद के लिए परामर्शक / Advisory to All Insurers, Reinsurers, Life Insurance Council and General Insurance Council",
   "0.24 MB",
@@ -1422,6 +1423,10 @@
    "text": "LEARN MORE"
   },
   {
+   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10156952",
+   "text": "आदेश / Order"
+  },
+  {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10152137",
    "text": "नियामक कार्रवाई / Regulatory actions"
   },
@@ -1496,10 +1501,6 @@
   {
    "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10067493",
    "text": "आदेश / ORDER"
-  },
-  {
-   "url": "https://irdai.gov.in/web/guest/document-detail?documentId=10064773",
-   "text": "प्रेस विज्ञप्ति / Press release"
   },
   {
    "url": "https://irdai.gov.in/web/guest/whats-new",
@@ -1763,7 +1764,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2222,7 +2223,10 @@
    "आईआरडीएआई हैदराबाद में बीमा विनियमनकर्ताओं के एशियाई फोरम (एएफआईआर) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी करता है / irdai hosts the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad": 0,
    "गैर-जीवन बीमाकर्ताओं के सकल प्रत्यक्ष प्रीमियम के त्वरित आंकड़े - नवंबर 2026 तक के महीने के लिए / gross direct premium- flash figures of non-life insurers-for and up to the month of november2026": 0,
    "आईआरडीएआई हैदराबाद में बीमा विनियमनकर्ताओं के एशियाई फोरम (एएफआईआर) की 21वीं बैठक और सम्मेलन की मेजबानी करेगा। / irdai to host the 21st annual meeting and conference of the asian forum of insurance regulators (afir) in hyderabad": 0,
-   "30.11.2026 तक जीवन बीमाकर्ताओं का प्रथम वर्ष का प्रीमियम first year premium of life insurers as on 30.11.2026": 0
+   "30.11.2026 तक जीवन बीमाकर्ताओं का प्रथम वर्ष का प्रीमियम first year premium of life insurers as on 30.11.2026": 0,
+   "मैसर्स बजाज जनरल इंश्योरेंस कंपनी लिमिटेड के मामले में आदेश / order in the matter of m/s bajaj general insurance co. ltd.": 0,
+   "मेसर्स इंडिया फस्ट लाइफ इंश्योरेंस कंपनी लिमिटेड और मेसर्स एचडीएफसी सेल्स प्राइवेट लिमिटेड के मामलों में आदेश / orders in the matter of ms india first life insurance company ltd. and ms hdfc sales private limited": 0,
+   "दूसरा दिन - बीमा विनियमनकर्ताओं के एशियाई फोरम (एएफआईआर) की 21वीं वार्षिक बैठक और सम्मेलन / second day - 21st annual meeting and conference of the asian forum of insurance regulators (afir)": 0
   },
   "links": {
    "https://irdai.gov.in": 0,
@@ -2588,7 +2592,8 @@
    "https://irdai.gov.in/web/guest/document-detail?documentId=10151605": 0,
    "https://irdai.gov.in/web/guest/document-detail?documentId=10152640": 0,
    "https://irdai.gov.in/web/guest/document-detail?documentId=10148936": 0,
-   "https://irdai.gov.in/web/guest/document-detail?documentId=10149878": 0
+   "https://irdai.gov.in/web/guest/document-detail?documentId=10149878": 0,
+   "https://irdai.gov.in/web/guest/document-detail?documentId=10156952": 0
   }
  }
 }

@@ -81,7 +81,6 @@
   "National Essay Writing Competition 2024",
   "Pension Adalat 2022",
   "Public Consultation",
-  "Organizational Contact List",
   "Media Centre",
   "Photo Gallery",
   "Video Gallery",
@@ -229,8 +228,8 @@
   "Report No.20 of 2017 - Compliance audit Union Government (Defence Services) Navy and Coast Guard",
   "Direct Tax",
   "12-August, 2026",
-  "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
   "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...",
+  "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...",
   "Report of the Comptroller and Auditor General of India for the year ended March 2024 Performance Audit Report ...",
   "Andhra Pradesh",
   "SFAR for the year ended 31 March 2019 (Report No. 4 of 2020)",
@@ -298,9 +297,9 @@
   "Report No. 4 of 2026, Government of Madhya Pradesh- Report of the Comptroller and Auditor General of India on ...",
   "Report No. 3 of 2026, Government of Madhya Pradesh- Report of the Comptroller and Auditor General of India for ...",
   "Maharashtra",
+  "Government of Maharashtra Report No. 6 of 2026",
+  "Government of Maharashtra Report No. 5 of 2026",
   "Report of the Comptroller and Auditor General of India on State Finance for the year 2024-25",
-  "Report of the Comptroller and Auditor General of India on Compliance Audit for the year ended 31 March 2024",
-  "Report of the Comptroller and Auditor General of India Performance Report on Jal Jeevan Mission for the ...",
   "Manipur",
   "Report of the Comptroller and Auditor General of India on General, Social, Economic and Revenue Sectors for ...",
   "Report of the Comptroller and Auditor General of India on State Finances for the year 2023-24 (Report ...",
@@ -348,8 +347,8 @@
   "Report of the Comptroller and Auditor General of India on State Finances for the year 2023-24",
   "Report of the Comptroller and Auditor General of India on Social, Economic and Revenue Sectors for the ...",
   "Uttar Pradesh",
-  "Report of the Comptroller and Auditor General of India on Working of Uttar Pradesh State Industrial Development ...",
-  "Performance Audit (Civil) Report No. 10 of 2025: AYUSH",
+  "Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission",
+  "Performance Audit (Civil) Report No. 3 of 2026: Implementation of the Mahatma Gandhi National Rural Employment Guarantee Act",
   "REPORT NO 16 OF 2018- Performance Audit of Working of ICDs and CFSs",
   "Click here to view the Digital Report",
   "{\"26\":\"Environment_and_Sustainable_Development.png\",\"35\":\"education_health_and_family_welfare.png\",\"27\":\"Finance.png\",\"29\":\"Industry_and_commerce.png\",\"43\":\"power_and_energy.jpg\",\"44\":\"Transport_and_Infrastructure.jfif\",\"45\":\"Taxes_and_duties.png\",\"32\":\"social_welfare.jpeg\",\"36\":\"general_sector_ministry_and_constitutional_bodies.jfif\",\"30\":\"Agriculture_and_Rural_Development.jfif\",\"31\":\"Art_Culture_and_Sports.png\",\"41\":\"Defence_and_national_security.png\",\"42\":\"information_and_communication.jfif\",\"28\":\"Science_and_Technology.png\",\"34\":\"Social_infrastructure.jfif\",\"24\":\"Local_Bodies.jpg\",\"928\":\"information_and_communication.jfif\"}",
@@ -814,10 +813,6 @@
    "text": "Public Consultation"
   },
   {
-   "url": "https://cag.gov.in/en/organisation-chart",
-   "text": "Organizational Contact List"
-  },
-  {
    "url": "https://cag.gov.in/en/photo-gallery",
    "text": "Photo Gallery"
   },
@@ -1118,12 +1113,12 @@
    "text": "View All Report"
   },
   {
-   "url": "https://cag.gov.in/en/audit-report/details/125842",
-   "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
-  },
-  {
    "url": "https://cag.gov.in/en/audit-report/details/125840",
    "text": "Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (..."
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125842",
+   "text": "Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report/details/125150",
@@ -1390,16 +1385,16 @@
    "text": "Viaw All Report"
   },
   {
+   "url": "https://cag.gov.in/en/audit-report/details/125887",
+   "text": "Government of Maharashtra Report No. 6 of 2026"
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125886",
+   "text": "Government of Maharashtra Report No. 5 of 2026"
+  },
+  {
    "url": "https://cag.gov.in/en/audit-report/details/125474",
    "text": "Report of the Comptroller and Auditor General of India on State Finance for the year 2024-25"
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/125459",
-   "text": "Report of the Comptroller and Auditor General of India on Compliance Audit for the year ended 31 March 2024"
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/125424",
-   "text": "Report of the Comptroller and Auditor General of India Performance Report on Jal Jeevan Mission for the ..."
   },
   {
    "url": "https://cag.gov.in/en/audit-report?gt=49&state%5B0%5D=79",
@@ -1598,16 +1593,16 @@
    "text": "Viaw All Report"
   },
   {
+   "url": "https://cag.gov.in/en/audit-report/details/125384",
+   "text": "Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission"
+  },
+  {
+   "url": "https://cag.gov.in/en/audit-report/details/125382",
+   "text": "Performance Audit (Civil) Report No. 3 of 2026: Implementation of the Mahatma Gandhi National Rural Employment Guarantee Act"
+  },
+  {
    "url": "https://cag.gov.in/en/audit-report/details/124075",
    "text": "Report of the Comptroller and Auditor General of India on State Public Sector Enterprises for the period ..."
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/124053",
-   "text": "Report of the Comptroller and Auditor General of India on Working of Uttar Pradesh State Industrial Development ..."
-  },
-  {
-   "url": "https://cag.gov.in/en/audit-report/details/123759",
-   "text": "Performance Audit (Civil) Report No. 10 of 2025: AYUSH"
   },
   {
    "url": "https://cag.gov.in/en/audit-report?gt=49&state%5B0%5D=90",
@@ -2099,7 +2094,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -2648,7 +2643,11 @@
    "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement ...": 0,
    "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities ...": 0,
    "Report No. 6 of 2026 – Report on Performance and Compliance Audit (Civil & Revenue) for the period ended March 2024, Government ...": 0,
-   "iSAP portal": 0
+   "iSAP portal": 0,
+   "Government of Maharashtra Report No. 6 of 2026": 0,
+   "Government of Maharashtra Report No. 5 of 2026": 0,
+   "Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission": 0,
+   "Performance Audit (Civil) Report No. 3 of 2026: Implementation of the Mahatma Gandhi National Rural Employment Guarantee Act": 0
   },
   "links": {
    "https://cag.gov.in/en/page-cag-of-india": 0,
@@ -3043,7 +3042,11 @@
    "https://cag.gov.in/en/audit-report/details/125883": 0,
    "https://cag.gov.in/en/audit-report/details/125880": 0,
    "https://cagiaas.php-staging.com/TelephoneDirectory": 0,
-   "https://isaudit.cag.gov.in": 0
+   "https://isaudit.cag.gov.in": 0,
+   "https://cag.gov.in/en/audit-report/details/125887": 0,
+   "https://cag.gov.in/en/audit-report/details/125886": 0,
+   "https://cag.gov.in/en/audit-report/details/125384": 0,
+   "https://cag.gov.in/en/audit-report/details/125382": 0
   }
  }
 }

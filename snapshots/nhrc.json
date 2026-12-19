@@ -170,6 +170,8 @@
   "Cancellation notice of Online Short Term Internship Programme (OSTI) – November 2026",
   "List of Selected Candidates for Winter Internship Programme 2026",
   "More...",
+  "18 Dec 2026",
+  "NHRC, India concludes its two-day Karnataka Open Hearing and Camp Sitting in Bengaluru",
   "16 Dec 2026",
   "NHRC, India takes suo motu cognizance of the reported gang rape of a Dalit woman patient in the Emergency Ward of a government hospital in Kullu district, Himachal Pradesh",
   "NHRC, India takes suo motu cognizance of the reported deaths of 43 people after consuming spurious liquor in Odisha",
@@ -178,14 +180,13 @@
   "NHRC, India to hold 'Open Hearing and Camp Sitting' at Bengaluru, Karnataka on 17th and 18th December 2026",
   "14 Dec 2026",
   "NHRC, India’s month-long in-person Winter Internship Programme - 2026 for postgraduate-level students begins in New Delhi",
-  "NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha",
   "Nov 2026",
   "PDF (8.41 MB)",
   "Flipbook",
   "PDF (5.35 MB)",
+  "18-Dec-2026",
   "16-Dec-2026",
   "ओडिशा में मिलावटी शराब के सेवन से 43 लोगों की कथित मृत्यु के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया",
-  "हिमाचल प्रदेश के कुल्लू जिले के एक सरकारी अस्पताल के आपातकालीन वार्ड में दलित महिला मरीज के साथ कथित सामूहिक दुष्कर्म के मामले में राष्ट्रीय मानव अधिकार आयोग, भारत ने स्वतः संज्ञान लिया",
   "2026-11-23",
   "2026-10-29",
   "Newsletter October, 2026",
@@ -397,8 +398,7 @@
   "GPO Complex, INA, New Delhi - 110023, India",
   "011-24651330",
   "Toll Free- 14433",
-  "cr.nhrc@nic.in",
-  "17-Dec-2026"
+  "cr.nhrc@nic.in"
  ],
  "links": [
   {
@@ -758,6 +758,10 @@
    "text": "Download NHRC, India Mobile App from Google Play Store (for Android users only)"
   },
   {
+   "url": "https://www.youtube.com/watch?v=YLwVO0KkLwU&t=735s",
+   "text": "Hon'ble Vice President of India, Shri C. P. Radhakrishnan graces as Chief Guest the Human Rights Day function of NHRC, India on 10.12.2026"
+  },
+  {
    "url": "https://nhrc.nic.in/media/press-release/nhrc,-indias-fifth-itec-executive-capacity-building-programme-on-human-rights-in-partnership-with-the-mea-for-senior-functionaries-of-nhris-of-the-global-south,-begins-in-new-delhi",
    "text": "NHRC, India’s fifth ITEC Executive capacity-building programme on human rights in partnership with the MEA for senior functionaries of NHRIs of the Global South (14-19 September, 2025)"
   },
@@ -838,6 +842,10 @@
    "text": "More..."
   },
   {
+   "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-concludes-its-two-day-karnataka-open-hearing-and-camp-sitting-in-bengaluru",
+   "text": "18 Dec 2026 NHRC, India concludes its two-day Karnataka Open Hearing and Camp Sitting in Bengaluru"
+  },
+  {
    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-gang-rape-of-a-dalit-woman-patient-in-the-emergency-ward-of-a-government-hospital-in-kullu-district,-himachal-pradesh",
    "text": "16 Dec 2026 NHRC, India takes suo motu cognizance of the reported gang rape of a Dalit woman patient in the Emergency Ward of a government hospital in Kullu district, Himachal Pradesh"
   },
@@ -856,10 +864,6 @@
   {
    "url": "https://nhrc.nic.in/media/press-release/nhrc,-indias-month-long-in-person-winter-internship-programme---2026-for-postgraduate-level-students-begins-in-new-delhi",
    "text": "14 Dec 2026 NHRC, India’s month-long in-person Winter Internship Programme - 2026 for postgraduate-level students begins in New Delhi"
-  },
-  {
-   "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha",
-   "text": "11 Dec 2026 NHRC, India takes suo motu cognizance of the reported death of two students under suspicious circumstances in the hostel of a government school in Subarnapur district, Odisha"
   },
   {
    "url": "https://nhrc.nic.in/assets/uploads/news_letter/1795407153_7183e320e7b57de360c2.pdf",
@@ -1419,7 +1423,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1869,7 +1873,10 @@
    "NHRC organised the final round of 31st annual debate competition for Central Armed Police Forces (CAPFs) on 15.12.2026": 0,
    "03-Dec-2026": 0,
    "04-Dec-2026": 0,
-   "17-Dec-2026": 0
+   "17-Dec-2026": 0,
+   "18 Dec 2026": 0,
+   "NHRC, India concludes its two-day Karnataka Open Hearing and Camp Sitting in Bengaluru": 0,
+   "18-Dec-2026": 0
   },
   "links": {
    "https://nhrc.nic.in/": 0,
@@ -2150,7 +2157,9 @@
    "https://nhrc.nic.in/media/press-release/nhrc,-india-to-hold-open-hearing-and-camp-sitting-at-bengaluru,-karnataka-on-17th-and-18th-december-2026": 0,
    "https://nhrc.nic.in/media/press-release/nhrc,-indias-month-long-in-person-winter-internship-programme---2026-for-postgraduate-level-students-begins-in-new-delhi": 0,
    "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-gang-rape-of-a-dalit-woman-patient-in-the-emergency-ward-of-a-government-hospital-in-kullu-district,-himachal-pradesh": 0,
-   "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-43-people-after-consuming-spurious-liquor-in-odisha": 0
+   "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-43-people-after-consuming-spurious-liquor-in-odisha": 0,
+   "https://www.youtube.com/watch?v=YLwVO0KkLwU&t=735s": 0,
+   "https://nhrc.nic.in/media/press-release/nhrc,-india-concludes-its-two-day-karnataka-open-hearing-and-camp-sitting-in-bengaluru": 0
   }
  }
 }

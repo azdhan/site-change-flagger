@@ -251,6 +251,8 @@
   "Thirukkural Quiz - The Wisdom of Life",
   "NUSRL-CyberPeace Cybersecurity IQ Quiz, 2026",
   "In Focus",
+  "Share your Views",
+  "Inviting Ideas and Suggestions for Union Budget 2027 - 2028",
   "MyGov Prime",
   "Take new Pledge",
   "Take Pledge",
@@ -288,6 +290,7 @@
   "Dec 5, 2026",
   "Size: 2.41 MB",
   "Let's take part in this and be a changemaker",
+  "Activity : Discuss",
   "Activity : Do/Tasks",
   "Read More",
   "Activity : Blog",
@@ -299,7 +302,6 @@
   "Start Date",
   "Dec 07, 2026",
   "End Date",
-  "Share your Views",
   "How Cyber Safe Are You–National Poll Series",
   "In an increasingly digital world, cyber safety is everyone’s responsibility. Participate in MyGov’s National Poll Series to assess your awareness of online threats, digital fraud, safe browsing practices, and cybersecurity measures. Share your views and help promote a safer and more secure digital India.",
   "Oct 19, 2026",
@@ -390,10 +392,10 @@
   "MG Groups",
   "Check out the Activities based on Groups",
   "Group Icon",
-  "Ministry of Electronics and Information Technology",
+  "Ministry of Finance",
   "Blogs",
   "Talks",
-  "Ministry of Home Affairs",
+  "Ministry of Electronics and Information Technology",
   "watch Now",
   "Transfer of 24th installment to more than 9.34 Crore PM-KISAN beneficiaries",
   "30th October 2026 10:00 AM",
@@ -1042,6 +1044,10 @@
    "text": "Take Quiz"
   },
   {
+   "url": "https://www.mygov.in/group-issue/inviting-ideas-and-suggestions-union-budget-2027-2028",
+   "text": "Share your Views"
+  },
+  {
    "url": "https://pledge.mygov.in/constitution-day-2026",
    "text": "Take Pledge"
   },
@@ -1363,7 +1369,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1863,7 +1869,9 @@
    "Quiz on Building a Clean Sport Nation": 0,
    "Last Date: Dec 20, 2026": 0,
    "Mausam Quest – Discover the Science of Weather": 0,
-   "Last Date: Dec 27, 2026": 0
+   "Last Date: Dec 27, 2026": 0,
+   "Inviting Ideas and Suggestions for Union Budget 2027 - 2028": 0,
+   "Ministry of Finance": 0
   },
   "links": {
    "https://www.india.gov.in/": 0,
@@ -2122,7 +2130,8 @@
    "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0,
    "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/science-next-kal-ke-sapne-aaj-ki-khoj-poster-competition": 0,
    "https://quiz.mygov.in/quiz/quiz-on-building-a-clean-sport-nation": 0,
-   "https://quiz.mygov.in/quiz/mausam-quest-discover-the-science-of-weather": 0
+   "https://quiz.mygov.in/quiz/mausam-quest-discover-the-science-of-weather": 0,
+   "https://www.mygov.in/group-issue/inviting-ideas-and-suggestions-union-budget-2027-2028": 0
   }
  }
 }

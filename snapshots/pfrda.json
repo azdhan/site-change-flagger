@@ -5,7 +5,9 @@
   "Visit old website",
   "Skip to main content",
   "Notifications",
+  "Atal Pension Yojana (APY) Crosses...",
   "Corrigendum- Request for Proposal...",
+  "Circular- Clarification on Charge Structure...",
   "Pension Bulletin August 2026",
   "Tender Document: GeM Bid For...",
   "Tender Document: RFP for Appointment...",
@@ -22,8 +24,6 @@
   "Pre-bid Query Response: REQUEST FOR...",
   "PRESS Release - StAR NPS:...",
   "Charge structure applicable to PoPs...",
-  "Tender Document: REQUEST FOR PROPOSAL...",
-  "Tender Document (Hindi): REQUEST FOR...",
   "View All",
   "Accessibility Options",
   "Text To Speech",
@@ -138,21 +138,21 @@
   "Tab 1",
   "Recent Updates",
   "Tenders",
+  "Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore",
   "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028",
   "Tender Document",
-  "Tender Document: GeM Bid For Purchase of 34 Laptops",
-  "Tender Document: RFP for Appointment of Concurrent Auditor of PFRDA from January 2027 to September 2028",
-  "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS",
+  "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA",
   "Active Circulars",
+  "Tender Document: GeM Bid For Purchase of 34 Laptops",
   "Press Release - PFRDA to Observe Children’s Financial Security Week from 12–20 November 2026, Campaign to Promote Early Financial Planning and Awareness of NPS Vatsalya",
   "PRESS Release - StAR NPS: Taking NPS Distribution Across Every Socioeconomic Stratum",
   "PRESS Release - PFRDA Sets Up ASCEND Panel to bridge Global Pension Funds with Indian Pension Funds of NPS",
   "Government Extends Additional NPS Investment Choices to Employees of Central Autonomous Bodies (CABs)",
-  "PFRDA Launches AI-Powered “PFRDA Pension Sahayak” Portal to Transform Pension Grievance Redressal",
+  "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS",
   "Amendment to the Circular on the Standardised Framework for Classification and Presentation of Schemes under the NPS",
   "Operationalisation of \"UPS Jeewan Setu — Digital Life Certificate (DLC)\" facility for pensioners under the Unified Pension Scheme (UPS) — reg.",
   "Charge structure applicable to PoPs for All Schemes under NPS and NPS Lite",
-  "Clarification regarding applicability of incentive to PoPs for NPS enrolment facilitated through FPOs vide Circular No. PFRDA202523NPS-AGRI01 dated 15th December, 2025 - extension to NPS",
+  "Tender Document: RFP for Appointment of Concurrent Auditor of PFRDA from January 2027 to September 2028",
   "Consolidated Pre Bid queries and responses on Limited Tender Enquiry on Creative Content Development, Language Adaptation and Social Media Management Services for promotion of Tatkal NPSNPS Sanchay",
   "GeM Bid for Supply, provisioning, configuration and activation of enterprise generative AI tool licenses to PFRDA",
   "Online APY Awareness Program - December 2026 (Marathi)",
@@ -261,8 +261,16 @@
    "text": "Visit old website"
   },
   {
+   "url": "https://www.pfrda.org.in/en/web/pfrda/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+   "text": "Atal Pension Yojana (APY) Crosses..."
+  },
+  {
    "url": "https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
    "text": "Corrigendum- Request for Proposal..."
+  },
+  {
+   "url": "https://www.pfrda.org.in/en/web/pfrda/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+   "text": "Circular- Clarification on Charge Structure..."
   },
   {
    "url": "https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026",
@@ -331,14 +339,6 @@
   {
    "url": "https://www.pfrda.org.in/en/web/pfrda/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1",
    "text": "Charge structure applicable to PoPs..."
-  },
-  {
-   "url": "https://www.pfrda.org.in/en/web/pfrda/w/tender-document-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026",
-   "text": "Tender Document: REQUEST FOR PROPOSAL..."
-  },
-  {
-   "url": "https://www.pfrda.org.in/en/web/pfrda/w/tender-document-hindi-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026",
-   "text": "Tender Document (Hindi): REQUEST FOR..."
   },
   {
    "url": "https://www.pfrda.org.in/web/pfrda/recent-updates",
@@ -697,12 +697,20 @@
    "text": ""
   },
   {
+   "url": "https://bkjquiz.go.link/6KrLi",
+   "text": ""
+  },
+  {
    "url": "https://pfrda.org.in/schemes/national-pension-system/nps-for-corporates",
    "text": ""
   },
   {
    "url": "https://pledge.mygov.in/cvc/",
    "text": "Please take Integrity Pledge"
+  },
+  {
+   "url": "https://pfrda.org.in/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+   "text": "Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore 18-12-2026"
   },
   {
    "url": "https://www.pfrda.org.in/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2",
@@ -721,12 +729,12 @@
    "text": "Government Extends Additional NPS Investment Choices to Employees of Central Autonomous Bodies (CABs) 07-07-2026"
   },
   {
-   "url": "https://www.pfrda.org.in/w/pfrda-launches-ai-powered-pfrda-pension-sahayak-portal-to-transform-pension-grievance-redressal-1",
-   "text": "PFRDA Launches AI-Powered “PFRDA Pension Sahayak” Portal to Transform Pension Grievance Redressal 22-06-2026"
-  },
-  {
    "url": "https://www.pfrda.org.in/web/pfrda/press-releases",
    "text": "View All"
+  },
+  {
+   "url": "https://www.pfrda.org.in/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+   "text": "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA 17-12-2026"
   },
   {
    "url": "https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
@@ -745,15 +753,11 @@
    "text": "Charge structure applicable to PoPs for All Schemes under NPS and NPS Lite 26-10-2026"
   },
   {
-   "url": "https://www.pfrda.org.in/w/clarification-regarding-applicability-of-incentive-to-pops-for-nps-enrolment-facilitated-through-fpos-vide-circular-no.-pfrda202523nps-agri01-dated-15th-december-2025-extension-to-nps",
-   "text": "Clarification regarding applicability of incentive to PoPs for NPS enrolment facilitated through FPOs vide Circular No. PFRDA202523NPS-AGRI01 dated 15th December, 2025 - extension to NPS 08-10-2026"
-  },
-  {
    "url": "https://www.pfrda.org.in/web/pfrda/regulatory-framework/circular/active",
    "text": "View All"
   },
   {
-   "url": "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
+   "url": "https://www.pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
    "text": "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028 17-12-2026"
   },
   {
@@ -1010,7 +1014,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1279,7 +1283,11 @@
    "₹61,911": 0,
    "* Data as on 13-12-2026": 0,
    "Corrigendum- Request for Proposal...": 0,
-   "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028": 0
+   "Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028": 0,
+   "Atal Pension Yojana (APY) Crosses...": 0,
+   "Circular- Clarification on Charge Structure...": 0,
+   "Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore": 0,
+   "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA": 0
   },
   "links": {
    "https://www.pfrda.org.in/home": 0,
@@ -1487,7 +1495,13 @@
    "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-hindi-": 0,
    "https://www.pfrda.org.in/w/online-apy-awareness-program-december-2026-gujarati-": 0,
    "https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0,
-   "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0
+   "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0,
+   "https://www.pfrda.org.in/en/web/pfrda/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore": 0,
+   "https://www.pfrda.org.in/en/web/pfrda/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda": 0,
+   "https://bkjquiz.go.link/6KrLi": 0,
+   "https://pfrda.org.in/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore": 0,
+   "https://www.pfrda.org.in/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda": 0,
+   "https://www.pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028": 0
   }
  }
 }

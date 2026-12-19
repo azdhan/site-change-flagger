@@ -440,7 +440,7 @@
    "text": "View Ministry of Steel video"
   },
   {
-   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2140718",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2140718",
    "text": "Read statement"
   },
   {
@@ -673,7 +673,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1017,7 +1017,8 @@
    "https://www.mstcindia.co.in/": 0,
    "https://www.kioclltd.in/": 0,
    "https://www.vizagsteel.com/": 0,
-   "https://bkjquiz.go.link/6KrLi": 0
+   "https://bkjquiz.go.link/6KrLi": 0,
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2140718": 0
   }
  }
 }

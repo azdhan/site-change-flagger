@@ -127,8 +127,8 @@
   "INR / 1 AED",
   "INR / 10000 IDR",
   "INR / 1 RUB*",
-  "(As at 1.00pm of December 17, 2026)",
-  "*(As at 3.00pm of December 17, 2026)",
+  "(As at 1.00pm of December 18, 2026)",
+  "*(As at 3.00pm of December 18, 2026)",
   "(Source : FBIL)",
   "Archives",
   "Lending / Deposit Rates",
@@ -143,20 +143,20 @@
   "Market Trends",
   "Money Market",
   "Call Rates",
-  "4.80% - 6.15%",
+  "4.80% - 6.30%",
   "as on",
-  "December 16, 2026",
+  "December 17, 2026",
   "Government Securities Market",
   "6.20% GS 2029",
-  ": 6.8479% #",
+  ": 6.8542% #",
   "6.53% GS 2031",
-  ": 7.0633% #",
+  ": 7.0919% #",
   "6.94% GS 2036",
-  ": 7.2049% #",
+  ": 7.2358% #",
   "7.06% GS 2041",
-  ": 7.3698% #",
+  ": 7.3983% #",
   "7.63% GS 2056",
-  ": 7.6353% #",
+  ": 7.6485% #",
   "91 day T-bills",
   "6.1342%*",
   "182 day T-bills",
@@ -178,6 +178,8 @@
   "Updated Today",
   "Citizen's Corner",
   "ReKYC",
+  "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+  "Meeting of Central Board of the Reserve Bank of India",
   "Governor’s Interaction with MSMEs and Banks",
   "RBI Issues Amendment Directions on ‘Branch Authorisation’",
   "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
@@ -629,6 +631,14 @@
   {
    "url": "https://www.rbi.org.in/rekyc/",
    "text": "ReKYC"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "text": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026"
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+   "text": "626 th Meeting of Central Board of the Reserve Bank of India"
   },
   {
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
@@ -1444,7 +1454,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1860,7 +1870,18 @@
    ": 7.2049% #": 0,
    ": 7.3698% #": 0,
    ": 7.6353% #": 0,
-   "Governor’s Interaction with MSMEs and Banks": 0
+   "Governor’s Interaction with MSMEs and Banks": 0,
+   "(As at 1.00pm of December 18, 2026)": 0,
+   "*(As at 3.00pm of December 18, 2026)": 0,
+   "4.80% - 6.30%": 0,
+   "December 17, 2026": 0,
+   ": 6.8542% #": 0,
+   ": 7.0919% #": 0,
+   ": 7.2358% #": 0,
+   ": 7.3983% #": 0,
+   ": 7.6485% #": 0,
+   "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026": 0,
+   "Meeting of Central Board of the Reserve Bank of India": 0
   },
   "links": {
    "https://www.rbi.org.in/home.aspx": 0,
@@ -2182,7 +2203,9 @@
    "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187": 0,
    "https://opportunities.rbi.org.in/Scripts/resultsnew.aspx": 0,
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201": 0,
-   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214": 0
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214": 0,
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220": 0,
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217": 0
   }
  }
 }

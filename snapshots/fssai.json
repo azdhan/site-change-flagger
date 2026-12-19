@@ -182,22 +182,23 @@
   "YOUTUBE",
   "INSTAGRAM",
   "बाहरी लिंक",
-  "FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India",
-  "Knowledge Hub",
-  "Myth Buster",
+  "एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना",
+  "ज्ञान केंद्र",
+  "मिथक बस्टर",
   "Annual Report",
   "Creative Catalogue",
   "Video Library",
   "Books, Reports & Manuals",
-  "Resources",
-  "Research & Development",
+  "संसाधन",
+  "अनुसंधान और विकास",
   "Jobs @ FSSAI (Careers)",
   "Internship @ FSSAI",
   "Tenders / EOI",
-  "Contact Us",
-  "1800112100 ( 09:00 AM To 06:00 PM)",
+  "हमसे संपर्क करें",
+  "1800112100 (सुबह 9.00 बजे से शाम 6.00 बजे तक)",
   "helpdesk-foscos[at]fssai[dot]gov[dot]in",
   "About Us",
+  "Contact Us",
   "Website Policies",
   "Sitemap",
   "Help",
@@ -442,7 +443,7 @@
   },
   {
    "url": "https://www.fssai.gov.in/myth-buster",
-   "text": "Myth Buster"
+   "text": "मिथक बस्टर"
   },
   {
    "url": "https://www.fssai.gov.in/knowledge-hub?tab=annual-report",
@@ -462,7 +463,7 @@
   },
   {
    "url": "https://www.fssai.gov.in/research-and-development",
-   "text": "Research & Development"
+   "text": "अनुसंधान और विकास"
   },
   {
    "url": "https://www.fssai.gov.in/jobs-at-fssai",
@@ -494,7 +495,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "deva",
  "memory": {
   "lines": {
@@ -712,7 +713,13 @@
    "एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना": 0,
    "Nodal Officer for resolution of issues related to food import clearance": 0,
    "[14-12-2026]": 0,
-   "11वीं खाद्य विश्लेषक परीक्षा (11वीं एफ. ए. ई.) 2025 का परिणाम": 0
+   "11वीं खाद्य विश्लेषक परीक्षा (11वीं एफ. ए. ई.) 2025 का परिणाम": 0,
+   "ज्ञान केंद्र": 0,
+   "मिथक बस्टर": 0,
+   "संसाधन": 0,
+   "अनुसंधान और विकास": 0,
+   "हमसे संपर्क करें": 0,
+   "1800112100 (सुबह 9.00 बजे से शाम 6.00 बजे तक)": 0
   },
   "links": {
    "https://www.fssai.gov.in/consumers": 0,

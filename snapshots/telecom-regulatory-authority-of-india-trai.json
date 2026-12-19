@@ -148,6 +148,8 @@
   "Careers sub-navigation",
   "TRAI Vacancies",
   "TRAI Internships",
+  "Partner with TRAI",
+  "Partner with TRAI sub-navigation",
   "Notifications",
   "Notifications sub-navigation",
   "Press Release",
@@ -196,27 +198,21 @@
   "2nd December 2026",
   "TRAI releases Telecom Subscription Data as on October 2026",
   "1st December 2026",
-  "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
   "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
+  "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
   "30th November 2026",
   "TRAI released amendments to three regulations on interconnection matters, i.e., on Interconnection Usage Charges (17th Amendment)(14 of 2026), IN Services (2nd Amendment)(15 of 2026), and Charges and Revenue Sharing (Amendment)(16 of 2026).",
   "27th November 2026",
-  "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II",
+  "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026",
   "On-going Consultation",
   "No Open Consultation",
   "Events",
-  "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
+  "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
   "Date :",
   "Time :",
-  "10:00 AM",
-  "Location :",
-  "Kheri, Uttar Pradesh",
-  "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
-  "11:30 AM",
-  "Kasganj, Uttar Pradesh",
-  "Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)",
   "02:00 PM",
+  "Location :",
   "Kamareddy , Telangana",
   "Consumer Awareness Program at Haridwar (Uttarakhand) by PMRY Club",
   "11:00 AM",
@@ -224,6 +220,7 @@
   "Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream",
   "Uttar Dinajpur, West Bengal",
   "Consumer Awareness Program at Bhadohi (Uttar Pradesh) by Consumer Guild",
+  "11:30 AM",
   "Bhadohi, Uttar Pradesh",
   "Consumer Awareness Program at Ramgarh (Jharkhand) by Prerna Rural Development Society",
   "12:00 PM",
@@ -236,6 +233,10 @@
   "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)",
   "10:30 AM",
   "Perambalur, Tamil Nadu",
+  "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti",
+  "West Champaran, Bihar",
+  "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
+  "Vikarabad, Telangana",
   "TRAI Dashboard",
   "1107.68 Million",
   "Broadband Subscribers",
@@ -825,6 +826,10 @@
    "text": "TRAI Internships"
   },
   {
+   "url": "https://www.trai.gov.in/partner-with-trai/broadcasting",
+   "text": "Broadcasting"
+  },
+  {
    "url": "https://www.trai.gov.in/notifications/press-release",
    "text": "Press Release"
   },
@@ -941,19 +946,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
-   "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
    "text": "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/press-release-indian-telecom-services-performance-indicator-report-7",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
+   "text": "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-standards-quality-service-access-wireline-and-wireless",
    "text": "Explore"
   },
   {
@@ -965,19 +970,19 @@
    "text": "Explore"
   },
   {
-   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
-   "text": "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026"
-  },
-  {
-   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
-   "text": "Explore"
-  },
-  {
    "url": "https://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls",
    "text": "TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II"
   },
   {
    "url": "http://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls",
+   "text": "Explore"
+  },
+  {
+   "url": "https://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
+   "text": "TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026"
+  },
+  {
+   "url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect",
    "text": "Explore"
   },
   {
@@ -987,14 +992,6 @@
   {
    "url": "https://www.trai.gov.in/events",
    "text": "View All"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute",
-   "text": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute"
-  },
-  {
-   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti",
-   "text": "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti"
   },
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-kamareddy-telangana-society-health-and-agriculture-rural",
@@ -1027,6 +1024,14 @@
   {
    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social",
    "text": "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-west-champaran-bihar-mithila-sewa-samiti",
+   "text": "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti"
+  },
+  {
+   "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation",
+   "text": "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation"
   },
   {
    "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf",
@@ -1234,7 +1239,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1643,7 +1648,13 @@
    "Coimbatore, Tamil Nadu": 0,
    "Consumer Awareness Program at Perambalur (Tamil Nadu) by Rural Organaisation for Social & Education Trust (Rose Trust)": 0,
    "Perambalur, Tamil Nadu": 0,
-   "17 December, 2026": 0
+   "17 December, 2026": 0,
+   "Partner with TRAI": 0,
+   "Partner with TRAI sub-navigation": 0,
+   "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti": 0,
+   "West Champaran, Bihar": 0,
+   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation": 0,
+   "Vikarabad, Telangana": 0
   },
   "links": {
    "https://www.trai.gov.in/user/login": 0,
@@ -1935,7 +1946,10 @@
    "https://www.trai.gov.in/sites/default/files/2026-12/PMR_17122026.pdf": 0,
    "https://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune-0": 0,
    "https://www.trai.gov.in/consumer/events/consumer-outreach-program-coimbatore-tamil-nadu-ro-bengaluru": 0,
-   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social": 0
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-perambalur-tamil-nadu-rural-organaisation-social": 0,
+   "https://www.trai.gov.in/partner-with-trai/broadcasting": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-west-champaran-bihar-mithila-sewa-samiti": 0,
+   "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation": 0
   },
   "grave_lines": {},
   "grave_links": {}

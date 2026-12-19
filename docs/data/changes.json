@@ -1,5 +1,537 @@
 [
  {
+  "id": "8bdaaef15f89",
+  "site": "CBFC (film certification)",
+  "url": "https://cbfcindia.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Kind attention: CBFC Portal and Application will be down from 19th Dec 12 AM till 20th Dec 2 PM."
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "02455f9518c8",
+  "site": "Competition Commission of India (CCI)",
+  "url": "https://www.cci.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "9 new links, 4 new text blocks",
+  "added_lines": [
+   "Filling up of Posts in the Office of Director General CCI on Deputation Basis Advt Date:12.10.2026,Extension of Last Date :04.01.27 (05:00 P.M)",
+   "State Resource Person(s) of Assam",
+   "State Resource Person(s) of Karnataka",
+   "State Resource Person of Himachal Pradesh"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://www.cci.gov.in/images/career/en/filling-up-of-posts-in-the-office-of-director-general-cci-on-deputation-basis-advt-date1210201797595398.pdf",
+    "text": "Filling up of Posts in the Office of Director General CCI on Deputation Basis Advt Date:12.10.2026,Extension of Last Date :04.01.27 (05:00 P.M)"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1391",
+    "text": "State Resource Person(s) of Assam"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1397",
+    "text": "State Resource Person(s) of Assam"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1396",
+    "text": "State Resource Person(s) of Karnataka"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1395",
+    "text": "State Resource Person(s) of Karnataka"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1392",
+    "text": "State Resource Person(s) of Assam"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1393",
+    "text": "State Resource Person(s) of Karnataka"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1394",
+    "text": "State Resource Person(s) of Kerala"
+   },
+   {
+    "url": "https://www.cci.gov.in/events/Advocacy/details/1390",
+    "text": "State Resource Person of Himachal Pradesh"
+   }
+  ],
+  "new_links_total": 9
+ },
+ {
+  "id": "644fc27884b4",
+  "site": "Department of Telecommunications (DoT)",
+  "url": "https://dot.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "2 new text blocks",
+  "added_lines": [
+   "Union Minister of Communications Shri Jyotiraditya M. Scindia reviews preparations of Telecom Manufacturing Zone in Gwalior ahead of Bhumi Pujan ceremony",
+   "Union Minister of Communications Shri Jyotiraditya M. Scindia to review preparations of Telecom Manufacturing Zone ahead of Bhumi Pujan ceremony"
+  ],
+  "added_lines_total": 2,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "b24eda6ceb23",
+  "site": "IN-SPACe (space / satcom)",
+  "url": "https://www.inspace.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "26 new text blocks",
+  "added_lines": [
+   "slide 1 of 26",
+   "slide 2 of 26",
+   "slide 3 of 26",
+   "slide 4 of 26",
+   "slide 5 of 26",
+   "slide 6 of 26",
+   "slide 7 of 26",
+   "slide 8 of 26",
+   "slide 9 of 26",
+   "slide 10 of 26",
+   "slide 11 of 26",
+   "slide 12 of 26",
+   "slide 13 of 26",
+   "slide 14 of 26",
+   "slide 15 of 26",
+   "slide 16 of 26",
+   "slide 17 of 26",
+   "slide 18 of 26",
+   "slide 19 of 26",
+   "slide 20 of 26",
+   "slide 21 of 26",
+   "slide 22 of 26",
+   "slide 23 of 26",
+   "slide 24 of 26",
+   "slide 25 of 26"
+  ],
+  "added_lines_total": 26,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "3362170e81af",
+  "site": "Ministry of Commerce & Industry",
+  "url": "https://www.commerce.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "4 new links, 8 new text blocks",
+  "added_lines": [
+   "संयुक्त राज्य अमेरिका और भारत गणराज्य के बीच एक आंतरिक द्वैपाक्षिक व्यापार समझौते पर संयुक्त वक्तव्य",
+   "18/दिसंबर/2026",
+   "15/दिसंबर/2026",
+   "भारत-अमेरिका अंतरिम द्वैपाक्षिक व्यापार समझौता",
+   "13/दिसंबर/2026",
+   "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सी. ई. पी. ए.) के लिए बातचीत सफलतापूर्वक पूरी की",
+   "(एम. पी. ई. डी. ए.) में निदेशक और सचिव के पद के संबंध में भर्ती विनियमों का मसौदा, जिस पर टिप्पणी मांगी जाए",
+   "अंतिम बार अद्यतन किया गयाः 18-12-2026"
+  ],
+  "added_lines_total": 8,
+  "new_links": [
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf",
+    "text": "संयुक्त राज्य अमेरिका और भारत गणराज्य के बीच एक आंतरिक द्वैपाक्षिक व्यापार समझौते पर संयुक्त वक्तव्य"
+   },
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India_0.pdf",
+    "text": "संयुक्त राज्य अमेरिका और भारत गणराज्य के बीच एक आंतरिक द्वैपाक्षिक व्यापार समझौते पर संयुक्त वक्तव्य"
+   },
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/India%E2%80%93United%20States%20Interim%20Bilateral%20Trade%20Agreement.pdf",
+    "text": "भारत-अमेरिका अंतरिम द्वैपाक्षिक व्यापार समझौता"
+   },
+   {
+    "url": "https://www.commerce.gov.in/files/2026-12/India%20and%20Canada%20Successfully%20Conclude%20Negotiations%20for%20Comprehensive%20Economic%20Partnership%20Agreement%20%28CEPA%29.pdf",
+    "text": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सी. ई. पी. ए.) के लिए बातचीत सफलतापूर्वक पूरी की"
+   }
+  ],
+  "new_links_total": 4
+ },
+ {
+  "id": "310659f7d421",
+  "site": "Ministry of Electronics & IT (MeitY)",
+  "url": "https://meity.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Assigning the work related to SCOMET and Wassenaar Arrangement to IPHW Division"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "5fbd7c30bc10",
+  "site": "Ministry of Information & Broadcasting (MIB)",
+  "url": "https://www.mib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "18 दिसम्बर 2026"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "dee2c4f35b20",
+  "site": "MyGov (consultations)",
+  "url": "https://www.mygov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "Inviting Ideas and Suggestions for Union Budget 2027 - 2028",
+   "Ministry of Finance"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://www.mygov.in/group-issue/inviting-ideas-and-suggestions-union-budget-2027-2028",
+    "text": "Share your Views"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "3186b560faf2",
+  "site": "NCPCR",
+  "url": "https://ncpcr.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new link, 3 new text blocks",
+  "added_lines": [
+   "Pause",
+   "MAITRI",
+   "Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children"
+  ],
+  "added_lines_total": 3,
+  "new_links": [
+   {
+    "url": "https://ncpcr.gov.in/suggestion",
+    "text": "Draft Guidelines for Responsible, Safe and Age Appropriate Use of Social Media & Gaming Platform by Children 18-12-2026"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "1f8cca1732ea",
+  "site": "NeGD (National e-Governance Division)",
+  "url": "https://negd.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new link, 2 new text blocks",
+  "added_lines": [
+   "19th Dec, 2026",
+   "Building Trusted and Purposeful AI for a Billion Entrepreneurs"
+  ],
+  "added_lines_total": 2,
+  "new_links": [
+   {
+    "url": "https://accounts.digilocker.gov.in/signin/smart_v2/220eba07f88cfe8539c4594b89f357521ade2647482cd5b335b8723388576c69--en",
+    "text": ""
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "86b840e64583",
+  "site": "Prasar Bharati",
+  "url": "https://prasarbharati.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "2 new links, 4 new text blocks",
+  "added_lines": [
+   "18 दिसम्बर 2026",
+   "Enquiry letter for inviting quotations from reputed firms for Erecting the DG shed for Kirloskar DG with the available Material and Replacement of roof sheets of Greaves Cotton DG shed at Akashvani, Chennai",
+   "Notice Inviting Limited e-Tender (NIT-34/2026-27)",
+   "18th दिसम्बर 2026"
+  ],
+  "added_lines_total": 4,
+  "new_links": [
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/DG-Shed-1.pdf",
+    "text": ""
+   },
+   {
+    "url": "https://prasarbharati.gov.in/wp-content/uploads/2026/12/NIT-34_2026-27_with-ITB-and-List.pdf",
+    "text": ""
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "1d4d69a1b364",
+  "site": "Press Information Bureau (PIB)",
+  "url": "https://www.pib.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "22 new links, 21 new text blocks",
+  "added_lines": [
+   "सीधा वेब प्रसारण",
+   "Press Conference by Union Minister Piyush Goyal",
+   "आईसीएआर ने जीनोमिक अनुसंधान के क्षेत्र में एक और महत्वपूर्ण उपलब्धि हासिल की",
+   "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड ...",
+   "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि...",
+   "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के ...",
+   "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
+   "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना ...",
+   "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की",
+   "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर ब...",
+   "एम्प्लॉयमेंट न्यूज़ ने नई वेबसाइट लॉन्च की, युवाओं को सरकारी नौकरी के अवसरों से जोड़न...",
+   "राष्ट्रीय अल्पसंख्यक आयोग ने 'अल्पसंख्यक अधिकार दिवस 2026' मनाया; 'विकसित भारत 2047' ...",
+   "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प...",
+   "सीएसआईआर-एनआईएससीपीआर द्वारा डी-स्पेस सॉफ्टवेयर की मूलभूत जानकारी पर कौशल प्रशिक्षण क...",
+   "आयुष मंत्रालय ने 21 दिसंबर को “सिद्ध दिवस” घोषित किया",
+   "अनुसंधान और साक्ष्य-आधारित चिकित्सा आयुर्वेद की वैश्विक विश्वसनीयता को मज़बूत करने की...",
+   "त्रिपुरा कौशल महोत्सव 2026 में 20,000 से अधिक युवाओं ने पंजीकरण कराया; नियोक्ताओं ने ...",
+   "आर्थिक कूटनीति में भारत की हैट्रिक",
+   "विस्तार (VISTAR) योजना",
+   "भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौते पर हस्ताक्षर",
+   "18 Dec 2026 11:41 PM"
+  ],
+  "added_lines_total": 21,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351284",
+    "text": "आईसीएआर ने जीनोमिक अनुसंधान के क्षेत्र में एक और महत्वपूर्ण उपलब्धि हासिल की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351745",
+    "text": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351670",
+    "text": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351634",
+    "text": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351655",
+    "text": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351694",
+    "text": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351660",
+    "text": "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351648",
+    "text": "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर ब..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351631",
+    "text": "एम्प्लॉयमेंट न्यूज़ ने नई वेबसाइट लॉन्च की, युवाओं को सरकारी नौकरी के अवसरों से जोड़न..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351665",
+    "text": "राष्ट्रीय अल्पसंख्यक आयोग ने 'अल्पसंख्यक अधिकार दिवस 2026' मनाया; 'विकसित भारत 2047' ..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351693",
+    "text": "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351629",
+    "text": "सीएसआईआर-एनआईएससीपीआर द्वारा डी-स्पेस सॉफ्टवेयर की मूलभूत जानकारी पर कौशल प्रशिक्षण क..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351619",
+    "text": "आयुष मंत्रालय ने 21 दिसंबर को “सिद्ध दिवस” घोषित किया"
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351628",
+    "text": "अनुसंधान और साक्ष्य-आधारित चिकित्सा आयुर्वेद की वैश्विक विश्वसनीयता को मज़बूत करने की..."
+   },
+   {
+    "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351690",
+    "text": "त्रिपुरा कौशल महोत्सव 2026 में 20,000 से अधिक युवाओं ने पंजीकरण कराया; नियोक्ताओं ने ..."
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161152&NoteId=161152&ModuleId=3",
+    "text": "आर्थिक कूटनीति में भारत की हैट्रिक"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161140&NoteId=161140&ModuleId=3",
+    "text": "विस्तार (VISTAR) योजना"
+   },
+   {
+    "url": "https://pib.gov.in/PressNoteDetails.aspx?id=161145&NoteId=161145&ModuleId=3",
+    "text": "भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौते पर हस्ताक्षर"
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261218223569.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261218223568.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261218223567.JPG",
+    "text": ""
+   },
+   {
+    "url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/I20261218223566.JPG",
+    "text": ""
+   }
+  ],
+  "new_links_total": 22
+ },
+ {
+  "id": "75018f65e50f",
+  "site": "Reserve Bank of India (RBI)",
+  "url": "https://www.rbi.org.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "2 new links, 11 new text blocks",
+  "added_lines": [
+   "(As at 1.00pm of December 18, 2026)",
+   "*(As at 3.00pm of December 18, 2026)",
+   "4.80% - 6.30%",
+   "December 17, 2026",
+   ": 6.8542% #",
+   ": 7.0919% #",
+   ": 7.2358% #",
+   ": 7.3983% #",
+   ": 7.6485% #",
+   "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "Meeting of Central Board of the Reserve Bank of India"
+  ],
+  "added_lines_total": 11,
+  "new_links": [
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+    "text": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026"
+   },
+   {
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+    "text": "626 th Meeting of Central Board of the Reserve Bank of India"
+   }
+  ],
+  "new_links_total": 2
+ },
+ {
+  "id": "59d778337ebd",
+  "site": "Telecom Regulatory Authority of India (TRAI)",
+  "url": "https://www.trai.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "3 new links, 6 new text blocks",
+  "added_lines": [
+   "Partner with TRAI",
+   "Partner with TRAI sub-navigation",
+   "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti",
+   "West Champaran, Bihar",
+   "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
+   "Vikarabad, Telangana"
+  ],
+  "added_lines_total": 6,
+  "new_links": [
+   {
+    "url": "https://www.trai.gov.in/partner-with-trai/broadcasting",
+    "text": "Broadcasting"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-west-champaran-bihar-mithila-sewa-samiti",
+    "text": "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti"
+   },
+   {
+    "url": "https://www.trai.gov.in/consumer/events/consumer-awareness-program-vikarabad-telangana-sri-dharani-voluntary-organisation",
+    "text": "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation"
+   }
+  ],
+  "new_links_total": 3
+ },
+ {
+  "id": "fa7aaa85cab7",
+  "site": "e-Gazette",
+  "url": "https://egazette.gov.in/",
+  "tier": "core",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "9 new text blocks",
+  "added_lines": [
+   "18-Dec-2026",
+   "CG-DL-E-18122026-278938",
+   "1.06 MB",
+   "CG-DL-E-18122026-278937",
+   "0.41 MB",
+   "CG-DL-E-18122026-278936",
+   "Ministry of Petroleum and Natural Gas",
+   "Publication of notification in the Extraordin...",
+   "CG-DL-E-18122026-278935"
+  ],
+  "added_lines_total": 9,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
+  "id": "da3ee015e245",
+  "site": "Ministry of Steel",
+  "url": "https://steel.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2140718",
+    "text": "Read statement"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "385b515479cc",
+  "site": "NHRC",
+  "url": "https://nhrc.nic.in/",
+  "tier": "broad",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new link",
+  "added_lines": [],
+  "added_lines_total": 0,
+  "new_links": [
+   {
+    "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-concludes-its-two-day-karnataka-open-hearing-and-camp-sitting-in-bengaluru",
+    "text": "18 Dec 2026 NHRC, India concludes its two-day Karnataka Open Hearing and Camp Sitting in Bengaluru"
+   }
+  ],
+  "new_links_total": 1
+ },
+ {
+  "id": "b50018994193",
+  "site": "National Company Law Tribunal",
+  "url": "https://nclt.gov.in/",
+  "tier": "broad",
+  "time": "2026-12-19T02:31:48Z",
+  "summary": "1 new text block",
+  "added_lines": [
+   "Compendium of Governing Instruments"
+  ],
+  "added_lines_total": 1,
+  "new_links": [],
+  "new_links_total": 0
+ },
+ {
   "id": "317a518ff377",
   "site": "Department of Telecommunications (DoT)",
   "url": "https://dot.gov.in/",

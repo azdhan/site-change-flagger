@@ -140,13 +140,10 @@
   "November 4, 2024",
   "Office Renovation, Fire, HVAC, Electrical, Furniture works and other related works at office of NeGD on 1st floor of Scope Complex, CGO Complex – Tender ID 2024_DIT_830806_1 dated 15.10.2024 on CPP Portal.",
   "Events of NeGD",
-  "DPDP Act Readiness Workshop in Chennai",
-  "Chennai",
-  "18 DEC, 2026",
-  "View more",
   "DPDP Act Readiness Workshop in Puducherry, UT of Puducherry",
   "Puducherry",
   "21 DEC, 2026",
+  "View more",
   "DPDP Act Readiness Workshop in Coimbatore",
   "Coimbatore",
   "7 JAN, 2027",
@@ -156,7 +153,7 @@
   "MeitY Pavilion at India Energy Week 2027, Kolkata",
   "Kolkata, WB",
   "28 JAN - 31 JAN, 2027",
-  "18th Dec, 2026",
+  "19th Dec, 2026",
   "NeGD Gallery",
   "Video",
   "All",
@@ -323,9 +320,9 @@
   "First G-20 Infrastructure Working Group (IWG) Meeting in Pune",
   "Digital India Awareness University Workshop cum Digital India Talk Show at Jamia Millia Islamia",
   "Digital India Talk Show at Delhi University",
+  "Building Trusted and Purposeful AI for a Billion Entrepreneurs",
   "Ep. 63 I How India Tracks Ships Thousands of Miles Away",
   "India Economic Conclave 2026 | #digitalindia",
-  "Discover how India's LRIT system, implemented by C-DAC | #digitalindia",
   "Our Social Media",
   "Digital India",
   "Contact Us",
@@ -565,14 +562,6 @@
    "text": "Internal Complaints Committee"
   },
   {
-   "url": "https://www.youtube.com/live/7n7BjNmWp3Q?si=b9zZRARXPZKzzauC",
-   "text": ""
-  },
-  {
-   "url": "https://www.indiahandmade.com/",
-   "text": ""
-  },
-  {
    "url": "https://entity.digilocker.gov.in/",
    "text": ""
   },
@@ -582,6 +571,10 @@
   },
   {
    "url": "https://youtube.com/playlist?list=PLHdRh1lHRECkYclg1W6E3Q7UMlQimjTUj&si=A8_yiy75qNe_fnzb",
+   "text": ""
+  },
+  {
+   "url": "https://accounts.digilocker.gov.in/signin/smart_v2/220eba07f88cfe8539c4594b89f357521ade2647482cd5b335b8723388576c69--en",
    "text": ""
   },
   {
@@ -727,10 +720,6 @@
   {
    "url": "https://negd.gov.in/events",
    "text": "View All"
-  },
-  {
-   "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-chennai/",
-   "text": "DPDP Act Readiness Workshop in Chennai"
   },
   {
    "url": "https://negd.gov.in/events/dpdp-act-readiness-workshop-in-puducherry-ut-of-puducherry/",
@@ -1417,15 +1406,15 @@
    "text": ""
   },
   {
+   "url": "https://www.youtube.com/watch?v=P6azIGNfWYc",
+   "text": ""
+  },
+  {
    "url": "https://www.youtube.com/watch?v=7n7BjNmWp3Q",
    "text": ""
   },
   {
    "url": "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0",
-   "text": ""
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=h19Nh4TSRt8",
    "text": ""
   },
   {
@@ -1478,7 +1467,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1869,7 +1858,9 @@
    "MeitY Pavilion at India Energy Week 2027, Kolkata": 0,
    "Kolkata, WB": 0,
    "28 JAN - 31 JAN, 2027": 0,
-   "18th Dec, 2026": 0
+   "18th Dec, 2026": 0,
+   "19th Dec, 2026": 0,
+   "Building Trusted and Purposeful AI for a Billion Entrepreneurs": 0
   },
   "links": {
    "https://negd.gov.in/screen-reader-access/": 0,
@@ -2172,7 +2163,9 @@
    "https://www.youtube.com/watch?v=h19Nh4TSRt8": 0,
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/uc-7kNw01dE": 0,
    "https://www.youtube.com/watch?v=ttps://www.youtube.com/shorts/Q_ZICwMFYj0": 0,
-   "https://negd.gov.in/events/meity-pavilion-at-india-energy-week-2027-kolkata/": 0
+   "https://negd.gov.in/events/meity-pavilion-at-india-energy-week-2027-kolkata/": 0,
+   "https://accounts.digilocker.gov.in/signin/smart_v2/220eba07f88cfe8539c4594b89f357521ade2647482cd5b335b8723388576c69--en": 0,
+   "https://www.youtube.com/watch?v=P6azIGNfWYc": 0
   }
  }
 }

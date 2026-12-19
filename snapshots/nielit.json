@@ -4,7 +4,6 @@
   "राष्ट्रीय इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी संस्थान",
   "National Institute of Electronics & Information Technology",
   "Home",
-  "Old Website",
   "हिं",
   "NIELIT Single Window System",
   "Leader in the development of industry oriented quality education and training and be the country's premier Institution for examination and certification in the field of Information, Electronics and Communications Technology (IECT).",
@@ -43,7 +42,7 @@
   "Help & Support",
   "Careers",
   "© 2026 NIELIT. All Rights Reserved.",
-  "17 December 2026",
+  "18 December 2026",
   "Accessibility Options",
   "Highlight Links",
   "OFF",
@@ -73,10 +72,6 @@
    "text": "Home"
   },
   {
-   "url": "https://www.nielit.in/",
-   "text": "Old Website"
-  },
-  {
    "url": "https://www.facebook.com/NIELITIndia",
    "text": "Visit Facebook"
   },
@@ -90,7 +85,7 @@
   },
   {
    "url": "https://student.nielit.gov.in/dashboard_new/RegisteredCandList.aspx",
-   "text": "1,32,64,691 Registered Candidates (As on 10 December 2026)"
+   "text": "1,41,11,374 Registered Candidates (As on 10 December 2026)"
   },
   {
    "url": "https://x.com/NIELITIndia",
@@ -114,7 +109,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -190,7 +185,8 @@
    "12 December 2026": 0,
    "15 December 2026": 0,
    "16 December 2026": 0,
-   "17 December 2026": 0
+   "17 December 2026": 0,
+   "18 December 2026": 0
   },
   "links": {
    "https://www.nielit.gov.in/": 0,

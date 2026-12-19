@@ -66,6 +66,7 @@
   "National Testing Agency (NTA) has been established as a premier, specialist, autonomous and self-sustained testing organization to conduct entrance examinations for admission/fellowship in higher educational institutions.",
   "To assess competence of candidates for admissions has always been a challenge in terms of matching with research based international standards, efficiency, transparency and error free delivery.",
   "Latest @ NTA",
+  "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
   "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.",
   "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.",
   "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.",
@@ -1185,6 +1186,10 @@
   {
    "url": "https://examprepkaro.nta.gov.in/login",
    "text": "Exam Prep Karo"
+  },
+  {
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+   "text": "Read More"
   },
   {
    "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
@@ -4752,7 +4757,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -5735,7 +5740,8 @@
    "Joint CSIR UGC-NET Correction Window!": 0,
    "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.": 0,
    "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026.": 0,
-   "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.": 0
+   "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.": 0,
+   "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.": 0
   },
   "links": {
    "https://facebook.com/nta.exams": 0,
@@ -6687,7 +6693,8 @@
    "https://nta.ac.in/Download/Notice/Notice_20261214205920.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf": 0,
    "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": 0,
-   "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf": 0
+   "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf": 0,
+   "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": 0
   }
  }
 }

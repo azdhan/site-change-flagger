@@ -37,6 +37,7 @@
   "Public exhibition restricted to adults",
   "Public exhibition restricted to members of any profession or any class of persons.",
   "WHAT'S NEW",
+  "Kind attention: CBFC Portal and Application will be down from 19th Dec 12 AM till 20th Dec 2 PM.",
   "CBFC congratulates Padma Awardees",
   "Visiting hours to RO, Mumbai",
   "(size 0.26MB)",
@@ -730,7 +731,7 @@
   }
  ],
  "renderer": "static",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1051,7 +1052,8 @@
    "SITE MAP": 0,
    "SITE IS HOSTED BY PROTEAN eGOV TECHNOLOGIES LIMITED": 0,
    "CONTENT ON THIS SITE IS PUBLISHED AND MANAGED BY CENTRAL BOARD OF FILM CERTIFICATION": 0,
-   "COPYRIGHT © 2017 ALL RIGHTS RESERVED, CENTERAL BOARD OF FILM CERTIFICATION": 0
+   "COPYRIGHT © 2017 ALL RIGHTS RESERVED, CENTERAL BOARD OF FILM CERTIFICATION": 0,
+   "Kind attention: CBFC Portal and Application will be down from 19th Dec 12 AM till 20th Dec 2 PM.": 0
   },
   "links": {
    "https://cbfcindia.gov.in/screen-reader-download.php": 0,

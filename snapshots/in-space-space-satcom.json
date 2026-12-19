@@ -47,42 +47,33 @@
   "IN-SPACe - Indian National Space Promotion and Authorisation Centre",
   "previous",
   "next",
-  "slide 1 of 35",
-  "slide 2 of 35",
+  "slide 1 of 26",
+  "slide 2 of 26",
   ", currently active",
-  "slide 3 of 35",
-  "slide 4 of 35",
-  "slide 5 of 35",
-  "slide 6 of 35",
-  "slide 7 of 35",
-  "slide 8 of 35",
-  "slide 9 of 35",
-  "slide 10 of 35",
-  "slide 11 of 35",
-  "slide 12 of 35",
-  "slide 13 of 35",
-  "slide 14 of 35",
-  "slide 15 of 35",
-  "slide 16 of 35",
-  "slide 17 of 35",
-  "slide 18 of 35",
-  "slide 19 of 35",
-  "slide 20 of 35",
-  "slide 21 of 35",
-  "slide 22 of 35",
-  "slide 23 of 35",
-  "slide 24 of 35",
-  "slide 25 of 35",
-  "slide 26 of 35",
-  "slide 27 of 35",
-  "slide 28 of 35",
-  "slide 29 of 35",
-  "slide 30 of 35",
-  "slide 31 of 35",
-  "slide 32 of 35",
-  "slide 33 of 35",
-  "slide 34 of 35",
-  "slide 35 of 35",
+  "slide 3 of 26",
+  "slide 4 of 26",
+  "slide 5 of 26",
+  "slide 6 of 26",
+  "slide 7 of 26",
+  "slide 8 of 26",
+  "slide 9 of 26",
+  "slide 10 of 26",
+  "slide 11 of 26",
+  "slide 12 of 26",
+  "slide 13 of 26",
+  "slide 14 of 26",
+  "slide 15 of 26",
+  "slide 16 of 26",
+  "slide 17 of 26",
+  "slide 18 of 26",
+  "slide 19 of 26",
+  "slide 20 of 26",
+  "slide 21 of 26",
+  "slide 22 of 26",
+  "slide 23 of 26",
+  "slide 24 of 26",
+  "slide 25 of 26",
+  "slide 26 of 26",
   "What We Do?",
   "Promote",
   "and develop Indian space ecosystem accelerating space economy.",
@@ -267,7 +258,7 @@
   "Sitemap",
   "Feedback",
   "© 2022 IN-SPACe All Rights Reserved",
-  "Visits : 961437"
+  "Visits : 963466"
  ],
  "links": [
   {
@@ -451,15 +442,7 @@
    "text": ""
   },
   {
-   "url": "https://www.inspace.gov.in/?id=iic_11_virtual_2026",
-   "text": ""
-  },
-  {
    "url": "https://www.inspace.gov.in/?id=faq_lsps_2026",
-   "text": ""
-  },
-  {
-   "url": "https://www.inspace.gov.in/?id=course_on_advances_in_propulsion_system",
    "text": ""
   },
   {
@@ -471,10 +454,6 @@
    "text": ""
   },
   {
-   "url": "https://www.inspace.gov.in/?id=antariksh_employment_mela_2026",
-   "text": ""
-  },
-  {
    "url": "https://www.inspace.gov.in/?id=hosted_payloads_guidelines_sept_2026",
    "text": ""
   },
@@ -483,15 +462,7 @@
    "text": ""
   },
   {
-   "url": "https://www.inspace.gov.in/?id=eoi_for_exhibition_space_at_aseicc_2026",
-   "text": ""
-  },
-  {
    "url": "https://www.inspace.gov.in/inspace?id=inspace_sc_cat_item&sys_id=a39481d6c03a8b107412dd39293da4e8",
-   "text": ""
-  },
-  {
-   "url": "https://www.inspace.gov.in/?id=iac_2026",
    "text": ""
   },
   {
@@ -503,23 +474,11 @@
    "text": ""
   },
   {
-   "url": "https://www.inspace.gov.in/?id=antariksh_prayogshala_result_2026",
-   "text": ""
-  },
-  {
-   "url": "https://www.inspace.gov.in/?id=internship_institutes_2026",
-   "text": ""
-  },
-  {
    "url": "https://www.inspace.gov.in/inspace?id=reentry_authorization_guidelines_2026",
    "text": ""
   },
   {
    "url": "https://www.inspace.gov.in/?id=test_facilities_survey_2026",
-   "text": ""
-  },
-  {
-   "url": "https://www.inspace.gov.in/?id=workshop_ssa_itu",
    "text": ""
   },
   {
@@ -812,7 +771,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -1160,7 +1119,34 @@
    "Empanelment of Space Sector/Sub-sector Technical": 0,
    "Expert/Consultant in the Indian National Space Promotion and": 0,
    "Authorisation Centre (IN-SPACe)": 0,
-   "Visits : 961437": 0
+   "Visits : 961437": 0,
+   "slide 1 of 26": 0,
+   "slide 2 of 26": 0,
+   "slide 3 of 26": 0,
+   "slide 4 of 26": 0,
+   "slide 5 of 26": 0,
+   "slide 6 of 26": 0,
+   "slide 7 of 26": 0,
+   "slide 8 of 26": 0,
+   "slide 9 of 26": 0,
+   "slide 10 of 26": 0,
+   "slide 11 of 26": 0,
+   "slide 12 of 26": 0,
+   "slide 13 of 26": 0,
+   "slide 14 of 26": 0,
+   "slide 15 of 26": 0,
+   "slide 16 of 26": 0,
+   "slide 17 of 26": 0,
+   "slide 18 of 26": 0,
+   "slide 19 of 26": 0,
+   "slide 20 of 26": 0,
+   "slide 21 of 26": 0,
+   "slide 22 of 26": 0,
+   "slide 23 of 26": 0,
+   "slide 24 of 26": 0,
+   "slide 25 of 26": 0,
+   "slide 26 of 26": 0,
+   "Visits : 963466": 0
   },
   "links": {
    "https://www.inspace.gov.in/inspace_hin": 0,

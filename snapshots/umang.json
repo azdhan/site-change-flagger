@@ -11,7 +11,6 @@
   "DigiLocker",
   "Dashboard",
   "Jobs",
-  "Intelligence",
   "Login/Register",
   "Departments/Entities",
   "Central",
@@ -20,7 +19,7 @@
   "Total",
   "13.01 Crores",
   "Transactions",
-  "818.91 Crores",
+  "819.27 Crores",
   "What's New ?",
   "Citizens may explore the newly added services on UMANG!",
   "SDSC SHAR Apprenticeship",
@@ -49,14 +48,14 @@
   "EPFO",
   "Goods & Service Tax Network",
   "Aadhaar",
-  "Bharat Aadhaar Seeding Enabler",
   "Online Recruitment Application(ORA)",
+  "Bharat Aadhaar Seeding Enabler",
   "Jan Aushadhi Sugam",
   "Indian Railways",
   "Mera Ration",
+  "PFMS",
   "Pradhan Mantri Awas Yojana - Gramin",
   "ESIC",
-  "PFMS",
   "Bhashini",
   "Delhi",
   "Gujarat",
@@ -333,7 +332,7 @@
   }
  ],
  "renderer": "browser",
- "fetched_at": "2026-12-18T02:39:13Z",
+ "fetched_at": "2026-12-19T02:31:48Z",
  "script": "latin",
  "memory": {
   "lines": {
@@ -578,7 +577,8 @@
    ". Your one-stop guide to government services and schemes.": 0,
    "Log in to ask a question.": 0,
    "13.01 Crores": 0,
-   "818.91 Crores": 0
+   "818.91 Crores": 0,
+   "819.27 Crores": 0
   },
   "links": {
    "https://web.umang.gov.in/landing/": 0,
